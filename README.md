@@ -106,8 +106,8 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 * **Kedves kabalafigurák:** Bölcs Bubi (bagoly), Kíváncsi Lili (róka) vagy Bátor Misi (maci).
 * **Élő interakciók:**
   * **Simogatás 💕:** Növeli a boldogságát és doromboló, bátorító üzeneteket ad.
-  * **Finom falat 🍓:** Epres nasival jutalmazható a kis kedvenc.
-* **XP és Szintlépés:** Minden kártya elolvasása és próbateszt kitöltése után tapasztalati pontot kap a figura.
+  * **Finom falat 🍓:** Epres nasival jutalmazható a kis kedvenc (5 csillagba kerül).
+* **XP és Szintlépés:** Kártyaolvasásért, kártyakvízért, próbatesztért és Idővonal-győzelemért tapasztalati pontot kap a figura; 100 XP-nként szintet lép.
 * **Gardrób és Csillagbolt:**
   * A tanulással szerzett csillagokból felöltöztethető a figura:
     * 👑 Királyi korona, 🎀 Rózsaszín masni, 🧙‍♀️ Varázslósüveg, 🧑‍🚀 Űrhajós sisak.
@@ -117,6 +117,19 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 
 ---
 
-## 📂 Hol találod meg?
+## 👨‍👩‍👧 Szülői Sarok
 
-Az új verzió és a bővített kód a [`Tudastar_v4/`](file:///d:/Pocsai%20Tomi/- Google Drive -/Projektek/Tudastar_v4) mappában található, azonnal megnyitható és futtatható Android Studio-ban!
+* **Saját szülői PIN** (első belépéskor kell beállítani, titkosítva tárolódik).
+* **Valós statisztika:** elolvasott kártyák, próbatesztek és átlaguk, gyakran hibázott témák, 7 napos képernyőidő.
+* **Képernyőidő:** napi korlát, szempihentető szünet, „+15 perc csak ma”.
+* **Dicsérő oklevél** valós adatokkal, képként megosztható.
+
+---
+
+## 🛠️ Fejlesztés
+
+* Megnyitás és futtatás Android Studióban (a build kimenete: `C:/temp/tudastar_build`).
+* Unit tesztek: `./gradlew testDebugUnitTest`
+* Tartalom ellenőrzése: `python tools/validate_content.py` (javítás: `python tools/fix_content.py`).
+* JSON-módosítás után növeld a `DatabaseInitializer.CONTENT_VERSION` értékét.
+* Részletes állapot és terv: [ALLAPOT_ES_TERV.md](ALLAPOT_ES_TERV.md)

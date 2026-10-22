@@ -2,6 +2,7 @@ package com.example.tudastar
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
@@ -10,18 +11,25 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
 import com.example.tudastar.data.local.DatabaseInitializer
 import com.example.tudastar.data.model.Card
+import com.example.tudastar.data.model.QuizQuestion
 import com.example.tudastar.data.repository.SearchRepository
 import com.example.tudastar.logic.CertificateData
 import com.example.tudastar.logic.companion.CompanionManager
+import com.example.tudastar.logic.parent.ParentSettings
+import com.example.tudastar.logic.progress.LearningRewards
 import com.example.tudastar.logic.screentime.ScreenTimeManager
 import com.example.tudastar.ui.screens.*
 import com.example.tudastar.ui.util.KaraokeTtsManager
+import com.example.tudastar.ui.util.ReadingSettings
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -39,14 +47,29 @@ class MainActivity : ComponentActivity() {
     private lateinit var ttsManager: KaraokeTtsManager
     private lateinit var screenTimeManager: ScreenTimeManager
     private lateinit var companionManager: CompanionManager
+    private lateinit var parentSettings: ParentSettings
+    private lateinit var learningRewards: LearningRewards
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        ReadingSettings.init(this)
         repository = SearchRepository(this)
         ttsManager = KaraokeTtsManager(this)
         screenTimeManager = ScreenTimeManager(this)
         companionManager = CompanionManager(this)
+        parentSettings = ParentSettings(this)
+        learningRewards = LearningRewards(repository, companionManager)
+
+        // KÉPERNYŐIDŐ: csak akkor számol, amikor az app ténylegesen előtérben van
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.RESUMED) {
+                while (true) {
+                    delay(1000)
+                    screenTimeManager.tickOneSecond()
+                }
+            }
+        }
 
         setContent {
             MaterialTheme {
@@ -54,10 +77,17 @@ class MainActivity : ComponentActivity() {
                     repository = repository,
                     ttsManager = ttsManager,
                     screenTimeManager = screenTimeManager,
-                    companionManager = companionManager
+                    companionManager = companionManager,
+                    parentSettings = parentSettings,
+                    learningRewards = learningRewards
                 )
             }
         }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        screenTimeManager.flush()
     }
 
     override fun onDestroy() {
@@ -72,29 +102,66 @@ fun TudastarApp(
     repository: SearchRepository,
     ttsManager: KaraokeTtsManager,
     screenTimeManager: ScreenTimeManager,
-    companionManager: CompanionManager
+    companionManager: CompanionManager,
+    parentSettings: ParentSettings,
+    learningRewards: LearningRewards
 ) {
     val scope = rememberCoroutineScope()
+    val context = LocalContext.current
+
+    var isDatabaseReady by remember { mutableStateOf(false) }
     var currentTab by remember { mutableStateOf(MainNavigationTab.EXPLORE) }
     var selectedCard by remember { mutableStateOf<Card?>(null) }
+    var quizCard by remember { mutableStateOf<Card?>(null) }
+    var showBookmarks by remember { mutableStateOf(false) }
     var selectedGame by remember { mutableStateOf<GameType?>(null) }
     var activeCertificate by remember { mutableStateOf<CertificateData?>(null) }
+
+    // A képernyők állapota itt él, így kártyamegnyitás után is megmarad
+    val examSession = remember { ExamSession() }
+    val exploreState = remember { ExploreState() }
 
     val shouldBreak by screenTimeManager.shouldTakeBreak.collectAsState()
     val isLimitReached by screenTimeManager.isLimitReached.collectAsState()
 
-    // 1. ADATBÁZIS AUTOMATIKUS INICIALIZÁLÁSA INDULÁSKOR
-    val context = androidx.compose.ui.platform.LocalContext.current
+    // 1. ADATBÁZIS INICIALIZÁLÁSA: a felület csak a betöltés után jelenik meg
     LaunchedEffect(Unit) {
         DatabaseInitializer.initializeIfNeeded(context)
+        isDatabaseReady = true
     }
 
-    // 2. KÉPERNYŐIDŐ MÁSODPERC-SZÁMLÁLÓ
-    LaunchedEffect(Unit) {
-        while (true) {
-            delay(1000)
-            screenTimeManager.tickOneSecond()
+    fun openCardById(cardId: String) {
+        scope.launch {
+            repository.getCardById(cardId)?.let { selectedCard = it }
         }
+    }
+
+    // 2. RENDSZER VISSZA GOMB: mindig egy szinttel feljebb lép, nem zárja be az appot
+    BackHandler(
+        enabled = activeCertificate != null || quizCard != null || selectedCard != null ||
+            showBookmarks || selectedGame != null || currentTab != MainNavigationTab.EXPLORE
+    ) {
+        when {
+            activeCertificate != null -> activeCertificate = null
+            quizCard != null -> quizCard = null
+            selectedCard != null -> selectedCard = null
+            showBookmarks -> showBookmarks = false
+            selectedGame != null -> selectedGame = null
+            else -> currentTab = MainNavigationTab.EXPLORE
+        }
+    }
+
+    if (!isDatabaseReady) {
+        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("📚", fontSize = 56.sp)
+                Spacer(modifier = Modifier.height(12.dp))
+                CircularProgressIndicator()
+                Spacer(modifier = Modifier.height(12.dp))
+                Text("A tananyag betöltése...", fontWeight = FontWeight.SemiBold)
+            }
+        }
+        return
     }
 
     // 3. SZÜNET ÉS SZEMKÍMÉLŐ PÁRBESZÉDABLAK (20-20-20 SZABÁLY)
@@ -122,7 +189,14 @@ fun TudastarApp(
                 Text("Elérted a szüleid által beállított napi tanulási időkorlátot. Nagyszerű munkát végeztél ma, ideje mozogni egy jót a szabadban!")
             },
             confirmButton = {
-                Button(onClick = { currentTab = MainNavigationTab.PARENT_CORNER }) {
+                Button(onClick = {
+                    activeCertificate = null
+                    quizCard = null
+                    selectedCard = null
+                    showBookmarks = false
+                    selectedGame = null
+                    currentTab = MainNavigationTab.PARENT_CORNER
+                }) {
                     Text("Szülői Sarok megnyitása")
                 }
             }
@@ -137,109 +211,81 @@ fun TudastarApp(
                 onBack = { activeCertificate = null }
             )
         }
+        quizCard != null -> {
+            val card = quizCard!!
+            CardQuizScreen(
+                card = card,
+                onFinished = { correct, total, mistakes ->
+                    learningRewards.onCardQuizFinished(card, correct, total, mistakes)
+                },
+                onBack = { quizCard = null }
+            )
+        }
         selectedCard != null -> {
             ArticleDetailScreen(
                 card = selectedCard!!,
                 repository = repository,
                 ttsManager = ttsManager,
-                onStartQuiz = { /* Kvíz indítása */ },
+                onCardRead = { learningRewards.onCardRead(it) },
+                onStartQuiz = { quizCard = it },
                 onBack = { selectedCard = null }
+            )
+        }
+        showBookmarks -> {
+            BookmarksScreen(
+                repository = repository,
+                onCardClick = { selectedCard = it },
+                onBack = { showBookmarks = false }
             )
         }
         selectedGame == GameType.EXAM -> {
             ExamScreen(
+                session = examSession,
                 repository = repository,
-                onOpenCard = { cardId ->
-                    scope.launch {
-                        val c = repository.getCardById(cardId)
-                        if (c != null) {
-                            selectedCard = c
-                        }
-                    }
+                onExamFinished = { category, items, result, duration ->
+                    learningRewards.onExamFinished(category, items, result, duration)
                 },
+                onOpenCard = { openCardById(it) },
                 onBack = { selectedGame = null }
             )
         }
         selectedGame == GameType.TIMELINE -> {
             TimelineGameScreen(
+                onWin = { learningRewards.onTimelineWon().message() },
                 onBack = { selectedGame = null }
             )
         }
         selectedGame == GameType.DUEL -> {
-            var duelQuestions by remember { mutableStateOf<List<com.example.tudastar.data.model.QuizQuestion>>(emptyList()) }
-            LaunchedEffect(Unit) {
-                val card = repository.getCardsByCategory(com.example.tudastar.data.model.Category.ANIMALS).firstOrNull()
-                duelQuestions = card?.quiz ?: listOf(
-                    com.example.tudastar.data.model.QuizQuestion(
-                        id = "d1",
-                        question = "Melyik állat a leggyorsabb szárazföldi futó?",
-                        options = listOf("Oroszlán", "Gepárd", "Gazella", "Ló"),
-                        answer = 1,
-                        explanation = "A gepárd akár 100-120 km/h sebességgel is tud futni."
-                    ),
-                    com.example.tudastar.data.model.QuizQuestion(
-                        id = "d2",
-                        question = "Melyik a legnagyobb emlős a Földön?",
-                        options = listOf("Afrikai elefánt", "Kék bálna", "Zsiráf", "Jegesmedve"),
-                        answer = 1,
-                        explanation = "A kék bálna a valaha élt legnagyobb állat."
-                    )
-                )
+            var duelRound by remember { mutableIntStateOf(0) }
+            var duelQuestions by remember { mutableStateOf<List<QuizQuestion>>(emptyList()) }
+            var isLoading by remember { mutableStateOf(true) }
+            LaunchedEffect(duelRound) {
+                isLoading = true
+                duelQuestions = repository.getRandomQuestions(10)
+                isLoading = false
             }
             DuelQuizScreen(
                 questions = duelQuestions,
-                onFinish = { _, _ -> selectedGame = null }
+                isLoading = isLoading,
+                onPlayAgain = { duelRound++ },
+                onExit = { selectedGame = null }
             )
         }
         else -> {
             Scaffold(
                 bottomBar = {
                     NavigationBar {
-                        NavigationBarItem(
-                            selected = currentTab == MainNavigationTab.EXPLORE,
-                            onClick = {
-                                currentTab = MainNavigationTab.EXPLORE
-                                selectedGame = null
-                            },
-                            icon = { Icon(Icons.Default.Explore, contentDescription = null) },
-                            label = { Text("Felfedezés") }
-                        )
-                        NavigationBarItem(
-                            selected = currentTab == MainNavigationTab.EXAM,
-                            onClick = {
-                                currentTab = MainNavigationTab.EXAM
-                                selectedGame = null
-                            },
-                            icon = { Icon(Icons.Default.Quiz, contentDescription = null) },
-                            label = { Text("Próbateszt") }
-                        )
-                        NavigationBarItem(
-                            selected = currentTab == MainNavigationTab.COMPANION,
-                            onClick = {
-                                currentTab = MainNavigationTab.COMPANION
-                                selectedGame = null
-                            },
-                            icon = { Icon(Icons.Default.Pets, contentDescription = null) },
-                            label = { Text("Pajtásom") }
-                        )
-                        NavigationBarItem(
-                            selected = currentTab == MainNavigationTab.GAMES,
-                            onClick = {
-                                currentTab = MainNavigationTab.GAMES
-                                selectedGame = null
-                            },
-                            icon = { Icon(Icons.Default.SportsEsports, contentDescription = null) },
-                            label = { Text("Játékok") }
-                        )
-                        NavigationBarItem(
-                            selected = currentTab == MainNavigationTab.PARENT_CORNER,
-                            onClick = {
-                                currentTab = MainNavigationTab.PARENT_CORNER
-                                selectedGame = null
-                            },
-                            icon = { Icon(Icons.Default.FamilyRestroom, contentDescription = null) },
-                            label = { Text("Szülői") }
-                        )
+                        MainNavigationTab.entries.forEach { tab ->
+                            NavigationBarItem(
+                                selected = currentTab == tab,
+                                onClick = {
+                                    currentTab = tab
+                                    selectedGame = null
+                                },
+                                icon = { Icon(tab.icon(), contentDescription = null) },
+                                label = { Text(tab.label()) }
+                            )
+                        }
                     }
                 }
             ) { padding ->
@@ -247,21 +293,20 @@ fun TudastarApp(
                     when (currentTab) {
                         MainNavigationTab.EXPLORE -> {
                             ExploreScreen(
+                                state = exploreState,
                                 repository = repository,
-                                onCardClick = { selectedCard = it }
+                                onCardClick = { selectedCard = it },
+                                onOpenBookmarks = { showBookmarks = true }
                             )
                         }
                         MainNavigationTab.EXAM -> {
                             ExamScreen(
+                                session = examSession,
                                 repository = repository,
-                                onOpenCard = { cardId ->
-                                    scope.launch {
-                                        val c = repository.getCardById(cardId)
-                                        if (c != null) {
-                                            selectedCard = c
-                                        }
-                                    }
+                                onExamFinished = { category, items, result, duration ->
+                                    learningRewards.onExamFinished(category, items, result, duration)
                                 },
+                                onOpenCard = { openCardById(it) },
                                 onBack = { currentTab = MainNavigationTab.EXPLORE }
                             )
                         }
@@ -279,7 +324,11 @@ fun TudastarApp(
                         MainNavigationTab.PARENT_CORNER -> {
                             ParentCornerScreen(
                                 screenTimeManager = screenTimeManager,
+                                parentSettings = parentSettings,
+                                repository = repository,
+                                companionManager = companionManager,
                                 onShowCertificate = { activeCertificate = it },
+                                onOpenCard = { openCardById(it) },
                                 onBack = { currentTab = MainNavigationTab.EXPLORE }
                             )
                         }
@@ -288,4 +337,20 @@ fun TudastarApp(
             }
         }
     }
+}
+
+private fun MainNavigationTab.icon() = when (this) {
+    MainNavigationTab.EXPLORE -> Icons.Default.Explore
+    MainNavigationTab.EXAM -> Icons.Default.Quiz
+    MainNavigationTab.COMPANION -> Icons.Default.Pets
+    MainNavigationTab.GAMES -> Icons.Default.SportsEsports
+    MainNavigationTab.PARENT_CORNER -> Icons.Default.FamilyRestroom
+}
+
+private fun MainNavigationTab.label() = when (this) {
+    MainNavigationTab.EXPLORE -> "Felfedezés"
+    MainNavigationTab.EXAM -> "Próbateszt"
+    MainNavigationTab.COMPANION -> "Pajtásom"
+    MainNavigationTab.GAMES -> "Játékok"
+    MainNavigationTab.PARENT_CORNER -> "Szülői"
 }

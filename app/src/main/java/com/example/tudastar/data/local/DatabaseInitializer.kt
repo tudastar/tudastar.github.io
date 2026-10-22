@@ -8,56 +8,68 @@ import com.example.tudastar.data.model.MemoryPair
 import com.example.tudastar.data.model.QuizQuestion
 import com.example.tudastar.data.model.ScrambleWord
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import java.io.BufferedReader
 import java.io.InputStreamReader
 
 /**
- * Automatikus adatbázis-feltöltő, amely a meglévő 16 db gazdag JSON tananyagfájlt
- * egyetlen gyors SQLite tranzakcióban betölti és FTS keresőindexszel látja el.
+ * A JSON tananyagfájlok betöltése az adatbázisba.
+ *
+ * Ha a JSON-tartalom változik (javítás, új kártyák), növeld a CONTENT_VERSION értékét:
+ * a következő indításkor a tartalom újratöltődik, a könyvjelzők, jegyzetek és eredmények megmaradnak.
  */
 object DatabaseInitializer {
 
     private const val TAG = "DatabaseInitializer"
 
+    /** A beépített tananyag verziója. Növeld minden JSON-módosítás után! */
+    const val CONTENT_VERSION = 2
+
+    private val mutex = Mutex()
+
     suspend fun initializeIfNeeded(context: Context): Boolean = withContext(Dispatchers.IO) {
-        val helper = TudastarDatabaseHelper.getInstance(context)
-        if (helper.isDatabasePopulated()) {
-            Log.d(TAG, "Adatbázis már fel van töltve, nincs szükség inicializálásra.")
-            return@withContext false
-        }
-
-        Log.d(TAG, "Adatbázis inicializálása JSON assetekből...")
-        val db = helper.writableDatabase
-        db.beginTransaction()
-        try {
-            val assetManager = context.assets
-
-            // 1. Alap tananyag betöltése (assets/content)
-            val contentFiles = assetManager.list("content") ?: emptyArray()
-            for (fileName in contentFiles) {
-                if (fileName.endsWith(".json")) {
-                    parseAndInsertFile(context, "content/$fileName", helper, db)
-                }
+        mutex.withLock {
+            val helper = TudastarDatabaseHelper.getInstance(context)
+            if (helper.getContentVersion() == CONTENT_VERSION && helper.countCards() > 0) {
+                Log.d(TAG, "A tananyag naprakész (v$CONTENT_VERSION).")
+                return@withLock false
             }
 
-            // 2. 2. féléves tananyag betöltése (assets/content_2felev)
-            val felevFiles = assetManager.list("content_2felev") ?: emptyArray()
-            for (fileName in felevFiles) {
-                if (fileName.endsWith(".json")) {
-                    parseAndInsertFile(context, "content_2felev/$fileName", helper, db, isExpansion = true)
-                }
-            }
+            Log.d(TAG, "Tananyag betöltése JSON assetekből (v$CONTENT_VERSION)...")
+            val startedAt = System.currentTimeMillis()
+            val db = helper.writableDatabase
+            db.beginTransaction()
+            try {
+                helper.clearContent(db)
+                val assetManager = context.assets
 
-            db.setTransactionSuccessful()
-            Log.d(TAG, "Adatbázis inicializálása sikeresen befejeződött!")
-            true
-        } catch (e: Exception) {
-            Log.e(TAG, "Hiba az adatbázis feltöltése során", e)
-            false
-        } finally {
-            db.endTransaction()
+                // 1. Alap tananyag (assets/content)
+                for (fileName in assetManager.list("content").orEmpty().sorted()) {
+                    if (fileName.endsWith(".json")) {
+                        parseAndInsertFile(context, "content/$fileName", helper, db)
+                    }
+                }
+
+                // 2. 2. féléves tananyag (assets/content_2felev), az availableFrom dátumtól látszik
+                for (fileName in assetManager.list("content_2felev").orEmpty().sorted()) {
+                    if (fileName.endsWith(".json")) {
+                        parseAndInsertFile(context, "content_2felev/$fileName", helper, db, isExpansion = true)
+                    }
+                }
+
+                helper.setContentVersion(CONTENT_VERSION, db)
+                db.setTransactionSuccessful()
+                Log.d(TAG, "A tananyag betöltése sikeresen befejeződött (${System.currentTimeMillis() - startedAt} ms).")
+                true
+            } catch (e: Exception) {
+                Log.e(TAG, "Hiba a tananyag betöltése során", e)
+                false
+            } finally {
+                db.endTransaction()
+            }
         }
     }
 
@@ -73,8 +85,9 @@ object DatabaseInitializer {
         }
 
         val root = JSONObject(jsonString)
-        val catName = root.optString("category", "ANIMALS")
-        val category = Category.fromString(catName)
+        val category = Category.fromString(root.optString("category", "ANIMALS"))
+        val fileCurriculum = root.optBoolean("curriculum", false)
+        val availableFrom = root.optString("availableFrom", "").ifBlank { null }
 
         val cardsList = mutableListOf<Card>()
         val cardsArray = root.optJSONArray("cards")
@@ -129,7 +142,9 @@ object DatabaseInitializer {
                         didYouKnow = cObj.optString("didYouKnow"),
                         takeaways = takeaways,
                         readTime = cObj.optInt("readTime", 3),
-                        quiz = quiz
+                        quiz = quiz,
+                        isCurriculum = cObj.optBoolean("curriculum", fileCurriculum),
+                        availableFrom = availableFrom
                     )
                 )
             }

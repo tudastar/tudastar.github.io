@@ -5,12 +5,21 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.text.SimpleDateFormat
+import java.util.Calendar
 import java.util.Date
 import java.util.Locale
+
+data class DailyUsage(
+    val dateKey: String,
+    val label: String,
+    val seconds: Int
+)
 
 /**
  * Szülői képernyőidő és szemkímélő szünet-menedzser.
  * Segít a szülőknek egészséges keretek között tartani a digitális tanulást.
+ *
+ * Csak akkor számol, amikor az app előtérben van (a MainActivity RESUMED állapotában hívja a tickOneSecond-ot).
  */
 class ScreenTimeManager(context: Context) {
 
@@ -19,7 +28,10 @@ class ScreenTimeManager(context: Context) {
     // Napi limit percekben (0 = nincs limit)
     var dailyLimitMinutes: Int
         get() = prefs.getInt("daily_limit_minutes", 30)
-        set(value) = prefs.edit().putInt("daily_limit_minutes", value).apply()
+        set(value) {
+            prefs.edit().putInt("daily_limit_minutes", value).apply()
+            checkLimit()
+        }
 
     // Szünet emlékeztető percekben (pl. 15 vagy 20 perc)
     var breakIntervalMinutes: Int
@@ -29,6 +41,9 @@ class ScreenTimeManager(context: Context) {
     private val _secondsSpentToday = MutableStateFlow(0)
     val secondsSpentToday: StateFlow<Int> = _secondsSpentToday.asStateFlow()
 
+    private val _bonusMinutesToday = MutableStateFlow(0)
+    val bonusMinutesToday: StateFlow<Int> = _bonusMinutesToday.asStateFlow()
+
     private val _isLimitReached = MutableStateFlow(false)
     val isLimitReached: StateFlow<Boolean> = _isLimitReached.asStateFlow()
 
@@ -36,43 +51,81 @@ class ScreenTimeManager(context: Context) {
     val shouldTakeBreak: StateFlow<Boolean> = _shouldTakeBreak.asStateFlow()
 
     private var sessionSeconds = 0
+    private var currentDayKey = dayKey(Date())
 
     init {
-        loadTodaySeconds()
+        loadDay(currentDayKey)
     }
 
-    private fun getTodayKey(): String {
-        return SimpleDateFormat("yyyy-MM-dd", Locale.getDefault()).format(Date())
-    }
+    private fun dayKey(date: Date): String = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(date)
 
-    private fun loadTodaySeconds() {
-        val todayKey = getTodayKey()
-        val saved = prefs.getInt("spent_$todayKey", 0)
-        _secondsSpentToday.value = saved
+    private fun loadDay(key: String) {
+        currentDayKey = key
+        _secondsSpentToday.value = prefs.getInt("spent_$key", 0)
+        _bonusMinutesToday.value = prefs.getInt("bonus_$key", 0)
         checkLimit()
     }
 
+    /** Éjfélkor új napot kezd (ha az app nyitva maradt). */
+    private fun rollOverIfNewDay() {
+        val todayKey = dayKey(Date())
+        if (todayKey != currentDayKey) {
+            flush()
+            loadDay(todayKey)
+        }
+    }
+
     fun tickOneSecond() {
+        rollOverIfNewDay()
         sessionSeconds += 1
         _secondsSpentToday.value += 1
 
         // Helyi mentés 10 másodpercenként az I/O terhelés csökkentése érdekében
         if (_secondsSpentToday.value % 10 == 0) {
-            val todayKey = getTodayKey()
-            prefs.edit().putInt("spent_$todayKey", _secondsSpentToday.value).apply()
+            flush()
         }
 
         checkLimit()
         checkBreak()
     }
 
-    private fun checkLimit() {
-        if (dailyLimitMinutes > 0) {
-            val limitSec = dailyLimitMinutes * 60
-            _isLimitReached.value = _secondsSpentToday.value >= limitSec
-        } else {
-            _isLimitReached.value = false
+    /** Azonnali mentés (pl. amikor az app háttérbe kerül). */
+    fun flush() {
+        prefs.edit().putInt("spent_$currentDayKey", _secondsSpentToday.value).apply()
+    }
+
+    /** A szülő ma plusz időt ad (a napi limit felett). */
+    fun addBonusMinutesToday(minutes: Int) {
+        rollOverIfNewDay()
+        val newBonus = _bonusMinutesToday.value + minutes
+        prefs.edit().putInt("bonus_$currentDayKey", newBonus).apply()
+        _bonusMinutesToday.value = newBonus
+        checkLimit()
+    }
+
+    /** A mai napra hátralévő idő másodpercben, vagy null, ha nincs limit. */
+    fun remainingSecondsToday(): Int? {
+        if (dailyLimitMinutes <= 0) return null
+        val limitSec = (dailyLimitMinutes + _bonusMinutesToday.value) * 60
+        return (limitSec - _secondsSpentToday.value).coerceAtLeast(0)
+    }
+
+    /** Az elmúlt napok használata (a mai nappal együtt), a legrégebbivel kezdve. */
+    fun getRecentDays(days: Int = 7): List<DailyUsage> {
+        val labelFormat = SimpleDateFormat("MMM d. (EEE)", Locale("hu", "HU"))
+        val cal = Calendar.getInstance()
+        cal.add(Calendar.DAY_OF_YEAR, -(days - 1))
+        return (0 until days).map {
+            val date = cal.time
+            val key = dayKey(date)
+            val seconds = if (key == currentDayKey) _secondsSpentToday.value else prefs.getInt("spent_$key", 0)
+            cal.add(Calendar.DAY_OF_YEAR, 1)
+            DailyUsage(key, labelFormat.format(date), seconds)
         }
+    }
+
+    private fun checkLimit() {
+        _isLimitReached.value = remainingSecondsToday() == 0
     }
 
     private fun checkBreak() {

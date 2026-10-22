@@ -3,6 +3,8 @@ package com.example.tudastar.ui.screens
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -19,12 +21,15 @@ import com.example.tudastar.ui.util.SoundManager
 @Composable
 fun DuelQuizScreen(
     questions: List<QuizQuestion>,
-    onFinish: (score1: Int, score2: Int) -> Unit
+    isLoading: Boolean,
+    onPlayAgain: () -> Unit,
+    onExit: () -> Unit
 ) {
-    var currentIndex by remember { mutableIntStateOf(0) }
-    var scoreP1 by remember { mutableIntStateOf(0) }
-    var scoreP2 by remember { mutableIntStateOf(0) }
-    var roundWinner by remember { mutableStateOf<String?>(null) }
+    var currentIndex by remember(questions) { mutableIntStateOf(0) }
+    var scoreP1 by remember(questions) { mutableIntStateOf(0) }
+    var scoreP2 by remember(questions) { mutableIntStateOf(0) }
+    var roundWinner by remember(questions) { mutableStateOf<String?>(null) }
+    var isFinished by remember(questions) { mutableStateOf(false) }
 
     val currentQ = questions.getOrNull(currentIndex)
 
@@ -57,14 +62,31 @@ fun DuelQuizScreen(
             currentIndex += 1
             roundWinner = null
         } else {
-            onFinish(scoreP1, scoreP2)
+            isFinished = true
+            SoundManager.playFanfare()
         }
+    }
+
+    if (isLoading) {
+        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            CircularProgressIndicator()
+        }
+        return
     }
 
     if (currentQ == null) {
         Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text("Nincs elérhető kérdés a párbajhoz.")
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("Nincs elérhető kérdés a párbajhoz.")
+                Spacer(modifier = Modifier.height(12.dp))
+                Button(onClick = onExit) { Text("Vissza") }
+            }
         }
+        return
+    }
+
+    if (isFinished) {
+        DuelResult(scoreP1 = scoreP1, scoreP2 = scoreP2, onPlayAgain = onPlayAgain, onExit = onExit)
         return
     }
 
@@ -96,12 +118,22 @@ fun DuelQuizScreen(
             contentAlignment = Alignment.Center
         ) {
             if (roundWinner == null) {
-                Text(
-                    text = "Állás: 1. Játékos ($scoreP1) — 2. Játékos ($scoreP2)",
-                    color = Color.White,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 14.sp
-                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = "${currentIndex + 1}/${questions.size} • 1. Játékos ($scoreP1) — 2. Játékos ($scoreP2)",
+                        color = Color.White,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 13.sp,
+                        modifier = Modifier.weight(1f)
+                    )
+                    IconButton(onClick = onExit, modifier = Modifier.size(32.dp)) {
+                        Icon(Icons.Default.Close, contentDescription = "Kilépés", tint = Color.White)
+                    }
+                }
             } else {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -181,12 +213,46 @@ fun PlayerQuizPanel(
                     enabled = enabled,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(42.dp),
+                        .heightIn(min = 42.dp),
                     shape = RoundedCornerShape(12.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
                 ) {
-                    Text(opt, fontSize = 13.sp, maxLines = 1)
+                    Text(opt, fontSize = 13.sp, maxLines = 2, textAlign = TextAlign.Center)
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DuelResult(
+    scoreP1: Int,
+    scoreP2: Int,
+    onPlayAgain: () -> Unit,
+    onExit: () -> Unit
+) {
+    Box(modifier = Modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text("🏁", fontSize = 64.sp)
+            Text(
+                text = when {
+                    scoreP1 > scoreP2 -> "Az 1. Játékos nyert!"
+                    scoreP2 > scoreP1 -> "A 2. Játékos nyert!"
+                    else -> "Döntetlen!"
+                },
+                style = MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.ExtraBold
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+            Text("Végeredmény: $scoreP1 : $scoreP2", fontSize = 18.sp, fontWeight = FontWeight.Bold)
+            Spacer(modifier = Modifier.height(24.dp))
+            Button(onClick = onPlayAgain, shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {
+                Text("Új párbaj", fontWeight = FontWeight.Bold)
+            }
+            Spacer(modifier = Modifier.height(8.dp))
+            OutlinedButton(onClick = onExit, shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {
+                Text("Vissza a játékokhoz")
             }
         }
     }

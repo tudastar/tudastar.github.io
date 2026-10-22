@@ -1,24 +1,39 @@
 package com.example.tudastar.ui.screens
 
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.graphics.layer.drawLayer
+import androidx.compose.ui.graphics.rememberGraphicsLayer
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.core.content.FileProvider
 import com.example.tudastar.logic.CertificateData
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -26,13 +41,17 @@ fun CertificateScreen(
     certificate: CertificateData,
     onBack: () -> Unit
 ) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val certificateLayer = rememberGraphicsLayer()
+
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { Text("📜 Dicsérő Oklevél", fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
-                        Icon(Icons.Default.ArrowBack, contentDescription = "Vissza")
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Vissza")
                     }
                 }
             )
@@ -51,6 +70,11 @@ fun CertificateScreen(
                 modifier = Modifier
                     .fillMaxWidth()
                     .weight(1f)
+                    // Az oklevél képét egy grafikus rétegbe is rögzítjük a megosztáshoz
+                    .drawWithContent {
+                        certificateLayer.record { this@drawWithContent.drawContent() }
+                        drawLayer(certificateLayer)
+                    }
                     .border(4.dp, Color(0xFFD4AF37), RoundedCornerShape(24.dp)),
                 shape = RoundedCornerShape(24.dp),
                 colors = CardDefaults.cardColors(containerColor = Color(0xFFFFFDF8))
@@ -150,7 +174,16 @@ fun CertificateScreen(
             Spacer(modifier = Modifier.height(16.dp))
 
             Button(
-                onClick = { /* Megosztás / Mentés */ },
+                onClick = {
+                    scope.launch {
+                        try {
+                            val bitmap = certificateLayer.toImageBitmap().asAndroidBitmap()
+                            shareCertificate(context, bitmap, certificate.childName)
+                        } catch (e: Exception) {
+                            Toast.makeText(context, "Az oklevél megosztása nem sikerült.", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                },
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(50.dp),
@@ -162,4 +195,22 @@ fun CertificateScreen(
             }
         }
     }
+}
+
+/** Az oklevél PNG-ként a gyorsítótárba kerül, majd a rendszer megosztás-menüjével küldhető vagy menthető. */
+private suspend fun shareCertificate(context: Context, bitmap: Bitmap, childName: String) {
+    val file = withContext(Dispatchers.IO) {
+        val dir = File(context.cacheDir, "oklevel").apply { mkdirs() }
+        File(dir, "dicsero_oklevel.png").also { f ->
+            f.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        }
+    }
+    val uri = FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", file)
+    val intent = Intent(Intent.ACTION_SEND).apply {
+        type = "image/png"
+        putExtra(Intent.EXTRA_STREAM, uri)
+        putExtra(Intent.EXTRA_SUBJECT, "Dicsérő oklevél – $childName")
+        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+    context.startActivity(Intent.createChooser(intent, "Oklevél megosztása vagy mentése"))
 }

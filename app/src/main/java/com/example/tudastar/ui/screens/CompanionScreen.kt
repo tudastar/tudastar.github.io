@@ -23,6 +23,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.logic.companion.CompanionManager
+import com.example.tudastar.logic.companion.CompanionRules
 import com.example.tudastar.logic.companion.PetData
 import com.example.tudastar.logic.companion.PetWardrobeCatalog
 import com.example.tudastar.logic.companion.WardrobeItem
@@ -129,7 +130,7 @@ fun CompanionScreen(
                                 }
                                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                     Text("Tapasztalat (XP)", fontSize = 12.sp, color = Color.Gray)
-                                    Text("${pet.xp} / 100 XP", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    Text("${pet.xp} / ${CompanionRules.XP_PER_LEVEL} XP", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                 }
                                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                     Text("Boldogság", fontSize = 12.sp, color = Color.Gray)
@@ -236,9 +237,13 @@ fun CompanionScreen(
 
                             Button(
                                 onClick = {
-                                    companionManager.feedSnack()
-                                    SoundManager.playSuccess()
-                                    speechMessage = "Nyami, ez az epres falatka isteni finom volt! Tele vagyok energiával a tanuláshoz!"
+                                    if (companionManager.feedSnack()) {
+                                        SoundManager.playSuccess()
+                                        speechMessage = "Nyami, ez az epres falatka isteni finom volt! Tele vagyok energiával a tanuláshoz!"
+                                    } else {
+                                        SoundManager.playError()
+                                        speechMessage = "Elfogyott a csillagod a nasira. Olvass el egy kártyát, és szerzünk újakat!"
+                                    }
                                 },
                                 modifier = Modifier
                                     .weight(1f)
@@ -246,7 +251,7 @@ fun CompanionScreen(
                                 shape = RoundedCornerShape(16.dp),
                                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF28A745))
                             ) {
-                                Text("🍓 Finom Falat", fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                                Text("🍓 Falat (${CompanionRules.SNACK_PRICE_STARS} ⭐)", fontWeight = FontWeight.Bold, fontSize = 14.sp)
                             }
                         }
                     }

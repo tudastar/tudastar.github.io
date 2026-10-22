@@ -6,6 +6,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.ArrowDownward
 import androidx.compose.material.icons.filled.ArrowUpward
 import androidx.compose.material.icons.filled.Check
@@ -26,8 +27,10 @@ import com.example.tudastar.ui.util.SoundManager
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TimelineGameScreen(
+    onWin: () -> String?,
     onBack: () -> Unit
 ) {
+    var rewardMessage by remember { mutableStateOf<String?>(null) }
     var events by remember { mutableStateOf(TimelineGameData.getNewRound(4)) }
     var isChecked by remember { mutableStateOf(false) }
     var isWon by remember { mutableStateOf(false) }
@@ -39,6 +42,7 @@ fun TimelineGameScreen(
         isWon = correct
         if (correct) {
             score += 50
+            rewardMessage = onWin()
             SoundManager.playFanfare()
         } else {
             SoundManager.playError()
@@ -49,6 +53,7 @@ fun TimelineGameScreen(
         events = TimelineGameData.getNewRound(4)
         isChecked = false
         isWon = false
+        rewardMessage = null
         SoundManager.playClick()
     }
 
@@ -56,6 +61,11 @@ fun TimelineGameScreen(
         topBar = {
             TopAppBar(
                 title = { Text("⏳ Idővonal Rendezés", fontWeight = FontWeight.Bold) },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Vissza")
+                    }
+                },
                 actions = {
                     Text(
                         text = "⭐ $score pont",
@@ -114,6 +124,11 @@ fun TimelineGameScreen(
             }
 
             Spacer(modifier = Modifier.height(16.dp))
+
+            rewardMessage?.let {
+                Text(it, color = Color(0xFF8B6508), fontWeight = FontWeight.Bold)
+                Spacer(modifier = Modifier.height(8.dp))
+            }
 
             if (!isChecked) {
                 Button(

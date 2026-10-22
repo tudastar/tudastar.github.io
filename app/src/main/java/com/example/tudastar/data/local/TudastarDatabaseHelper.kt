@@ -5,29 +5,60 @@ import android.content.Context
 import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
+import android.util.Log
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
+import com.example.tudastar.data.model.LearningStats
 import com.example.tudastar.data.model.MemoryPair
+import com.example.tudastar.data.model.QuizKind
 import com.example.tudastar.data.model.QuizQuestion
+import com.example.tudastar.data.model.QuizResultEntry
 import com.example.tudastar.data.model.ScrambleWord
+import com.example.tudastar.data.model.WeakTopic
 import org.json.JSONArray
 import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 /**
- * Nagyteljesítményű, helyi SQLite adatbázis beépített FTS (Full-Text Search) keresővel.
- * Gyors és ékezet-toleráns keresést biztosít több mint 900 tanulókártyán és 1800 kérdésen.
+ * Helyi SQLite adatbázis.
+ *
+ * Két részből áll:
+ *  - TARTALOM (cards, memory_pairs, scramble_words): a JSON assetekből töltődik, és új tartalomverziónál
+ *    (DatabaseInitializer.CONTENT_VERSION) bármikor eldobható és újratölthető.
+ *  - FELHASZNÁLÓI ADAT (card_progress, quiz_results, quiz_mistakes): könyvjelzők, olvasottság, jegyzetek,
+ *    dolgozateredmények. Ezek tartalomfrissítéskor is megmaradnak.
+ *
+ * A keresés a search_text oszlopon fut, amely ékezet- és kisbetű-független (lásd SearchText).
  */
 class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
 
     companion object {
         const val DATABASE_NAME = "tudastar_v4.db"
-        const val DATABASE_VERSION = 2
+        const val DATABASE_VERSION = 3
+
+        private const val TAG = "TudastarDb"
 
         private const val TABLE_CARDS = "cards"
-        private const val TABLE_CARDS_FTS = "cards_fts"
         private const val TABLE_PAIRS = "memory_pairs"
         private const val TABLE_WORDS = "scramble_words"
-        private const val TABLE_SCREEN_TIME = "screen_time"
+        private const val TABLE_PROGRESS = "card_progress"
+        private const val TABLE_RESULTS = "quiz_results"
+        private const val TABLE_MISTAKES = "quiz_mistakes"
+        private const val TABLE_META = "meta"
+
+        private const val SELECT_CARDS = """
+            SELECT c.*,
+                   IFNULL(p.is_bookmarked, 0) AS is_bookmarked,
+                   IFNULL(p.is_read, 0) AS is_read,
+                   p.user_note AS user_note
+            FROM $TABLE_CARDS c
+            LEFT JOIN $TABLE_PROGRESS p ON p.card_id = c.id
+        """
+
+        // A 2. féléves kártyák csak az availableFrom dátumtól látszanak
+        private const val AVAILABLE = "(c.available_from IS NULL OR c.available_from <= ?)"
 
         @Volatile
         private var instance: TudastarDatabaseHelper? = null
@@ -39,6 +70,11 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
     }
 
     override fun onCreate(db: SQLiteDatabase) {
+        createContentTables(db)
+        createUserTables(db)
+    }
+
+    private fun createContentTables(db: SQLiteDatabase) {
         db.execSQL(
             """
             CREATE TABLE $TABLE_CARDS (
@@ -54,27 +90,14 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
                 takeaways_json TEXT NOT NULL,
                 read_time INTEGER NOT NULL,
                 quiz_json TEXT NOT NULL,
-                is_bookmarked INTEGER DEFAULT 0,
-                is_read INTEGER DEFAULT 0,
-                user_note TEXT
+                is_curriculum INTEGER NOT NULL DEFAULT 0,
+                available_from TEXT,
+                search_title TEXT NOT NULL,
+                search_text TEXT NOT NULL
             )
             """.trimIndent()
         )
-
-        // FTS4 virtuális keresőtábla a gyors kereséshez
-        db.execSQL(
-            """
-            CREATE VIRTUAL TABLE $TABLE_CARDS_FTS USING fts4(
-                content="$TABLE_CARDS",
-                id,
-                title,
-                summary,
-                explanation,
-                did_you_know,
-                category
-            )
-            """.trimIndent()
-        )
+        db.execSQL("CREATE INDEX idx_cards_category ON $TABLE_CARDS(category)")
 
         db.execSQL(
             """
@@ -98,39 +121,129 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
             )
             """.trimIndent()
         )
+    }
 
+    private fun createUserTables(db: SQLiteDatabase) {
         db.execSQL(
             """
-            CREATE TABLE $TABLE_SCREEN_TIME (
-                date TEXT PRIMARY KEY,
-                seconds_spent INTEGER DEFAULT 0
+            CREATE TABLE IF NOT EXISTS $TABLE_PROGRESS (
+                card_id TEXT PRIMARY KEY,
+                is_bookmarked INTEGER NOT NULL DEFAULT 0,
+                is_read INTEGER NOT NULL DEFAULT 0,
+                read_at INTEGER,
+                user_note TEXT
             )
             """.trimIndent()
         )
+
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS $TABLE_RESULTS (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                created_at INTEGER NOT NULL,
+                kind TEXT NOT NULL,
+                category TEXT,
+                card_id TEXT,
+                total INTEGER NOT NULL,
+                correct INTEGER NOT NULL,
+                grade INTEGER,
+                duration_sec INTEGER NOT NULL DEFAULT 0
+            )
+            """.trimIndent()
+        )
+
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS $TABLE_MISTAKES (
+                result_id INTEGER NOT NULL,
+                card_id TEXT NOT NULL,
+                question_id TEXT NOT NULL
+            )
+            """.trimIndent()
+        )
+
+        db.execSQL("CREATE TABLE IF NOT EXISTS $TABLE_META (key TEXT PRIMARY KEY, value TEXT)")
     }
 
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
-        db.execSQL("DROP TABLE IF EXISTS $TABLE_CARDS_FTS")
+        if (oldVersion < 3) {
+            // v2 -> v3: a felhasználói adatok kiköltöznek a cards táblából, hogy a tartalom
+            // ezentúl adatvesztés nélkül újratölthető legyen.
+            createUserTables(db)
+            try {
+                db.execSQL(
+                    """
+                    INSERT OR IGNORE INTO $TABLE_PROGRESS (card_id, is_bookmarked, is_read, user_note)
+                    SELECT id, IFNULL(is_bookmarked, 0), IFNULL(is_read, 0), user_note FROM $TABLE_CARDS
+                    WHERE is_bookmarked = 1 OR is_read = 1 OR user_note IS NOT NULL
+                    """.trimIndent()
+                )
+            } catch (e: Exception) {
+                Log.w(TAG, "A régi könyvjelzők átmentése nem sikerült", e)
+            }
+            db.execSQL("DROP TABLE IF EXISTS cards_fts")
+            db.execSQL("DROP TABLE IF EXISTS screen_time")
+            dropContentTables(db)
+            createContentTables(db)
+        }
+    }
+
+    private fun dropContentTables(db: SQLiteDatabase) {
         db.execSQL("DROP TABLE IF EXISTS $TABLE_CARDS")
         db.execSQL("DROP TABLE IF EXISTS $TABLE_PAIRS")
         db.execSQL("DROP TABLE IF EXISTS $TABLE_WORDS")
-        db.execSQL("DROP TABLE IF EXISTS $TABLE_SCREEN_TIME")
-        onCreate(db)
     }
 
-    fun isDatabasePopulated(): Boolean {
-        val db = readableDatabase
-        val cursor = db.rawQuery("SELECT COUNT(*) FROM $TABLE_CARDS", null)
-        var count = 0
-        if (cursor.moveToFirst()) {
-            count = cursor.getInt(0)
+    private fun today(): String = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+
+    // ---------- TARTALOM BETÖLTÉSE ----------
+
+    fun getContentVersion(): Int {
+        readableDatabase.rawQuery("SELECT value FROM $TABLE_META WHERE key = 'content_version'", null).use { c ->
+            return if (c.moveToFirst()) c.getString(0).toIntOrNull() ?: 0 else 0
         }
-        cursor.close()
-        return count > 0
+    }
+
+    fun setContentVersion(version: Int, db: SQLiteDatabase) {
+        val cv = ContentValues().apply {
+            put("key", "content_version")
+            put("value", version.toString())
+        }
+        db.insertWithOnConflict(TABLE_META, null, cv, SQLiteDatabase.CONFLICT_REPLACE)
+    }
+
+    fun countCards(): Int {
+        readableDatabase.rawQuery("SELECT COUNT(*) FROM $TABLE_CARDS", null).use { c ->
+            return if (c.moveToFirst()) c.getInt(0) else 0
+        }
+    }
+
+    /** A tartalomtáblák ürítése új tartalomverzió betöltése előtt. A felhasználói adatok megmaradnak. */
+    fun clearContent(db: SQLiteDatabase) {
+        db.delete(TABLE_CARDS, null, null)
+        db.delete(TABLE_PAIRS, null, null)
+        db.delete(TABLE_WORDS, null, null)
     }
 
     fun insertCardBatch(cards: List<Card>, db: SQLiteDatabase) {
         for (card in cards) {
+            val quizArray = JSONArray()
+            for (q in card.quiz) {
+                quizArray.put(
+                    JSONObject().apply {
+                        put("id", q.id)
+                        put("question", q.question)
+                        put("options", JSONArray(q.options))
+                        put("answer", q.answer)
+                        put("explanation", q.explanation)
+                    }
+                )
+            }
+            val searchSource = listOf(
+                card.title, card.summary, card.explanation, card.didYouKnow, card.example,
+                card.takeaways.joinToString(" "), card.category.huName
+            ).joinToString(" ")
+
             val cv = ContentValues().apply {
                 put("id", card.id)
                 put("category", card.category.name)
@@ -143,32 +256,13 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
                 put("did_you_know", card.didYouKnow)
                 put("takeaways_json", JSONArray(card.takeaways).toString())
                 put("read_time", card.readTime)
-
-                val quizArray = JSONArray()
-                for (q in card.quiz) {
-                    val qObj = JSONObject().apply {
-                        put("id", q.id)
-                        put("question", q.question)
-                        put("options", JSONArray(q.options))
-                        put("answer", q.answer)
-                        put("explanation", q.explanation)
-                    }
-                    quizArray.put(qObj)
-                }
                 put("quiz_json", quizArray.toString())
+                put("is_curriculum", if (card.isCurriculum) 1 else 0)
+                put("available_from", card.availableFrom)
+                put("search_title", SearchText.normalize(card.title))
+                put("search_text", SearchText.normalize(searchSource))
             }
             db.insertWithOnConflict(TABLE_CARDS, null, cv, SQLiteDatabase.CONFLICT_REPLACE)
-
-            // FTS index frissítése
-            val ftsCv = ContentValues().apply {
-                put("id", card.id)
-                put("title", card.title)
-                put("summary", card.summary)
-                put("explanation", card.explanation)
-                put("did_you_know", card.didYouKnow)
-                put("category", card.category.huName)
-            }
-            db.insert(TABLE_CARDS_FTS, null, ftsCv)
         }
     }
 
@@ -195,128 +289,260 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         }
     }
 
-    fun searchCards(query: String, categoryFilter: Category? = null): List<Card> {
-        val db = readableDatabase
-        val cleanQuery = query.trim().replace("\"", "").replace("'", "")
-        if (cleanQuery.isEmpty()) return emptyList()
+    // ---------- KÁRTYÁK LEKÉRDEZÉSE ----------
 
+    /**
+     * Ékezetfüggetlen keresés: minden beírt szónak szerepelnie kell a kártyában.
+     * A címben talált kártyák kerülnek előre.
+     */
+    fun searchCards(query: String, categoryFilter: Category? = null, curriculumOnly: Boolean = false): List<Card> {
+        val terms = SearchText.terms(query)
+        if (terms.isEmpty()) return emptyList()
+
+        val where = mutableListOf(AVAILABLE)
+        val args = mutableListOf(today())
+        for (term in terms) {
+            where += "c.search_text LIKE ? ESCAPE '\\'"
+            args += "%${escapeLike(term)}%"
+        }
+        if (categoryFilter != null) {
+            where += "c.category = ?"
+            args += categoryFilter.name
+        }
+        if (curriculumOnly) where += "c.is_curriculum = 1"
+
+        val firstTerm = "%${escapeLike(terms.first())}%"
+        val sql = "$SELECT_CARDS WHERE ${where.joinToString(" AND ")} " +
+            "ORDER BY CASE WHEN c.search_title LIKE ? ESCAPE '\\' THEN 0 ELSE 1 END, c.title LIMIT 100"
+        return queryCards(sql, (args + firstTerm).toTypedArray())
+    }
+
+    private fun escapeLike(term: String): String =
+        term.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+
+    /** Kártyák kategória szerint (null = minden kategória), csak a már elérhetők. */
+    fun getCards(category: Category? = null, curriculumOnly: Boolean = false): List<Card> {
+        val where = mutableListOf(AVAILABLE)
+        val args = mutableListOf(today())
+        if (category != null) {
+            where += "c.category = ?"
+            args += category.name
+        }
+        if (curriculumOnly) where += "c.is_curriculum = 1"
+        val sql = "$SELECT_CARDS WHERE ${where.joinToString(" AND ")} ORDER BY c.category ASC, c.pack ASC, c.id ASC"
+        return queryCards(sql, args.toTypedArray())
+    }
+
+    fun getCardById(id: String): Card? =
+        queryCards("$SELECT_CARDS WHERE c.id = ?", arrayOf(id)).firstOrNull()
+
+    fun getBookmarks(): List<Card> =
+        queryCards("$SELECT_CARDS WHERE p.is_bookmarked = 1 ORDER BY c.title ASC", null)
+
+    private fun queryCards(sql: String, args: Array<String>?): List<Card> {
         val list = mutableListOf<Card>()
-        val sql = if (categoryFilter != null) {
-            "SELECT c.* FROM $TABLE_CARDS c JOIN $TABLE_CARDS_FTS f ON c.id = f.id WHERE $TABLE_CARDS_FTS MATCH ? AND c.category = ? LIMIT 50"
-        } else {
-            "SELECT c.* FROM $TABLE_CARDS c JOIN $TABLE_CARDS_FTS f ON c.id = f.id WHERE $TABLE_CARDS_FTS MATCH ? LIMIT 50"
+        readableDatabase.rawQuery(sql, args).use { cursor ->
+            while (cursor.moveToNext()) {
+                list.add(cursorToCard(cursor))
+            }
         }
-        val matchArg = "*$cleanQuery*"
-        val args = if (categoryFilter != null) arrayOf(matchArg, categoryFilter.name) else arrayOf(matchArg)
-
-        val cursor = db.rawQuery(sql, args)
-        while (cursor.moveToNext()) {
-            list.add(cursorToCard(cursor))
-        }
-        cursor.close()
         return list
     }
 
-    fun getCardsByCategory(category: Category): List<Card> {
-        val db = readableDatabase
-        val list = mutableListOf<Card>()
-        val cursor = db.rawQuery("SELECT * FROM $TABLE_CARDS WHERE category = ? ORDER BY pack ASC, id ASC", arrayOf(category.name))
-        while (cursor.moveToNext()) {
-            list.add(cursorToCard(cursor))
-        }
-        cursor.close()
-        return list
-    }
+    // ---------- FELHASZNÁLÓI HALADÁS ----------
 
-    fun getCardById(id: String): Card? {
-        val db = readableDatabase
-        val cursor = db.rawQuery("SELECT * FROM $TABLE_CARDS WHERE id = ?", arrayOf(id))
-        var card: Card? = null
-        if (cursor.moveToNext()) {
-            card = cursorToCard(cursor)
-        }
-        cursor.close()
-        return card
-    }
-
-    fun getBookmarks(): List<Card> {
-        val db = readableDatabase
-        val list = mutableListOf<Card>()
-        val cursor = db.rawQuery("SELECT * FROM $TABLE_CARDS WHERE is_bookmarked = 1 ORDER BY title ASC", null)
-        while (cursor.moveToNext()) {
-            list.add(cursorToCard(cursor))
-        }
-        cursor.close()
-        return list
+    // Az UPSERT (ON CONFLICT DO UPDATE) csak SQLite 3.24-től (Android 11) van, a minSdk 26 miatt
+    // előbb létrehozzuk az üres sort, utána frissítünk.
+    private fun ensureProgressRow(db: SQLiteDatabase, cardId: String) {
+        db.execSQL("INSERT OR IGNORE INTO $TABLE_PROGRESS (card_id) VALUES (?)", arrayOf(cardId))
     }
 
     fun toggleBookmark(cardId: String): Boolean {
         val db = writableDatabase
-        val card = getCardById(cardId) ?: return false
-        val newStatus = if (card.isBookmarked) 0 else 1
-        val cv = ContentValues().apply { put("is_bookmarked", newStatus) }
-        db.update(TABLE_CARDS, cv, "id = ?", arrayOf(cardId))
-        return newStatus == 1
+        ensureProgressRow(db, cardId)
+        db.execSQL("UPDATE $TABLE_PROGRESS SET is_bookmarked = 1 - is_bookmarked WHERE card_id = ?", arrayOf(cardId))
+        db.rawQuery("SELECT is_bookmarked FROM $TABLE_PROGRESS WHERE card_id = ?", arrayOf(cardId)).use { c ->
+            return c.moveToFirst() && c.getInt(0) == 1
+        }
     }
 
-    fun markAsRead(cardId: String) {
+    /** Olvasottnak jelöli a kártyát. Igazat ad vissza, ha most olvasta el először. */
+    fun markAsRead(cardId: String): Boolean {
         val db = writableDatabase
-        val cv = ContentValues().apply { put("is_read", 1) }
-        db.update(TABLE_CARDS, cv, "id = ?", arrayOf(cardId))
+        ensureProgressRow(db, cardId)
+        val cv = ContentValues().apply {
+            put("is_read", 1)
+            put("read_at", System.currentTimeMillis())
+        }
+        return db.update(TABLE_PROGRESS, cv, "card_id = ? AND is_read = 0", arrayOf(cardId)) > 0
     }
 
     fun saveUserNote(cardId: String, note: String) {
         val db = writableDatabase
-        val cv = ContentValues().apply { put("user_note", note) }
-        db.update(TABLE_CARDS, cv, "id = ?", arrayOf(cardId))
+        ensureProgressRow(db, cardId)
+        val cv = ContentValues().apply { put("user_note", note.ifBlank { null }) }
+        db.update(TABLE_PROGRESS, cv, "card_id = ?", arrayOf(cardId))
     }
 
     fun getMemoryPairs(category: Category? = null): List<MemoryPair> {
-        val db = readableDatabase
         val list = mutableListOf<MemoryPair>()
         val cursor = if (category != null) {
-            db.rawQuery("SELECT pair_a, pair_b FROM $TABLE_PAIRS WHERE category = ?", arrayOf(category.name))
+            readableDatabase.rawQuery("SELECT pair_a, pair_b FROM $TABLE_PAIRS WHERE category = ?", arrayOf(category.name))
         } else {
-            db.rawQuery("SELECT pair_a, pair_b FROM $TABLE_PAIRS", null)
+            readableDatabase.rawQuery("SELECT pair_a, pair_b FROM $TABLE_PAIRS", null)
         }
-        while (cursor.moveToNext()) {
-            list.add(MemoryPair(cursor.getString(0), cursor.getString(1)))
+        cursor.use {
+            while (it.moveToNext()) {
+                list.add(MemoryPair(it.getString(0), it.getString(1)))
+            }
         }
-        cursor.close()
         return list
     }
 
     fun getScrambleWords(category: Category? = null): List<ScrambleWord> {
-        val db = readableDatabase
         val list = mutableListOf<ScrambleWord>()
         val cursor = if (category != null) {
-            db.rawQuery("SELECT word, hint, lang FROM $TABLE_WORDS WHERE category = ?", arrayOf(category.name))
+            readableDatabase.rawQuery("SELECT word, hint, lang FROM $TABLE_WORDS WHERE category = ?", arrayOf(category.name))
         } else {
-            db.rawQuery("SELECT word, hint, lang FROM $TABLE_WORDS", null)
+            readableDatabase.rawQuery("SELECT word, hint, lang FROM $TABLE_WORDS", null)
         }
-        while (cursor.moveToNext()) {
-            list.add(ScrambleWord(cursor.getString(0), cursor.getString(1), cursor.getString(2)))
+        cursor.use {
+            while (it.moveToNext()) {
+                list.add(ScrambleWord(it.getString(0), it.getString(1), it.getString(2)))
+            }
         }
-        cursor.close()
         return list
+    }
+
+    // ---------- KVÍZ- ÉS DOLGOZATEREDMÉNYEK ----------
+
+    /** Elmenti egy kvíz vagy próbadolgozat eredményét a hibázott kérdésekkel együtt. */
+    fun insertQuizResult(
+        kind: QuizKind,
+        category: Category?,
+        cardId: String?,
+        total: Int,
+        correct: Int,
+        grade: Int?,
+        durationSec: Int,
+        mistakes: List<Pair<String, String>>
+    ): Long {
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            val cv = ContentValues().apply {
+                put("created_at", System.currentTimeMillis())
+                put("kind", kind.name)
+                put("category", category?.name)
+                put("card_id", cardId)
+                put("total", total)
+                put("correct", correct)
+                put("grade", grade)
+                put("duration_sec", durationSec)
+            }
+            val resultId = db.insert(TABLE_RESULTS, null, cv)
+            for ((mistakeCardId, questionId) in mistakes) {
+                val mcv = ContentValues().apply {
+                    put("result_id", resultId)
+                    put("card_id", mistakeCardId)
+                    put("question_id", questionId)
+                }
+                db.insert(TABLE_MISTAKES, null, mcv)
+            }
+            db.setTransactionSuccessful()
+            return resultId
+        } finally {
+            db.endTransaction()
+        }
+    }
+
+    fun hasCompletedCardQuiz(cardId: String): Boolean {
+        readableDatabase.rawQuery(
+            "SELECT 1 FROM $TABLE_RESULTS WHERE kind = ? AND card_id = ? LIMIT 1",
+            arrayOf(QuizKind.CARD_QUIZ.name, cardId)
+        ).use { return it.moveToFirst() }
+    }
+
+    fun getLearningStats(recentLimit: Int = 5, weakLimit: Int = 5): LearningStats {
+        val db = readableDatabase
+        val today = today()
+
+        fun count(sql: String, args: Array<String>? = null): Int =
+            db.rawQuery(sql, args).use { if (it.moveToFirst()) it.getInt(0) else 0 }
+
+        val totalCards = count("SELECT COUNT(*) FROM $TABLE_CARDS c WHERE $AVAILABLE", arrayOf(today))
+        val curriculumTotal = count("SELECT COUNT(*) FROM $TABLE_CARDS c WHERE $AVAILABLE AND c.is_curriculum = 1", arrayOf(today))
+        val cardsRead = count(
+            "SELECT COUNT(*) FROM $TABLE_PROGRESS p JOIN $TABLE_CARDS c ON c.id = p.card_id WHERE p.is_read = 1"
+        )
+        val curriculumRead = count(
+            "SELECT COUNT(*) FROM $TABLE_PROGRESS p JOIN $TABLE_CARDS c ON c.id = p.card_id WHERE p.is_read = 1 AND c.is_curriculum = 1"
+        )
+        val exams = count("SELECT COUNT(*) FROM $TABLE_RESULTS WHERE kind = ?", arrayOf(QuizKind.EXAM.name))
+        val cardQuizzes = count("SELECT COUNT(*) FROM $TABLE_RESULTS WHERE kind = ?", arrayOf(QuizKind.CARD_QUIZ.name))
+
+        val avgGrade = db.rawQuery(
+            "SELECT AVG(grade) FROM $TABLE_RESULTS WHERE kind = ? AND grade IS NOT NULL",
+            arrayOf(QuizKind.EXAM.name)
+        ).use { if (it.moveToFirst() && !it.isNull(0)) it.getDouble(0) else null }
+
+        val recent = mutableListOf<QuizResultEntry>()
+        db.rawQuery(
+            "SELECT * FROM $TABLE_RESULTS WHERE kind = ? ORDER BY created_at DESC LIMIT $recentLimit",
+            arrayOf(QuizKind.EXAM.name)
+        ).use { c ->
+            while (c.moveToNext()) {
+                recent += QuizResultEntry(
+                    id = c.getLong(c.getColumnIndexOrThrow("id")),
+                    createdAt = c.getLong(c.getColumnIndexOrThrow("created_at")),
+                    kind = QuizKind.valueOf(c.getString(c.getColumnIndexOrThrow("kind"))),
+                    category = c.getString(c.getColumnIndexOrThrow("category"))?.let { Category.fromString(it) },
+                    cardId = c.getString(c.getColumnIndexOrThrow("card_id")),
+                    total = c.getInt(c.getColumnIndexOrThrow("total")),
+                    correct = c.getInt(c.getColumnIndexOrThrow("correct")),
+                    grade = c.getColumnIndexOrThrow("grade").let { i -> if (c.isNull(i)) null else c.getInt(i) },
+                    durationSec = c.getInt(c.getColumnIndexOrThrow("duration_sec"))
+                )
+            }
+        }
+
+        val weak = mutableListOf<WeakTopic>()
+        db.rawQuery(
+            """
+            SELECT m.card_id, c.title, c.category, COUNT(*) AS n
+            FROM $TABLE_MISTAKES m JOIN $TABLE_CARDS c ON c.id = m.card_id
+            GROUP BY m.card_id ORDER BY n DESC, c.title ASC LIMIT $weakLimit
+            """.trimIndent(),
+            null
+        ).use { c ->
+            while (c.moveToNext()) {
+                weak += WeakTopic(
+                    cardId = c.getString(0),
+                    title = c.getString(1),
+                    category = Category.fromString(c.getString(2)),
+                    mistakes = c.getInt(3)
+                )
+            }
+        }
+
+        return LearningStats(
+            cardsRead = cardsRead,
+            totalCards = totalCards,
+            curriculumCardsRead = curriculumRead,
+            curriculumCardsTotal = curriculumTotal,
+            examsTaken = exams,
+            cardQuizzesTaken = cardQuizzes,
+            averageExamGrade = avgGrade,
+            recentExams = recent,
+            weakTopics = weak
+        )
     }
 
     private fun cursorToCard(cursor: Cursor): Card {
         val id = cursor.getString(cursor.getColumnIndexOrThrow("id"))
-        val catName = cursor.getString(cursor.getColumnIndexOrThrow("category"))
-        val pack = cursor.getInt(cursor.getColumnIndexOrThrow("pack"))
-        val title = cursor.getString(cursor.getColumnIndexOrThrow("title"))
-        val summary = cursor.getString(cursor.getColumnIndexOrThrow("summary"))
-        val everyday = cursor.getString(cursor.getColumnIndexOrThrow("everyday"))
-        val explanation = cursor.getString(cursor.getColumnIndexOrThrow("explanation"))
-        val example = cursor.getString(cursor.getColumnIndexOrThrow("example"))
-        val didYouKnow = cursor.getString(cursor.getColumnIndexOrThrow("did_you_know"))
         val takeawaysJson = cursor.getString(cursor.getColumnIndexOrThrow("takeaways_json"))
-        val readTime = cursor.getInt(cursor.getColumnIndexOrThrow("read_time"))
         val quizJson = cursor.getString(cursor.getColumnIndexOrThrow("quiz_json"))
-        val isBookmarked = cursor.getInt(cursor.getColumnIndexOrThrow("is_bookmarked")) == 1
-        val isRead = cursor.getInt(cursor.getColumnIndexOrThrow("is_read")) == 1
-        val userNote = cursor.getString(cursor.getColumnIndexOrThrow("user_note"))
+        val availableIdx = cursor.getColumnIndexOrThrow("available_from")
 
         val takeaways = mutableListOf<String>()
         val tArray = JSONArray(takeawaysJson)
@@ -347,20 +573,22 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
 
         return Card(
             id = id,
-            category = Category.fromString(catName),
-            pack = pack,
-            title = title,
-            summary = summary,
-            everyday = everyday,
-            explanation = explanation,
-            example = example,
-            didYouKnow = didYouKnow,
+            category = Category.fromString(cursor.getString(cursor.getColumnIndexOrThrow("category"))),
+            pack = cursor.getInt(cursor.getColumnIndexOrThrow("pack")),
+            title = cursor.getString(cursor.getColumnIndexOrThrow("title")),
+            summary = cursor.getString(cursor.getColumnIndexOrThrow("summary")),
+            everyday = cursor.getString(cursor.getColumnIndexOrThrow("everyday")),
+            explanation = cursor.getString(cursor.getColumnIndexOrThrow("explanation")),
+            example = cursor.getString(cursor.getColumnIndexOrThrow("example")),
+            didYouKnow = cursor.getString(cursor.getColumnIndexOrThrow("did_you_know")),
             takeaways = takeaways,
-            readTime = readTime,
+            readTime = cursor.getInt(cursor.getColumnIndexOrThrow("read_time")),
             quiz = quiz,
-            isBookmarked = isBookmarked,
-            isRead = isRead,
-            userNote = userNote
+            isCurriculum = cursor.getInt(cursor.getColumnIndexOrThrow("is_curriculum")) == 1,
+            availableFrom = if (cursor.isNull(availableIdx)) null else cursor.getString(availableIdx),
+            isBookmarked = cursor.getInt(cursor.getColumnIndexOrThrow("is_bookmarked")) == 1,
+            isRead = cursor.getInt(cursor.getColumnIndexOrThrow("is_read")) == 1,
+            userNote = cursor.getString(cursor.getColumnIndexOrThrow("user_note"))
         )
     }
 }

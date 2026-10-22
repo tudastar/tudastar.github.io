@@ -1,5 +1,7 @@
 package com.example.tudastar.data.model
 
+import kotlin.random.Random
+
 data class Card(
     val id: String,
     val category: Category,
@@ -13,6 +15,8 @@ data class Card(
     val takeaways: List<String>,
     val readTime: Int,
     val quiz: List<QuizQuestion>,
+    val isCurriculum: Boolean = false,
+    val availableFrom: String? = null,
     val isBookmarked: Boolean = false,
     val isRead: Boolean = false,
     val userNote: String? = null,
@@ -27,6 +31,15 @@ data class QuizQuestion(
     val answer: Int,
     val explanation: String
 )
+
+/**
+ * A válaszlehetőségeket véletlen sorrendbe teszi, a helyes válasz indexét pedig ehhez igazítja,
+ * hogy a gyerek ne a pozícióra, hanem a tartalomra emlékezzen.
+ */
+fun QuizQuestion.withShuffledOptions(random: Random = Random.Default): QuizQuestion {
+    val order = options.indices.shuffled(random)
+    return copy(options = order.map { options[it] }, answer = order.indexOf(answer))
+}
 
 data class MemoryPair(
     val a: String,

@@ -5,7 +5,10 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import android.widget.Toast
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -13,14 +16,20 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.repository.SearchRepository
+import com.example.tudastar.logic.progress.Reward
 import com.example.tudastar.ui.util.KaraokeTtsManager
 import com.example.tudastar.ui.util.ReadingSettings
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+
+/** Ennyi idő után számít egy kártya elolvasottnak (és ekkor jár érte a jutalom). */
+private const val READ_THRESHOLD_MILLIS = 8_000L
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -28,11 +37,15 @@ fun ArticleDetailScreen(
     card: Card,
     repository: SearchRepository,
     ttsManager: KaraokeTtsManager,
+    onCardRead: suspend (Card) -> Reward,
     onStartQuiz: (Card) -> Unit,
     onBack: () -> Unit
 ) {
     val scope = rememberCoroutineScope()
-    var isBookmarked by remember { mutableStateOf(card.isBookmarked) }
+    val context = LocalContext.current
+    var isBookmarked by remember(card.id) { mutableStateOf(card.isBookmarked) }
+    var noteText by remember(card.id) { mutableStateOf(card.userNote.orEmpty()) }
+    var savedNote by remember(card.id) { mutableStateOf(card.userNote.orEmpty()) }
     val isTtsPlaying by ttsManager.isPlaying.collectAsState()
     val speakingIndex by ttsManager.currentSentenceIndex.collectAsState()
 
@@ -46,6 +59,16 @@ fun ArticleDetailScreen(
         }
     }
 
+    // Olvasottnak jelölés: ha a gyerek legalább néhány másodpercig a kártyán marad
+    LaunchedEffect(card.id) {
+        delay(READ_THRESHOLD_MILLIS)
+        onCardRead(card).message()?.let {
+            Toast.makeText(context, "📖 Elolvastad! $it", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    val letterSpacing = ReadingSettings.letterSpacingSp.sp
+
     val backgroundColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperBackground else MaterialTheme.colorScheme.background
     val textColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperText else MaterialTheme.colorScheme.onBackground
 
@@ -55,7 +78,7 @@ fun ArticleDetailScreen(
                 title = { Text(card.category.huName, fontSize = 18.sp, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
-                        Icon(Icons.Default.ArrowBack, contentDescription = "Vissza")
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Vissza")
                     }
                 },
                 actions = {
@@ -141,7 +164,7 @@ fun ArticleDetailScreen(
                             }
                         ) {
                             Icon(
-                                imageVector = if (isTtsPlaying) Icons.Default.Stop else Icons.Default.VolumeUp,
+                                imageVector = if (isTtsPlaying) Icons.Default.Stop else Icons.AutoMirrored.Filled.VolumeUp,
                                 contentDescription = "Felolvasás",
                                 tint = MaterialTheme.colorScheme.primary
                             )
@@ -154,7 +177,7 @@ fun ArticleDetailScreen(
                     }
 
                     Row {
-                        IconButton(onClick = { ReadingSettings.isWarmPaperMode = !ReadingSettings.isWarmPaperMode }) {
+                        IconButton(onClick = { ReadingSettings.updateWarmPaperMode(!ReadingSettings.isWarmPaperMode) }) {
                             Icon(
                                 imageVector = Icons.Default.LightMode,
                                 contentDescription = "Szemkímélő mód",
@@ -177,6 +200,7 @@ fun ArticleDetailScreen(
                     fontWeight = FontWeight.SemiBold,
                     color = textColor,
                     fontSize = (16 * ReadingSettings.fontSizeMultiplier).sp,
+                    letterSpacing = letterSpacing,
                     modifier = Modifier.padding(14.dp)
                 )
             }
@@ -225,6 +249,7 @@ fun ArticleDetailScreen(
                         fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
                         fontSize = (16 * ReadingSettings.fontSizeMultiplier).sp,
                         lineHeight = (22 * ReadingSettings.lineSpacingMultiplier * ReadingSettings.fontSizeMultiplier).sp,
+                        letterSpacing = letterSpacing,
                         modifier = Modifier
                             .fillMaxWidth()
                             .clip(RoundedCornerShape(6.dp))
@@ -274,6 +299,35 @@ fun ArticleDetailScreen(
                                 fontSize = (15 * ReadingSettings.fontSizeMultiplier).sp
                             )
                         }
+                    }
+                }
+            }
+
+            // SAJÁT JEGYZET
+            Column(modifier = Modifier.fillMaxWidth()) {
+                Text("✏️ Saját jegyzetem:", fontWeight = FontWeight.Bold, color = textColor)
+                Spacer(modifier = Modifier.height(6.dp))
+                OutlinedTextField(
+                    value = noteText,
+                    onValueChange = { noteText = it },
+                    placeholder = { Text("Mit szeretnél megjegyezni ebből a kártyából?") },
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(12.dp),
+                    minLines = 2
+                )
+                if (noteText != savedNote) {
+                    TextButton(
+                        onClick = {
+                            scope.launch {
+                                repository.saveNote(card.id, noteText)
+                                savedNote = noteText
+                                Toast.makeText(context, "Jegyzet elmentve", Toast.LENGTH_SHORT).show()
+                            }
+                        }
+                    ) {
+                        Icon(Icons.Default.Save, contentDescription = null)
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text("Jegyzet mentése")
                     }
                 }
             }

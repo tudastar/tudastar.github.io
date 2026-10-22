@@ -7,6 +7,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkRemove
 import androidx.compose.material.icons.filled.EditNote
@@ -32,8 +33,6 @@ fun BookmarksScreen(
 ) {
     val scope = rememberCoroutineScope()
     var bookmarks by remember { mutableStateOf<List<Card>>(emptyList()) }
-    var selectedNoteCard by remember { mutableStateOf<Card?>(null) }
-    var noteInput by remember { mutableStateOf("") }
 
     fun refresh() {
         scope.launch {
@@ -48,7 +47,12 @@ fun BookmarksScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("⭐ Mentett kártyáim (${bookmarks.size})", fontWeight = FontWeight.Bold) }
+                title = { Text("⭐ Mentett kártyáim (${bookmarks.size})", fontWeight = FontWeight.Bold) },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Vissza")
+                    }
+                }
             )
         }
     ) { padding ->

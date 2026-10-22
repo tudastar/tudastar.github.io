@@ -8,6 +8,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -53,8 +54,8 @@ fun GamesHubScreen(
                 GameMenuCard(
                     icon = "📝",
                     title = "Dolgozat Próbateszt (4. osztály)",
-                    subtitle = "Valós iskolai felmérõ környezetismeretbõl, matekból és magyar nyelvtanból!",
-                    badge = "Iskolai felkészítõ",
+                    subtitle = "Valós iskolai felmérő környezetismeretből, matekból és magyar nyelvtanból!",
+                    badge = "Iskolai felkészítő",
                     badgeColor = Color(0xFFE83E8C),
                     onClick = { onSelectGame(GameType.EXAM) }
                 )
@@ -87,8 +88,9 @@ fun GamesHubScreen(
                     icon = "🧠",
                     title = "Fogalom Párosító Memória",
                     subtitle = "398 fogalompár: állatfajok, történelmi személyek és találmányok.",
-                    badge = "Gondolkodtató",
+                    badge = "Hamarosan",
                     badgeColor = Color(0xFF6F42C1),
+                    enabled = false,
                     onClick = { onSelectGame(GameType.MEMORY) }
                 )
             }
@@ -98,8 +100,9 @@ fun GamesHubScreen(
                     icon = "🔤",
                     title = "Magyar Szókirakó",
                     subtitle = "Betűkből kirakósdi, amely kezeli a kettős betűket (CS, GY, SZ, ZS, DZS).",
-                    badge = "Magyar nyelv",
+                    badge = "Hamarosan",
                     badgeColor = Color(0xFFFD7E14),
+                    enabled = false,
                     onClick = { onSelectGame(GameType.SCRAMBLE) }
                 )
             }
@@ -109,8 +112,9 @@ fun GamesHubScreen(
                     icon = "⚡",
                     title = "Villámkvíz",
                     subtitle = "Gyors feleletválasztós kvíz az idő ellen a legmagasabb pontszámért.",
-                    badge = "Gyorsasági",
+                    badge = "Hamarosan",
                     badgeColor = Color(0xFFFFC107),
+                    enabled = false,
                     onClick = { onSelectGame(GameType.LIGHTNING) }
                 )
             }
@@ -120,8 +124,9 @@ fun GamesHubScreen(
                     icon = "🔢",
                     title = "Fejszámoló Mester",
                     subtitle = "Szorzótábla, osztás, kerek tízesek és mértékváltás alsó tagozatosoknak.",
-                    badge = "Matematika",
+                    badge = "Hamarosan",
                     badgeColor = Color(0xFF007BFF),
+                    enabled = false,
                     onClick = { onSelectGame(GameType.MENTAL_MATH) }
                 )
             }
@@ -136,12 +141,14 @@ fun GameMenuCard(
     subtitle: String,
     badge: String,
     badgeColor: Color,
+    enabled: Boolean = true,
     onClick: () -> Unit
 ) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable { onClick() },
+            .alpha(if (enabled) 1f else 0.55f)
+            .clickable(enabled = enabled) { onClick() },
         shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f))
     ) {

@@ -4,8 +4,12 @@ import android.content.Context
 import com.example.tudastar.data.local.TudastarDatabaseHelper
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
+import com.example.tudastar.data.model.LearningStats
 import com.example.tudastar.data.model.MemoryPair
+import com.example.tudastar.data.model.QuizKind
+import com.example.tudastar.data.model.QuizQuestion
 import com.example.tudastar.data.model.ScrambleWord
+import com.example.tudastar.data.model.withShuffledOptions
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -13,13 +17,16 @@ class SearchRepository(context: Context) {
 
     private val dbHelper = TudastarDatabaseHelper.getInstance(context)
 
-    suspend fun search(query: String, category: Category? = null): List<Card> = withContext(Dispatchers.IO) {
-        dbHelper.searchCards(query, category)
-    }
+    suspend fun search(query: String, category: Category? = null, curriculumOnly: Boolean = false): List<Card> =
+        withContext(Dispatchers.IO) {
+            dbHelper.searchCards(query, category, curriculumOnly)
+        }
 
-    suspend fun getCardsByCategory(category: Category): List<Card> = withContext(Dispatchers.IO) {
-        dbHelper.getCardsByCategory(category)
-    }
+    /** Kártyák kategória szerint; null = minden kategória. */
+    suspend fun getCards(category: Category? = null, curriculumOnly: Boolean = false): List<Card> =
+        withContext(Dispatchers.IO) {
+            dbHelper.getCards(category, curriculumOnly)
+        }
 
     suspend fun getCardById(id: String): Card? = withContext(Dispatchers.IO) {
         dbHelper.getCardById(id)
@@ -33,7 +40,8 @@ class SearchRepository(context: Context) {
         dbHelper.toggleBookmark(cardId)
     }
 
-    suspend fun markAsRead(cardId: String) = withContext(Dispatchers.IO) {
+    /** Igazat ad vissza, ha a kártyát most olvasta el először. */
+    suspend fun markAsRead(cardId: String): Boolean = withContext(Dispatchers.IO) {
         dbHelper.markAsRead(cardId)
     }
 
@@ -47,5 +55,36 @@ class SearchRepository(context: Context) {
 
     suspend fun getScrambleWords(category: Category? = null): List<ScrambleWord> = withContext(Dispatchers.IO) {
         dbHelper.getScrambleWords(category)
+    }
+
+    /** Véletlen kérdések (megkevert válaszokkal) a párbajhoz és egyéb gyorsjátékokhoz. */
+    suspend fun getRandomQuestions(count: Int, curriculumOnly: Boolean = false): List<QuizQuestion> =
+        withContext(Dispatchers.IO) {
+            dbHelper.getCards(null, curriculumOnly)
+                .flatMap { it.quiz }
+                .shuffled()
+                .take(count)
+                .map { it.withShuffledOptions() }
+        }
+
+    suspend fun saveQuizResult(
+        kind: QuizKind,
+        category: Category?,
+        cardId: String?,
+        total: Int,
+        correct: Int,
+        grade: Int?,
+        durationSec: Int,
+        mistakes: List<Pair<String, String>>
+    ): Long = withContext(Dispatchers.IO) {
+        dbHelper.insertQuizResult(kind, category, cardId, total, correct, grade, durationSec, mistakes)
+    }
+
+    suspend fun hasCompletedCardQuiz(cardId: String): Boolean = withContext(Dispatchers.IO) {
+        dbHelper.hasCompletedCardQuiz(cardId)
+    }
+
+    suspend fun getLearningStats(): LearningStats = withContext(Dispatchers.IO) {
+        dbHelper.getLearningStats()
     }
 }
