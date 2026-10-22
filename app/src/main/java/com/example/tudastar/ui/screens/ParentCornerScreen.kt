@@ -1,5 +1,10 @@
 package com.example.tudastar.ui.screens
 
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -15,17 +20,20 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.LearningStats
-import com.example.tudastar.data.repository.SearchRepository
-import com.example.tudastar.logic.CertificateData
-import com.example.tudastar.logic.CertificateGenerator
+import com.example.tudastar.data.repository.TudastarRepository
 import com.example.tudastar.logic.companion.CompanionManager
+import androidx.core.content.ContextCompat
 import com.example.tudastar.logic.parent.ParentSettings
+import com.example.tudastar.logic.progress.DailyQuestManager
+import com.example.tudastar.notifications.QuestReminderScheduler
+import com.example.tudastar.ui.theme.ThemeMode
 import com.example.tudastar.logic.screentime.ScreenTimeManager
 import com.example.tudastar.ui.util.ReadingSettings
 import java.text.SimpleDateFormat
@@ -37,16 +45,27 @@ import java.util.Locale
 fun ParentCornerScreen(
     screenTimeManager: ScreenTimeManager,
     parentSettings: ParentSettings,
-    repository: SearchRepository,
+    repository: TudastarRepository,
     companionManager: CompanionManager,
-    onShowCertificate: (CertificateData) -> Unit,
+    dailyQuest: DailyQuestManager,
+    reminderScheduler: QuestReminderScheduler,
+    onShowCertificate: () -> Unit,
     onOpenCard: (String) -> Unit,
     onBack: () -> Unit
 ) {
     var isUnlocked by remember { mutableStateOf(false) }
+    var recoveryCodeToShow by remember { mutableStateOf<String?>(null) }
+
+    recoveryCodeToShow?.let { code ->
+        RecoveryCodeDialog(code = code, onDismiss = { recoveryCodeToShow = null })
+    }
 
     if (!isUnlocked) {
-        ParentLock(parentSettings = parentSettings, onUnlocked = { isUnlocked = true })
+        ParentLock(
+            parentSettings = parentSettings,
+            onRecoveryCodeCreated = { recoveryCodeToShow = it },
+            onUnlocked = { isUnlocked = true }
+        )
         return
     }
 
@@ -55,6 +74,8 @@ fun ParentCornerScreen(
     var childName by remember { mutableStateOf(parentSettings.childName) }
     var showPinChange by remember { mutableStateOf(false) }
     var stats by remember { mutableStateOf<LearningStats?>(null) }
+    var reviewTotal by remember { mutableIntStateOf(0) }
+    val quest by dailyQuest.state.collectAsState()
 
     val secondsSpent by screenTimeManager.secondsSpentToday.collectAsState()
     val bonusMinutes by screenTimeManager.bonusMinutesToday.collectAsState()
@@ -62,6 +83,7 @@ fun ParentCornerScreen(
 
     LaunchedEffect(Unit) {
         stats = repository.getLearningStats()
+        reviewTotal = repository.countReviewTotal()
     }
 
     if (showPinChange) {
@@ -174,6 +196,8 @@ fun ParentCornerScreen(
                         s.averageExamGrade?.let { String.format(Locale("hu", "HU"), "%.1f", it) } ?: "–"
                     )
                     StatRow("🎯 Kártyakvízek", "${s.cardQuizzesTaken} db")
+                    StatRow("🔁 Ismétlésre váró kérdések", "$reviewTotal db")
+                    StatRow("🔥 Napi küldetés-sorozat", "${quest.streakDays} nap")
                     StatRow("⭐ Összesen gyűjtött csillag", "${pet.totalStarsEarned}")
                     StatRow("🐾 Pajtás szintje", "${pet.level}. szint")
                 }
@@ -259,6 +283,19 @@ fun ParentCornerScreen(
             // OLVASÁSI ÉS AKADÁLYMENTESÍTÉSI BEÁLLÍTÁSOK
             SectionTitle("📖 Olvasási és Szemkímélő Mód")
             SectionCard {
+                Text("Megjelenés:", fontWeight = FontWeight.Medium)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf(ThemeMode.SYSTEM to "Rendszer", ThemeMode.LIGHT to "Világos", ThemeMode.DARK to "Sötét").forEach { (mode, label) ->
+                        FilterChip(
+                            selected = ReadingSettings.themeMode == mode,
+                            onClick = { ReadingSettings.updateThemeMode(mode) },
+                            label = { Text(label) }
+                        )
+                    }
+                }
+
+                HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
+
                 Text("Betűméret a kártyákon:", fontWeight = FontWeight.Medium)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf(1.0f to "Normál", 1.15f to "Nagy", 1.3f to "Extra nagy").forEach { (mult, label) ->
@@ -289,6 +326,10 @@ fun ParentCornerScreen(
                 )
             }
 
+            // NAPI EMLÉKEZTETŐ
+            SectionTitle("🔔 Napi emlékeztető")
+            ReminderSettings(reminderScheduler)
+
             // DICSÉRŐ OKLEVÉL GENERÁLÁSA
             SectionTitle("🏆 Gyermek Elismerése & Oklevél")
             SectionCard {
@@ -307,16 +348,7 @@ fun ParentCornerScreen(
                 Spacer(modifier = Modifier.height(12.dp))
 
                 Button(
-                    onClick = {
-                        val cert = CertificateGenerator.createHonorCertificate(
-                            childName = childName,
-                            categoryName = "Minden Tantárgy és Tudomány",
-                            stars = pet.totalStarsEarned,
-                            cardsRead = stats?.cardsRead ?: 0,
-                            quizzesCompleted = stats?.quizzesCompleted ?: 0
-                        )
-                        onShowCertificate(cert)
-                    },
+                    onClick = onShowCertificate,
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(14.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFD4AF37))
@@ -336,38 +368,89 @@ fun ParentCornerScreen(
                     Text("Szülői PIN kód módosítása")
                 }
                 Spacer(modifier = Modifier.height(6.dp))
+                OutlinedButton(onClick = { recoveryCodeToShow = parentSettings.createRecoveryCode() }) {
+                    Icon(Icons.Default.Key, contentDescription = null)
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(if (parentSettings.hasRecoveryCode()) "Új helyreállító kód" else "Helyreállító kód készítése")
+                }
+                Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    "Elfelejtett PIN esetén: Android Beállítások › Alkalmazások › Tudástár › Tárhely › Adatok törlése. " +
-                        "Figyelem: ez a gyermek haladását is törli.",
+                    "Elfelejtett PIN esetén a helyreállító kóddal állíthatsz be újat. Ha az is elveszett: Android " +
+                        "Beállítások › Alkalmazások › Tudástár › Tárhely › Adatok törlése (ez a haladást is törli).",
                     fontSize = 12.sp,
-                    color = Color.Gray
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
         }
     }
 }
 
-/** PIN-képernyő: első alkalommal PIN-beállítás, utána PIN-ellenőrzés kizárással. */
+private enum class LockMode { ENTER, SETUP, RECOVER }
+
+/** PIN-képernyő: első alkalommal PIN-beállítás, utána PIN-ellenőrzés kizárással, helyreállító kóddal. */
 @Composable
 private fun ParentLock(
     parentSettings: ParentSettings,
+    onRecoveryCodeCreated: (String) -> Unit,
     onUnlocked: () -> Unit
 ) {
-    var hasPin by remember { mutableStateOf(parentSettings.hasPin()) }
+    var mode by remember { mutableStateOf(if (parentSettings.hasPin()) LockMode.ENTER else LockMode.SETUP) }
     var pinInput by remember { mutableStateOf("") }
     var pinConfirm by remember { mutableStateOf("") }
+    var recoveryInput by remember { mutableStateOf("") }
     var errorText by remember { mutableStateOf<String?>(null) }
+
+    fun showError(check: ParentSettings.PinCheck) {
+        errorText = when (check) {
+            ParentSettings.PinCheck.Ok -> null
+            is ParentSettings.PinCheck.Wrong -> "Hibás kód. Még ${check.attemptsLeft} próbálkozás."
+            is ParentSettings.PinCheck.LockedOut -> "Túl sok hibás próbálkozás. Várj ${check.secondsLeft} másodpercet."
+        }
+    }
+
+    fun submit() {
+        when (mode) {
+            LockMode.ENTER -> {
+                val check = parentSettings.checkPin(pinInput)
+                if (check == ParentSettings.PinCheck.Ok) onUnlocked() else {
+                    showError(check)
+                    pinInput = ""
+                }
+            }
+            LockMode.SETUP -> when {
+                !ParentSettings.isValidPin(pinInput) -> errorText = "A PIN pontosan 4 számjegyből álljon."
+                pinInput != pinConfirm -> errorText = "A két PIN kód nem egyezik."
+                else -> {
+                    parentSettings.setPin(pinInput)
+                    onRecoveryCodeCreated(parentSettings.createRecoveryCode())
+                    onUnlocked()
+                }
+            }
+            LockMode.RECOVER -> {
+                val check = parentSettings.checkRecoveryCode(recoveryInput)
+                if (check == ParentSettings.PinCheck.Ok) {
+                    pinInput = ""
+                    pinConfirm = ""
+                    errorText = null
+                    mode = LockMode.SETUP
+                } else {
+                    showError(check)
+                }
+            }
+        }
+    }
 
     Box(
         modifier = Modifier
             .fillMaxSize()
+            .safeDrawingPadding()
             .verticalScroll(rememberScrollState())
             .padding(24.dp),
         contentAlignment = Alignment.Center
     ) {
         Card(
             shape = RoundedCornerShape(24.dp),
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier.fillMaxWidth().widthIn(max = 520.dp)
         ) {
             Column(
                 modifier = Modifier.padding(24.dp),
@@ -386,36 +469,36 @@ private fun ParentLock(
                     fontWeight = FontWeight.Bold
                 )
                 Text(
-                    text = if (hasPin) {
-                        "A beállítások eléréséhez add meg a szülői PIN kódot:"
-                    } else {
-                        "Első belépés: állíts be egy 4 jegyű szülői PIN kódot. Ne áruld el a gyermekednek!"
+                    text = when (mode) {
+                        LockMode.ENTER -> "A beállítások eléréséhez add meg a szülői PIN kódot:"
+                        LockMode.SETUP -> "Állíts be egy 4 jegyű szülői PIN kódot. Ne áruld el a gyermekednek!"
+                        LockMode.RECOVER -> "Add meg a PIN beállításakor kapott helyreállító kódot (pl. ABCD-2345):"
                     },
                     style = MaterialTheme.typography.bodyMedium,
-                    color = Color.Gray,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(vertical = 8.dp)
                 )
 
-                PinField(
-                    value = pinInput,
-                    onValueChange = {
-                        pinInput = it
-                        errorText = null
-                    },
-                    label = if (hasPin) "PIN kód" else "Új PIN kód (4 számjegy)",
-                    isError = errorText != null
-                )
-
-                if (!hasPin) {
-                    Spacer(modifier = Modifier.height(8.dp))
-                    PinField(
-                        value = pinConfirm,
-                        onValueChange = {
-                            pinConfirm = it
-                            errorText = null
-                        },
-                        label = "PIN kód még egyszer",
+                when (mode) {
+                    LockMode.ENTER -> PinField(
+                        value = pinInput,
+                        onValueChange = { pinInput = it; errorText = null },
+                        label = "PIN kód",
                         isError = errorText != null
+                    )
+                    LockMode.SETUP -> {
+                        PinField(value = pinInput, onValueChange = { pinInput = it; errorText = null }, label = "Új PIN kód (4 számjegy)", isError = errorText != null)
+                        Spacer(modifier = Modifier.height(8.dp))
+                        PinField(value = pinConfirm, onValueChange = { pinConfirm = it; errorText = null }, label = "PIN kód még egyszer", isError = errorText != null)
+                    }
+                    LockMode.RECOVER -> OutlinedTextField(
+                        value = recoveryInput,
+                        onValueChange = { recoveryInput = it.take(12); errorText = null },
+                        label = { Text("Helyreállító kód") },
+                        singleLine = true,
+                        isError = errorText != null,
+                        shape = RoundedCornerShape(14.dp),
+                        modifier = Modifier.fillMaxWidth()
                     )
                 }
 
@@ -426,36 +509,94 @@ private fun ParentLock(
                 Spacer(modifier = Modifier.height(16.dp))
 
                 Button(
-                    onClick = {
-                        if (!hasPin) {
-                            when {
-                                !ParentSettings.isValidPin(pinInput) -> errorText = "A PIN pontosan 4 számjegyből álljon."
-                                pinInput != pinConfirm -> errorText = "A két PIN kód nem egyezik."
-                                else -> {
-                                    parentSettings.setPin(pinInput)
-                                    hasPin = true
-                                    onUnlocked()
-                                }
-                            }
-                        } else {
-                            when (val check = parentSettings.checkPin(pinInput)) {
-                                ParentSettings.PinCheck.Ok -> onUnlocked()
-                                is ParentSettings.PinCheck.Wrong -> {
-                                    errorText = "Hibás PIN kód. Még ${check.attemptsLeft} próbálkozás."
-                                    pinInput = ""
-                                }
-                                is ParentSettings.PinCheck.LockedOut -> {
-                                    errorText = "Túl sok hibás próbálkozás. Várj ${check.secondsLeft} másodpercet."
-                                    pinInput = ""
-                                }
-                            }
-                        }
+                    onClick = { submit() },
+                    enabled = when (mode) {
+                        LockMode.RECOVER -> ParentSettings.normalizeRecoveryCode(recoveryInput).length == ParentSettings.RECOVERY_CODE_LENGTH
+                        else -> pinInput.length == ParentSettings.PIN_LENGTH
                     },
-                    enabled = pinInput.length == ParentSettings.PIN_LENGTH,
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(14.dp)
                 ) {
-                    Text(if (hasPin) "Belépés" else "PIN mentése és belépés", fontWeight = FontWeight.Bold)
+                    Text(
+                        when (mode) {
+                            LockMode.ENTER -> "Belépés"
+                            LockMode.SETUP -> "PIN mentése és belépés"
+                            LockMode.RECOVER -> "Kód ellenőrzése"
+                        },
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+
+                if (mode == LockMode.ENTER && parentSettings.hasRecoveryCode()) {
+                    TextButton(onClick = { mode = LockMode.RECOVER; errorText = null }) { Text("Elfelejtettem a PIN kódot") }
+                }
+                if (mode == LockMode.RECOVER) {
+                    TextButton(onClick = { mode = LockMode.ENTER; errorText = null }) { Text("Vissza a PIN megadásához") }
+                }
+            }
+        }
+    }
+}
+
+/** A helyreállító kód egyszeri megjelenítése. */
+@Composable
+private fun RecoveryCodeDialog(code: String, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = {},
+        title = { Text("🔑 Helyreállító kód", fontWeight = FontWeight.Bold) },
+        text = {
+            Column {
+                Text("Ha elfelejted a PIN kódot, ezzel a kóddal állíthatsz be újat. Írd fel, és tedd el biztos helyre – többé nem jelenik meg!")
+                Spacer(modifier = Modifier.height(12.dp))
+                Text(code, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = 2.sp)
+            }
+        },
+        confirmButton = {
+            Button(onClick = onDismiss) { Text("Felírtam") }
+        }
+    )
+}
+
+/** Napi emlékeztető be/ki és időpont; Android 13+ esetén értesítési engedélyt kér. */
+@Composable
+private fun ReminderSettings(scheduler: QuestReminderScheduler) {
+    val context = LocalContext.current
+    var enabled by remember { mutableStateOf(scheduler.isEnabled) }
+    var hour by remember { mutableIntStateOf(scheduler.hourOfDay) }
+    val permissionLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        enabled = granted
+        scheduler.isEnabled = granted
+    }
+
+    SectionCard {
+        SettingSwitch(
+            title = "Esti emlékeztető",
+            subtitle = "Csak akkor szól, ha aznap még nem volt tanulás",
+            checked = enabled,
+            onCheckedChange = { on ->
+                val needsPermission = on && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                    ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+                if (needsPermission) {
+                    permissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                } else {
+                    enabled = on
+                    scheduler.isEnabled = on
+                }
+            }
+        )
+        if (enabled) {
+            Spacer(modifier = Modifier.height(8.dp))
+            Text("Időpont:", fontWeight = FontWeight.Medium)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf(16, 17, 18, 19).forEach { h ->
+                    FilterChip(
+                        selected = hour == h,
+                        onClick = {
+                            hour = h
+                            scheduler.hourOfDay = h
+                        },
+                        label = { Text("$h:00") }
+                    )
                 }
             }
         }

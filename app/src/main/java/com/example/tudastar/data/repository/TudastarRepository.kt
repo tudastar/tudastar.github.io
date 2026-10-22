@@ -6,14 +6,18 @@ import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
 import com.example.tudastar.data.model.LearningStats
 import com.example.tudastar.data.model.MemoryPair
+import com.example.tudastar.data.model.PracticeQuestion
 import com.example.tudastar.data.model.QuizKind
 import com.example.tudastar.data.model.QuizQuestion
 import com.example.tudastar.data.model.ScrambleWord
+import com.example.tudastar.data.model.practiceQuestions
 import com.example.tudastar.data.model.withShuffledOptions
+import com.example.tudastar.logic.progress.ReviewRules
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.time.LocalDate
 
-class SearchRepository(context: Context) {
+class TudastarRepository(context: Context) {
 
     private val dbHelper = TudastarDatabaseHelper.getInstance(context)
 
@@ -86,5 +90,59 @@ class SearchRepository(context: Context) {
 
     suspend fun getLearningStats(): LearningStats = withContext(Dispatchers.IO) {
         dbHelper.getLearningStats()
+    }
+
+    /** Véletlen gyakorlókérdések megkevert válaszokkal (villámkvíz). */
+    suspend fun getRandomPracticeQuestions(count: Int, curriculumOnly: Boolean): List<PracticeQuestion> =
+        withContext(Dispatchers.IO) {
+            dbHelper.getCards(null, curriculumOnly)
+                .flatMap { it.practiceQuestions() }
+                .shuffled()
+                .take(count)
+                .map { it.copy(question = it.question.withShuffledOptions()) }
+        }
+
+    // ---------- ISMÉTLÉS ----------
+
+    private fun today(): Long = LocalDate.now().toEpochDay()
+
+    /** Hibázott kérdések felvétele az ismétlendők közé: (kártya-azonosító, kérdés-azonosító). */
+    suspend fun addToReview(items: List<Pair<String, String>>) = withContext(Dispatchers.IO) {
+        dbHelper.addReviewItems(items, today())
+    }
+
+    suspend fun countDueReview(): Int = withContext(Dispatchers.IO) { dbHelper.countDueReview(today()) }
+
+    suspend fun countReviewTotal(): Int = withContext(Dispatchers.IO) { dbHelper.countReviewTotal() }
+
+    /** Az esedékes ismétlendő kérdések (legfeljebb [limit] db), megkevert válaszokkal. */
+    suspend fun getDueReviewQuestions(limit: Int = 10): List<PracticeQuestion> = withContext(Dispatchers.IO) {
+        val items = dbHelper.getDueReviewItems(today(), limit)
+        val cards = mutableMapOf<String, Card?>()
+        items.mapNotNull { (cardId, questionId, box) ->
+            val card = cards.getOrPut(cardId) { dbHelper.getCardById(cardId) }
+            val question = card?.quiz?.firstOrNull { it.id == questionId }
+            if (card == null || question == null) {
+                // A tartalomfrissítés óta eltűnt kérdés: kivesszük az ismétlendők közül
+                dbHelper.removeReview(questionId)
+                null
+            } else {
+                PracticeQuestion(question.withShuffledOptions(), card.id, card.title, card.category, box)
+            }
+        }
+    }
+
+    /** Egy ismétlés eredménye. Igazat ad vissza, ha a kérdés ezzel "megtanult" lett. */
+    suspend fun recordReviewAnswer(questionId: String, box: Int, correct: Boolean): Boolean = withContext(Dispatchers.IO) {
+        when (val outcome = ReviewRules.afterAnswer(box, correct, today())) {
+            ReviewRules.Outcome.Learned -> {
+                dbHelper.removeReview(questionId)
+                true
+            }
+            is ReviewRules.Outcome.Reschedule -> {
+                dbHelper.rescheduleReview(questionId, outcome.box, outcome.dueDay)
+                false
+            }
+        }
     }
 }

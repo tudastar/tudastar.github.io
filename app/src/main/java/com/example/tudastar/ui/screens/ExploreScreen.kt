@@ -4,7 +4,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -22,42 +22,27 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
-import com.example.tudastar.data.repository.SearchRepository
-import kotlinx.coroutines.delay
-
-/** A Felfedezés fül állapota; a TudastarApp szintjén él, így kártyamegnyitás után is megmarad. */
-class ExploreState {
-    var searchQuery by mutableStateOf("")
-    var selectedCategory by mutableStateOf<Category?>(null)
-    var onlyCurriculum4thGrade by mutableStateOf(false)
-    val listState = LazyListState()
-}
+import com.example.tudastar.logic.progress.DailyQuestRules
+import com.example.tudastar.logic.progress.DailyQuestState
+import com.example.tudastar.ui.viewmodel.ExploreViewModel
 
 @Composable
 fun ExploreScreen(
-    state: ExploreState,
-    repository: SearchRepository,
+    viewModel: ExploreViewModel,
+    quest: DailyQuestState,
     onCardClick: (Card) -> Unit,
     onOpenBookmarks: () -> Unit
 ) {
-    var cards by remember { mutableStateOf<List<Card>>(emptyList()) }
-    var isLoading by remember { mutableStateOf(true) }
+    val listState = rememberLazyListState()
+    val cards = viewModel.cards
 
-    LaunchedEffect(state.selectedCategory, state.searchQuery, state.onlyCurriculum4thGrade) {
-        // Gépelés közben nem keresünk minden betűre
-        if (state.searchQuery.isNotBlank()) delay(250)
-        isLoading = cards.isEmpty()
-        cards = if (state.searchQuery.isNotBlank()) {
-            repository.search(state.searchQuery, state.selectedCategory, state.onlyCurriculum4thGrade)
-        } else {
-            repository.getCards(state.selectedCategory, state.onlyCurriculum4thGrade)
-        }
-        isLoading = false
-    }
+    // Visszatéréskor frissítjük, hogy az olvasott/mentett jelölések naprakészek legyenek
+    LaunchedEffect(Unit) { viewModel.reload() }
 
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .statusBarsPadding()
             .padding(horizontal = 16.dp)
     ) {
         Spacer(modifier = Modifier.height(12.dp))
@@ -65,14 +50,14 @@ fun ExploreScreen(
         Row(verticalAlignment = Alignment.CenterVertically) {
             // KERESŐMEZŐ (ékezetfüggetlen keresés)
             OutlinedTextField(
-                value = state.searchQuery,
-                onValueChange = { state.searchQuery = it },
+                value = viewModel.searchQuery,
+                onValueChange = viewModel::updateQuery,
                 placeholder = { Text("Keresés (pl. delfin, Mátyás, bolygók)...") },
                 leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
                 trailingIcon = {
-                    if (state.searchQuery.isNotEmpty()) {
-                        IconButton(onClick = { state.searchQuery = "" }) {
-                            Icon(Icons.Default.Clear, contentDescription = "Törlés")
+                    if (viewModel.searchQuery.isNotEmpty()) {
+                        IconButton(onClick = { viewModel.updateQuery("") }) {
+                            Icon(Icons.Default.Clear, contentDescription = "Keresés törlése")
                         }
                     }
                 },
@@ -90,6 +75,11 @@ fun ExploreScreen(
             }
         }
 
+        if (viewModel.searchQuery.isBlank()) {
+            Spacer(modifier = Modifier.height(10.dp))
+            DailyQuestCard(quest)
+        }
+
         Spacer(modifier = Modifier.height(10.dp))
 
         // KATEGÓRIA VÁLASZTÓ CHIP-EK (Horizontális gördítés)
@@ -100,8 +90,8 @@ fun ExploreScreen(
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             FilterChip(
-                selected = state.onlyCurriculum4thGrade,
-                onClick = { state.onlyCurriculum4thGrade = !state.onlyCurriculum4thGrade },
+                selected = viewModel.onlyCurriculum,
+                onClick = viewModel::toggleCurriculum,
                 label = { Text("🎒 4. osztályos tanmenet") },
                 colors = FilterChipDefaults.filterChipColors(
                     selectedContainerColor = Color(0xFFFFD700).copy(alpha = 0.35f),
@@ -109,14 +99,14 @@ fun ExploreScreen(
                 )
             )
             FilterChip(
-                selected = state.selectedCategory == null,
-                onClick = { state.selectedCategory = null },
+                selected = viewModel.selectedCategory == null,
+                onClick = { viewModel.updateCategory(null) },
                 label = { Text("🌟 Mind") }
             )
             Category.entries.forEach { cat ->
                 FilterChip(
-                    selected = state.selectedCategory == cat,
-                    onClick = { state.selectedCategory = if (state.selectedCategory == cat) null else cat },
+                    selected = viewModel.selectedCategory == cat,
+                    onClick = { viewModel.updateCategory(if (viewModel.selectedCategory == cat) null else cat) },
                     label = { Text("${cat.icon} ${cat.huName}") }
                 )
             }
@@ -126,10 +116,10 @@ fun ExploreScreen(
 
         // EREDMÉNYEK SZÁMA
         Text(
-            text = if (state.searchQuery.isNotBlank()) {
+            text = if (viewModel.searchQuery.isNotBlank()) {
                 "Keresési találatok: ${cards.size} db kártya"
             } else {
-                "${state.selectedCategory?.huName ?: "Minden kártya"} (${cards.size} db)"
+                "${viewModel.selectedCategory?.huName ?: "Minden kártya"} (${cards.size} db)"
             },
             style = MaterialTheme.typography.labelMedium,
             fontWeight = FontWeight.Bold,
@@ -138,7 +128,7 @@ fun ExploreScreen(
 
         Spacer(modifier = Modifier.height(8.dp))
 
-        if (isLoading) {
+        if (viewModel.isLoading) {
             Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                 CircularProgressIndicator()
             }
@@ -152,7 +142,7 @@ fun ExploreScreen(
             }
         } else {
             LazyColumn(
-                state = state.listState,
+                state = listState,
                 modifier = Modifier.fillMaxSize(),
                 verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
@@ -238,4 +228,51 @@ private fun CardListItem(card: Card, onClick: () -> Unit) {
             }
         }
     }
+}
+
+/** A napi küldetés állása: 2 kártya, 1 kvíz, 1 játék. */
+@Composable
+private fun DailyQuestCard(quest: DailyQuestState) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (quest.isComplete) MaterialTheme.colorScheme.tertiaryContainer else MaterialTheme.colorScheme.secondaryContainer
+        )
+    ) {
+        Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = if (quest.isComplete) "🏅 Mai küldetés teljesítve!" else "🎯 Mai küldetés",
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.weight(1f)
+                )
+                if (quest.streakDays > 0) {
+                    Text("🔥 ${quest.streakDays} napos sorozat", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                }
+            }
+            Spacer(modifier = Modifier.height(4.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                QuestItem("📖", "${minOf(quest.cardsRead, DailyQuestRules.CARDS_GOAL)}/${DailyQuestRules.CARDS_GOAL} kártya", quest.cardsGoalDone)
+                QuestItem("🎯", "1 kvíz", quest.quizGoalDone)
+                QuestItem("🎮", "1 játék", quest.gameGoalDone)
+            }
+            if (!quest.isComplete) {
+                Text(
+                    "Teljesítsd mindhármat: +${DailyQuestRules.BONUS_STARS} ⭐ bónusz!",
+                    fontSize = 11.sp,
+                    modifier = Modifier.padding(top = 2.dp)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun QuestItem(icon: String, label: String, done: Boolean) {
+    Text(
+        text = "${if (done) "✅" else icon} $label",
+        fontSize = 13.sp,
+        fontWeight = if (done) FontWeight.Bold else FontWeight.Normal
+    )
 }

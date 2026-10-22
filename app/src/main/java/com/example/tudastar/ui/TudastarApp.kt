@@ -1,0 +1,336 @@
+package com.example.tudastar.ui
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavHostController
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.example.tudastar.AppContainer
+import com.example.tudastar.data.local.DatabaseInitializer
+import com.example.tudastar.data.model.Card
+import com.example.tudastar.data.model.QuizQuestion
+import com.example.tudastar.logic.CertificateData
+import com.example.tudastar.logic.CertificateGenerator
+import com.example.tudastar.ui.screens.*
+import com.example.tudastar.ui.viewmodel.AppViewModelFactory
+import com.example.tudastar.ui.viewmodel.ExamViewModel
+import com.example.tudastar.ui.viewmodel.ExploreViewModel
+
+/** Az app útvonalai. A kártya-azonosítók csak [a-z0-9_] karaktereket tartalmaznak, így URL-be tehetők. */
+object Routes {
+    const val EXPLORE = "explore"
+    const val EXAM = "exam"
+    const val COMPANION = "companion"
+    const val GAMES = "games"
+    const val PARENT = "parent"
+    const val CARD = "card/{cardId}"
+    const val CARD_QUIZ = "cardQuiz/{cardId}"
+    const val BOOKMARKS = "bookmarks"
+    const val CERTIFICATE = "certificate"
+    const val REVIEW = "review"
+    const val GAME = "game/{type}"
+
+    fun card(id: String) = "card/$id"
+    fun cardQuiz(id: String) = "cardQuiz/$id"
+    fun game(type: GameType) = "game/${type.name}"
+}
+
+private enum class TopTab(val route: String, val label: String, val icon: ImageVector) {
+    EXPLORE(Routes.EXPLORE, "Felfedezés", Icons.Default.Explore),
+    EXAM(Routes.EXAM, "Próbateszt", Icons.Default.Quiz),
+    COMPANION(Routes.COMPANION, "Pajtásom", Icons.Default.Pets),
+    GAMES(Routes.GAMES, "Játékok", Icons.Default.SportsEsports),
+    PARENT(Routes.PARENT, "Szülői", Icons.Default.FamilyRestroom)
+}
+
+/** Fülváltás: a fülek állapota (görgetés, félkész dolgozat) megmarad, a vissza gomb a Felfedezésre visz. */
+private fun NavHostController.navigateToTab(route: String) {
+    navigate(route) {
+        popUpTo(graph.findStartDestination().id) { saveState = true }
+        launchSingleTop = true
+        restoreState = true
+    }
+}
+
+@Composable
+fun TudastarApp(container: AppContainer) {
+    val context = LocalContext.current
+    val navController = rememberNavController()
+    var isDatabaseReady by remember { mutableStateOf(false) }
+
+    // A felület csak a tananyag betöltése után jelenik meg (nincs üres lista az első indításkor)
+    LaunchedEffect(Unit) {
+        DatabaseInitializer.initializeIfNeeded(context)
+        isDatabaseReady = true
+    }
+
+    if (!isDatabaseReady) {
+        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("📚", fontSize = 56.sp)
+                Spacer(modifier = Modifier.height(12.dp))
+                CircularProgressIndicator()
+                Spacer(modifier = Modifier.height(12.dp))
+                Text("A tananyag betöltése...", fontWeight = FontWeight.SemiBold)
+            }
+        }
+        return
+    }
+
+    val screenTime = container.screenTimeManager
+    val shouldBreak by screenTime.shouldTakeBreak.collectAsState()
+    val isLimitReached by screenTime.isLimitReached.collectAsState()
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    val currentRoute = backStackEntry?.destination?.route
+    val isTopLevel = TopTab.entries.any { it.route == currentRoute }
+    val useRail = LocalConfiguration.current.screenWidthDp >= 600
+
+    // SZÜNET ÉS SZEMKÍMÉLŐ PÁRBESZÉDABLAK (20-20-20 SZABÁLY)
+    if (shouldBreak) {
+        AlertDialog(
+            onDismissRequest = { screenTime.dismissBreak() },
+            title = { Text("👀 Pihentesd a szemed!", fontWeight = FontWeight.Bold) },
+            text = { Text("Ügyesen tanultál! Most nézz a távolba (legalább az ablakon ki) 20 másodpercig, és pislogj párat, hogy megpihenjen a szemed.") },
+            confirmButton = { Button(onClick = { screenTime.dismissBreak() }) { Text("Kész, mehetünk tovább!") } }
+        )
+    }
+
+    // NAPI LIMIT ELÉRVE: csak a Szülői sarok érhető el
+    if (isLimitReached && currentRoute != Routes.PARENT && currentRoute != Routes.CERTIFICATE) {
+        AlertDialog(
+            onDismissRequest = { /* Nem zárható be, csak szülői kóddal */ },
+            title = { Text("⏰ Mára vége a tanulási időnek!", fontWeight = FontWeight.Bold) },
+            text = { Text("Elérted a szüleid által beállított napi tanulási időkorlátot. Nagyszerű munkát végeztél ma, ideje mozogni egy jót a szabadban!") },
+            confirmButton = {
+                Button(onClick = { navController.navigateToTab(Routes.PARENT) }) { Text("Szülői Sarok megnyitása") }
+            }
+        )
+    }
+
+    Scaffold(
+        // A rendszersávokat a belső képernyők kezelik; itt csak az alsó navigációs sáv helyét hagyjuk ki
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
+        bottomBar = {
+            if (isTopLevel && !useRail) {
+                NavigationBar {
+                    TopTab.entries.forEach { tab ->
+                        NavigationBarItem(
+                            selected = currentRoute == tab.route,
+                            onClick = { navController.navigateToTab(tab.route) },
+                            icon = { Icon(tab.icon, contentDescription = null) },
+                            label = { Text(tab.label) }
+                        )
+                    }
+                }
+            }
+        }
+    ) { padding ->
+        Row(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(padding)
+                .consumeWindowInsets(padding)
+        ) {
+            if (isTopLevel && useRail) {
+                NavigationRail {
+                    Spacer(modifier = Modifier.height(12.dp))
+                    TopTab.entries.forEach { tab ->
+                        NavigationRailItem(
+                            selected = currentRoute == tab.route,
+                            onClick = { navController.navigateToTab(tab.route) },
+                            icon = { Icon(tab.icon, contentDescription = null) },
+                            label = { Text(tab.label) }
+                        )
+                    }
+                }
+            }
+            // Táblagépen a tartalom szélessége korlátozott, hogy a sorok olvashatók maradjanak
+            Box(modifier = Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.TopCenter) {
+                TudastarNavHost(
+                    navController = navController,
+                    container = container,
+                    modifier = Modifier.widthIn(max = 840.dp).fillMaxSize()
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun TudastarNavHost(
+    navController: NavHostController,
+    container: AppContainer,
+    modifier: Modifier
+) {
+    val repository = container.repository
+    val rewards = container.learningRewards
+    val back: () -> Unit = { navController.popBackStack() }
+
+    NavHost(navController = navController, startDestination = Routes.EXPLORE, modifier = modifier) {
+        composable(Routes.EXPLORE) {
+            val viewModel: ExploreViewModel = viewModel(factory = AppViewModelFactory)
+            val quest by container.dailyQuest.state.collectAsState()
+            ExploreScreen(
+                viewModel = viewModel,
+                quest = quest,
+                onCardClick = { navController.navigate(Routes.card(it.id)) },
+                onOpenBookmarks = { navController.navigate(Routes.BOOKMARKS) }
+            )
+        }
+        composable(Routes.EXAM) {
+            val viewModel: ExamViewModel = viewModel(factory = AppViewModelFactory)
+            ExamScreen(
+                viewModel = viewModel,
+                onOpenCard = { navController.navigate(Routes.card(it)) },
+                onOpenReview = { navController.navigate(Routes.REVIEW) },
+                onBack = { navController.navigateToTab(Routes.EXPLORE) }
+            )
+        }
+        composable(Routes.COMPANION) {
+            CompanionScreen(
+                companionManager = container.companionManager,
+                onBack = { navController.navigateToTab(Routes.EXPLORE) }
+            )
+        }
+        composable(Routes.GAMES) {
+            GamesHubScreen(
+                onSelectGame = { type ->
+                    if (type == GameType.EXAM) navController.navigateToTab(Routes.EXAM) else navController.navigate(Routes.game(type))
+                }
+            )
+        }
+        composable(Routes.PARENT) {
+            ParentCornerScreen(
+                screenTimeManager = container.screenTimeManager,
+                parentSettings = container.parentSettings,
+                repository = repository,
+                companionManager = container.companionManager,
+                dailyQuest = container.dailyQuest,
+                reminderScheduler = container.reminderScheduler,
+                onShowCertificate = { navController.navigate(Routes.CERTIFICATE) },
+                onOpenCard = { navController.navigate(Routes.card(it)) },
+                onBack = { navController.navigateToTab(Routes.EXPLORE) }
+            )
+        }
+        composable(Routes.CARD, arguments = listOf(navArgument("cardId") { type = NavType.StringType })) { entry ->
+            val cardId = entry.arguments?.getString("cardId").orEmpty()
+            val card by produceState<Card?>(initialValue = null, cardId) { value = repository.getCardById(cardId) }
+            card?.let {
+                ArticleDetailScreen(
+                    card = it,
+                    repository = repository,
+                    ttsManager = container.ttsManager,
+                    onCardRead = { c -> rewards.onCardRead(c) },
+                    onStartQuiz = { c -> navController.navigate(Routes.cardQuiz(c.id)) },
+                    onBack = back
+                )
+            } ?: LoadingBox()
+        }
+        composable(Routes.CARD_QUIZ, arguments = listOf(navArgument("cardId") { type = NavType.StringType })) { entry ->
+            val cardId = entry.arguments?.getString("cardId").orEmpty()
+            val card by produceState<Card?>(initialValue = null, cardId) { value = repository.getCardById(cardId) }
+            card?.let {
+                CardQuizScreen(
+                    card = it,
+                    onFinished = { correct, total, mistakes -> rewards.onCardQuizFinished(it, correct, total, mistakes) },
+                    onBack = back
+                )
+            } ?: LoadingBox()
+        }
+        composable(Routes.BOOKMARKS) {
+            BookmarksScreen(
+                repository = repository,
+                onCardClick = { navController.navigate(Routes.card(it.id)) },
+                onBack = back
+            )
+        }
+        composable(Routes.REVIEW) {
+            ReviewScreen(repository = repository, rewards = rewards, onBack = back)
+        }
+        composable(Routes.CERTIFICATE) {
+            val certificate by produceState<CertificateData?>(initialValue = null) {
+                val stats = repository.getLearningStats()
+                value = CertificateGenerator.createHonorCertificate(
+                    childName = container.parentSettings.childName,
+                    categoryName = "Minden Tantárgy és Tudomány",
+                    stars = container.companionManager.petState.value.totalStarsEarned,
+                    cardsRead = stats.cardsRead,
+                    quizzesCompleted = stats.quizzesCompleted
+                )
+            }
+            certificate?.let { CertificateScreen(certificate = it, onBack = back) } ?: LoadingBox()
+        }
+        composable(Routes.GAME, arguments = listOf(navArgument("type") { type = NavType.StringType })) { entry ->
+            val type = runCatching { GameType.valueOf(entry.arguments?.getString("type").orEmpty()) }.getOrNull()
+            when (type) {
+                GameType.TIMELINE -> TimelineGameScreen(
+                    onWin = { rewards.onGameFinished(stars = 5).message() },
+                    onBack = back
+                )
+                GameType.DUEL -> DuelRoute(container, onExit = back)
+                GameType.MEMORY -> MemoryGameScreen(
+                    loadPairs = { category -> repository.getMemoryPairs(category) },
+                    onFinished = { stars -> rewards.onGameFinished(stars) },
+                    onBack = back
+                )
+                GameType.SCRAMBLE -> ScrambleGameScreen(
+                    loadWords = { repository.getScrambleWords() },
+                    onFinished = { stars -> rewards.onGameFinished(stars) },
+                    onBack = back
+                )
+                GameType.LIGHTNING -> LightningQuizScreen(
+                    loadQuestions = { repository.getRandomPracticeQuestions(60, curriculumOnly = false) },
+                    onFinished = { score, mistakes ->
+                        rewards.onGameFinished(score / 2, mistakes.map { it.cardId to it.question.id })
+                    },
+                    onBack = back
+                )
+                GameType.MENTAL_MATH -> MentalMathScreen(
+                    onFinished = { stars -> rewards.onGameFinished(stars) },
+                    onBack = back
+                )
+                GameType.EXAM, null -> LaunchedEffect(Unit) { back() }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DuelRoute(container: AppContainer, onExit: () -> Unit) {
+    var duelRound by remember { mutableIntStateOf(0) }
+    var duelQuestions by remember { mutableStateOf<List<QuizQuestion>>(emptyList()) }
+    var isLoading by remember { mutableStateOf(true) }
+    LaunchedEffect(duelRound) {
+        isLoading = true
+        duelQuestions = container.repository.getRandomQuestions(10)
+        isLoading = false
+    }
+    DuelQuizScreen(
+        questions = duelQuestions,
+        isLoading = isLoading,
+        onPlayAgain = { duelRound++ },
+        onExit = onExit
+    )
+}
+
+@Composable
+private fun LoadingBox() {
+    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
+}

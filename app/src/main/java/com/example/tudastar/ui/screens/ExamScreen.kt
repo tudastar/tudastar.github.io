@@ -24,13 +24,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Category
-import com.example.tudastar.data.model.withShuffledOptions
-import com.example.tudastar.data.repository.SearchRepository
 import com.example.tudastar.logic.exam.*
 import com.example.tudastar.logic.progress.Reward
-import com.example.tudastar.ui.util.SoundManager
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
+import com.example.tudastar.ui.theme.OnLightContainer
+import com.example.tudastar.ui.viewmodel.ExamViewModel
 
 enum class ExamPhase {
     CONFIG,
@@ -67,90 +64,27 @@ class ExamSession {
     }
 }
 
-/** A 4. osztályos próbadolgozat tantárgyai (null = vegyes). */
-private val EXAM_SUBJECTS = listOf(Category.NATURE_SCIENCE, Category.MATH_LOGIC, Category.HUNGARIAN)
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ExamScreen(
-    session: ExamSession,
-    repository: SearchRepository,
-    onExamFinished: suspend (category: Category?, items: List<ExamQuestionItem>, result: ExamResult, durationSec: Int) -> Reward,
+    viewModel: ExamViewModel,
     onOpenCard: (String) -> Unit,
+    onOpenReview: () -> Unit,
     onBack: () -> Unit
 ) {
-    val scope = rememberCoroutineScope()
+    val session = viewModel.session
     var showQuitDialog by remember { mutableStateOf(false) }
-    var configMessage by remember { mutableStateOf<String?>(null) }
 
-    // Időmérő (csak kitöltés közben fut)
-    LaunchedEffect(session.phase) {
-        while (session.phase == ExamPhase.RUNNING) {
-            delay(1000)
-            session.elapsedSeconds += 1
-        }
+    // A stopper csak akkor megy, ha a képernyő látszik; visszatéréskor frissül az ismétlendők száma
+    DisposableEffect(Unit) {
+        viewModel.setVisible(true)
+        viewModel.refreshReviewCount()
+        onDispose { viewModel.setVisible(false) }
     }
 
     // Kitöltés közben a vissza gomb nem dobja el véletlenül a dolgozatot
     BackHandler(enabled = session.phase == ExamPhase.RUNNING) {
         showQuitDialog = true
-    }
-
-    fun startExam() {
-        scope.launch {
-            val category = session.selectedCategory
-            val subjects = if (category != null) listOf(category) else EXAM_SUBJECTS
-            val cards = subjects.flatMap { repository.getCards(it, curriculumOnly = true) }
-
-            val items = cards.flatMap { card ->
-                card.quiz.map { q ->
-                    ExamQuestionItem(
-                        cardId = card.id,
-                        cardTitle = card.title,
-                        category = card.category,
-                        question = q.withShuffledOptions()
-                    )
-                }
-            }
-
-            if (items.isEmpty()) {
-                configMessage = "Ehhez a tantárgyhoz még nincs elérhető tanmenetkártya."
-                return@launch
-            }
-            configMessage = null
-            session.questions = items.shuffled().take(session.questionCount)
-            session.examCategory = category
-            session.currentIndex = 0
-            session.selectedOption = null
-            session.elapsedSeconds = 0
-            session.result = null
-            session.reward = null
-            session.phase = ExamPhase.RUNNING
-            SoundManager.playClick()
-        }
-    }
-
-    fun submitAnswer() {
-        val selected = session.selectedOption ?: return
-        session.questions[session.currentIndex].selectedAnswer = selected
-
-        if (session.currentIndex < session.questions.size - 1) {
-            session.currentIndex += 1
-            session.selectedOption = null
-            SoundManager.playClick()
-        } else {
-            // Dolgozat vége, kiértékelés, mentés és jutalom
-            val result = ExamEvaluator.evaluate(session.questions)
-            session.result = result
-            session.phase = ExamPhase.RESULT
-            if (result.schoolGrade >= 4) SoundManager.playFanfare() else SoundManager.playSuccess()
-            val items = session.questions
-            val category = session.examCategory
-            val duration = session.elapsedSeconds
-            scope.launch {
-                session.reward = onExamFinished(category, items, result, duration)
-            }
-        }
     }
 
     if (showQuitDialog) {
@@ -161,7 +95,7 @@ fun ExamScreen(
             confirmButton = {
                 TextButton(onClick = {
                     showQuitDialog = false
-                    session.reset()
+                    viewModel.reset()
                 }) { Text("Kilépek") }
             },
             dismissButton = {
@@ -192,13 +126,18 @@ fun ExamScreen(
             when (session.phase) {
                 ExamPhase.CONFIG -> ExamConfigContent(
                     session = session,
-                    message = configMessage,
-                    onStart = { startExam() }
+                    message = viewModel.configMessage,
+                    dueReviewCount = viewModel.dueReviewCount,
+                    onSelectCategory = viewModel::selectCategory,
+                    onSelectCount = viewModel::selectQuestionCount,
+                    onOpenReview = onOpenReview,
+                    onStart = viewModel::startExam
                 )
 
                 ExamPhase.RUNNING -> ExamRunningContent(
                     session = session,
-                    onSubmit = { submitAnswer() }
+                    onSelectOption = viewModel::selectOption,
+                    onSubmit = viewModel::submitAnswer
                 )
 
                 ExamPhase.RESULT -> {
@@ -208,7 +147,7 @@ fun ExamScreen(
                             res = res,
                             reward = session.reward,
                             onOpenCard = onOpenCard,
-                            onRestart = { session.reset() }
+                            onRestart = viewModel::reset
                         )
                     }
                 }
@@ -221,6 +160,10 @@ fun ExamScreen(
 private fun ExamConfigContent(
     session: ExamSession,
     message: String?,
+    dueReviewCount: Int,
+    onSelectCategory: (Category?) -> Unit,
+    onSelectCount: (Int) -> Unit,
+    onOpenReview: () -> Unit,
     onStart: () -> Unit
 ) {
     // 1. DOLGOZAT BEÁLLÍTÁSA
@@ -244,6 +187,26 @@ private fun ExamConfigContent(
                 color = Color.Gray
             )
 
+            if (dueReviewCount > 0) {
+                Spacer(modifier = Modifier.height(14.dp))
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable(onClick = onOpenReview),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.tertiaryContainer)
+                ) {
+                    Row(modifier = Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Text("🔁", fontSize = 24.sp)
+                        Spacer(modifier = Modifier.width(10.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text("Ismétlés: $dueReviewCount kérdés vár rád", fontWeight = FontWeight.Bold)
+                            Text("A korábban elrontott kérdések, amíg biztosan nem tudod őket.", fontSize = 12.sp)
+                        }
+                    }
+                }
+            }
+
             Spacer(modifier = Modifier.height(20.dp))
 
             Text("Válassz tantárgyat:", fontWeight = FontWeight.Bold, fontSize = 16.sp)
@@ -261,7 +224,7 @@ private fun ExamConfigContent(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(vertical = 4.dp)
-                        .clickable { session.selectedCategory = cat },
+                        .clickable { onSelectCategory(cat) },
                     shape = RoundedCornerShape(14.dp),
                     colors = CardDefaults.cardColors(
                         containerColor = if (session.selectedCategory == cat) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f)
@@ -273,7 +236,7 @@ private fun ExamConfigContent(
                     ) {
                         RadioButton(
                             selected = session.selectedCategory == cat,
-                            onClick = { session.selectedCategory = cat }
+                            onClick = { onSelectCategory(cat) }
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(label, fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
@@ -288,12 +251,12 @@ private fun ExamConfigContent(
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 FilterChip(
                     selected = session.questionCount == 10,
-                    onClick = { session.questionCount = 10 },
+                    onClick = { onSelectCount(10) },
                     label = { Text("10 kérdés (Gyors)") }
                 )
                 FilterChip(
                     selected = session.questionCount == 15,
-                    onClick = { session.questionCount = 15 },
+                    onClick = { onSelectCount(15) },
                     label = { Text("15 kérdés (Témazáró)") }
                 )
             }
@@ -323,6 +286,7 @@ private fun ExamConfigContent(
 @Composable
 private fun ExamRunningContent(
     session: ExamSession,
+    onSelectOption: (Int) -> Unit,
     onSubmit: () -> Unit
 ) {
     // 2. DOLGOZAT KITÖLTÉSE
@@ -397,7 +361,7 @@ private fun ExamRunningContent(
                     letter = ('A' + idx).toString(),
                     text = opt,
                     isSelected = session.selectedOption == idx,
-                    onClick = { session.selectedOption = idx }
+                    onClick = { onSelectOption(idx) }
                 )
             }
         }
@@ -465,7 +429,11 @@ fun AnswerOptionCard(
                 text = text,
                 fontSize = 15.sp,
                 fontWeight = FontWeight.Medium,
-                color = if (isSelected && containerColor == null) Color.White else MaterialTheme.colorScheme.onSurface
+                color = when {
+                    containerColor != null -> OnLightContainer
+                    isSelected -> Color.White
+                    else -> MaterialTheme.colorScheme.onSurface
+                }
             )
         }
     }
@@ -496,7 +464,8 @@ private fun ExamResultContent(
                         4 -> Color(0xFFD1ECF1)
                         3 -> Color(0xFFFFF3CD)
                         else -> Color(0xFFF8D7DA)
-                    }
+                    },
+                    contentColor = OnLightContainer
                 )
             ) {
                 Column(
@@ -538,19 +507,7 @@ private fun ExamResultContent(
                         color = Color(0xFF1A202C)
                     )
                     Spacer(modifier = Modifier.height(10.dp))
-                    Surface(
-                        shape = RoundedCornerShape(10.dp),
-                        color = Color(0xFFFFD700).copy(alpha = 0.3f)
-                    ) {
-                        Text(
-                            text = reward?.message() ?: "+${res.earnedStars} ⭐ jutalom a kitöltésért!",
-                            color = Color(0xFF8B6508),
-                            fontWeight = FontWeight.Bold,
-                            fontSize = 13.sp,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp)
-                        )
-                    }
+                    RewardBadge(reward?.message() ?: "+${res.earnedStars} ⭐ jutalom a kitöltésért!")
                 }
             }
         }
@@ -614,7 +571,7 @@ private fun ExamResultContent(
                 Card(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(16.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color(0xFFD4EDDA))
+                    colors = CardDefaults.cardColors(containerColor = Color(0xFFD4EDDA), contentColor = OnLightContainer)
                 ) {
                     Column(
                         modifier = Modifier.padding(20.dp),

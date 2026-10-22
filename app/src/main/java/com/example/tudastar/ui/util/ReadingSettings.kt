@@ -7,8 +7,9 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
+import com.example.tudastar.ui.theme.ThemeMode
 
-/** Olvasási beállítások. Az értékek az app újraindítása után is megmaradnak (init a MainActivity-ben). */
+/** Olvasási beállítások. Az értékek az app újraindítása után is megmaradnak (init a TudastarApplication-ben). */
 object ReadingSettings {
     private var prefs: SharedPreferences? = null
 
@@ -17,6 +18,8 @@ object ReadingSettings {
     var isDyslexiaMode by mutableStateOf(false)
         private set
     var isWarmPaperMode by mutableStateOf(false)
+        private set
+    var themeMode by mutableStateOf(ThemeMode.SYSTEM)
         private set
 
     val lineSpacingMultiplier: Float get() = if (isDyslexiaMode) 1.5f else 1.2f
@@ -32,6 +35,7 @@ object ReadingSettings {
         fontSizeMultiplier = p.getFloat("font_size", 1.0f)
         isDyslexiaMode = p.getBoolean("dyslexia", false)
         isWarmPaperMode = p.getBoolean("warm_paper", false)
+        themeMode = runCatching { ThemeMode.valueOf(p.getString("theme", null) ?: "SYSTEM") }.getOrDefault(ThemeMode.SYSTEM)
     }
 
     fun updateFontSize(multiplier: Float) {
@@ -42,6 +46,11 @@ object ReadingSettings {
     fun updateDyslexiaMode(enabled: Boolean) {
         isDyslexiaMode = enabled
         prefs?.edit()?.putBoolean("dyslexia", enabled)?.apply()
+    }
+
+    fun updateThemeMode(mode: ThemeMode) {
+        themeMode = mode
+        prefs?.edit()?.putString("theme", mode.name)?.apply()
     }
 
     fun updateWarmPaperMode(enabled: Boolean) {

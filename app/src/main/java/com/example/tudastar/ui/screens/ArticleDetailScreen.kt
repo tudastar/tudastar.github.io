@@ -21,7 +21,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Card
-import com.example.tudastar.data.repository.SearchRepository
+import com.example.tudastar.data.repository.TudastarRepository
 import com.example.tudastar.logic.progress.Reward
 import com.example.tudastar.ui.util.KaraokeTtsManager
 import com.example.tudastar.ui.util.ReadingSettings
@@ -35,7 +35,7 @@ private const val READ_THRESHOLD_MILLIS = 8_000L
 @Composable
 fun ArticleDetailScreen(
     card: Card,
-    repository: SearchRepository,
+    repository: TudastarRepository,
     ttsManager: KaraokeTtsManager,
     onCardRead: suspend (Card) -> Reward,
     onStartQuiz: (Card) -> Unit,
@@ -245,7 +245,7 @@ fun ArticleDetailScreen(
                     Text(
                         text = sentence,
                         style = MaterialTheme.typography.bodyLarge,
-                        color = if (isCurrent) MaterialTheme.colorScheme.primary else textColor,
+                        color = if (isCurrent) Color(0xFF5B3A00) else textColor,
                         fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
                         fontSize = (16 * ReadingSettings.fontSizeMultiplier).sp,
                         lineHeight = (22 * ReadingSettings.lineSpacingMultiplier * ReadingSettings.fontSizeMultiplier).sp,

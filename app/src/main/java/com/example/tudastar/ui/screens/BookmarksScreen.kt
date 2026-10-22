@@ -21,13 +21,13 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Card
-import com.example.tudastar.data.repository.SearchRepository
+import com.example.tudastar.data.repository.TudastarRepository
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BookmarksScreen(
-    repository: SearchRepository,
+    repository: TudastarRepository,
     onCardClick: (Card) -> Unit,
     onBack: () -> Unit
 ) {

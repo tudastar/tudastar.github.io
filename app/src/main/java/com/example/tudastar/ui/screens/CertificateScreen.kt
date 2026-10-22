@@ -1,5 +1,6 @@
 package com.example.tudastar.ui.screens
 
+import com.example.tudastar.ui.theme.OnLightContainer
 import android.content.Context
 import android.content.Intent
 import android.graphics.Bitmap
@@ -77,7 +78,7 @@ fun CertificateScreen(
                     }
                     .border(4.dp, Color(0xFFD4AF37), RoundedCornerShape(24.dp)),
                 shape = RoundedCornerShape(24.dp),
-                colors = CardDefaults.cardColors(containerColor = Color(0xFFFFFDF8))
+                colors = CardDefaults.cardColors(containerColor = Color(0xFFFFFDF8), contentColor = OnLightContainer)
             ) {
                 Column(
                     modifier = Modifier
@@ -115,7 +116,7 @@ fun CertificateScreen(
                             text = certificate.childName,
                             fontSize = 28.sp,
                             fontWeight = FontWeight.Bold,
-                            color = MaterialTheme.colorScheme.primary,
+                            color = Color(0xFF5B3E96),
                             textAlign = TextAlign.Center
                         )
                         Spacer(modifier = Modifier.height(10.dp))

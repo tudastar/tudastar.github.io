@@ -53,6 +53,18 @@ data class PetData(
 
 typealias Pet = PetData
 
+data class PetCharacter(val id: String, val icon: String, val defaultName: String, val description: String)
+
+object PetCharacters {
+    val all = listOf(
+        PetCharacter("owl", "🦉", "Bubi", "Bölcs Bubi, a bagoly"),
+        PetCharacter("fox", "🦊", "Lili", "Kíváncsi Lili, a róka"),
+        PetCharacter("bear", "🐻", "Misi", "Bátor Misi, a maci")
+    )
+
+    fun icon(id: String): String = all.firstOrNull { it.id == id }?.icon ?: "🦉"
+}
+
 /** Pajtás-szabályok, Android-függőség nélkül (unit tesztelhető). */
 object CompanionRules {
     const val XP_PER_LEVEL = 100
@@ -170,9 +182,11 @@ class CompanionManager(context: Context) {
         savePet(newPet)
     }
 
+    /** Karakterválasztás: a figura nevét is a karakterhez igazítja (Bubi, Lili, Misi). */
     fun selectCharacter(charId: String) {
         val current = _petState.value
-        savePet(current.copy(characterId = charId))
+        val name = PetCharacters.all.firstOrNull { it.id == charId }?.defaultName ?: current.name
+        savePet(current.copy(characterId = charId, name = name))
     }
 
     /** Tanulási jutalom: csillag és XP. Igazat ad vissza, ha a pajtás szintet lépett. */

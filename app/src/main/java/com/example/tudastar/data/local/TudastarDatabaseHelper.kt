@@ -36,7 +36,7 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
 
     companion object {
         const val DATABASE_NAME = "tudastar_v4.db"
-        const val DATABASE_VERSION = 3
+        const val DATABASE_VERSION = 4
 
         private const val TAG = "TudastarDb"
 
@@ -47,6 +47,7 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         private const val TABLE_RESULTS = "quiz_results"
         private const val TABLE_MISTAKES = "quiz_mistakes"
         private const val TABLE_META = "meta"
+        private const val TABLE_REVIEW = "review_items"
 
         private const val SELECT_CARDS = """
             SELECT c.*,
@@ -163,6 +164,18 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         )
 
         db.execSQL("CREATE TABLE IF NOT EXISTS $TABLE_META (key TEXT PRIMARY KEY, value TEXT)")
+
+        // Ismétlendő (korábban hibázott) kérdések, Leitner-dobozokkal (lásd ReviewRules)
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS $TABLE_REVIEW (
+                question_id TEXT PRIMARY KEY,
+                card_id TEXT NOT NULL,
+                box INTEGER NOT NULL DEFAULT 1,
+                due_day INTEGER NOT NULL
+            )
+            """.trimIndent()
+        )
     }
 
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
@@ -185,6 +198,10 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
             db.execSQL("DROP TABLE IF EXISTS screen_time")
             dropContentTables(db)
             createContentTables(db)
+        }
+        if (oldVersion < 4) {
+            // v3 -> v4: ismétlési tábla (a createUserTables csak a hiányzó táblákat hozza létre)
+            createUserTables(db)
         }
     }
 
@@ -480,6 +497,61 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         } finally {
             db.endTransaction()
         }
+    }
+
+    // ---------- ISMÉTLÉS (LEITNER) ----------
+
+    /** Hibázott kérdések felvétele (vagy visszaállítása) az 1. dobozba, azonnal ismételhetően. */
+    fun addReviewItems(items: List<Pair<String, String>>, today: Long) {
+        if (items.isEmpty()) return
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            for ((cardId, questionId) in items) {
+                val cv = ContentValues().apply {
+                    put("question_id", questionId)
+                    put("card_id", cardId)
+                    put("box", 1)
+                    put("due_day", today)
+                }
+                db.insertWithOnConflict(TABLE_REVIEW, null, cv, SQLiteDatabase.CONFLICT_REPLACE)
+            }
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
+    }
+
+    /** Esedékes ismétlések: (kártya-azonosító, kérdés-azonosító, doboz). */
+    fun getDueReviewItems(today: Long, limit: Int): List<Triple<String, String, Int>> {
+        val list = mutableListOf<Triple<String, String, Int>>()
+        readableDatabase.rawQuery(
+            "SELECT card_id, question_id, box FROM $TABLE_REVIEW WHERE due_day <= ? ORDER BY due_day ASC, box ASC LIMIT $limit",
+            arrayOf(today.toString())
+        ).use { c ->
+            while (c.moveToNext()) list += Triple(c.getString(0), c.getString(1), c.getInt(2))
+        }
+        return list
+    }
+
+    fun countDueReview(today: Long): Int =
+        readableDatabase.rawQuery("SELECT COUNT(*) FROM $TABLE_REVIEW WHERE due_day <= ?", arrayOf(today.toString()))
+            .use { if (it.moveToFirst()) it.getInt(0) else 0 }
+
+    fun countReviewTotal(): Int =
+        readableDatabase.rawQuery("SELECT COUNT(*) FROM $TABLE_REVIEW", null)
+            .use { if (it.moveToFirst()) it.getInt(0) else 0 }
+
+    fun rescheduleReview(questionId: String, box: Int, dueDay: Long) {
+        val cv = ContentValues().apply {
+            put("box", box)
+            put("due_day", dueDay)
+        }
+        writableDatabase.update(TABLE_REVIEW, cv, "question_id = ?", arrayOf(questionId))
+    }
+
+    fun removeReview(questionId: String) {
+        writableDatabase.delete(TABLE_REVIEW, "question_id = ?", arrayOf(questionId))
     }
 
     fun hasCompletedCardQuiz(cardId: String): Boolean {

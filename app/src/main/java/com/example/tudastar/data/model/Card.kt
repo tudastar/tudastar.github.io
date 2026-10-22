@@ -51,3 +51,15 @@ data class ScrambleWord(
     val hint: String,
     val lang: String = "hu"
 )
+
+/** Gyakorlókérdés a kártya adataival (kártyakvíz, ismétlés, villámkvíz). */
+data class PracticeQuestion(
+    val question: QuizQuestion,
+    val cardId: String,
+    val cardTitle: String,
+    val category: Category,
+    val reviewBox: Int? = null
+)
+
+fun Card.practiceQuestions(): List<PracticeQuestion> =
+    quiz.map { PracticeQuestion(it, id, title, category) }

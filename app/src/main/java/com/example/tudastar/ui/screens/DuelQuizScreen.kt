@@ -1,5 +1,6 @@
 package com.example.tudastar.ui.screens
 
+import com.example.tudastar.ui.theme.OnLightContainer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -90,7 +91,7 @@ fun DuelQuizScreen(
         return
     }
 
-    Column(modifier = Modifier.fillMaxSize()) {
+    Column(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
         // FELSŐ FÉL: 1. Játékos (180 fokkal elforgatva a szemben ülő játékosnak)
         Box(
             modifier = Modifier
@@ -100,13 +101,15 @@ fun DuelQuizScreen(
                 .rotate(180f)
                 .padding(16.dp)
         ) {
-            PlayerQuizPanel(
-                playerName = "1. Játékos",
-                score = scoreP1,
-                question = currentQ,
-                onSelectOption = { onAnswer(1, it) },
-                enabled = roundWinner == null
-            )
+            CompositionLocalProvider(LocalContentColor provides OnLightContainer) {
+                PlayerQuizPanel(
+                    playerName = "1. Játékos",
+                    score = scoreP1,
+                    question = currentQ,
+                    onSelectOption = { onAnswer(1, it) },
+                    enabled = roundWinner == null
+                )
+            }
         }
 
         // KÖZÉPSŐ VÁLASZTÓSÁV: Eredmény és következő kérdés gomb
@@ -165,13 +168,15 @@ fun DuelQuizScreen(
                 .background(Color(0xFFD1ECF1))
                 .padding(16.dp)
         ) {
-            PlayerQuizPanel(
-                playerName = "2. Játékos",
-                score = scoreP2,
-                question = currentQ,
-                onSelectOption = { onAnswer(2, it) },
-                enabled = roundWinner == null
-            )
+            CompositionLocalProvider(LocalContentColor provides OnLightContainer) {
+                PlayerQuizPanel(
+                    playerName = "2. Játékos",
+                    score = scoreP2,
+                    question = currentQ,
+                    onSelectOption = { onAnswer(2, it) },
+                    enabled = roundWinner == null
+                )
+            }
         }
     }
 }

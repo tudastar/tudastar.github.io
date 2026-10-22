@@ -3,6 +3,8 @@ package com.example.tudastar.ui.screens
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
@@ -24,6 +26,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.logic.companion.CompanionManager
 import com.example.tudastar.logic.companion.CompanionRules
+import com.example.tudastar.logic.companion.PetCharacters
 import com.example.tudastar.logic.companion.PetData
 import com.example.tudastar.logic.companion.PetWardrobeCatalog
 import com.example.tudastar.logic.companion.WardrobeItem
@@ -86,7 +89,7 @@ fun CompanionScreen(
                 .padding(padding)
         ) {
             // FÜL VÁLASZTÓ (Játszótér / Gardrób)
-            TabRow(selectedTabIndex = currentTab.ordinal) {
+            PrimaryTabRow(selectedTabIndex = currentTab.ordinal) {
                 Tab(
                     selected = currentTab == CompanionTab.PLAYROOM,
                     onClick = { currentTab = CompanionTab.PLAYROOM },
@@ -107,9 +110,10 @@ fun CompanionScreen(
                     Column(
                         modifier = Modifier
                             .fillMaxSize()
+                            .verticalScroll(rememberScrollState())
                             .padding(20.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.SpaceBetween
+                        verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
                         // SZINT ÉS BOLDOGSÁG SÁV
                         Card(
@@ -176,12 +180,7 @@ fun CompanionScreen(
                                 }
                         ) {
                             // Alap kabalafej (Bagoly / Róka / Maci)
-                            val baseIcon = when (pet.characterId) {
-                                "fox" -> "🦊"
-                                "bear" -> "🐻"
-                                else -> "🦉"
-                            }
-                            Text(baseIcon, fontSize = 96.sp)
+                            Text(PetCharacters.icon(pet.characterId), fontSize = 96.sp)
 
                             // Viselt kiegészítők rátétele
                             val hatItem = PetWardrobeCatalog.items.firstOrNull { it.id == pet.equippedHat }
@@ -211,6 +210,20 @@ fun CompanionScreen(
                             if (isPetting) {
                                 kotlinx.coroutines.delay(200)
                                 isPetting = false
+                            }
+                        }
+
+                        // KARAKTERVÁLASZTÁS
+                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            PetCharacters.all.forEach { character ->
+                                FilterChip(
+                                    selected = pet.characterId == character.id,
+                                    onClick = {
+                                        companionManager.selectCharacter(character.id)
+                                        speechMessage = "Szia! ${character.description} vagyok. Tanuljunk együtt!"
+                                    },
+                                    label = { Text("${character.icon} ${character.defaultName}") }
+                                )
                             }
                         }
 
@@ -268,8 +281,6 @@ fun CompanionScreen(
         }
     }
 }
-
-typealias Pet = PetData
 
 @Composable
 private fun WardrobeSection(

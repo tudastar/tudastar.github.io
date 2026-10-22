@@ -2755,7 +2755,7 @@
    "quiz": [
     {
      "id": "mag4_tm06_q1",
-     "question": "Milyen számban és személyben van a 'figyeltek' ige?",
+     "question": "Milyen számban és személyben van a 'rajzoltok' ige?",
      "options": [
       "Egyes szám 1. személy (én)",
       "Többes szám 3. személy (ők)",
@@ -2763,7 +2763,7 @@
       "Többes szám 2. személy (ti)"
      ],
      "answer": 3,
-     "explanation": "Ti figyeltek → Többes szám 2. személy (T/2)."
+     "explanation": "Ti rajzoltok → Többes szám 2. személy (T/2). (Figyelem: a 'rajzoltak' már múlt idejű, T/3.)"
     },
     {
      "id": "mag4_tm06_q2",
@@ -2982,15 +2982,15 @@
     },
     {
      "id": "mag4_tm11_q2",
-     "question": "Melyik toldalék helyes: 'Délután lemegyünk a játszótér... játszani.'?",
+     "question": "Melyik toldalék helyes: 'Délután elmegyünk a múzeum... képeket nézni.'?",
      "options": [
-      "játszótérben",
-      "játszótérre / játszótérbe",
-      "játszótérből",
-      "játszótéren"
+      "múzeumban",
+      "múzeumba",
+      "múzeumból",
+      "múzeumon"
      ],
      "answer": 1,
-     "explanation": "Kérdés: Hová megyünk? → Mozgás iránya, nincs n a végén."
+     "explanation": "Kérdés: Hová megyünk? → A múzeumba (befelé irányuló mozgás, ezért -ba, n nélkül)."
     }
    ]
   },
@@ -3490,7 +3490,7 @@
      "options": [
       "Kérdőjelet",
       "Pontot",
-      "Vesszőt",
+      "Kettőspontot",
       "Felkiáltójelet (!)"
      ],
      "answer": 3,

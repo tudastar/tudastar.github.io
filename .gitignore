@@ -16,3 +16,8 @@ local.properties
 # Python
 __pycache__/
 *.pyc
+
+# Release aláírás (titkos)
+keystore.properties
+*.jks
+*.keystore

@@ -1,5 +1,6 @@
 package com.example.tudastar.ui.screens
 
+import com.example.tudastar.ui.theme.OnLightContainer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -23,13 +24,15 @@ import androidx.compose.ui.unit.sp
 import com.example.tudastar.logic.games.TimelineEvent
 import com.example.tudastar.logic.games.TimelineGameData
 import com.example.tudastar.ui.util.SoundManager
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TimelineGameScreen(
-    onWin: () -> String?,
+    onWin: suspend () -> String?,
     onBack: () -> Unit
 ) {
+    val scope = rememberCoroutineScope()
     var rewardMessage by remember { mutableStateOf<String?>(null) }
     var events by remember { mutableStateOf(TimelineGameData.getNewRound(4)) }
     var isChecked by remember { mutableStateOf(false) }
@@ -42,7 +45,7 @@ fun TimelineGameScreen(
         isWon = correct
         if (correct) {
             score += 50
-            rewardMessage = onWin()
+            scope.launch { rewardMessage = onWin() }
             SoundManager.playFanfare()
         } else {
             SoundManager.playError()
@@ -176,11 +179,8 @@ private fun TimelineEventCard(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(16.dp),
         colors = CardDefaults.cardColors(
-            containerColor = when {
-                !isChecked -> MaterialTheme.colorScheme.surfaceVariant
-                isWon -> Color(0xFFD4EDDA)
-                else -> MaterialTheme.colorScheme.surfaceVariant
-            }
+            containerColor = if (isChecked && isWon) Color(0xFFD4EDDA) else MaterialTheme.colorScheme.surfaceVariant,
+            contentColor = if (isChecked && isWon) OnLightContainer else MaterialTheme.colorScheme.onSurfaceVariant
         )
     ) {
         Row(

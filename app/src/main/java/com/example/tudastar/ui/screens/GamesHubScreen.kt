@@ -31,6 +31,7 @@ fun GamesHubScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .statusBarsPadding()
             .padding(16.dp)
     ) {
         Text(
@@ -39,7 +40,7 @@ fun GamesHubScreen(
             fontWeight = FontWeight.ExtraBold
         )
         Text(
-            text = "Gyakorold a tanultakat szórakoztató játékokkal és gyűjts csillagokat!",
+            text = "Gyakorold a tanultakat játékosan és gyűjts csillagokat! Napi egy játék a küldetés része.",
             style = MaterialTheme.typography.bodyMedium,
             color = Color.Gray
         )
@@ -64,8 +65,8 @@ fun GamesHubScreen(
             item {
                 GameMenuCard(
                     icon = "⏳",
-                    title = "Idővonal Rendezés (ÚJ)",
-                    subtitle = "Történelmi események és nagy találmányok időrendi sorrendbe rakása.",
+                    title = "Idővonal Rendezés",
+                    subtitle = "34 történelmi esemény és nagy találmány időrendbe rakása.",
                     badge = "Újdonság",
                     badgeColor = Color(0xFF28A745),
                     onClick = { onSelectGame(GameType.TIMELINE) }
@@ -75,7 +76,7 @@ fun GamesHubScreen(
             item {
                 GameMenuCard(
                     icon = "⚔️",
-                    title = "Kétjátékos Párbaj Kvíz (ÚJ)",
+                    title = "Kétjátékos Párbaj Kvíz",
                     subtitle = "Osztott képernyős gyorsasági kvíz két játékosnak egyetlen tableten vagy telefonon!",
                     badge = "Családi / 2 Játékos",
                     badgeColor = Color(0xFF17A2B8),
@@ -87,10 +88,9 @@ fun GamesHubScreen(
                 GameMenuCard(
                     icon = "🧠",
                     title = "Fogalom Párosító Memória",
-                    subtitle = "398 fogalompár: állatfajok, történelmi személyek és találmányok.",
-                    badge = "Hamarosan",
+                    subtitle = "398 fogalompár 13 témából: keresd meg az összetartozókat!",
+                    badge = "Gondolkodtató",
                     badgeColor = Color(0xFF6F42C1),
-                    enabled = false,
                     onClick = { onSelectGame(GameType.MEMORY) }
                 )
             }
@@ -100,9 +100,8 @@ fun GamesHubScreen(
                     icon = "🔤",
                     title = "Magyar Szókirakó",
                     subtitle = "Betűkből kirakósdi, amely kezeli a kettős betűket (CS, GY, SZ, ZS, DZS).",
-                    badge = "Hamarosan",
+                    badge = "Magyar nyelv",
                     badgeColor = Color(0xFFFD7E14),
-                    enabled = false,
                     onClick = { onSelectGame(GameType.SCRAMBLE) }
                 )
             }
@@ -111,10 +110,9 @@ fun GamesHubScreen(
                 GameMenuCard(
                     icon = "⚡",
                     title = "Villámkvíz",
-                    subtitle = "Gyors feleletválasztós kvíz az idő ellen a legmagasabb pontszámért.",
-                    badge = "Hamarosan",
-                    badgeColor = Color(0xFFFFC107),
-                    enabled = false,
+                    subtitle = "60 másodperc, minél több helyes válasz – döntsd meg a saját csúcsodat!",
+                    badge = "Gyorsasági",
+                    badgeColor = Color(0xFFE0A800),
                     onClick = { onSelectGame(GameType.LIGHTNING) }
                 )
             }
@@ -124,9 +122,8 @@ fun GamesHubScreen(
                     icon = "🔢",
                     title = "Fejszámoló Mester",
                     subtitle = "Szorzótábla, osztás, kerek tízesek és mértékváltás alsó tagozatosoknak.",
-                    badge = "Hamarosan",
+                    badge = "Matematika",
                     badgeColor = Color(0xFF007BFF),
-                    enabled = false,
                     onClick = { onSelectGame(GameType.MENTAL_MATH) }
                 )
             }
