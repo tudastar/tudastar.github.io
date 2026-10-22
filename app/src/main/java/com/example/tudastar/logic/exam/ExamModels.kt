@@ -3,13 +3,6 @@ package com.example.tudastar.logic.exam
 import com.example.tudastar.data.model.Category
 import com.example.tudastar.data.model.QuizQuestion
 
-data class ExamConfig(
-    val category: Category?,
-    val grade: Int = 4,
-    val questionCount: Int = 10,
-    val timeLimitMinutes: Int = 15
-)
-
 data class ExamQuestionItem(
     val cardId: String,
     val cardTitle: String,

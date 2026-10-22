@@ -1,111 +1,136 @@
-# Tudástár v4 – állapot és fejlesztési terv
+# Tudástár v4.1 – állapot és fejlesztési terv
 
-*Utolsó frissítés: 2026. október 22.*
+*Utolsó frissítés: 2026. október 23.*
 
 ## Röviden
 
-A 0–3. fázis elkészült:
-- a tartalmi hibák javítva;
-- a kritikus kódhibák javítva;
-- a Szülői sarok újraírva, valós statisztikával.
+A teljes fejlesztési terv (0–6. fázis) elkészült. Ez a fájl összefoglalja:
+- mi készült el;
+- mit és hogyan ellenőriztem;
+- mi maradt még nyitva.
 
-Állapot:
-- A kód lefordul, mind a 12 unit teszt zöld.
-- Emulátoron végigpróbálva: frissítés régi verzióról, keresés, próbadolgozat, jutalmak, PIN, képernyőidő.
-- A 4–6. fázis (architektúra, új játékok, kiadás) még hátravan.
+Az egyes lépések részletei a git-történetben vannak (`git log`).
 
-## Elvégezve
+| Fázis | Tartalom | Állapot |
+|---|---|---|
+| 0. Alapok | git, tartalomellenőrző és -javító szkript | ✅ (távoli repó nincs) |
+| 1. Tartalom | ő/ű kódolás, LaTeX, kiegyensúlyozott válaszok, tanmenet-jelölés, 2. félév dátumtól | ✅ |
+| 2. Kritikus hibák | keresés, adatréteg, jutalmak, navigáció, kártyakvíz | ✅ |
+| 3. Szülői sarok | saját PIN, valós statisztika, képernyőidő, oklevél megosztása | ✅ |
+| 4. Architektúra | előre legyártott DB, Navigation, ViewModel-ek, sötét mód, táblagép | ✅ (DataStore és Room tudatosan kimaradt, lásd lent) |
+| 5. Funkciók | 4 új játék, ismétlés, napi küldetés, emlékeztető, karakterválasztás | ✅ |
+| 6. Kiadás | release build R8-cal, aláírás-konfiguráció, verzió 4.1 | ✅ (saját kulcs és alkalmazásazonosító a te döntésed) |
 
-### 0. fázis – Alapok
-- **Git-tár** a projektben (`main` ág), helyi commitokkal. Távoli (GitHub) repó még nincs.
-- `.gitignore` és `.gitattributes` (LF sorvégek, a `gradlew` így Linuxon is fut).
-- **`tools/validate_content.py`** – tartalomellenőrző. Ezeket vizsgálja:
-  - hibás ő/ű betűk és nyers LaTeX;
-  - érvénytelen válaszindex, ismétlődő válaszlehetőség, duplikált azonosító;
-  - hibás dátum, ferde válaszpozíció-eloszlás.
-- **`tools/fix_content.py`** – idempotens javító szkript.
+## Mi készült el
 
-### 1. fázis – Tartalom
-- ~1100 hibás `õ`/`û` karakter javítva a 75 új tanmenetkártyában (és 6 helyen a Kotlin-szövegekben).
-- ~200 nyers LaTeX-blokk olvasható szöveggé alakítva (`56 · 100`, `→`, `cm²`, `°C`, `□`).
-- A tanmenetkártyák helyes válasza eddig 74%-ban a „B” volt, most egyenletes. Az app a válaszlehetőségeket futás közben is megkeveri (próbadolgozat, kártyakvíz, párbaj).
-- Egy ismétlődő válaszlehetőség javítva (`mag4_tm23_q1`).
-- **Tanmenet-jelölés:** a `"curriculum": true` mező a `*_tm*` kártyákon és a `content_2felev` fájlokban. A „4. osztályos tanmenet” szűrő és a próbadolgozat erre épül, nem a `pack == 9` feltételre.
-- **A 2. félév anyaga az `availableFrom` dátumtól (2026-12-20) látszik.**
+### Tartalom
+- **1005 kártya, 2010 kérdés.** A `tools/validate_content.py` 0 hibát jelez.
+- **Javítva:**
+  - ~1100 hibás ő/ű betű és ~200 nyers LaTeX-képlet;
+  - a ferde válaszpozíciók (a helyes válasz 74%-ban a B volt);
+  - 3 hibás vagy kétértelmű tanmenetkérdés és 1 elírás.
+- **Szakmailag átnézve:** a 450 tanmenetkérdés (1. és 2. félév) egyenként ellenőrizve.
+- **Előre legyártott adatbázis:** a `tools/build_content_db.py` a JSON-ból `assets/db/content.db`-t és manifestet készít. Az app ezt egy lépésben importálja, és a tartalom hash-e alapján magától újratölt.
 
-### 2. fázis – Kritikus hibák
-- **Keresés:** a régi keresőindex Androidon soha nem töltődött fel. A 1005 beszúrásból 1005 „constraint failed” hibával bukott el, ezt emulátoron igazoltam. Helyette normalizált `search_text` oszlop és `LIKE` keresés van. A keresés ékezet- és kisbetű-független („matyas” → Mátyás), több szóra is működik, a címben találtak kerülnek előre.
-- **Adatbázis v3:** külön táblában a tartalom és a felhasználói adat (`card_progress`, `quiz_results`, `quiz_mistakes`).
-  - A tartalom új `CONTENT_VERSION`-nél újratöltődik, adatvesztés nélkül.
-  - A v2-ről való frissítés átmenti a régi könyvjelzőket, jegyzeteket és olvasottságot (emulátoron igazolva).
-- **Indítás:** betöltőképernyő, amíg a tananyag betöltődik. Nincs többé üres lista az első indításkor.
-- **Jutalmak** (`logic/progress/LearningRewards.kt`): olvasás (8 mp után, csak először), kártyakvíz, próbadolgozat és Idővonal után csillag és XP jár. A pajtás 100 XP-nként szintet lép.
-- **Próbadolgozat:** az állapota megmarad, ha az eredménylapról kártyát nyit a gyerek, majd visszalép. Kilépés előtt megerősítést kér, csak tanmenetkártyákból kérdez, és az eredményt elmenti.
-- **Kártya:** működik a „Tudáspróba indítása” (új `CardQuizScreen`), és van saját jegyzet mentéssel.
-- **Navigáció:** a rendszer „vissza” gomb mindig egy szintet lép, nem zárja be az appot. Az Idővonalban és a párbajban van kilépés. Elforgatáskor nem vész el az állapot.
-- A **Mentett kártyák** a Felfedezés képernyőről érhetők el. A „Mind” szűrő tényleg minden kártyát mutat. A Felfedezés szűrői és görgetési pozíciója megmarad.
-- **Párbaj:** 10 véletlen kérdés a teljes tananyagból, és végeredmény-képernyő.
-- **Pajtás:** a simogatás nem ad XP-t (nem lehet „farmolni”), a falat 5 ⭐-ba kerül, a boldogság naponta lassan csökken.
-- **Képernyőidő:** csak előtérben számol, kezeli a napváltást.
-- Az **olvasási beállítások** megmaradnak az újraindítás után. A diszlexia-mód betűközt is ad, és választható a betűméret.
-- A még el nem készült játékok (Memória, Szókirakó, Villámkvíz, Fejszámoló) „Hamarosan” jelzéssel le vannak tiltva.
+### Adatréteg
+- **Séma:** az SQLite v4 külön tartja a tartalmat és a felhasználói adatokat (haladás, eredmények, hibák, ismétlés).
+- **Migráció:** v2 → v3 → v4, a régi könyvjelzők, jegyzetek és olvasottság megmarad. A v2 → v3 lépést emulátoron igazoltam.
+- **Keresés:** ékezet- és kisbetű-független („matyas” → Mátyás), a címben talált kártyák előre kerülnek.
 
-### 3. fázis – Szülői sarok
-- **Saját PIN** első belépéskor. Sózott SHA-256 hash-ként tárolódik, sehol nem jelenik meg. 5 hibás próbálkozás után 60 másodperc zárolás jön. A PIN módosítható.
+### Architektúra
+- **Navigáció:** Navigation Compose, minden képernyő saját útvonalon. A rendszer vissza gombja egy szintet lép, a fülek állapota megmarad.
+- **ViewModel-ek:**
+  - `ExamViewModel`: a félkész dolgozat elforgatást, fülváltást és a folyamat leállítását is túléli (`SavedStateHandle`);
+  - `ExploreViewModel`: a szűrők és a keresés megmaradnak.
+- **Függőségek:** az `AppContainer` / `TudastarApplication` adja őket.
+- **Megjelenés:**
+  - teljes képernyős (edge-to-edge) felület, javítva a felső üres sáv;
+  - sötét mód (rendszer, világos vagy sötét);
+  - táblagépen oldalsó navigációs sáv és korlátozott tartalomszélesség.
+
+### Tanulás és játék
+- **Felfedezés:** keresés, szűrők, „4. osztályos tanmenet” szűrő, mentett kártyák, napi küldetés kártya.
+- **Kártya:**
+  - felolvasás, a felolvasott mondat kiemelésével;
+  - saját jegyzet;
+  - tudáspróba azonnali visszajelzéssel;
+  - olvasásért jutalom (8 mp után, csak először).
+- **Próbadolgozat:**
+  - csak tanmenetkártyákból, kevert válaszokkal;
+  - osztályzat 1–5, a hibák listája a kártyák linkjével;
+  - az eredmény mentődik.
+- **Ismétlés:** a hibázott kérdések Leitner-dobozokban térnek vissza 1, 3, majd 7 nap múlva, amíg „megtanultnak” nem számítanak.
+- **Játékok:**
+  - Idővonal (34 esemény);
+  - Párbaj (két játékos);
+  - Memória (398 pár);
+  - Szókirakó (magyar kettős betűkkel);
+  - Villámkvíz (60 mp, egyéni csúcs);
+  - Fejszámoló Mester (generált 4. osztályos feladatok).
+- **Napi küldetés:** 2 kártya + 1 kvíz + 1 játék → +15 ⭐ bónusz, napi sorozat (🔥).
+- **Pajtás:**
+  - karakterválasztás (Bubi, Lili, Misi), gardrób;
+  - XP csak tanulásért, szintlépés 100 XP-nként;
+  - a falat csillagba kerül, a boldogság naponta lassan csökken.
+
+### Szülői sarok
+- **PIN:** saját PIN, sózott SHA-256 hash-ként tárolva, 5 hibás próbálkozás után 60 mp zárolás. Elfelejtett PIN esetén **helyreállító kód** segít.
 - **Valós statisztika:**
-  - elolvasott kártyák (összes és tanmenet);
-  - próbadolgozatok száma és átlaga, legutóbbi 5 dolgozat;
-  - kártyakvízek, gyűjtött csillagok, pajtás szintje.
-- **Gyakran hibázott témák:** koppintásra megnyílik a kártya.
-- **Képernyőidő:** a mai idő, a hátralévő idő, **+15 perc csak ma**, és 7 napos grafikon.
-- **Oklevél:** a gyermek neve elmentődik, az adatok valósak, az oklevél **képként megosztható vagy menthető** (FileProvider).
+  - elolvasott kártyák, próbadolgozatok és átlaguk;
+  - gyakran hibázott témák, ismétlésre váró kérdések;
+  - napi sorozat, 7 napos képernyőidő.
+- **Képernyőidő:** napi korlát, „+15 perc csak ma”, szempihentető szünet. Csak előtérben számol.
+- **Emlékeztető:** esti értesítés (16–19 óra), csak ha aznap nem volt tanulás. Alapból ki van kapcsolva, a szülő kapcsolja be.
+- **Megjelenés és olvasás:** téma, betűméret, meleg papír háttér, diszlexia-mód (sor- és betűköz).
+- **Oklevél:** valós adatokkal, képként megosztható.
+
+### Kiadás
+- **Verzió:** 4.1 (`versionCode` 5).
+- **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
+- **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.
 
 ## Ellenőrzés
 
 | Mit | Eredmény |
 |---|---|
 | `python tools/validate_content.py` | 1005 kártya, 2010 kérdés, 0 hiba |
-| `./gradlew testDebugUnitTest` | 12/12 zöld (keresés-normalizálás, válaszkeverés, osztályzás, pajtás-szabályok, PIN) |
-| `./gradlew assembleDebug` | sikeres |
-| Emulátor: frissítés v2-ről | könyvjelző, jegyzet és 2 olvasott kártya átjött, a tartalom újratöltődött |
-| Emulátor: felület | PIN-beállítás, hibás PIN, +15 perc, statisztika, keresés („matyas” → 6 találat), próbadolgozat (mindig „A” → 3/10), jutalom, eredménylap megmarad |
+| `./gradlew testDebugUnitTest` | 22/22 zöld (keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
+| Felületi tesztek emulátoron (`AppSmokeTest`) | 3/3 zöld: ékezet nélküli keresés, fülek és játékok vissza gombbal, próbadolgozat indítása |
+| `./gradlew assembleDebug` / `assembleRelease` | sikeres; a release APK 3,3 MB (a debug 20 MB) |
+| Emulátor: frissítés a régi (v2) verzióról | a könyvjelző, a jegyzet és 3 olvasott jelölés megmaradt, a tartalom importja 1 mp |
+| Emulátor: release, tiszta telepítés | a tananyag betöltése 0,3 mp (korábban 35–50 mp); R8 után is működik |
+| Emulátor: sérült adatbázis | az app észleli az elavult tartalomtáblákat, újralétrehozza őket, a felhasználói adat érintetlen |
+| Emulátor: sötét mód, memóriajáték | olvasható színek; a kártyák forgatása és a lépésszámláló működik |
 
-## Ismert korlátok és teendők
+A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt frissítésből maradt adatbázison a tartalom betöltése se a gyors, se a tartalék úton nem sikerült. Most önjavító ellenőrzés fut előtte (`ensureContentSchema`).
 
-1. **Lassú első indítás frissítés után.** Az emulátoron 35–50 mp, de a gépen akkor alig volt szabad memória, és a régi verzió is kb. 40 mp volt ugyanott. **Valódi telefonon mérd le.** Ha lassú, a 4. fázisban előre legyártott adatbázisfájl a megoldás.
-2. **A PIN-t az állítja be, aki először nyitja meg a Szülői sarkot.** Frissítés után nyisd meg te először.
-3. A fül-képernyők tetején nagy az üres sáv (egymásba ágyazott Scaffold-ok). Ez a módosítás előtt is így volt. → 4. fázis.
-4. A napi küldetés-értesítés (`QuestReminderReceiver`) üres, a pajtáskarakter választásához nincs felület. → 5. fázis.
-5. Távoli repó még nincs. Javaslat: privát GitHub repó (`gh repo create --private`).
-6. A `.git/worktrees/baseline` mappa a teszt maradványa, a Google Drive zárolta. Nyugodtan törölhető.
+## Tudatos döntések
 
-## Következő lépések
+- **DataStore helyett SharedPreferences marad.** A beállítások kicsik és szinkron olvasásúak (pl. a képernyőidő másodpercenként). A váltás sok kockázattal járna, és nem hozna érezhető előnyt.
+- **Room helyett SQLiteOpenHelper marad.** A séma kicsi és tesztelt, a migrációk kézzel megírva működnek. A Room-ra váltás egy újabb migrációt kockáztatna a gyerek meglévő adatain.
+- **Google-mentés:** az app adatait az Android biztonsági mentése menti, a PIN hash-ét is. Így visszaállítás után sem állíthat be a gyerek új PIN-t.
+- **Az alkalmazásazonosító (`com.example.tudastar`) változatlan.** Ha megváltozik, a telefon új appként telepíti, és a meglévő haladás nem jön át. Csak áruházi kiadásnál kell, akkor a te döntésed.
 
-### 4. fázis – Architektúra (2–3 nap)
-- ViewModel-ek a képernyőkhöz és `rememberSaveable`, hogy az állapot a folyamat leállítását is túlélje.
-- Navigation Compose a kézi `when`-navigáció helyett. Közben az egymásba ágyazott Scaffold-ok javítása.
-- DataStore a SharedPreferences helyett.
-- **Előre legyártott SQLite-adatbázis** asset: Python-szkript build időben, az első indításkor csak fájlmásolás történik.
-- `SearchRepository` → `TudastarRepository` átnevezés, Room-ra váltás mérlegelése.
-- Felületi tesztek (Compose UI test) a fő folyamatokra.
+## Nyitott tételek
 
-### 5. fázis – Új funkciók (3–5 nap)
-- Memória (398 pár) és Szókirakó (337 szó) – az adat megvan.
-- Villámkvíz, Fejszámoló Mester (generált feladatokkal).
-- „Ismétlendők” lista a hibázott kérdésekből, időzített ismétléssel.
-- Napi küldetés értesítéssel (WorkManager), pajtáskarakter választása.
-- Sötét mód, tabletes elrendezés.
-
-### 6. fázis – Kiadás (½ nap)
-- Saját `applicationId` (nem `com.example.*`), aláírás, `isMinifyEnabled = true`, verziószám.
+1. **Távoli (GitHub) repó** – még nincs, a commitok csak helyben vannak.
+2. **Saját release kulcs** – a `keytool` parancs a `keystore.properties.example` fájlban van. A kulcsot és a jelszót biztonságos helyen kell tartani.
+3. **A régi, nem tanmenet-kártyák (~555 db, 1110 kérdés) szakmai átnézése** – a tanmenetkérdések (450) átnézve, a többi még nem.
+4. **A PIN-t az állítja be, aki először nyitja meg a Szülői sarkot** – frissítés után nyisd meg te először.
+5. **A `.git/worktrees/baseline` maradványmappa** – a Google Drive zárolja, nyugodtan törölhető.
 
 ## Fejlesztői jegyzetek
 
 **Tartalom módosítása:**
 1. JSON szerkesztése az `app/src/main/assets/content*/` mappában.
-2. `python tools/fix_content.py`, majd `python tools/validate_content.py` – 0 hibának kell lennie.
-3. **`DatabaseInitializer.CONTENT_VERSION` növelése**, különben a telepített app nem tölti újra a tartalmat.
+2. `python tools/fix_content.py` (kódolás, LaTeX, válaszpozíciók).
+3. `python tools/build_content_db.py` – ez a validátort is lefuttatja, és újragenerálja az adatbázist.
+4. A `ContentDbUpToDateTest` elbukik, ha a 3. lépés kimaradt.
 
-**Adatbázis-séma módosítása:** `DATABASE_VERSION` növelése, és új `if (oldVersion < N)` ág az `onUpgrade`-ben. A felhasználói táblákat soha ne dobd el.
+**Adatbázis-séma:** `DATABASE_VERSION` növelése és új `if (oldVersion < N)` ág az `onUpgrade`-ben. A felhasználói táblákat soha ne dobd el.
 
-**Build:** a kimenet a `C:/temp/tudastar_build` mappába megy (a Google Drive zárolásai miatt). A Gradle démon 4 GB-ot kér, ezért emulátorral együtt sok memória kell.
+**Tesztek:**
+- `./gradlew testDebugUnitTest` – JVM unit tesztek;
+- `./gradlew connectedDebugAndroidTest` – felületi füstteszt emulátoron vagy telefonon.
+
+**Build:** a kimenet a `C:/temp/tudastar_build` mappába megy (a Google Drive zárolásai miatt). A Gradle démon 4 GB-ot kér: emulátorral együtt sok RAM kell, ezért érdemes a buildet és az emulátort nem egyszerre futtatni.

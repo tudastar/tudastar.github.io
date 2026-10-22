@@ -1,6 +1,20 @@
-# Tudástár v4.0 — Következő Generációs Oktatóalkalmazás Gyermekeknek
+# Tudástár v4.1 — Következő Generációs Oktatóalkalmazás Gyermekeknek
 
 A **Tudástár v4.0** egy didaktikailag optimalizált, kifejezetten a 4. osztályos iskolai tananyaghoz és tanmenethez igazított interaktív tudásbázis és játékos oktatóalkalmazás. Az applikáció **100% offline működésű**, nem igényel internetkapcsolatot, így maximális adatvédelmet és biztonságot nyújt a gyermekeknek.
+
+---
+
+## ✨ Újdonságok a 4.1-es verzióban
+
+* **Ékezetfüggetlen keresés:** a „matyas” is megtalálja Mátyás királyt.
+* **Játékok:** Memória, Szókirakó (magyar kettős betűkkel), Villámkvíz, Fejszámoló Mester, a bővített Idővonal (34 esemény) és a Párbaj.
+* **Ismétlés:** az elrontott kérdések pár nap múlva visszatérnek, amíg biztosan nem tudod őket.
+* **Napi küldetés:** 2 kártya + 1 kvíz + 1 játék = bónusz csillagok és napi sorozat 🔥.
+* **Tudáspróba minden kártyához,** azonnali visszajelzéssel és magyarázattal.
+* **Pajtásválasztás:** Bölcs Bubi, Kíváncsi Lili vagy Bátor Misi.
+* **Megjelenés:** sötét mód, táblagépes elrendezés.
+* **Szülőknek:** esti emlékeztető, valós statisztika, helyreállító kód elfelejtett PIN-hez.
+* **Javított tananyag:** helyes ő/ű betűk, olvasható képletek, kiegyensúlyozott válaszok, átnézett tanmenetkérdések.
 
 ---
 
@@ -97,7 +111,7 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
   * 40-54%: **Elégséges (2)**
   * 40% alatt: **Gyakorolj még (1)**
 * **Azonnali tudáshiány-javítás:** A dolgozat végén a rendszer listázza a hibázott kérdéseket, a helyes választ és a részletes magyarázatot, egyetlen gombnyomással megnyitva a kapcsolódó tudáskártyát az átolvasáshoz!
-* **Csillagjutalom:** Minden kitöltésért csillagokat kap a kislány, amit a kisállatára költhet!
+* **Csillagjutalom:** Minden kitöltésért csillagokat kap a gyerek, amit a kis pajtására költhet!
 
 ---
 

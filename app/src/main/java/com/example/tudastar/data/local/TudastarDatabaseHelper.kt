@@ -235,6 +235,8 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
      */
     fun importContentFrom(dbFilePath: String, contentHash: String) {
         val db = writableDatabase
+        // A sémaellenőrzés a csatolás előtt fut, hogy a táblanevek ne lehessenek kétértelműek
+        ensureContentSchema(db)
         db.execSQL("ATTACH DATABASE ? AS src", arrayOf(dbFilePath))
         try {
             db.beginTransaction()
@@ -242,9 +244,9 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
                 clearContent(db)
                 val cardColumns = "id, category, pack, title, summary, everyday, explanation, example, did_you_know, " +
                     "takeaways_json, read_time, quiz_json, is_curriculum, available_from, search_title, search_text"
-                db.execSQL("INSERT INTO $TABLE_CARDS ($cardColumns) SELECT $cardColumns FROM src.cards")
-                db.execSQL("INSERT INTO $TABLE_PAIRS (category, pair_a, pair_b) SELECT category, pair_a, pair_b FROM src.memory_pairs")
-                db.execSQL("INSERT INTO $TABLE_WORDS (category, word, hint, lang) SELECT category, word, hint, lang FROM src.scramble_words")
+                db.execSQL("INSERT INTO main.$TABLE_CARDS ($cardColumns) SELECT $cardColumns FROM src.cards")
+                db.execSQL("INSERT INTO main.$TABLE_PAIRS (category, pair_a, pair_b) SELECT category, pair_a, pair_b FROM src.memory_pairs")
+                db.execSQL("INSERT INTO main.$TABLE_WORDS (category, word, hint, lang) SELECT category, word, hint, lang FROM src.scramble_words")
                 setMeta("content_hash", contentHash, db)
                 db.setTransactionSuccessful()
             } finally {
@@ -259,6 +261,26 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         readableDatabase.rawQuery("SELECT COUNT(*) FROM $TABLE_CARDS", null).use { c ->
             return if (c.moveToFirst()) c.getInt(0) else 0
         }
+    }
+
+    /**
+     * Önjavítás: ha a tartalomtáblák szerkezete elavult vagy sérült (pl. félbeszakadt frissítés után),
+     * újralétrehozza őket. A felhasználói táblákhoz (haladás, eredmények, ismétlés) nem nyúl.
+     */
+    fun ensureContentSchema(db: SQLiteDatabase) {
+        val columns = mutableSetOf<String>()
+        db.rawQuery("PRAGMA main.table_info($TABLE_CARDS)", null).use { c ->
+            while (c.moveToNext()) columns += c.getString(c.getColumnIndexOrThrow("name"))
+        }
+        val required = setOf("id", "quiz_json", "is_curriculum", "available_from", "search_title", "search_text")
+        if (!columns.containsAll(required)) {
+            Log.w(TAG, "A tartalomtáblák szerkezete elavult vagy sérült, újralétrehozás (hiányzik: ${required - columns})")
+            db.execSQL("DROP TABLE IF EXISTS main.cards_fts")
+            db.execSQL("DROP TABLE IF EXISTS main.screen_time")
+            dropContentTables(db)
+            createContentTables(db)
+        }
+        createUserTables(db)
     }
 
     /** A tartalomtáblák ürítése új tartalomverzió betöltése előtt. A felhasználói adatok megmaradnak. */

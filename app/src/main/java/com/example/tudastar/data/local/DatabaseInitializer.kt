@@ -81,6 +81,7 @@ object DatabaseInitializer {
         val db = helper.writableDatabase
         db.beginTransaction()
         return try {
+            helper.ensureContentSchema(db)
             helper.clearContent(db)
             val assetManager = context.assets
 
