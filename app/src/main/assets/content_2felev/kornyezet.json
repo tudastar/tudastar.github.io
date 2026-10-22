@@ -1,6 +1,7 @@
 {
  "category": "NATURE_SCIENCE",
  "availableFrom": "2026-12-20",
+ "curriculum": true,
  "cards": [
   {
    "id": "kv4_r41",

@@ -2524,14 +2524,15 @@
   {
    "id": "mag4_tm01",
    "pack": 9,
-   "title": "Mibõl épül fel a szöveg? (Gondolatok lánca)",
-   "summary": "A beszédünk és írásunk lépcsõfokai: a hangokból és betûkbõl szavak, a szavakból mondatok, a mondatokból szöveg épül.",
-   "everyday": "Egy mesekönyvet olvasol: a betûk szavakká állnak össze a fejedben, a szavak mondatokat alkotnak, a mondatokból pedig kibontakozik a mese.",
-   "explanation": "A szöveg összetartozó mondatok sora, amely egy kerek gondolatot vagy történetet fejez ki. A szöveg három fõ részbõl áll: 1. Bevezetés: megismerjük a szereplõket, a helyszínt és az idõt. 2. Tárgyalás (a leghosszabb rész): itt történnek a fõ események, bonyodalmak és kalandok. 3. Befejezés: a történet lezárása, a megoldás és tanulság. Az új gondolatrészeket bekezdésekkel (beljebb kezdett sorral) különítjük el.",
-   "example": "Bevezetés: 'Egyszer volt, hol nem volt, élt egy szegény kislány az erdõ szélén...' Tárgyalás: a kaland a farkassal. Befejezés: 'És boldogan éltek, míg meg nem haltak.'",
-   "didYouKnow": "A 'szöveg' szavunk a 'szõ' igébõl származik: a szavakat úgy szövi össze az ember gondolata, mint a takács a finom fonalat a szõttesben!",
+   "curriculum": true,
+   "title": "Miből épül fel a szöveg? (Gondolatok lánca)",
+   "summary": "A beszédünk és írásunk lépcsőfokai: a hangokból és betűkből szavak, a szavakból mondatok, a mondatokból szöveg épül.",
+   "everyday": "Egy mesekönyvet olvasol: a betűk szavakká állnak össze a fejedben, a szavak mondatokat alkotnak, a mondatokból pedig kibontakozik a mese.",
+   "explanation": "A szöveg összetartozó mondatok sora, amely egy kerek gondolatot vagy történetet fejez ki. A szöveg három fő részből áll: 1. Bevezetés: megismerjük a szereplőket, a helyszínt és az időt. 2. Tárgyalás (a leghosszabb rész): itt történnek a fő események, bonyodalmak és kalandok. 3. Befejezés: a történet lezárása, a megoldás és tanulság. Az új gondolatrészeket bekezdésekkel (beljebb kezdett sorral) különítjük el.",
+   "example": "Bevezetés: 'Egyszer volt, hol nem volt, élt egy szegény kislány az erdő szélén...' Tárgyalás: a kaland a farkassal. Befejezés: 'És boldogan éltek, míg meg nem haltak.'",
+   "didYouKnow": "A 'szöveg' szavunk a 'sző' igéből származik: a szavakat úgy szövi össze az ember gondolata, mint a takács a finom fonalat a szőttesben!",
    "takeaways": [
-    "Lépcsõfokok: hang $\\rightarrow$ szó $\\rightarrow$ mondat $\\rightarrow$ szöveg.",
+    "Lépcsőfokok: hang → szó → mondat → szöveg.",
     "A szöveg három része: bevezetés, tárgyalás, befejezés.",
     "A bekezdések segítenek átlátni a gondolatok menetét."
    ],
@@ -2542,80 +2543,82 @@
      "question": "Melyik a szöveg leghosszabb része, ahol a kalandok és események történnek?",
      "options": [
       "Bevezetés",
-      "Tárgyalás",
       "Befejezés",
-      "Cím"
+      "Cím",
+      "Tárgyalás"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "A tárgyalás fejti ki a történet lényegét, a konfliktusokat és az események láncolatát."
     },
     {
      "id": "mag4_tm01_q2",
      "question": "Hogyan jelöljük az írott szövegben az új gondolati egységet, a bekezdést?",
      "options": [
-      "Minden szót nagybetûvel írunk",
       "Beljebb kezdjük a sort",
+      "Minden szót nagybetűvel írunk",
       "Aláhúzzuk a mondatot",
       "Három felkiáltójelet teszünk"
      ],
-     "answer": 1,
-     "explanation": "A bekezdés elsõ sorát beljebb indítjuk (behúzás), jelezve, hogy új gondolati szakasz kezdõdik."
+     "answer": 0,
+     "explanation": "A bekezdés első sorát beljebb indítjuk (behúzás), jelezve, hogy új gondolati szakasz kezdődik."
     }
    ]
   },
   {
    "id": "mag4_tm02",
    "pack": 9,
+   "curriculum": true,
    "title": "A mondatfajták és írásjeleik",
-   "summary": "A beszélõ szándéka szerint 5-féle mondatot használunk: kijelentõ, kérdõ, felkiáltó, óhajtó és felszólító mondatot.",
-   "everyday": "Ha közlöd: 'Süt a nap.' (.) Ha kérdezed: 'Hány óra van?' (?) Ha rácsodálkozol: 'De gyönyörû ez a virág!' (!) – más és más mondatfajtát használsz.",
-   "explanation": "1. Kijelentõ mondat: tényt, ismeretet közöl. Végére pontot (.) teszünk. (Pl. 'A macska a szõnyegen alszik.') 2. Kérdõ mondat: információt kérünk. Végére kérdõjelet (?) teszünk. (Pl. 'Eljössz velem a játszótérre?') 3. Felkiáltó mondat: erõs érzelmet, csodálkozást fejez ki. Végére felkiáltójelet (!) teszünk. (Pl. 'Jaj, de megijedtem!') 4. Óhajtó mondat: vágyat, kívánságot fejez ki (bárcsak, bárcsak bárcsak). Végére felkiáltójelet (!) teszünk. (Pl. 'Bárcsak esne a hó!') 5. Felszólító mondat: parancsot, kérést, tiltást tartalmaz. Végére felkiáltójelet (!) teszünk. (Pl. 'Légy szíves, csukd be az ajtót!')",
-   "example": "'Bárcsak ötöst kapnék a matek dolgozatra!' $\\rightarrow$ Óhajtó mondat, a végén felkiáltójellel.",
-   "didYouKnow": "A felkiáltójel, a kérdõjel és a pont nemcsak a mondat végét jelzi, hanem a hangsúlyt és a hanghordozást is megszabja az olvasáskor!",
+   "summary": "A beszélő szándéka szerint 5-féle mondatot használunk: kijelentő, kérdő, felkiáltó, óhajtó és felszólító mondatot.",
+   "everyday": "Ha közlöd: 'Süt a nap.' (.) Ha kérdezed: 'Hány óra van?' (?) Ha rácsodálkozol: 'De gyönyörű ez a virág!' (!) – más és más mondatfajtát használsz.",
+   "explanation": "1. Kijelentő mondat: tényt, ismeretet közöl. Végére pontot (.) teszünk. (Pl. 'A macska a szőnyegen alszik.') 2. Kérdő mondat: információt kérünk. Végére kérdőjelet (?) teszünk. (Pl. 'Eljössz velem a játszótérre?') 3. Felkiáltó mondat: erős érzelmet, csodálkozást fejez ki. Végére felkiáltójelet (!) teszünk. (Pl. 'Jaj, de megijedtem!') 4. Óhajtó mondat: vágyat, kívánságot fejez ki (bárcsak, bárcsak bárcsak). Végére felkiáltójelet (!) teszünk. (Pl. 'Bárcsak esne a hó!') 5. Felszólító mondat: parancsot, kérést, tiltást tartalmaz. Végére felkiáltójelet (!) teszünk. (Pl. 'Légy szíves, csukd be az ajtót!')",
+   "example": "'Bárcsak ötöst kapnék a matek dolgozatra!' → Óhajtó mondat, a végén felkiáltójellel.",
+   "didYouKnow": "A felkiáltójel, a kérdőjel és a pont nemcsak a mondat végét jelzi, hanem a hangsúlyt és a hanghordozást is megszabja az olvasáskor!",
    "takeaways": [
-    "Kijelentõ mondat végén: pont (.).",
-    "Kérdõ mondat végén: kérdõjel (?).",
+    "Kijelentő mondat végén: pont (.).",
+    "Kérdő mondat végén: kérdőjel (?).",
     "Felkiáltó, óhajtó és felszólító mondat végén: felkiáltójel (!)."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm02_q1",
-     "question": "Milyen mondatfajta a következõ: 'Bárcsak elutazhatnánk a tengerhez!'?",
+     "question": "Milyen mondatfajta a következő: 'Bárcsak elutazhatnánk a tengerhez!'?",
      "options": [
-      "Kijelentõ mondat",
+      "Kijelentő mondat",
+      "Kérdő mondat",
       "Óhajtó mondat",
-      "Kérdõ mondat",
       "Felszólító mondat"
      ],
-     "answer": 1,
-     "explanation": "A vágyat, kívánságot kifejezõ mondatokat óhajtó mondatnak nevezzük, végükre felkiáltójelet teszünk."
+     "answer": 2,
+     "explanation": "A vágyat, kívánságot kifejező mondatokat óhajtó mondatnak nevezzük, végükre felkiáltójelet teszünk."
     },
     {
      "id": "mag4_tm02_q2",
-     "question": "Milyen írásjelet teszünk a kérdõ mondat végére?",
+     "question": "Milyen írásjelet teszünk a kérdő mondat végére?",
      "options": [
       "Pontot (.)",
+      "Kérdőjelet (?)",
       "Felkiáltójelet (!)",
-      "Kérdõjelet (?)",
-      "Kettõspontot (:)"
+      "Kettőspontot (:)"
      ],
-     "answer": 2,
-     "explanation": "A kérdést tartalmazó mondatok végére kérdõjelet (?) teszünk."
+     "answer": 1,
+     "explanation": "A kérdést tartalmazó mondatok végére kérdőjelet (?) teszünk."
     }
    ]
   },
   {
    "id": "mag4_tm03",
    "pack": 9,
+   "curriculum": true,
    "title": "Összetett szavak és helyesírásuk",
-   "summary": "Két vagy több önálló szóból egy új értelmû szót alkothatunk: pl. virág + cserép = virágcserép.",
-   "everyday": "Hópehely, napszemüveg, ceruzahegyezõ – nap mint nap összetett szavak tucatjait használod.",
-   "explanation": "Az összetett szó elõtagból és utótagból áll. Alapszabály: a két szóból álló összetett szavakat mindig egybeírjuk (pl. iskolatáska, almáskert). Kötõjeles szabály (a 6:3-as szabály): ha az összetett szó kettõnél több tagból áll, és a szótagok száma meghaladja a 6 szótagot, akkor a fõ összetételi határon kötõjelet teszünk! Elválasztás: összetett szavaknál az összetétel határán választunk el (pl. vas-út, rend-õr).",
-   "example": "rend + õr + kutya = rendõrkutya (3 tag, de csak 4 szótag $\\rightarrow$ egybeírjuk). gyermek + ruha + kiállítás = gyermekruha-kiállítás (3 tag és 7 szótag $\\rightarrow$ kötõjel!).",
-   "didYouKnow": "A leghosszabb magyar összetett szavak több mint 40 betûbõl állnak, mint a híres 'megszentségteleníthetetlenségeskedéseitekért'!",
+   "summary": "Két vagy több önálló szóból egy új értelmű szót alkothatunk: pl. virág + cserép = virágcserép.",
+   "everyday": "Hópehely, napszemüveg, ceruzahegyező – nap mint nap összetett szavak tucatjait használod.",
+   "explanation": "Az összetett szó előtagból és utótagból áll. Alapszabály: a két szóból álló összetett szavakat mindig egybeírjuk (pl. iskolatáska, almáskert). Kötőjeles szabály (a 6:3-as szabály): ha az összetett szó kettőnél több tagból áll, és a szótagok száma meghaladja a 6 szótagot, akkor a fő összetételi határon kötőjelet teszünk! Elválasztás: összetett szavaknál az összetétel határán választunk el (pl. vas-út, rend-őr).",
+   "example": "rend + őr + kutya = rendőrkutya (3 tag, de csak 4 szótag → egybeírjuk). gyermek + ruha + kiállítás = gyermekruha-kiállítás (3 tag és 7 szótag → kötőjel!).",
+   "didYouKnow": "A leghosszabb magyar összetett szavak több mint 40 betűből állnak, mint a híres 'megszentségteleníthetetlenségeskedéseitekért'!",
    "takeaways": [
-    "Összetett szó = elõtag + utótag.",
+    "Összetett szó = előtag + utótag.",
     "Két szóból álló összetételt szótagszámtól függetlenül egybeírunk.",
     "Elválasztáskor az összetétel határát sosem törjük meg hibásan."
    ],
@@ -2626,23 +2629,23 @@
      "question": "Hogyan választjuk el helyesen a 'vasút' összetett szót?",
      "options": [
       "va-sút",
-      "vas-út",
       "vasú-t",
-      "v-asút"
+      "v-asút",
+      "vas-út"
      ],
-     "answer": 1,
-     "explanation": "Összetett szavaknál kötelezõ a két eredeti szó határán elválasztani: vas-út."
+     "answer": 3,
+     "explanation": "Összetett szavaknál kötelező a két eredeti szó határán elválasztani: vas-út."
     },
     {
      "id": "mag4_tm03_q2",
      "question": "Hogyan írjuk le helyesen: 'hó' + 'ember'?",
      "options": [
-      "hó-ember",
       "hóember",
+      "hó-ember",
       "hó ember",
       "Hó Ember"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "Két szóból álló összetétel, ezért teljesen egybeírjuk: hóember."
     }
    ]
@@ -2650,12 +2653,13 @@
   {
    "id": "mag4_tm04",
    "pack": 9,
-   "title": "A cselekvést és történést kifejezõ szavak (Az ige)",
+   "curriculum": true,
+   "title": "A cselekvést és történést kifejező szavak (Az ige)",
    "summary": "Az ige cselekvést (mit csinál?), történést (mi történik vele?) vagy létezést fejez ki a mondatban.",
-   "everyday": "Peti fut, a hó olvad, a kislány alszik – minden mondat szíve a benne lévõ ige.",
-   "explanation": "Kérdése: Mit csinál? Mi történik vele? Mi történt? Mi fog történni? Két fõ csoportja van: 1. Cselekvés: amikor valaki akaratlagosan csinál valamit (pl. ugrál, rajzol, énekel, tanul). 2. Történés: amikor az alannyal történik valami, akaratától függetlenül (pl. esik az esõ, nõ a virág, villámlik, sárgul a levél). 3. Létezés: van, volt, lesz.",
+   "everyday": "Peti fut, a hó olvad, a kislány alszik – minden mondat szíve a benne lévő ige.",
+   "explanation": "Kérdése: Mit csinál? Mi történik vele? Mi történt? Mi fog történni? Két fő csoportja van: 1. Cselekvés: amikor valaki akaratlagosan csinál valamit (pl. ugrál, rajzol, énekel, tanul). 2. Történés: amikor az alannyal történik valami, akaratától függetlenül (pl. esik az eső, nő a virág, villámlik, sárgul a levél). 3. Létezés: van, volt, lesz.",
    "example": "A kislány olvas (cselekvés). A fagylalt elolvad a napon (történés).",
-   "didYouKnow": "Az ige az egyik legõsibb szófaj: a magyar nyelvben több ezer különbözõ igénk van az árnyalatok kifejezésére (pl. fut, rohan, trappol, száguld, surran, poroszkál)!",
+   "didYouKnow": "Az ige az egyik legősibb szófaj: a magyar nyelvben több ezer különböző igénk van az árnyalatok kifejezésére (pl. fut, rohan, trappol, száguld, surran, poroszkál)!",
    "takeaways": [
     "Az ige cselekvést (rajzol) vagy történést (olvad) fejez ki.",
     "Kérdése: Mit csinál? Mi történik?",
@@ -2665,85 +2669,87 @@
    "quiz": [
     {
      "id": "mag4_tm04_q1",
-     "question": "Melyik szó fejez ki cselekvést a következõk közül?",
+     "question": "Melyik szó fejez ki cselekvést a következők közül?",
      "options": [
       "Piros",
-      "Ugróiskola",
       "Énekel",
+      "Ugróiskola",
       "Gyorsan"
      ],
-     "answer": 2,
-     "explanation": "Az 'énekel' egy cselekvés (mit csinál? $\\rightarrow$ énekel)."
+     "answer": 1,
+     "explanation": "Az 'énekel' egy cselekvés (mit csinál? → énekel)."
     },
     {
      "id": "mag4_tm04_q2",
      "question": "Cselekvést vagy történést fejez ki a 'hervad' szó a 'Hervad a virág' mondatban?",
      "options": [
       "Cselekvést",
-      "Történést",
       "Egyik sem",
+      "Történést",
       "Tulajdonságot"
      ],
-     "answer": 1,
-     "explanation": "A virág nem a saját elhatározásából hervad el, ez egy vele megtörténõ természeti folyamat (történés)."
+     "answer": 2,
+     "explanation": "A virág nem a saját elhatározásából hervad el, ez egy vele megtörténő természeti folyamat (történés)."
     }
    ]
   },
   {
    "id": "mag4_tm05",
    "pack": 9,
-   "title": "Az ige ideje: múlt, jelen és jövõ",
-   "summary": "Az ige megmutatja, mikor megy végbe a cselekvés: éppen most (jelen), már megtörtént (múlt), vagy majd ezután lesz (jövõ).",
-   "everyday": "Tegnap tanultam (múlt), most olvasok (jelen), holnap kirándulni fogok (jövõ).",
-   "explanation": "1. Jelen idõ: a beszéd pillanatában történik. Nincs külön jele (pl. olvas, futunk, játszotok). 2. Múlt idõ: a beszéd elõtt lezajlott esemény. Jele a -t vagy -tt toldalék (pl. olvasott, futottunk, láttam). Vigyázat a helyesírásra: magánhangzó után gyakran két t-vel írjuk! 3. Jövõ idõ: a beszéd pillanata után következik be. Kétféleképpen képezzük: összetett alakkal (fog segédige + fõnévi igenév: olvasni fog), vagy jövõre utaló szóval (holnap utazunk).",
-   "example": "Múlt: írt. Jelen: ír. Jövõ: írni fog.",
-   "didYouKnow": "A magyar nyelvben a múlt idõ jele régen sokféle volt (-a, -e, -val), de mára egyetlen kristálytiszta jel maradt: a -t és -tt!",
+   "curriculum": true,
+   "title": "Az ige ideje: múlt, jelen és jövő",
+   "summary": "Az ige megmutatja, mikor megy végbe a cselekvés: éppen most (jelen), már megtörtént (múlt), vagy majd ezután lesz (jövő).",
+   "everyday": "Tegnap tanultam (múlt), most olvasok (jelen), holnap kirándulni fogok (jövő).",
+   "explanation": "1. Jelen idő: a beszéd pillanatában történik. Nincs külön jele (pl. olvas, futunk, játszotok). 2. Múlt idő: a beszéd előtt lezajlott esemény. Jele a -t vagy -tt toldalék (pl. olvasott, futottunk, láttam). Vigyázat a helyesírásra: magánhangzó után gyakran két t-vel írjuk! 3. Jövő idő: a beszéd pillanata után következik be. Kétféleképpen képezzük: összetett alakkal (fog segédige + főnévi igenév: olvasni fog), vagy jövőre utaló szóval (holnap utazunk).",
+   "example": "Múlt: írt. Jelen: ír. Jövő: írni fog.",
+   "didYouKnow": "A magyar nyelvben a múlt idő jele régen sokféle volt (-a, -e, -val), de mára egyetlen kristálytiszta jel maradt: a -t és -tt!",
    "takeaways": [
-    "Jelen idõ: most történik (írok).",
-    "Múlt idõ jele: -t vagy -tt (írtam, futott).",
-    "Jövõ idõ: fog segédige + -ni végû ige (írni fogok)."
+    "Jelen idő: most történik (írok).",
+    "Múlt idő jele: -t vagy -tt (írtam, futott).",
+    "Jövő idő: fog segédige + -ni végű ige (írni fogok)."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm05_q1",
-     "question": "Milyen idõben áll az 'olvasott' ige?",
+     "question": "Milyen időben áll az 'olvasott' ige?",
      "options": [
-      "Jelen idõben",
-      "Múlt idõben",
-      "Jövõ idõben",
+      "Jelen időben",
+      "Múlt időben",
+      "Jövő időben",
       "Feltételes módban"
      ],
      "answer": 1,
-     "explanation": "A -tt múlt idõ jel mutatja, hogy a cselekvés már korábban megtörtént."
+     "explanation": "A -tt múlt idő jel mutatja, hogy a cselekvés már korábban megtörtént."
     },
     {
      "id": "mag4_tm05_q2",
-     "question": "Hogyan fejezzük ki jövõ idõben azt, hogy 'fut'?",
+     "question": "Hogyan fejezzük ki jövő időben azt, hogy 'fut'?",
      "options": [
       "Futott",
-      "Futni fog",
       "Futna",
+      "Futni fog",
       "Futhat"
      ],
-     "answer": 1,
-     "explanation": "A jövõ idõt a 'fog' segédigével és a fõnévi igenévvel fejezzük ki: futni fog."
+     "answer": 2,
+     "explanation": "A jövő időt a 'fog' segédigével és a főnévi igenévvel fejezzük ki: futni fog."
     }
    ]
   },
   {
    "id": "mag4_tm06",
    "pack": 9,
+   "curriculum": true,
    "title": "Az ige száma és személye",
-   "summary": "Az ige ragja pontosan elárulja, hogy ki és hányan végzik a cselekvést: én, te, õ, mi, ti vagy õk.",
+   "summary": "Az ige ragja pontosan elárulja, hogy ki és hányan végzik a cselekvést: én, te, ő, mi, ti vagy ők.",
    "everyday": "Nem kell kitenned az 'én' szót, elég azt mondanod: 'Játszom' – mindenki tudja, hogy rólad van szó!",
-   "explanation": "Szám szerint az ige lehet: egyes szám (egy élõlény végzi) vagy többes szám (többen végzik). Személy szerint 3 személy van: 1. személy: a beszélõ (én / mi). 2. személy: akihez beszélünk (te / ti). 3. személy: akirõl beszélünk (õ / õk). Táblázat: Én tanulok (E/1), Te tanulsz (E/2), Õ tanul (E/3), Mi tanulunk (T/1), Ti tanultok (T/2), Õk tanulnak (T/3).",
-   "example": "'Rajzolunk' $\\rightarrow$ Többes szám 1. személy (T/1), mert 'mi' csináljuk.",
-   "didYouKnow": "A magyar nyelv különlegessége, hogy a személyes névmásokat szinte alig kell használnunk, mert az ige ragja egymagában hordozza a cselekvõ kilétét!",
+   "explanation": "Szám szerint az ige lehet: egyes szám (egy élőlény végzi) vagy többes szám (többen végzik). Személy szerint 3 személy van: 1. személy: a beszélő (én / mi). 2. személy: akihez beszélünk (te / ti). 3. személy: akiről beszélünk (ő / ők). Táblázat: Én tanulok (E/1), Te tanulsz (E/2), Ő tanul (E/3), Mi tanulunk (T/1), Ti tanultok (T/2), Ők tanulnak (T/3).",
+   "example": "'Rajzolunk' → Többes szám 1. személy (T/1), mert 'mi' csináljuk.",
+   "didYouKnow": "A magyar nyelv különlegessége, hogy a személyes névmásokat szinte alig kell használnunk, mert az ige ragja egymagában hordozza a cselekvő kilétét!",
    "takeaways": [
-    "Egyes szám: én (E/1), te (E/2), õ (E/3).",
-    "Többes szám: mi (T/1), ti (T/2), õk (T/3).",
-    "Az ige ragja elárulja a cselekvõ személyét."
+    "Egyes szám: én (E/1), te (E/2), ő (E/3).",
+    "Többes szám: mi (T/1), ti (T/2), ők (T/3).",
+    "Az ige ragja elárulja a cselekvő személyét."
    ],
    "readTime": 2,
    "quiz": [
@@ -2752,39 +2758,40 @@
      "question": "Milyen számban és személyben van a 'figyeltek' ige?",
      "options": [
       "Egyes szám 1. személy (én)",
-      "Többes szám 2. személy (ti)",
-      "Többes szám 3. személy (õk)",
-      "Egyes szám 2. személy (te)"
+      "Többes szám 3. személy (ők)",
+      "Egyes szám 2. személy (te)",
+      "Többes szám 2. személy (ti)"
      ],
-     "answer": 1,
-     "explanation": "Ti figyeltek $\\rightarrow$ Többes szám 2. személy (T/2)."
+     "answer": 3,
+     "explanation": "Ti figyeltek → Többes szám 2. személy (T/2)."
     },
     {
      "id": "mag4_tm06_q2",
      "question": "Melyik ige van egyes szám 1. személyben (én)?",
      "options": [
+      "Nevetek",
       "Nevetünk",
       "Nevetsz",
-      "Nevetek",
       "Nevetnek"
      ],
-     "answer": 2,
-     "explanation": "Én nevetek $\\rightarrow$ Egyes szám 1. személy (E/1)."
+     "answer": 0,
+     "explanation": "Én nevetek → Egyes szám 1. személy (E/1)."
     }
    ]
   },
   {
    "id": "mag4_tm07",
    "pack": 9,
+   "curriculum": true,
    "title": "A felszólító alakú igék helyesírása (játssz, moss, hozz)",
    "summary": "Kérésnél és parancsnál az igék felszólító alakot öltenek: a suttogó 's' és 'sz' hangok miatt különleges helyesírási szabályok érvényesek.",
-   "everyday": "Amikor azt mondod a kutyusnak: 'Hozz egy labdát!' vagy a barátnõdnek: 'Játssz velem!' – felszólító alakot használsz.",
-   "explanation": "A felszólító mód jele a -j. Amikor a szó vége és a -j találkozik, összeolvadnak vagy hasonulnak: 1. 't' végû szavak: játszik $\\rightarrow$ játssz! (nem 'játszál'), nyit $\\rightarrow$ nyisd ki!, fûti $\\rightarrow$ fûtsd be! 2. 's' és 'sz' végû szavak: mos $\\rightarrow$ moss fogat!, úszik $\\rightarrow$ ússz! 3. 'z' végû szavak: hoz $\\rightarrow$ hozz egy pohár vizet!, néz $\\rightarrow$ nézz ide! A végére mindig felkiáltójelet teszünk!",
+   "everyday": "Amikor azt mondod a kutyusnak: 'Hozz egy labdát!' vagy a barátnődnek: 'Játssz velem!' – felszólító alakot használsz.",
+   "explanation": "A felszólító mód jele a -j. Amikor a szó vége és a -j találkozik, összeolvadnak vagy hasonulnak: 1. 't' végű szavak: játszik → játssz! (nem 'játszál'), nyit → nyisd ki!, fűti → fűtsd be! 2. 's' és 'sz' végű szavak: mos → moss fogat!, úszik → ússz! 3. 'z' végű szavak: hoz → hozz egy pohár vizet!, néz → nézz ide! A végére mindig felkiáltójelet teszünk!",
    "example": "Helytelen: 'Jácál szépen!' HELYES: 'Játssz szépen!' Helytelen: 'Hozál sót!' HELYES: 'Hozz sót!'",
-   "didYouKnow": "A 'játssz' szóban azért van 'tssz', mert a szótõ a 'játszik' szóból a 'játsz-', és ehhez kapcsolódik a hasonult felszólító jel!",
+   "didYouKnow": "A 'játssz' szóban azért van 'tssz', mert a szótő a 'játszik' szóból a 'játsz-', és ehhez kapcsolódik a hasonult felszólító jel!",
    "takeaways": [
-    "Játszik $\\rightarrow$ játssz!",
-    "Mos $\\rightarrow$ moss!, hoz $\\rightarrow$ hozz!, néz $\\rightarrow$ nézz!",
+    "Játszik → játssz!",
+    "Mos → moss!, hoz → hozz!, néz → nézz!",
     "A felszólító mondat végére mindig felkiáltójel kerül!"
    ],
    "readTime": 2,
@@ -2794,40 +2801,41 @@
      "question": "Hogyan írjuk le helyesen a 'játszik' ige felszólító alakját?",
      "options": [
       "Jácál",
-      "Játszál",
       "Játssz",
+      "Játszál",
       "Jác"
      ],
-     "answer": 2,
-     "explanation": "A helyes alak: játssz (két s-sel a végén: t + sz + j $\\rightarrow$ tssz)."
+     "answer": 1,
+     "explanation": "A helyes alak: játssz (két s-sel a végén: t + sz + j → tssz)."
     },
     {
      "id": "mag4_tm07_q2",
      "question": "Melyik szó írásmódja helyes a mondatban: 'Kérlek, ... ide egy széket!'?",
      "options": [
-      "hoz",
       "hozz",
+      "hoz",
       "hozzál",
       "hozj"
      ],
-     "answer": 1,
-     "explanation": "A 'hozz' a helyes felszólító alak (a z megkettõzõdik a felszólító j hatására)."
+     "answer": 0,
+     "explanation": "A 'hozz' a helyes felszólító alak (a z megkettőződik a felszólító j hatására)."
     }
    ]
   },
   {
    "id": "mag4_tm08",
    "pack": 9,
-   "title": "Igekötõs igék: egybe vagy külön?",
-   "summary": "Az igekötõk (be, ki, le, fel, meg, el, át...) megváltoztatják az ige irányát vagy befejezettségét: háromféleképpen írhatjuk õket.",
-   "everyday": "Megírom a leckét (egybe), nem írom meg a leckét (külön), leckét írok megint (közbeékelõdés).",
-   "explanation": "A három arany szabály: 1. Ha az igekötõ közvetlenül az ige ELÕTT áll $\\rightarrow$ EGYBEÍRJUK (pl. bemegy, leül, megcsinál, felugrik). 2. Ha az igekötõ az ige MÖGÖTT áll $\\rightarrow$ KÜLÖNÍRJUK (pl. menj be, ülj le, csináld meg). 3. Ha más szó (pl. nem, is, egy) beékelõdik az igekötõ és az ige KÖZÉ $\\rightarrow$ mindent KÜLÖNÍRJUK (pl. be nem megy, fel is ugrik, meg kell csinálnom).",
+   "curriculum": true,
+   "title": "Igekötős igék: egybe vagy külön?",
+   "summary": "Az igekötők (be, ki, le, fel, meg, el, át...) megváltoztatják az ige irányát vagy befejezettségét: háromféleképpen írhatjuk őket.",
+   "everyday": "Megírom a leckét (egybe), nem írom meg a leckét (külön), leckét írok megint (közbeékelődés).",
+   "explanation": "A három arany szabály: 1. Ha az igekötő közvetlenül az ige ELŐTT áll → EGYBEÍRJUK (pl. bemegy, leül, megcsinál, felugrik). 2. Ha az igekötő az ige MÖGÖTT áll → KÜLÖNÍRJUK (pl. menj be, ülj le, csináld meg). 3. Ha más szó (pl. nem, is, egy) beékelődik az igekötő és az ige KÖZÉ → mindent KÜLÖNÍRJUK (pl. be nem megy, fel is ugrik, meg kell csinálnom).",
    "example": "Elolvasom a könyvet (egybe). Olvasd el a könyvet! (külön). El akarom olvasni (három szó külön!).",
-   "didYouKnow": "Az igekötõk képesek teljesen megváltoztatni egy szó értelmét: néz (tekint), kinéz (ablakon át vagy valahogyan fest), átnéz (átvizsgál vagy keresztülnéz valakin)!",
+   "didYouKnow": "Az igekötők képesek teljesen megváltoztatni egy szó értelmét: néz (tekint), kinéz (ablakon át vagy valahogyan fest), átnéz (átvizsgál vagy keresztülnéz valakin)!",
    "takeaways": [
-    "Igekötõ + ige (elõtte) $\\rightarrow$ EGYBE (megtanul).",
-    "Ige + igekötõ (mögötte) $\\rightarrow$ KÜLÖN (tanuld meg).",
-    "Ha szó ékelõdik közé $\\rightarrow$ KÜLÖN (meg sem tanulta)."
+    "Igekötő + ige (előtte) → EGYBE (megtanul).",
+    "Ige + igekötő (mögötte) → KÜLÖN (tanuld meg).",
+    "Ha szó ékelődik közé → KÜLÖN (meg sem tanulta)."
    ],
    "readTime": 2,
    "quiz": [
@@ -2836,58 +2844,59 @@
      "question": "Hogyan írjuk le helyesen: 'Kati ... a leckét.' (megírta)?",
      "options": [
       "meg írta",
-      "megírta",
       "meg-írta",
+      "megírta",
       "meg, írta"
      ],
-     "answer": 1,
-     "explanation": "Mivel az igekötõ közvetlenül az ige elõtt áll, egybeírjuk: megírta."
+     "answer": 2,
+     "explanation": "Mivel az igekötő közvetlenül az ige előtt áll, egybeírjuk: megírta."
     },
     {
      "id": "mag4_tm08_q2",
      "question": "Hogyan írjuk helyesen a felszólítást: '... fel a kabátodat!' (vedd fel)?",
      "options": [
       "Veddfel",
-      "Vedd fel",
       "Vedd-fel",
-      "Ved fel"
+      "Ved fel",
+      "Vedd fel"
      ],
-     "answer": 1,
-     "explanation": "Amikor az igekötõ az ige mögé kerül, különírjuk: Vedd fel!"
+     "answer": 3,
+     "explanation": "Amikor az igekötő az ige mögé kerül, különírjuk: Vedd fel!"
     }
    ]
   },
   {
    "id": "mag4_tm09",
    "pack": 9,
-   "title": "Valakit vagy valamit megnevezõ szavak (A fõnév)",
-   "summary": "A fõnevek élõlényeket, tárgyakat vagy gondolati dolgokat neveznek meg: kérdésük: Ki? Mi? Kik? Mik?",
-   "everyday": "Kislány, macska, füzet, ceruza, szeretet, bátorság – a világ minden dolgának neve egy-egy fõnév.",
-   "explanation": "A fõnév három nagy csoportja: 1. Élõlények neve: emberek, állatok, növények (pl. orvos, nagymama, oroszlán, tölgyfa). 2. Tárgyak és anyagok neve: kézzelfogható dolgok (pl. asztal, labda, víz, könyv). 3. Gondolati dolgok neve: amit nem foghatunk meg kézzel, de létezik (érzések, tulajdonságok, fogalmak: pl. szeretet, öröm, jóság, igazság, béke). Két fõ típusa: köznév (kisbetûvel) és tulajdonnév (nagybetûvel).",
-   "example": "A 'barátság' egy gondolati fõnév, a 'kutya' élõlény neve, a 'labda' tárgy neve.",
-   "didYouKnow": "Minden, aminek neve van a világmindenségben, az a nyelvtanban fõnév: még a láthatatlan dolgok is, mint a gondolat vagy a gravitáció!",
+   "curriculum": true,
+   "title": "Valakit vagy valamit megnevező szavak (A főnév)",
+   "summary": "A főnevek élőlényeket, tárgyakat vagy gondolati dolgokat neveznek meg: kérdésük: Ki? Mi? Kik? Mik?",
+   "everyday": "Kislány, macska, füzet, ceruza, szeretet, bátorság – a világ minden dolgának neve egy-egy főnév.",
+   "explanation": "A főnév három nagy csoportja: 1. Élőlények neve: emberek, állatok, növények (pl. orvos, nagymama, oroszlán, tölgyfa). 2. Tárgyak és anyagok neve: kézzelfogható dolgok (pl. asztal, labda, víz, könyv). 3. Gondolati dolgok neve: amit nem foghatunk meg kézzel, de létezik (érzések, tulajdonságok, fogalmak: pl. szeretet, öröm, jóság, igazság, béke). Két fő típusa: köznév (kisbetűvel) és tulajdonnév (nagybetűvel).",
+   "example": "A 'barátság' egy gondolati főnév, a 'kutya' élőlény neve, a 'labda' tárgy neve.",
+   "didYouKnow": "Minden, aminek neve van a világmindenségben, az a nyelvtanban főnév: még a láthatatlan dolgok is, mint a gondolat vagy a gravitáció!",
    "takeaways": [
-    "Fõnév = élõlény, tárgy vagy gondolati dolog neve.",
+    "Főnév = élőlény, tárgy vagy gondolati dolog neve.",
     "Kérdése: Ki? Mi? (többes számban: Kik? Mik?).",
-    "Közneveket kisbetûvel, tulajdonneveket nagy kezdõbetûvel írunk."
+    "Közneveket kisbetűvel, tulajdonneveket nagy kezdőbetűvel írunk."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm09_q1",
-     "question": "Melyik szó fõnév az alábbiak közül?",
+     "question": "Melyik szó főnév az alábbiak közül?",
      "options": [
-      "Gyors",
       "Boldogság",
+      "Gyors",
       "Futni",
       "Szépen"
      ],
-     "answer": 1,
-     "explanation": "A 'boldogság' egy érzést, gondolati dolgot megnevezõ fõnév (Mi? $\\rightarrow$ boldogság)."
+     "answer": 0,
+     "explanation": "A 'boldogság' egy érzést, gondolati dolgot megnevező főnév (Mi? → boldogság)."
     },
     {
      "id": "mag4_tm09_q2",
-     "question": "Milyen kérdéssel kérdezünk az élõlényeket jelentõ fõnevekre?",
+     "question": "Milyen kérdéssel kérdezünk az élőlényeket jelentő főnevekre?",
      "options": [
       "Hogyan?",
       "Ki? Kik?",
@@ -2895,23 +2904,24 @@
       "Milyen?"
      ],
      "answer": 1,
-     "explanation": "Élõlényekre a Ki? (egyes szám) és Kik? (többes szám) kérdõszóval kérdezünk."
+     "explanation": "Élőlényekre a Ki? (egyes szám) és Kik? (többes szám) kérdőszóval kérdezünk."
     }
    ]
   },
   {
    "id": "mag4_tm10",
    "pack": 9,
+   "curriculum": true,
    "title": "A tárgyragos szavak (-t toldalék)",
    "summary": "A 'Kit? Mit?' kérdésre válaszoló szavak végére a -t tárgyrag kerül, amely megmutatja, kire vagy mire irányul a cselekvés.",
-   "everyday": "Mit eszel? Almát. Mit olvasol? Könyvet. Kit látsz? A barátnõmet.",
-   "explanation": "A tárgyrag jele a -t betû. Szabályok: 1. Magánhangzó után közvetlenül kapcsolódik (pl. alma $\\rightarrow$ almát, kifli $\\rightarrow$ kiflit). 2. Mássalhangzó után kötõhangzóval kapcsolódik: -ot, -et, -öt, -at (pl. asztal $\\rightarrow$ asztalt vagy füzet $\\rightarrow$ füzetet). 3. Vigyázat: ha a szótõ már eleve 't'-re végzõdik, a tárgyraggal együtt két t betût írunk! (pl. pont $\\rightarrow$ pontot, part $\\rightarrow$ partot, bolt $\\rightarrow$ boltot).",
-   "example": "Látok egy szép virágot. (Mit látok? $\\rightarrow$ virágot).",
-   "didYouKnow": "A magyar nyelvben a tárgy ragja teszi lehetõvé a szabad szórendet: 'A kutya látja a macskát' és 'A macskát látja a kutya' ugyanazt jelenti, mert a -t rag mutatja, hogy ki a cselekvés célpontja!",
+   "everyday": "Mit eszel? Almát. Mit olvasol? Könyvet. Kit látsz? A barátnőmet.",
+   "explanation": "A tárgyrag jele a -t betű. Szabályok: 1. Magánhangzó után közvetlenül kapcsolódik (pl. alma → almát, kifli → kiflit). 2. Mássalhangzó után kötőhangzóval kapcsolódik: -ot, -et, -öt, -at (pl. asztal → asztalt vagy füzet → füzetet). 3. Vigyázat: ha a szótő már eleve 't'-re végződik, a tárgyraggal együtt két t betűt írunk! (pl. pont → pontot, part → partot, bolt → boltot).",
+   "example": "Látok egy szép virágot. (Mit látok? → virágot).",
+   "didYouKnow": "A magyar nyelvben a tárgy ragja teszi lehetővé a szabad szórendet: 'A kutya látja a macskát' és 'A macskát látja a kutya' ugyanazt jelenti, mert a -t rag mutatja, hogy ki a cselekvés célpontja!",
    "takeaways": [
     "Tárgyrag jele: -t.",
     "Kérdése: Kit? Mit?",
-    "Vigyázz a szótõ végi t betûkre (festmény $\\rightarrow$ festményt, bolt $\\rightarrow$ boltot)."
+    "Vigyázz a szótő végi t betűkre (festmény → festményt, bolt → boltot)."
    ],
    "readTime": 2,
    "quiz": [
@@ -2920,39 +2930,40 @@
      "question": "Milyen kérdésre felel a tárgyragos szó?",
      "options": [
       "Hol?",
-      "Kit? Mit?",
       "Miért?",
-      "Hányan?"
+      "Hányan?",
+      "Kit? Mit?"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "A tárgyragos szavakra mindig a Kit? vagy Mit? kérdéssel kérdezünk."
     },
     {
      "id": "mag4_tm10_q2",
      "question": "Hogyan írjuk le helyesen: 'Megveszem a ...' (füzet + -t tárgyrag)?",
      "options": [
-      "füzetet",
       "füzett",
       "füzet-t",
+      "füzetet",
       "füzete"
      ],
-     "answer": 0,
-     "explanation": "A füzet mássalhangzóra végzõdik, ezért 'e' kötõhangzóval kapja a tárgyragot: füzetet."
+     "answer": 2,
+     "explanation": "A füzet mássalhangzóra végződik, ezért 'e' kötőhangzóval kapja a tárgyragot: füzetet."
     }
    ]
   },
   {
    "id": "mag4_tm11",
    "pack": 9,
+   "curriculum": true,
    "title": "A -ban, -ben és a -ba, -be helyesírási titka",
    "summary": "Az egyik legfontosabb helyesírási szabály: a HOL? kérdésre -ban, -ben a válasz, a HOVÁ? kérdésre pedig -ba, -be a válasz!",
    "everyday": "Hol vagy most? A szobában (benn!). Hová mész holnap? Az iskolába (be!).",
-   "explanation": "A titkos segítõ trükk: 1. Ha a kérdés: HOL? (egy helyben bent tartózkodás), akkor a szó végére 'n' betûs rag kerül: -ban, -ben. Trükk: gondolj a 'BENN' szóra (szoba-benn $\\rightarrow$ szobában). 2. Ha a kérdés: HOVÁ? (irányuló mozgás), akkor nincs 'n' betû, csak sima -ba, -be! Trükk: gondolj a 'BE' szóra (szoba-be $\\rightarrow$ szobába).",
+   "explanation": "A titkos segítő trükk: 1. Ha a kérdés: HOL? (egy helyben bent tartózkodás), akkor a szó végére 'n' betűs rag kerül: -ban, -ben. Trükk: gondolj a 'BENN' szóra (szoba-benn → szobában). 2. Ha a kérdés: HOVÁ? (irányuló mozgás), akkor nincs 'n' betű, csak sima -ba, -be! Trükk: gondolj a 'BE' szóra (szoba-be → szobába).",
    "example": "Helytelen: 'Az iskolába ülök.' HELYES: 'Az iskolában ülök.' (Hol?). Helytelen: 'Bementem a szobában.' HELYES: 'Bementem a szobába.' (Hová?).",
-   "didYouKnow": "Még sok felnõtt is eltéveszti ezt a szabályt, de ha megtanulod a 'Hol? = -ban/-ben' és 'Hová? = -ba/-be' párhuzamot, soha többé nem hibázol!",
+   "didYouKnow": "Még sok felnőtt is eltéveszti ezt a szabályt, de ha megtanulod a 'Hol? = -ban/-ben' és 'Hová? = -ba/-be' párhuzamot, soha többé nem hibázol!",
    "takeaways": [
-    "HOL? $\\rightarrow$ -ban, -ben (bent vagyok a házban).",
-    "HOVÁ? $\\rightarrow$ -ba, -be (bemegyek a házba).",
+    "HOL? → -ban, -ben (bent vagyok a házban).",
+    "HOVÁ? → -ba, -be (bemegyek a házba).",
     "Mindig kérdezz rá a mondatban a helyre!"
    ],
    "readTime": 2,
@@ -2962,12 +2973,12 @@
      "question": "Melyik toldalék illik a mondatba: 'A gyerekek a tanterem... tanulnak.'?",
      "options": [
       "tanterembe",
+      "tanteremből",
       "tanteremben",
-      "tanterembõl",
-      "tanteremrõl"
+      "tanteremről"
      ],
-     "answer": 1,
-     "explanation": "Kérdés: Hol tanulnak? $\\rightarrow$ A tanteremben (benn vannak, ezért -ben)."
+     "answer": 2,
+     "explanation": "Kérdés: Hol tanulnak? → A tanteremben (benn vannak, ezért -ben)."
     },
     {
      "id": "mag4_tm11_q2",
@@ -2975,23 +2986,24 @@
      "options": [
       "játszótérben",
       "játszótérre / játszótérbe",
-      "játszótérbõl",
+      "játszótérből",
       "játszótéren"
      ],
      "answer": 1,
-     "explanation": "Kérdés: Hová megyünk? $\\rightarrow$ Mozgás iránya, nincs n a végén."
+     "explanation": "Kérdés: Hová megyünk? → Mozgás iránya, nincs n a végén."
     }
    ]
   },
   {
    "id": "mag4_tm12",
    "pack": 9,
+   "curriculum": true,
    "title": "A -val, -vel toldalék és az írásban jelölt hasonulás",
-   "summary": "Amikor a -val, -vel rag mássalhangzóra végzõdõ szóhoz kapcsolódik, a 'v' átváltozik a szó utolsó hangjává és megkettõzi azt.",
-   "everyday": "Vassal, kõvel, késsel, virággal – kiejtve is hallod, hogy a v betû átvette a szó végzõdését.",
-   "explanation": "Szabályok: 1. Magánhangzó után a -val, -vel változatlan marad: alma + val = almával, néni + vel = nénivel (a magánhangzó megnyúlik). 2. Mássalhangzó után a 'v' hasonul: a szó utolsó mássalhangzója megkettõzõdik! Pl. kés + vel = késsel (s+v $\\rightarrow$ ss), vas + val = vassal, bot + val = bottal, pad + val = paddal, virág + val = virággal.",
-   "example": "Ceruzával rajzolok (magánhangzó után). Tollal írok (toll + val $\\rightarrow$ tollal).",
-   "didYouKnow": "Ezt a folyamatot a nyelvészek 'teljes hasonulásnak' hívják, mert a 'v' hang teljesen azonosult az elõtte lévõ mássalhangzóval!",
+   "summary": "Amikor a -val, -vel rag mássalhangzóra végződő szóhoz kapcsolódik, a 'v' átváltozik a szó utolsó hangjává és megkettőzi azt.",
+   "everyday": "Vassal, kővel, késsel, virággal – kiejtve is hallod, hogy a v betű átvette a szó végződését.",
+   "explanation": "Szabályok: 1. Magánhangzó után a -val, -vel változatlan marad: alma + val = almával, néni + vel = nénivel (a magánhangzó megnyúlik). 2. Mássalhangzó után a 'v' hasonul: a szó utolsó mássalhangzója megkettőződik! Pl. kés + vel = késsel (s+v → ss), vas + val = vassal, bot + val = bottal, pad + val = paddal, virág + val = virággal.",
+   "example": "Ceruzával rajzolok (magánhangzó után). Tollal írok (toll + val → tollal).",
+   "didYouKnow": "Ezt a folyamatot a nyelvészek 'teljes hasonulásnak' hívják, mert a 'v' hang teljesen azonosult az előtte lévő mássalhangzóval!",
    "takeaways": [
     "Magánhangzó után: almával, kocsival.",
     "Mássalhangzó után: a 'v' hasonul (bottal, késsel, vassal).",
@@ -3004,23 +3016,23 @@
      "question": "Hogyan írjuk le helyesen: 'vas' + -val toldalék?",
      "options": [
       "vasval",
-      "vassal",
       "vasal",
-      "vas-val"
+      "vas-val",
+      "vassal"
      ],
-     "answer": 1,
-     "explanation": "A 'v' hang hasonul az 's' mássalhangzóhoz, így kettõs s lesz: vassal."
+     "answer": 3,
+     "explanation": "A 'v' hang hasonul az 's' mássalhangzóhoz, így kettős s lesz: vassal."
     },
     {
      "id": "mag4_tm12_q2",
      "question": "Hogyan írjuk le helyesen: 'kés' + -vel toldalék?",
      "options": [
-      "késvel",
       "késsel",
+      "késvel",
       "késel",
       "kés-vel"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "A 'v' hasonul: késsel."
     }
    ]
@@ -3028,41 +3040,42 @@
   {
    "id": "mag4_tm13",
    "pack": 9,
+   "curriculum": true,
    "title": "A tulajdonnevek és a személynevek helyesírása",
-   "summary": "A tulajdonnevek egyedi dolgokat neveznek meg, ezért MINDIG nagy kezdõbetûvel írjuk õket: személyek, állatok, helyek.",
-   "everyday": "A te neved és a legjobb barátnõd neve is személynév, ezért a füzetben mindig büszke nagybetûvel kezded.",
-   "explanation": "A személynevek a tulajdonnevek legfontosabb csoportja. A magyarban a családnév (vezetéknév) áll elöl, utána a keresztnév (utónév). Mindkét nevet nagy kezdõbetûvel írjuk! Pl. Petõfi Sándor, Nemes Nagy Ágnes, Pocsai Tamás. A történelmi és nemesi családnevekben gyakran régies betûk maradtak meg: cz (Czuczor), th (Tóth), ch (Széchenyi), gh (Balogh), eö (Eötvös), w (Weöres).",
-   "example": "Arany János, Móra Ferenc, Szabó Magda – a szerzõk neve mindig nagybetûs.",
-   "didYouKnow": "A világ legtöbb országában a keresztnév van elöl (pl. Harry Potter), de mi, magyarok, a családot tesszük az elsõ helyre: nálunk Potter Harry lenne!",
+   "summary": "A tulajdonnevek egyedi dolgokat neveznek meg, ezért MINDIG nagy kezdőbetűvel írjuk őket: személyek, állatok, helyek.",
+   "everyday": "A te neved és a legjobb barátnőd neve is személynév, ezért a füzetben mindig büszke nagybetűvel kezded.",
+   "explanation": "A személynevek a tulajdonnevek legfontosabb csoportja. A magyarban a családnév (vezetéknév) áll elöl, utána a keresztnév (utónév). Mindkét nevet nagy kezdőbetűvel írjuk! Pl. Petőfi Sándor, Nemes Nagy Ágnes, Pocsai Tamás. A történelmi és nemesi családnevekben gyakran régies betűk maradtak meg: cz (Czuczor), th (Tóth), ch (Széchenyi), gh (Balogh), eö (Eötvös), w (Weöres).",
+   "example": "Arany János, Móra Ferenc, Szabó Magda – a szerzők neve mindig nagybetűs.",
+   "didYouKnow": "A világ legtöbb országában a keresztnév van elöl (pl. Harry Potter), de mi, magyarok, a családot tesszük az első helyre: nálunk Potter Harry lenne!",
    "takeaways": [
-    "A személynevek mindkét tagját nagybetûvel írjuk (Vezetéknév + Keresztnév).",
-    "Minden tulajdonnév nagy kezdõbetûs.",
+    "A személynevek mindkét tagját nagybetűvel írjuk (Vezetéknév + Keresztnév).",
+    "Minden tulajdonnév nagy kezdőbetűs.",
     "Régies családnevek: Tóth, Németh, Széchenyi."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm13_q1",
-     "question": "Hogyan írjuk helyesen a híres magyar költõ nevét?",
+     "question": "Hogyan írjuk helyesen a híres magyar költő nevét?",
      "options": [
-      "petõfi sándor",
-      "Petõfi Sándor",
-      "Petõfi sándor",
-      "petõfi Sándor"
+      "Petőfi Sándor",
+      "petőfi sándor",
+      "Petőfi sándor",
+      "petőfi Sándor"
      ],
-     "answer": 1,
-     "explanation": "Személyneveknél a vezetéknevet és a keresztnevet is nagy kezdõbetûvel írjuk."
+     "answer": 0,
+     "explanation": "Személyneveknél a vezetéknevet és a keresztnevet is nagy kezdőbetűvel írjuk."
     },
     {
      "id": "mag4_tm13_q2",
-     "question": "Melyik névben látható régies magyar betûkapcsolat?",
+     "question": "Melyik névben látható régies magyar betűkapcsolat?",
      "options": [
       "Kovács Anna",
-      "Széchenyi István",
       "Molnár Péter",
+      "Széchenyi István",
       "Varga Béla"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "A 'Széchenyi' névben a 'ch' hangkapcsolat a régi magyar írásmód emléke."
     }
    ]
@@ -3070,16 +3083,17 @@
   {
    "id": "mag4_tm14",
    "pack": 9,
+   "curriculum": true,
    "title": "Állatnevek helyesírása",
-   "summary": "Ha egy állatnak saját egyedi neve van, azt tulajdonnévként mindig nagy kezdõbetûvel írjuk.",
-   "everyday": "A fajtája kutya (kisbetû), de a neve Bodri (nagybetû!). A fajtája cica (kisbetû), de a neve Cirmi (nagybetû!).",
-   "explanation": "Meg kell különböztetnünk az állatfaj megnevezését a saját nevétõl. Az állatfajok neve köznév, ezért kisbetûvel írjuk: kutya, macska, ló, tehén, papagáj. Ha viszont nevet adunk a házi kedvencünknek vagy egy híres állatnak, az tulajdonnév lesz, tehát kötelezõ nagy kezdõbetûvel írni: Kincsem (a csodakanca), Buksi, Morzsa, Hópehely, Bogáncs.",
+   "summary": "Ha egy állatnak saját egyedi neve van, azt tulajdonnévként mindig nagy kezdőbetűvel írjuk.",
+   "everyday": "A fajtája kutya (kisbetű), de a neve Bodri (nagybetű!). A fajtája cica (kisbetű), de a neve Cirmi (nagybetű!).",
+   "explanation": "Meg kell különböztetnünk az állatfaj megnevezését a saját nevétől. Az állatfajok neve köznév, ezért kisbetűvel írjuk: kutya, macska, ló, tehén, papagáj. Ha viszont nevet adunk a házi kedvencünknek vagy egy híres állatnak, az tulajdonnév lesz, tehát kötelező nagy kezdőbetűvel írni: Kincsem (a csodakanca), Buksi, Morzsa, Hópehely, Bogáncs.",
    "example": "'A nagymamám tehene, Bimbó sok tejet ad.' (tehén = köznév, Bimbó = állatnév, tulajdonnév).",
    "didYouKnow": "Kincsem, a leghíresebb magyar versenyló 54 versenyen indult élete során Európa-szerte, és mind az 54 versenyt megnyerte – máig veretlen világrekorder!",
    "takeaways": [
-    "Állatfajta neve = köznév, kisbetû (ló, kutya).",
-    "Állat egyedi saját neve = tulajdonnév, NAGYBETÛ (Kincsem, Bodri).",
-    "Mesehõs állatok neve is nagybetûs (Vuk, Karak, Frakk)."
+    "Állatfajta neve = köznév, kisbetű (ló, kutya).",
+    "Állat egyedi saját neve = tulajdonnév, NAGYBETŰ (Kincsem, Bodri).",
+    "Mesehős állatok neve is nagybetűs (Vuk, Karak, Frakk)."
    ],
    "readTime": 2,
    "quiz": [
@@ -3088,40 +3102,41 @@
      "question": "Melyik mondatban van helyesen leírva a kutyus neve?",
      "options": [
       "A kis bodri kutyám vidáman ugat.",
-      "A kis Bodri kutyám vidáman ugat.",
       "A kis bodri Kutyám vidáman ugat.",
-      "A kis Bodri Kutyám vidáman ugat."
+      "A kis Bodri Kutyám vidáman ugat.",
+      "A kis Bodri kutyám vidáman ugat."
      ],
-     "answer": 1,
-     "explanation": "A Bodri saját állatnév (nagybetû), a kutya viszont állatfaj, köznév (kisbetû)."
+     "answer": 3,
+     "explanation": "A Bodri saját állatnév (nagybetű), a kutya viszont állatfaj, köznév (kisbetű)."
     },
     {
      "id": "mag4_tm14_q2",
-     "question": "Kis- vagy nagybetûvel írjuk a híres meseróka, Vuk nevét?",
+     "question": "Kis- vagy nagybetűvel írjuk a híres meseróka, Vuk nevét?",
      "options": [
-      "Nagybetûvel (Vuk)",
-      "Kisbetûvel (vuk)",
-      "Csak csupa nagybetûvel",
+      "Kisbetűvel (vuk)",
+      "Nagybetűvel (Vuk)",
+      "Csak csupa nagybetűvel",
       "Ahogy tetszik"
      ],
-     "answer": 0,
-     "explanation": "Mivel Vuk egy konkrét meseszereplõ saját neve, nagy kezdõbetûvel írjuk."
+     "answer": 1,
+     "explanation": "Mivel Vuk egy konkrét meseszereplő saját neve, nagy kezdőbetűvel írjuk."
     }
    ]
   },
   {
    "id": "mag4_tm15",
    "pack": 9,
+   "curriculum": true,
    "title": "Földrajzi nevek helyesírása (vizek, hegyek, városok)",
-   "summary": "Földrajzi neveknél az egyelemû nevek csupa nagybetûsek, az összetett földrajzi típusoknál pedig gyakran kötõjelet használunk.",
-   "everyday": "Duna, Balaton, Budapest, Margit-sziget, Kékes-tetõ – mindegyik egy-egy földrajzi tulajdonnév.",
-   "explanation": "1. Egyelemû nevek: városok, országok, nagy vizek és hegyek neve mindig egybe és nagy kezdõbetûvel íródik: Magyarország, Debrecen, Duna, Tisza, Balaton, Bükk, Mátra. 2. Kötõjeles földrajzi nevek: ha a név egy tulajdonnévbõl és egy köznévbõl áll össze: Margit-sziget, Kékes-tetõ, Velencei-tó, Csepel-sziget, Fertõ-tó. 3. Különírt földrajzi nevek: Fekete-tenger, Dunántúli-középhegység.",
-   "example": "A Dunán hajózunk (egy szó, nagybetû). Kikötünk a Margit-szigeten (kötõjeles!).",
-   "didYouKnow": "A Tihanyi-félsziget nevét kötõjellel írjuk, mert a 'Tihanyi' tulajdonnévhez kapcsolódik a köznévi 'félsziget' utótag!",
+   "summary": "Földrajzi neveknél az egyelemű nevek csupa nagybetűsek, az összetett földrajzi típusoknál pedig gyakran kötőjelet használunk.",
+   "everyday": "Duna, Balaton, Budapest, Margit-sziget, Kékes-tető – mindegyik egy-egy földrajzi tulajdonnév.",
+   "explanation": "1. Egyelemű nevek: városok, országok, nagy vizek és hegyek neve mindig egybe és nagy kezdőbetűvel íródik: Magyarország, Debrecen, Duna, Tisza, Balaton, Bükk, Mátra. 2. Kötőjeles földrajzi nevek: ha a név egy tulajdonnévből és egy köznévből áll össze: Margit-sziget, Kékes-tető, Velencei-tó, Csepel-sziget, Fertő-tó. 3. Különírt földrajzi nevek: Fekete-tenger, Dunántúli-középhegység.",
+   "example": "A Dunán hajózunk (egy szó, nagybetű). Kikötünk a Margit-szigeten (kötőjeles!).",
+   "didYouKnow": "A Tihanyi-félsziget nevét kötőjellel írjuk, mert a 'Tihanyi' tulajdonnévhez kapcsolódik a köznévi 'félsziget' utótag!",
    "takeaways": [
-    "Egyelemû nevek: Duna, Tisza, Balaton, Sopron.",
-    "Kötõjeles nevek: Margit-sziget, Kékes-tetõ, Velencei-tó.",
-    "Az országok és városok neve mindig nagybetûvel kezdõdik."
+    "Egyelemű nevek: Duna, Tisza, Balaton, Sopron.",
+    "Kötőjeles nevek: Margit-sziget, Kékes-tető, Velencei-tó.",
+    "Az országok és városok neve mindig nagybetűvel kezdődik."
    ],
    "readTime": 2,
    "quiz": [
@@ -3135,35 +3150,36 @@
       "Balaton-tó"
      ],
      "answer": 1,
-     "explanation": "A Balaton egyelemû földrajzi tulajdonnév, ezért nagy kezdõbetûvel írjuk."
+     "explanation": "A Balaton egyelemű földrajzi tulajdonnév, ezért nagy kezdőbetűvel írjuk."
     },
     {
      "id": "mag4_tm15_q2",
      "question": "Hogyan írjuk helyesen a budapesti sziget nevét?",
      "options": [
+      "Margit-sziget",
       "Margitsziget",
       "Margit sziget",
-      "Margit-sziget",
       "margit-sziget"
      ],
-     "answer": 2,
-     "explanation": "A személynévi elõtag (Margit) és a sziget köznév közé kötõjelet teszünk: Margit-sziget."
+     "answer": 0,
+     "explanation": "A személynévi előtag (Margit) és a sziget köznév közé kötőjelet teszünk: Margit-sziget."
     }
    ]
   },
   {
    "id": "mag4_tm16",
    "pack": 9,
+   "curriculum": true,
    "title": "Intézménynevek és címek helyesírása",
-   "summary": "Az iskolák, múzeumok és intézmények minden egyes szavát nagy kezdõbetûvel írjuk, kivéve az 'és' kötõszót.",
-   "everyday": "Nézd meg az iskolád kapuját vagy a bizonyítványod fejlécét: díszes nagybetûkkel van felírva az iskola neve.",
-   "explanation": "1. Intézménynevek szabálya: az intézménynevek minden tagját (a kötõszavak kivételével) nagy kezdõbetûvel írjuk: pl. Petõfi Sándor Általános Iskola, Magyar Nemzeti Múzeum, Fõvárosi Állat- és Növénykert. 2. Címek helyesírása: a könyvek, versek, mesék, filmek címének csak a legelsõ szavát kezdjük nagybetûvel, a többi szót kisbetûvel írjuk (hacsak nem tulajdonnév): pl. A kincses sziget, Egri csillagok, János vitéz.",
-   "example": "Intézménynév: Szépmûvészeti Múzeum (mindkettõ nagy). Könyvcím: A kis herceg (csak az A nagy, kivéve ha tulajdonnév van benne).",
-   "didYouKnow": "Az újságok és folyóiratok címében viszont minden szót nagybetûvel írunk: pl. Dörmögõ Dömötör, Magyar Nemzet!",
+   "summary": "Az iskolák, múzeumok és intézmények minden egyes szavát nagy kezdőbetűvel írjuk, kivéve az 'és' kötőszót.",
+   "everyday": "Nézd meg az iskolád kapuját vagy a bizonyítványod fejlécét: díszes nagybetűkkel van felírva az iskola neve.",
+   "explanation": "1. Intézménynevek szabálya: az intézménynevek minden tagját (a kötőszavak kivételével) nagy kezdőbetűvel írjuk: pl. Petőfi Sándor Általános Iskola, Magyar Nemzeti Múzeum, Fővárosi Állat- és Növénykert. 2. Címek helyesírása: a könyvek, versek, mesék, filmek címének csak a legelső szavát kezdjük nagybetűvel, a többi szót kisbetűvel írjuk (hacsak nem tulajdonnév): pl. A kincses sziget, Egri csillagok, János vitéz.",
+   "example": "Intézménynév: Szépművészeti Múzeum (mindkettő nagy). Könyvcím: A kis herceg (csak az A nagy, kivéve ha tulajdonnév van benne).",
+   "didYouKnow": "Az újságok és folyóiratok címében viszont minden szót nagybetűvel írunk: pl. Dörmögő Dömötör, Magyar Nemzet!",
    "takeaways": [
-    "Intézménynevek: minden szó nagybetûs (Arany János Általános Iskola).",
-    "Könyv- és mesecímek: csak a legelsõ szó nagybetûs (A Pál utcai fiúk).",
-    "A kötõszavak (és, a, az) kisbetûsek maradnak."
+    "Intézménynevek: minden szó nagybetűs (Arany János Általános Iskola).",
+    "Könyv- és mesecímek: csak a legelső szó nagybetűs (A Pál utcai fiúk).",
+    "A kötőszavak (és, a, az) kisbetűsek maradnak."
    ],
    "readTime": 2,
    "quiz": [
@@ -3171,41 +3187,42 @@
      "id": "mag4_tm16_q1",
      "question": "Hogyan írjuk helyesen egy általános iskola hivatalos nevét?",
      "options": [
-      "petõfi sándor általános iskola",
-      "Petõfi Sándor Általános Iskola",
-      "Petõfi Sándor általános iskola",
-      "Petõfi sándor Általános Iskola"
+      "petőfi sándor általános iskola",
+      "Petőfi Sándor általános iskola",
+      "Petőfi Sándor Általános Iskola",
+      "Petőfi sándor Általános Iskola"
      ],
-     "answer": 1,
-     "explanation": "Intézménynevekben minden egyes szót nagy kezdõbetûvel írunk."
+     "answer": 2,
+     "explanation": "Intézménynevekben minden egyes szót nagy kezdőbetűvel írunk."
     },
     {
      "id": "mag4_tm16_q2",
      "question": "Hogyan írjuk helyesen a híres mesekönyv címét?",
      "options": [
       "A Kis Herceg",
-      "A kis herceg",
       "a kis herceg",
-      "A Kis herceg"
+      "A Kis herceg",
+      "A kis herceg"
      ],
-     "answer": 1,
-     "explanation": "Könyvcímeknél csak a legelsõ szó kezdõdik nagybetûvel: A kis herceg."
+     "answer": 3,
+     "explanation": "Könyvcímeknél csak a legelső szó kezdődik nagybetűvel: A kis herceg."
     }
    ]
   },
   {
    "id": "mag4_tm17",
    "pack": 9,
-   "title": "A tulajdonságot kifejezõ szavak (A melléknév)",
-   "summary": "A melléknevek élõlények, tárgyak és dolgok tulajdonságait mutatják be: színt, formát, méretet vagy belsõ tulajdonságot.",
+   "curriculum": true,
+   "title": "A tulajdonságot kifejező szavak (A melléknév)",
+   "summary": "A melléknevek élőlények, tárgyak és dolgok tulajdonságait mutatják be: színt, formát, méretet vagy belső tulajdonságot.",
    "everyday": "Kedves barát, finom süti, piros alma, magas hegy – a melléknevek festik színesre a mondatainkat.",
-   "explanation": "Kérdése: Milyen? Melyik? Miféle? Kifejezhetnek: 1. Külsõ tulajdonságot: szín (kék, piros), alak (kerek, szögletes), méret (óriási, apró), tapintás (puha, érdes). 2. Belsõ tulajdonságot: jellem (szorgalmas, bátor, vidám, jószívû). A fogalmazásban a melléknevek teszik élvezetessé és képszerûvé a leírást. Ellenkezõ értelmû párok (ellentétek): okos - buta, szép - csúnya, nehéz - könnyû.",
-   "example": "A sárga napfényben fürdõzött a vidám, szorgalmas kislány. (melléknevek: sárga, vidám, szorgalmas).",
-   "didYouKnow": "A költõk és írók 'jelzõknek' hívják a mellékneveket a versekben: Arany János a Toldiban olyan gazdagon használta õket, hogy olvasás közben szinte magunk elõtt látjuk Miklós erejét!",
+   "explanation": "Kérdése: Milyen? Melyik? Miféle? Kifejezhetnek: 1. Külső tulajdonságot: szín (kék, piros), alak (kerek, szögletes), méret (óriási, apró), tapintás (puha, érdes). 2. Belső tulajdonságot: jellem (szorgalmas, bátor, vidám, jószívű). A fogalmazásban a melléknevek teszik élvezetessé és képszerűvé a leírást. Ellenkező értelmű párok (ellentétek): okos - buta, szép - csúnya, nehéz - könnyű.",
+   "example": "A sárga napfényben fürdőzött a vidám, szorgalmas kislány. (melléknevek: sárga, vidám, szorgalmas).",
+   "didYouKnow": "A költők és írók 'jelzőknek' hívják a mellékneveket a versekben: Arany János a Toldiban olyan gazdagon használta őket, hogy olvasás közben szinte magunk előtt látjuk Miklós erejét!",
    "takeaways": [
     "A melléknév tulajdonságot fejez ki.",
     "Kérdése: Milyen? Miféle? Melyik?",
-    "Színessé, képszerûvé teszi a fogalmazást."
+    "Színessé, képszerűvé teszi a fogalmazást."
    ],
    "readTime": 2,
    "quiz": [
@@ -3214,23 +3231,23 @@
      "question": "Melyik szó melléknév az alábbiak közül?",
      "options": [
       "Futás",
-      "Kedves",
       "Énekel",
-      "Gyorsaság"
+      "Gyorsaság",
+      "Kedves"
      ],
-     "answer": 1,
-     "explanation": "A 'kedves' egy belsõ tulajdonságot kifejezõ melléknév (Milyen? $\\rightarrow$ kedves)."
+     "answer": 3,
+     "explanation": "A 'kedves' egy belső tulajdonságot kifejező melléknév (Milyen? → kedves)."
     },
     {
      "id": "mag4_tm17_q2",
      "question": "Mi az 'alacsony' melléknév ellentétpárja?",
      "options": [
       "Kicsi",
-      "Magas",
       "Vékony",
+      "Magas",
       "Kövér"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "Az alacsony ellentéte a magas."
     }
    ]
@@ -3238,34 +3255,35 @@
   {
    "id": "mag4_tm18",
    "pack": 9,
+   "curriculum": true,
    "title": "A melléknevek fokozása (szép, szebb, legszebb)",
-   "summary": "Amikor tulajdonságokat hasonlítunk össze, a mellékneveket fokozzuk: alapfok, középfok (-bb) és felsõfok (leg-...-bb).",
+   "summary": "Amikor tulajdonságokat hasonlítunk össze, a mellékneveket fokozzuk: alapfok, középfok (-bb) és felsőfok (leg-...-bb).",
    "everyday": "A Duna hosszú folyó, a Tisza hosszabb, de a Nílus a leghosszabb a Földön!",
-   "explanation": "A fokozás három lépcsõje: 1. Alapfok: a tulajdonság sima megléte (pl. gyors, okos, szép). 2. Középfok: két dolog összehasonlítása. Jele a -bb toldalék (pl. gyorsabb, okosabb, szebb). Vigyázat: mindig két b-vel írjuk! 3. Felsõfok: az összes közül a legkiemelkedõbb. Képzése: leg- elõtag + -bb toldalék (pl. leggyorsabb, legokosabb, legszebb). Van túlzófok is: legeslegszebb.",
-   "example": "Jó $\\rightarrow$ jobb $\\rightarrow$ legjobb. Szép $\\rightarrow$ szebb $\\rightarrow$ legszebb. Nehéz $\\rightarrow$ nehezebb $\\rightarrow$ legnehezebb.",
-   "didYouKnow": "Vigyázat a kivételekre! Néhány melléknév rendhagyóan fokozódik: jó $\\rightarrow$ jobb (nem 'jóbb'!), sok $\\rightarrow$ több $\\rightarrow$ legtöbb!",
+   "explanation": "A fokozás három lépcsője: 1. Alapfok: a tulajdonság sima megléte (pl. gyors, okos, szép). 2. Középfok: két dolog összehasonlítása. Jele a -bb toldalék (pl. gyorsabb, okosabb, szebb). Vigyázat: mindig két b-vel írjuk! 3. Felsőfok: az összes közül a legkiemelkedőbb. Képzése: leg- előtag + -bb toldalék (pl. leggyorsabb, legokosabb, legszebb). Van túlzófok is: legeslegszebb.",
+   "example": "Jó → jobb → legjobb. Szép → szebb → legszebb. Nehéz → nehezebb → legnehezebb.",
+   "didYouKnow": "Vigyázat a kivételekre! Néhány melléknév rendhagyóan fokozódik: jó → jobb (nem 'jóbb'!), sok → több → legtöbb!",
    "takeaways": [
     "Alapfok: gyors.",
     "Középfok jele: -bb (gyorsabb - mindig 2 b!).",
-    "Felsõfok: leg- + -bb (leggyorsabb)."
+    "Felsőfok: leg- + -bb (leggyorsabb)."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm18_q1",
-     "question": "Hány 'b' betûvel írjuk a melléknév középfokának jelét (pl. szebb, okosabb)?",
+     "question": "Hány 'b' betűvel írjuk a melléknév középfokának jelét (pl. szebb, okosabb)?",
      "options": [
-      "Egy b-vel",
       "Két b-vel (-bb)",
+      "Egy b-vel",
       "Három b-vel",
-      "Kötõjellel"
+      "Kötőjellel"
      ],
-     "answer": 1,
-     "explanation": "A középfok jele a magyar helyesírásban mindig két b betû: -bb."
+     "answer": 0,
+     "explanation": "A középfok jele a magyar helyesírásban mindig két b betű: -bb."
     },
     {
      "id": "mag4_tm18_q2",
-     "question": "Mi a 'jó' melléknév helyes felsõfoka?",
+     "question": "Mi a 'jó' melléknév helyes felsőfoka?",
      "options": [
       "Legjóbb",
       "Legjobb",
@@ -3273,22 +3291,23 @@
       "Jobbik"
      ],
      "answer": 1,
-     "explanation": "A jó rendhagyó melléknév: jó $\\rightarrow$ jobb $\\rightarrow$ legjobb."
+     "explanation": "A jó rendhagyó melléknév: jó → jobb → legjobb."
     }
    ]
   },
   {
    "id": "mag4_tm19",
    "pack": 9,
-   "title": "A mennyiséget kifejezõ szavak (A számnév)",
+   "curriculum": true,
+   "title": "A mennyiséget kifejező szavak (A számnév)",
    "summary": "A számnevek a személyek, tárgyak darabszámát, sorrendi helyét vagy tört részét fejezik ki a mondatban.",
    "everyday": "Három alma, ötödik osztály, fél kiló kenyér – mindegyikben számnév határozza meg a mennyiséget.",
-   "explanation": "A számnév fõbb fajtái: 1. Tõszámnév: pontos darabszámot ad meg. Kérdése: Hány? Mennyi? (pl. egy, kettõ, tíz, száz). 2. Sorszámnév: a sorrendben elfoglalt helyet fejezi ki. Kérdése: Hányadik? Jele a sorszámnév utáni pont (.)! Pl. 4. osztály (negyedik osztály), 1. helyezett (elsõ helyezett). 3. Törtszámnév: egy egész részét nevezi meg (pl. fél, harmad, negyed).",
+   "explanation": "A számnév főbb fajtái: 1. Tőszámnév: pontos darabszámot ad meg. Kérdése: Hány? Mennyi? (pl. egy, kettő, tíz, száz). 2. Sorszámnév: a sorrendben elfoglalt helyet fejezi ki. Kérdése: Hányadik? Jele a sorszámnév utáni pont (.)! Pl. 4. osztály (negyedik osztály), 1. helyezett (első helyezett). 3. Törtszámnév: egy egész részét nevezi meg (pl. fél, harmad, negyed).",
    "example": "Peti a 4. (negyedik) osztályba jár, és 3 (három) könyvet olvasott el.",
    "didYouKnow": "Nagyon figyelj a pontra: '4 gyerek' = négy gyerek (darabszám), de '4. gyerek' = negyedik gyerek (sorrend)!",
    "takeaways": [
-    "Tõszámnév: Hány? Mennyi? (három, tíz).",
-    "Sorszámnév: Hányadik? $\\rightarrow$ Arab számmal kiírva kötelezõ a pont a végére (4. osztály)!",
+    "Tőszámnév: Hány? Mennyi? (három, tíz).",
+    "Sorszámnév: Hányadik? → Arab számmal kiírva kötelező a pont a végére (4. osztály)!",
     "Törtszámnév: fél, negyed, másfél."
    ],
    "readTime": 2,
@@ -3297,12 +3316,12 @@
      "id": "mag4_tm19_q1",
      "question": "Mit jelent, ha a számjegy után pontot teszünk (pl. '2.')?",
      "options": [
-      "A mondat végét",
       "Hogy sorszámnév: második",
+      "A mondat végét",
       "Hogy szorozni kell",
       "Hogy el kell osztani"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "A számjegy utáni pont a sorszámnevet jelzi: 2. = második."
     },
     {
@@ -3310,11 +3329,11 @@
      "question": "Melyik szó törtszámnév az alábbiak közül?",
      "options": [
       "Nyolc",
-      "Nyolcadik",
       "Fél",
-      "Kettõ"
+      "Nyolcadik",
+      "Kettő"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "A 'fél' egy egész felezett részét, törtrészét jelenti."
     }
    ]
@@ -3322,14 +3341,15 @@
   {
    "id": "mag4_tm20",
    "pack": 9,
-   "title": "Rokon értelmû szavak és ellentétpárok",
-   "summary": "A magyar nyelv csodálatos gazdagsága: ugyanazt a dolgot sokféleképpen elmondhatjuk rokon értelmû szavakkal (szinonimákkal).",
+   "curriculum": true,
+   "title": "Rokon értelmű szavak és ellentétpárok",
+   "summary": "A magyar nyelv csodálatos gazdagsága: ugyanazt a dolgot sokféleképpen elmondhatjuk rokon értelmű szavakkal (szinonimákkal).",
    "everyday": "Nem kell a fogalmazásban tízszer leírnod, hogy 'ment': mondhatod, hogy bandukolt, sietett, lépkedett, poroszkált vagy baktatott!",
-   "explanation": "1. Rokon értelmû szavak (szinonimák): olyan különbözõ hangzású szavak, amelyek jelentése nagyon hasonló, de finom árnyalatokban eltérnek: pl. ház, lakás, otthon, kuckó, villa, kunyhó; vagy fut, szalad, rohan, vágtat, viharzik. Segítenek elkerülni a csúnya szóismétlést a fogalmazásban. 2. Ellentétes jelentésû szavak (antonimák): egymás pontos ellentétét fejezik ki: pl. hideg - meleg, édes - keserû, bátor - gyáva, fent - lent.",
-   "example": "A vidám kisfiú kacagott, a barátja pedig mosolygott. (kacag és mosolyog rokon értelmû szavak).",
-   "didYouKnow": "A magyar nyelvben a 'sétál' szónak több mint 40 rokon értelmû változata van a séta sebességétõl és a hangulattól függõen!",
+   "explanation": "1. Rokon értelmű szavak (szinonimák): olyan különböző hangzású szavak, amelyek jelentése nagyon hasonló, de finom árnyalatokban eltérnek: pl. ház, lakás, otthon, kuckó, villa, kunyhó; vagy fut, szalad, rohan, vágtat, viharzik. Segítenek elkerülni a csúnya szóismétlést a fogalmazásban. 2. Ellentétes jelentésű szavak (antonimák): egymás pontos ellentétét fejezik ki: pl. hideg - meleg, édes - keserű, bátor - gyáva, fent - lent.",
+   "example": "A vidám kisfiú kacagott, a barátja pedig mosolygott. (kacag és mosolyog rokon értelmű szavak).",
+   "didYouKnow": "A magyar nyelvben a 'sétál' szónak több mint 40 rokon értelmű változata van a séta sebességétől és a hangulattól függően!",
    "takeaways": [
-    "Rokon értelmû szavak: hasonló jelentésû szavak a szóismétlés elkerülésére.",
+    "Rokon értelmű szavak: hasonló jelentésű szavak a szóismétlés elkerülésére.",
     "Ellentétpárok: egymás ellentétei (sötét - világos).",
     "Használj sokféle szót a fogalmazásaidban, hogy színes és élvezetes legyen!"
    ],
@@ -3337,26 +3357,26 @@
    "quiz": [
     {
      "id": "mag4_tm20_q1",
-     "question": "Melyik szó rokon értelmû a 'gyors' melléknévvel?",
+     "question": "Melyik szó rokon értelmű a 'gyors' melléknévvel?",
      "options": [
       "Lassú",
-      "Sebes",
       "Nehéz",
-      "Könnyû"
+      "Sebes",
+      "Könnyű"
      ],
-     "answer": 1,
-     "explanation": "A 'sebes' és a 'fürge' a gyors szó rokon értelmû párjai."
+     "answer": 2,
+     "explanation": "A 'sebes' és a 'fürge' a gyors szó rokon értelmű párjai."
     },
     {
      "id": "mag4_tm20_q2",
      "question": "Mi a 'bátor' szó ellentétpárja?",
      "options": [
-      "Hõs",
-      "Gyáva",
-      "Erõs",
-      "Szorgalmas"
+      "Hős",
+      "Erős",
+      "Szorgalmas",
+      "Gyáva"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "A bátor ellentéte a gyáva."
     }
    ]
@@ -3364,15 +3384,16 @@
   {
    "id": "mag4_tm21",
    "pack": 9,
-   "title": "A vázlatkészítés mûvészete és a lényegkiemelés",
-   "summary": "A vázlat olyan, mint egy épület terve: a legfontosabb gondolatok rövid, pontokba szedett emlékeztetõje.",
-   "everyday": "Ha elmesélsz egy egész filmet vagy könyvet a barátodnak, nem mondasz el minden szót, csak a legfõbb fordulópontokat.",
-   "explanation": "A vázlatkészítés lépései: 1. Olvasd el a szöveget bekezdésrõl bekezdésre! 2. Keresd meg minden bekezdés fõ kérdését vagy legfontosabb kulcsmondatát! 3. Fogalmazd meg egyetlen rövid mondatban vagy kifejezésben a bekezdés lényegét! 4. Számozd be a pontokat a szöveg idõrendi sorrendjében! A jó vázlat alapján bárki el tudja mondani a történetet anélkül, hogy a könyvet nézné.",
-   "example": "A holló és a róka meséjének vázlata: 1. A holló sajtot talál. 2. A róka dicsérni kezdi a holló hangját. 3. A holló kinyitja a csõrét, a sajt leesik. 4. A róka elviszi a zsákmányt.",
-   "didYouKnow": "A leghíresebb tudósok és írók is mindig vázlattal kezdik a munkát: elõször felrajzolják a gondolattérképet, és csak utána írják meg a mûvet!",
+   "curriculum": true,
+   "title": "A vázlatkészítés művészete és a lényegkiemelés",
+   "summary": "A vázlat olyan, mint egy épület terve: a legfontosabb gondolatok rövid, pontokba szedett emlékeztetője.",
+   "everyday": "Ha elmesélsz egy egész filmet vagy könyvet a barátodnak, nem mondasz el minden szót, csak a legfőbb fordulópontokat.",
+   "explanation": "A vázlatkészítés lépései: 1. Olvasd el a szöveget bekezdésről bekezdésre! 2. Keresd meg minden bekezdés fő kérdését vagy legfontosabb kulcsmondatát! 3. Fogalmazd meg egyetlen rövid mondatban vagy kifejezésben a bekezdés lényegét! 4. Számozd be a pontokat a szöveg időrendi sorrendjében! A jó vázlat alapján bárki el tudja mondani a történetet anélkül, hogy a könyvet nézné.",
+   "example": "A holló és a róka meséjének vázlata: 1. A holló sajtot talál. 2. A róka dicsérni kezdi a holló hangját. 3. A holló kinyitja a csőrét, a sajt leesik. 4. A róka elviszi a zsákmányt.",
+   "didYouKnow": "A leghíresebb tudósok és írók is mindig vázlattal kezdik a munkát: először felrajzolják a gondolattérképet, és csak utána írják meg a művet!",
    "takeaways": [
     "A vázlat a szöveg legfontosabb gondolatait tartalmazza sorrendben.",
-    "Minden bekezdésbõl egy fõ gondolatot emelünk ki.",
+    "Minden bekezdésből egy fő gondolatot emelünk ki.",
     "Segít a felelésre és dolgozatra való felkészülésben."
    ],
    "readTime": 2,
@@ -3382,58 +3403,59 @@
      "question": "Mit tartalmaz a jó olvasmányvázlat?",
      "options": [
       "A könyv összes szavát egymás után",
-      "A bekezdések legfontosabb fõ gondolatait idõrendben",
-      "Csak a szereplõk rajzait",
-      "A tanító néni megjegyzéseit"
+      "Csak a szereplők rajzait",
+      "A tanító néni megjegyzéseit",
+      "A bekezdések legfontosabb fő gondolatait időrendben"
      ],
-     "answer": 1,
-     "explanation": "A vázlat tömör lényegkiemelés, amely a fõ eseményeket és gondolatokat rögzíti pontokba szedve."
+     "answer": 3,
+     "explanation": "A vázlat tömör lényegkiemelés, amely a fő eseményeket és gondolatokat rögzíti pontokba szedve."
     },
     {
      "id": "mag4_tm21_q2",
      "question": "Hogyan segít a vázlat a tanulásban?",
      "options": [
-      "Nem kell elolvasni a könyvet",
       "Segít felidézni a tananyag szerkezetét a feleléskor",
+      "Nem kell elolvasni a könyvet",
       "Kiszámolja a feladatot helyettünk",
       "Gyorsabban lecsukhatjuk a könyvet"
      ],
-     "answer": 1,
-     "explanation": "A vázlatpontokra pillantva lépésrõl lépésre eszünkbe jut az egész tananyag logikus menete."
+     "answer": 0,
+     "explanation": "A vázlatpontokra pillantva lépésről lépésre eszünkbe jut az egész tananyag logikus menete."
     }
    ]
   },
   {
    "id": "mag4_tm22",
    "pack": 9,
+   "curriculum": true,
    "title": "A párbeszéd helyesírása és a gondolatjel",
-   "summary": "Amikor egy mesében vagy történetben a szereplõk megszólalnak, gondolatjellel (–) vezetjük be a mondataikat.",
-   "everyday": "– Hová mégy, te kis nyulacska? – kérdezte a róka. – Futok a zöld mezõre! – felelte a nyuszi.",
-   "explanation": "A szereplõk beszélgetését párbeszédnek nevezzük. Helyesírási szabályok: 1. Minden új megszólalást új sorban kezdünk, és gondolatjellel (–) indítunk. 2. A szereplõ szavait gondolatjel zárja, ha utána az író magyarázata (kísérõmondata) következik: pl. – Készen vagy a leckével? – kérdezte anya. 3. Ha a beszéd folytatódik: – Igen – mondta Lili –, már be is pakoltam a táskámat.",
+   "summary": "Amikor egy mesében vagy történetben a szereplők megszólalnak, gondolatjellel (–) vezetjük be a mondataikat.",
+   "everyday": "– Hová mégy, te kis nyulacska? – kérdezte a róka. – Futok a zöld mezőre! – felelte a nyuszi.",
+   "explanation": "A szereplők beszélgetését párbeszédnek nevezzük. Helyesírási szabályok: 1. Minden új megszólalást új sorban kezdünk, és gondolatjellel (–) indítunk. 2. A szereplő szavait gondolatjel zárja, ha utána az író magyarázata (kísérőmondata) következik: pl. – Készen vagy a leckével? – kérdezte anya. 3. Ha a beszéd folytatódik: – Igen – mondta Lili –, már be is pakoltam a táskámat.",
    "example": "– Kérsz egy kis epret? – kérdezte Peti. – Nagyon szépen köszönöm! – mosolygott Lili.",
-   "didYouKnow": "A gondolatjel (–) hosszabb vonal, mint a kötõjel (-): a kötõjel szavakat köt össze, a gondolatjel pedig a mondatok és a beszéd határát jelzi!",
+   "didYouKnow": "A gondolatjel (–) hosszabb vonal, mint a kötőjel (-): a kötőjel szavakat köt össze, a gondolatjel pedig a mondatok és a beszéd határát jelzi!",
    "takeaways": [
-    "A párbeszédben a szereplõk mondatait gondolatjellel (–) kezdjük.",
+    "A párbeszédben a szereplők mondatait gondolatjellel (–) kezdjük.",
     "Minden megszólaló mondata új sorba kerül.",
-    "A kísérõmondatot is gondolatjellel választjuk el."
+    "A kísérőmondatot is gondolatjellel választjuk el."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm22_q1",
-     "question": "Milyen írásjellel vezetjük be a szereplõk megszólalását a párbeszédben?",
+     "question": "Milyen írásjellel vezetjük be a szereplők megszólalását a párbeszédben?",
      "options": [
       "Ponttal",
+      "Kérdőjellel",
       "Gondolatjellel (–)",
-      "Kérdõjellel",
       "Zárójellel"
      ],
-     "answer": 1,
-     "explanation": "A szereplõk közvetlen beszédét gondolatjellel jelezzük az új sor elején."
+     "answer": 2,
+     "explanation": "A szereplők közvetlen beszédét gondolatjellel jelezzük az új sor elején."
     },
     {
      "id": "mag4_tm22_q2",
-     "question": "Hova írjuk a következõ megszólaló szavait a párbeszédben?",
+     "question": "Hova írjuk a következő megszólaló szavait a párbeszédben?",
      "options": [
       "Ugyanabba a sorba egybeírva",
       "Új sorba, beljebb kezdve",
@@ -3441,17 +3463,18 @@
       "A lap margójára"
      ],
      "answer": 1,
-     "explanation": "A párbeszédben minden egyes új szereplõ mondatát külön új sorban indítjuk."
+     "explanation": "A párbeszédben minden egyes új szereplő mondatát külön új sorban indítjuk."
     }
    ]
   },
   {
    "id": "mag4_tm23",
    "pack": 9,
+   "curriculum": true,
    "title": "A levél és az e-mail formája (Kapcsolattartás írásban)",
    "summary": "Írásbeli üzenetben udvarias megszólítással kezdünk, kifejtjük a mondanivalót, a végén pedig elköszönünk és aláírjuk a nevünket.",
    "everyday": "Képeslapot küldesz a táborból a nagymamádnak, vagy e-mailt írsz a tanító néninek a házi feladatról.",
-   "explanation": "A levél klasszikus szerkezeti részei fentrõl lefelé: 1. Keltezés: hol és mikor íródott (pl. Budapest, 2026. október 20.). 2. Megszólítás: szeretetteljes vagy hivatalos köszöntés felkiáltójellel! (pl. Kedves Nagyi! vagy Tisztelt Tanárnõ!). 3. A levél törzsszövege: érdeklõdés, élmények beszámolója, kérdések. 4. Elköszönés (pl. Szeretettel ölellek: vagy Üdvözlettel:). 5. Aláírás: a neved.",
+   "explanation": "A levél klasszikus szerkezeti részei fentről lefelé: 1. Keltezés: hol és mikor íródott (pl. Budapest, 2026. október 20.). 2. Megszólítás: szeretetteljes vagy hivatalos köszöntés felkiáltójellel! (pl. Kedves Nagyi! vagy Tisztelt Tanárnő!). 3. A levél törzsszövege: érdeklődés, élmények beszámolója, kérdések. 4. Elköszönés (pl. Szeretettel ölellek: vagy Üdvözlettel:). 5. Aláírás: a neved.",
    "example": "Kedves Lili! Köszönöm a szép szülinapi meghívót, nagyon örülök neki, és ott leszek a zsúron! Szeretettel: Anna.",
    "didYouKnow": "Régen a leveleket pecsétviasszal zárták le, és postakocsival vitték heteken át, míg ma az e-mail a másodperc törtrésze alatt megérkezik a világ túlsó felére!",
    "takeaways": [
@@ -3465,12 +3488,12 @@
      "id": "mag4_tm23_q1",
      "question": "Milyen írásjelet teszünk a levél elején a megszólítás után (pl. 'Kedves Nagymama...')?",
      "options": [
-      "Kérdõjelet",
-      "Felkiáltójelet (!)",
+      "Kérdőjelet",
       "Pontot",
-      "Kérdõjelet"
+      "Vesszőt",
+      "Felkiáltójelet (!)"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "A magyar levélírás szabályai szerint a megszólítás után felkiáltójelet teszünk: Kedves Nagymama!"
     },
     {
@@ -3479,69 +3502,71 @@
      "options": [
       "Keltezés",
       "Aláírás",
-      "Címzõ",
+      "Címző",
       "Bélyeg"
      ],
      "answer": 1,
-     "explanation": "A levél zárlata után saját kezûleg aláírjuk a nevünket."
+     "explanation": "A levél zárlata után saját kezűleg aláírjuk a nevünket."
     }
    ]
   },
   {
    "id": "mag4_tm24",
    "pack": 9,
-   "title": "A vers ritmusa, rímei és a költõi képek",
-   "summary": "A vers zeneiségét a rímek és a ritmus adják: a rím az összecsengõ sorvégek csodás játéka.",
-   "everyday": "'Suttog a fenyves, zöld erdõ, / Rám terül a hûs lepedõ.' – ahogy olvasod, szinte magától dalol a ritmus a fejedben.",
-   "explanation": "A vers sorokból (verssorokból) és versszakokból (strófákból) épül fel. A költõk különleges eszközöket használnak: 1. Rím: a sorok végén összecsengõ szavak (pl. erdõ - lepedõ, vár - madár). Fajtái: páros rím (aabb), keresztrím (abab). 2. Hasonlat: két dolog összevetése a 'mint' szóval (pl. 'Gyors, mint a villám'). 3. Megszemélyesítés: amikor élettelen tárgyak emberi tulajdonságokat kapnak (pl. 'Sír az õszi szél', 'Táncol a napsugár').",
-   "example": "Petõfi Sándor: 'Befordultam a konyhára, / Rágyújtottam a pipára...' $\\rightarrow$ páros rím (konyhára - pipára).",
-   "didYouKnow": "A magyar népköltészet és a versek õsi ritmusa az emberi szívverés és a lépések természetes üteméhez igazodik!",
+   "curriculum": true,
+   "title": "A vers ritmusa, rímei és a költői képek",
+   "summary": "A vers zeneiségét a rímek és a ritmus adják: a rím az összecsengő sorvégek csodás játéka.",
+   "everyday": "'Suttog a fenyves, zöld erdő, / Rám terül a hűs lepedő.' – ahogy olvasod, szinte magától dalol a ritmus a fejedben.",
+   "explanation": "A vers sorokból (verssorokból) és versszakokból (strófákból) épül fel. A költők különleges eszközöket használnak: 1. Rím: a sorok végén összecsengő szavak (pl. erdő - lepedő, vár - madár). Fajtái: páros rím (aabb), keresztrím (abab). 2. Hasonlat: két dolog összevetése a 'mint' szóval (pl. 'Gyors, mint a villám'). 3. Megszemélyesítés: amikor élettelen tárgyak emberi tulajdonságokat kapnak (pl. 'Sír az őszi szél', 'Táncol a napsugár').",
+   "example": "Petőfi Sándor: 'Befordultam a konyhára, / Rágyújtottam a pipára...' → páros rím (konyhára - pipára).",
+   "didYouKnow": "A magyar népköltészet és a versek ősi ritmusa az emberi szívverés és a lépések természetes üteméhez igazodik!",
    "takeaways": [
     "A verssorok versszakokat (strófákat) alkotnak.",
     "Rím = a sorvégek összecsengése (virág - világ).",
-    "Megszemélyesítés: élettelen dolgok élõvé varázsolása (alszik a rét)."
+    "Megszemélyesítés: élettelen dolgok élővé varázsolása (alszik a rét)."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "mag4_tm24_q1",
-     "question": "Hogy nevezzük azt a költõi eszközt, amikor a verssorok vége összecseng (pl. 'erdõ' és 'lepedõ')?",
+     "question": "Hogy nevezzük azt a költői eszközt, amikor a verssorok vége összecseng (pl. 'erdő' és 'lepedő')?",
      "options": [
-      "Vázlat",
       "Rím",
+      "Vázlat",
       "Tárgyrag",
       "Mondatfajta"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "A rím a szavak hangzásbeli összecsengése a verssorok végén."
     },
     {
      "id": "mag4_tm24_q2",
-     "question": "Milyen költõi kép látható ebben: 'Mosolyog a hajnali napfény'?",
+     "question": "Milyen költői kép látható ebben: 'Mosolyog a hajnali napfény'?",
      "options": [
-      "Megszemélyesítés (emberi tulajdonságot kap a napfény)",
       "Törtszámnév",
       "Felszólító mondat",
+      "Megszemélyesítés (emberi tulajdonságot kap a napfény)",
       "Összetett szó"
      ],
-     "answer": 0,
-     "explanation": "A mosolygás emberi cselekvés, amit a költõ a természetre, a napfényre ruházott rá."
+     "answer": 2,
+     "explanation": "A mosolygás emberi cselekvés, amit a költő a természetre, a napfényre ruházott rá."
     }
    ]
   },
   {
    "id": "mag4_tm25",
    "pack": 9,
+   "curriculum": true,
    "title": "Szólások és közmondások bölcsessége",
-   "summary": "Évszázadok népi bölcsességeit sûtik össze a szólások és közmondások, amelyek képletesen tanítanak az életre.",
+   "summary": "Évszázadok népi bölcsességeit sűtik össze a szólások és közmondások, amelyek képletesen tanítanak az életre.",
    "everyday": "Ha valaki nagyon örül, azt mondják: 'Madarat lehetne vele fogatni!' Nem igazi madárról van szó, hanem óriási boldogságról.",
-   "explanation": "1. Szólás: olyan állandósult szókapcsolat, amit nem szó szerint, hanem átvitt értelemben kell érteni (pl. 'Kígyót-békát kiált rá' = szidja õt; 'Kerek perec kerekedik' = határozottan elutasítja; 'Faképnél hagyja' = ott hagyja valahol). 2. Közmondás: teljes mondatban megfogalmazott általános élettapasztalat vagy tanács (pl. 'Ki korán kel, aranyat lel' = a szorgalom meghozza a gyümölcsét; 'Nem mind arany, ami fénylik' = a látszat néha csal).",
-   "example": "'Lassan járj, tovább érsz!' $\\rightarrow$ A megfontolt, nyugodt munka sokkal biztosabb eredményt hoz, mint a kapkodás.",
-   "didYouKnow": "A 'Faképnél hagy' szólás abból az idõbõl ered, amikor a kapuk elé fából faragott szobrokat (faképeket) állítottak, és ha valaki szó nélkül elment a ház elõl, a faképnél hagyta az ott állót!",
+   "explanation": "1. Szólás: olyan állandósult szókapcsolat, amit nem szó szerint, hanem átvitt értelemben kell érteni (pl. 'Kígyót-békát kiált rá' = szidja őt; 'Kerek perec kerekedik' = határozottan elutasítja; 'Faképnél hagyja' = ott hagyja valahol). 2. Közmondás: teljes mondatban megfogalmazott általános élettapasztalat vagy tanács (pl. 'Ki korán kel, aranyat lel' = a szorgalom meghozza a gyümölcsét; 'Nem mind arany, ami fénylik' = a látszat néha csal).",
+   "example": "'Lassan járj, tovább érsz!' → A megfontolt, nyugodt munka sokkal biztosabb eredményt hoz, mint a kapkodás.",
+   "didYouKnow": "A 'Faképnél hagy' szólás abból az időből ered, amikor a kapuk elé fából faragott szobrokat (faképeket) állítottak, és ha valaki szó nélkül elment a ház elől, a faképnél hagyta az ott állót!",
    "takeaways": [
     "A szólásokat átvitt, képletes értelemben használjuk.",
     "A közmondások tanulságot, életbölcsességet hordoznak.",
-    "Színesítik és kifejezõbbé teszik a beszédünket."
+    "Színesítik és kifejezőbbé teszik a beszédünket."
    ],
    "readTime": 2,
    "quiz": [
@@ -3550,24 +3575,24 @@
      "question": "Mit jelent a szólás: 'Madarat lehetne vele fogatni'?",
      "options": [
       "Madarász lett",
-      "Nagyon-nagyon boldog és vidám",
       "Elfáradt a futásban",
+      "Nagyon-nagyon boldog és vidám",
       "Éhes lett"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "A szólás azt fejezi ki képletesen, hogy a személy kirobbanóan örül valaminek."
     },
     {
      "id": "mag4_tm25_q2",
      "question": "Mire tanít a közmondás: 'Ki korán kel, aranyat lel'?",
      "options": [
-      "Hogy a földön aranypénzek hevernek",
       "A szorgalom és a korai indulás sikerhez vezet",
+      "Hogy a földön aranypénzek hevernek",
       "Hogy este nem szabad aludni",
       "Hogy aranyásónak kell menni"
      ],
-     "answer": 1,
-     "explanation": "A közmondás szerint a korán kezdõdõ, szorgalmas munka meghozza a várt eredményt."
+     "answer": 0,
+     "explanation": "A közmondás szerint a korán kezdődő, szorgalmas munka meghozza a várt eredményt."
     }
    ]
   }

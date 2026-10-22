@@ -2524,14 +2524,15 @@
   {
    "id": "kor4_tm01",
    "pack": 9,
+   "curriculum": true,
    "title": "Tájékozódás és a térkép jelei",
-   "summary": "A térkép a táj felülnézeti, kicsinyített és jelrendszerrel ellátott rajza, amelyen a fõ- és mellékvilágtájak segítenek eligazodni.",
+   "summary": "A térkép a táj felülnézeti, kicsinyített és jelrendszerrel ellátott rajza, amelyen a fő- és mellékvilágtájak segítenek eligazodni.",
    "everyday": "Gondolj egy bevásárlóközpont vagy egy állatkert térképére: apró ikonok jelzik a büfét vagy a mosdót, pont úgy, mint a domborzati térképen a hegyeket és vizeket.",
-   "explanation": "A térképeken a tájékozódást az iránytû és a világtájak segítik: észak (fent), dél (lent), kelet (jobbra) és nyugat (balra). A térképi jelek színei állandóak: a zöld a síkságokat (0-200 méter), a barna a dombokat és hegyeket (minél sötétebb barna, annál magasabb), a kék pedig a vizeket ábrázolja. A méretarány és a vonalas mérték megmutatja, hogy a valóságban mekkora távolságnak felel meg 1 centiméter a papíron.",
+   "explanation": "A térképeken a tájékozódást az iránytű és a világtájak segítik: észak (fent), dél (lent), kelet (jobbra) és nyugat (balra). A térképi jelek színei állandóak: a zöld a síkságokat (0-200 méter), a barna a dombokat és hegyeket (minél sötétebb barna, annál magasabb), a kék pedig a vizeket ábrázolja. A méretarány és a vonalas mérték megmutatja, hogy a valóságban mekkora távolságnak felel meg 1 centiméter a papíron.",
    "example": "Ha a térkép méretaránya 1 : 100 000, az azt jelenti, hogy 1 cm a térképen a valóságban 100 000 cm-nek, azaz pontosan 1 kilométernek felel meg.",
-   "didYouKnow": "A legelsõ iránytût Kínában találták fel több mint 2000 éve, és egy kanál alakú mágneses ércdarabból állt, amely mindig dél felé fordult.",
+   "didYouKnow": "A legelső iránytűt Kínában találták fel több mint 2000 éve, és egy kanál alakú mágneses ércdarabból állt, amely mindig dél felé fordult.",
    "takeaways": [
-    "Fõvilágtájak: Észak, Dél, Kelet, Nyugat.",
+    "Fővilágtájak: Észak, Dél, Kelet, Nyugat.",
     "Színek a térképen: zöld = síkság, barna = hegyvidék, kék = víz.",
     "A méretarány segít kiszámítani a valóságos távolságokat."
    ],
@@ -2542,23 +2543,23 @@
      "question": "Milyen színnel jelölik a domborzati térképen a síkságokat?",
      "options": [
       "Barna",
-      "Zöld",
       "Kék",
+      "Zöld",
       "Sárga"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "A sík területeket, amelyek nem érik el a 200 méteres tengerszint feletti magasságot, zöld színnel ábrázolják."
     },
     {
      "id": "kor4_tm01_q2",
-     "question": "Ha a térkép teteje Észak felé mutat, melyik világtáj van a jobb kezed felõl?",
+     "question": "Ha a térkép teteje Észak felé mutat, melyik világtáj van a jobb kezed felől?",
      "options": [
       "Nyugat",
       "Dél",
-      "Kelet",
-      "Délnyugat"
+      "Délnyugat",
+      "Kelet"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "Északkal szemben állva a jobb kezünk felé Kelet, a bal kezünk felé Nyugat található."
     }
    ]
@@ -2566,15 +2567,16 @@
   {
    "id": "kor4_tm02",
    "pack": 9,
+   "curriculum": true,
    "title": "Településtípusok hazánkban",
-   "summary": "Magyarországon a lakóhelyeket méretük és szerepük szerint tanyákra, falvakra, városokra és fõvárosra osztjuk.",
-   "everyday": "Ha vonatra szállsz, a házcsoportokból álló apró falvaktól a nyüzsgõ nagyvárosokig sokféle emberi lakóhelyet láthatsz az ablakból.",
-   "explanation": "A tanya magányosan vagy kis csoportokban áll a mezõgazdasági területeken, lakói növénytermesztéssel és állattartással foglalkoznak. A falu nagyobb közösség, templommal, iskolával és polgármesteri hivatallal. A városok népessége nagyobb, sokemeletes házaik, kórházaik, gyáraik és színházaik vannak. Hazánk 19 vármegyébõl áll, mindegyiknek van egy vármegyeszékhelye (pl. Debrecen, Gyõr, Pécs), az ország központja pedig a fõváros, Budapest.",
+   "summary": "Magyarországon a lakóhelyeket méretük és szerepük szerint tanyákra, falvakra, városokra és fővárosra osztjuk.",
+   "everyday": "Ha vonatra szállsz, a házcsoportokból álló apró falvaktól a nyüzsgő nagyvárosokig sokféle emberi lakóhelyet láthatsz az ablakból.",
+   "explanation": "A tanya magányosan vagy kis csoportokban áll a mezőgazdasági területeken, lakói növénytermesztéssel és állattartással foglalkoznak. A falu nagyobb közösség, templommal, iskolával és polgármesteri hivatallal. A városok népessége nagyobb, sokemeletes házaik, kórházaik, gyáraik és színházaik vannak. Hazánk 19 vármegyéből áll, mindegyiknek van egy vármegyeszékhelye (pl. Debrecen, Győr, Pécs), az ország központja pedig a főváros, Budapest.",
    "example": "Egy alföldi tanyán a gazda kimegy a saját földjére kukoricát aratni, míg egy budapesti lakos metróval utazik a munkahelyére.",
    "didYouKnow": "Magyarország legkisebb falvaiban (törpefalvaiban) alig 10-20 ember él, míg Budapesten több mint 1,7 millióan laknak!",
    "takeaways": [
-    "Településtípusok: tanya, falu, város, fõváros.",
-    "Magyarország 19 vármegyére és a fõvárosra oszlik.",
+    "Településtípusok: tanya, falu, város, főváros.",
+    "Magyarország 19 vármegyére és a fővárosra oszlik.",
     "A vármegyeszékhely a vármegye vezetési és kulturális központja."
    ],
    "readTime": 2,
@@ -2583,49 +2585,50 @@
      "id": "kor4_tm02_q1",
      "question": "Hány vármegye található Magyarországon?",
      "options": [
-      "10",
       "19",
+      "10",
       "24",
       "7"
      ],
-     "answer": 1,
-     "explanation": "Hazánk területe 19 vármegyére és a fõvárosra (Budapest) tagolódik."
+     "answer": 0,
+     "explanation": "Hazánk területe 19 vármegyére és a fővárosra (Budapest) tagolódik."
     },
     {
      "id": "kor4_tm02_q2",
-     "question": "Melyik a legkisebb, mezõgazdasági jellegû településforma?",
+     "question": "Melyik a legkisebb, mezőgazdasági jellegű településforma?",
      "options": [
       "Város",
       "Tanya",
-      "Fõváros",
+      "Főváros",
       "Megyeszékhely"
      ],
      "answer": 1,
-     "explanation": "A tanya a mezõgazdasági területeken magányosan vagy pár házas csoportban álló településforma."
+     "explanation": "A tanya a mezőgazdasági területeken magányosan vagy pár házas csoportban álló településforma."
     }
    ]
   },
   {
    "id": "kor4_tm03",
    "pack": 9,
-   "title": "Budapest, csodás fõvárosunk",
-   "summary": "Budapest Magyarország fõvárosa, politikai, gazdasági és kulturális központja, amelyet a Duna folyó szel ketté.",
+   "curriculum": true,
+   "title": "Budapest, csodás fővárosunk",
+   "summary": "Budapest Magyarország fővárosa, politikai, gazdasági és kulturális központja, amelyet a Duna folyó szel ketté.",
    "everyday": "Amikor átmész a Lánchídon vagy megnézed a Parlament csodás esti fényeit, hazánk szívében jársz.",
-   "explanation": "Budapest 1873-ban jött létre három különálló város – Pest, Buda és Óbuda – egyesítésével. A hegyes-dombos jobb parton fekszik Buda a Várheggyel és a Gellért-heggyel, a sík bal parton pedig Pest a Parlamenttel és a Hõsök terével. A két partot 9 gyönyörû Duna-híd köti össze, köztük a legöregebb a Széchenyi lánchíd. Itt található a köztársasági elnök hivatala (Sándor-palota) és az Országház is.",
-   "example": "A budai Várnegyedbõl letekintve szemben láthatod a pesti Duna-parton álló kupolás Országházat.",
-   "didYouKnow": "A budapesti Millenniumi Földalatti Vasút (az 1-es metró) volt az európai kontinens legelsõ földalatti vasútja, 1896-ban adták át!",
+   "explanation": "Budapest 1873-ban jött létre három különálló város – Pest, Buda és Óbuda – egyesítésével. A hegyes-dombos jobb parton fekszik Buda a Várheggyel és a Gellért-heggyel, a sík bal parton pedig Pest a Parlamenttel és a Hősök terével. A két partot 9 gyönyörű Duna-híd köti össze, köztük a legöregebb a Széchenyi lánchíd. Itt található a köztársasági elnök hivatala (Sándor-palota) és az Országház is.",
+   "example": "A budai Várnegyedből letekintve szemben láthatod a pesti Duna-parton álló kupolás Országházat.",
+   "didYouKnow": "A budapesti Millenniumi Földalatti Vasút (az 1-es metró) volt az európai kontinens legelső földalatti vasútja, 1896-ban adták át!",
    "takeaways": [
-    "Budapest 1873-ban egyesült Pestbõl, Budából és Óbudából.",
-    "A Duna választja el a dombos Budát a sík Pesttõl.",
+    "Budapest 1873-ban egyesült Pestből, Budából és Óbudából.",
+    "A Duna választja el a dombos Budát a sík Pesttől.",
     "A legrégebbi állandó híd a Széchenyi lánchíd."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm03_q1",
-     "question": "Mely három város egyesülésébõl jött létre Budapest 1873-ban?",
+     "question": "Mely három város egyesüléséből jött létre Budapest 1873-ban?",
      "options": [
-      "Gyõr, Sopron, Buda",
+      "Győr, Sopron, Buda",
       "Pest, Buda, Óbuda",
       "Szeged, Debrecen, Pest",
       "Buda, Vác, Szentendre"
@@ -2635,14 +2638,14 @@
     },
     {
      "id": "kor4_tm03_q2",
-     "question": "Melyik volt Budapest legelsõ állandó Duna-hídja?",
+     "question": "Melyik volt Budapest legelső állandó Duna-hídja?",
      "options": [
+      "Széchenyi lánchíd",
       "Erzsébet híd",
       "Szabadság híd",
-      "Széchenyi lánchíd",
       "Margit híd"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "A Széchenyi lánchidat 1849-ben adták át, Széchenyi István kezdeményezésére."
     }
    ]
@@ -2650,15 +2653,16 @@
   {
    "id": "kor4_tm04",
    "pack": 9,
+   "curriculum": true,
    "title": "Az Alföld nagytája és a folyószabályozás",
    "summary": "Az Alföld hazánk legnagyobb és leglaposabb nagytája, ahol a Tisza szabályozása teljesen átalakította a tájat.",
-   "everyday": "Ha végtelen búzamezõket, gémeskutakat és legelészõ szürkemarhákat látsz, az Alföldön jársz.",
-   "explanation": "Az Alföld a Duna és a Tisza mentén terül el. Három fõ része: a Duna–Tisza köze (homokbuckákkal), a Meinput mezõségi Mezőföld, és a Tiszántúl a híres szikes Hortobággyal. Régen a Tisza kanyargós volt, és tavasszal hatalmas mocsárvilággá árasztotta el az Alföldet. A 19. században Széchenyi István és Vásárhelyi Pál tervei alapján átvágták a folyó kanyarulatait (folyószabályozás) és védõgátakat építettek az árvizek megfékezésére.",
+   "everyday": "Ha végtelen búzamezőket, gémeskutakat és legelésző szürkemarhákat látsz, az Alföldön jársz.",
+   "explanation": "Az Alföld a Duna és a Tisza mentén terül el. Három fő része: a Duna–Tisza köze (homokbuckákkal), a Meinput mezőségi Mezőföld, és a Tiszántúl a híres szikes Hortobággyal. Régen a Tisza kanyargós volt, és tavasszal hatalmas mocsárvilággá árasztotta el az Alföldet. A 19. században Széchenyi István és Vásárhelyi Pál tervei alapján átvágták a folyó kanyarulatait (folyószabályozás) és védőgátakat építettek az árvizek megfékezésére.",
    "example": "A levágott folyókanyarulatokból holtágak lettek, ahol ma horgászok és ritka vízimadarak élnek.",
-   "didYouKnow": "A Hortobágyi Nemzeti Park Magyarország legelsõ nemzeti parkja, és a világörökség része a híres Kilenclyukú híddal együtt.",
+   "didYouKnow": "A Hortobágyi Nemzeti Park Magyarország legelső nemzeti parkja, és a világörökség része a híres Kilenclyukú híddal együtt.",
    "takeaways": [
     "Az Alföld hazánk legnagyobb, sík vidéke.",
-    "A Tisza szabályozásával védõgátakat építettek az árvizek ellen.",
+    "A Tisza szabályozásával védőgátakat építettek az árvizek ellen.",
     "Híres tájegysége a Hortobágy és a Kiskunság."
    ],
    "readTime": 2,
@@ -2667,12 +2671,12 @@
      "id": "kor4_tm04_q1",
      "question": "Kinek a tervei alapján szabályozták a Tiszát a 19. században?",
      "options": [
-      "Petõfi Sándor",
-      "Széchenyi István és Vásárhelyi Pál",
+      "Petőfi Sándor",
       "Mátyás király",
-      "Kossuth Lajos"
+      "Kossuth Lajos",
+      "Széchenyi István és Vásárhelyi Pál"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "A Tisza szabályozását Gróf Széchenyi István kezdeményezte, a mérnöki terveket pedig Vásárhelyi Pál készítette."
     },
     {
@@ -2680,11 +2684,11 @@
      "question": "Hogy hívjuk a folyószabályozás során levágott régi kanyarulatokat?",
      "options": [
       "Völgyek",
-      "Holtágak",
       "Karsztok",
+      "Holtágak",
       "Gátak"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "A levágott kanyarulatokból csendes állóvizek, úgynevezett holtágak keletkeztek."
     }
    ]
@@ -2692,16 +2696,17 @@
   {
    "id": "kor4_tm05",
    "pack": 9,
+   "curriculum": true,
    "title": "A Kisalföld és az Alpokalja",
    "summary": "A Kisalföld szélfútta síkság Szigetközzel, míg az Alpokalja hazánk legcsapadékosabb, hegyvidéki nyugati pereme.",
-   "everyday": "Az Alpokalja hegyi levegõje olyan friss és hûs, hogy sokan járnak ide gyógyulni és túrázni.",
-   "explanation": "A Kisalföld északnyugaton terül el, legfontosabb része a Duna ágai által körbefogott Szigetköz (a Duna ajándéka) és a sekély Fertõ tó. Itt fúj a legtöbbet a szél hazánkban, ezért sok modern szélerõmû termel tiszta áramot. Tõle nyugatra emelkedik az Alpokalja a Soproni- és a Kőszegi-hegységgel. Itt található a Dunántúl legmagasabb pontja, az Írott-kõ (882 m).",
+   "everyday": "Az Alpokalja hegyi levegője olyan friss és hűs, hogy sokan járnak ide gyógyulni és túrázni.",
+   "explanation": "A Kisalföld északnyugaton terül el, legfontosabb része a Duna ágai által körbefogott Szigetköz (a Duna ajándéka) és a sekély Fertő tó. Itt fúj a legtöbbet a szél hazánkban, ezért sok modern szélerőmű termel tiszta áramot. Tőle nyugatra emelkedik az Alpokalja a Soproni- és a Kőszegi-hegységgel. Itt található a Dunántúl legmagasabb pontja, az Írott-kő (882 m).",
    "example": "A Szigetközben kenuval evezhetsz a sok apró Duna-ág között, ahol kócsagok és hódok fészkelnek.",
-   "didYouKnow": "A Fertõ tó vize annyira sekély (átlagosan alig 1 méter), hogy nyáron szinte bárhol leérne a lábad a puha iszapban!",
+   "didYouKnow": "A Fertő tó vize annyira sekély (átlagosan alig 1 méter), hogy nyáron szinte bárhol leérne a lábad a puha iszapban!",
    "takeaways": [
-    "Kisalföld: szélenergia, Szigetköz és Fertõ tó.",
+    "Kisalföld: szélenergia, Szigetköz és Fertő tó.",
     "Alpokalja: Soproni- és Kőszegi-hegység.",
-    "A Dunántúl legmagasabb csúcsa az Írott-kõ (882 m)."
+    "A Dunántúl legmagasabb csúcsa az Írott-kő (882 m)."
    ],
    "readTime": 2,
    "quiz": [
@@ -2710,40 +2715,41 @@
      "question": "Melyik hegycsúcs a Dunántúl legmagasabb pontja?",
      "options": [
       "Kékes",
-      "Írott-kõ",
-      "Pilis-tetõ",
-      "Dobogókõ"
+      "Pilis-tető",
+      "Dobogókő",
+      "Írott-kő"
      ],
-     "answer": 1,
-     "explanation": "Az Alpokalján, a Kőszegi-hegységben található Írott-kõ (882 m) a Dunántúl legmagasabb pontja."
+     "answer": 3,
+     "explanation": "Az Alpokalján, a Kőszegi-hegységben található Írott-kő (882 m) a Dunántúl legmagasabb pontja."
     },
     {
      "id": "kor4_tm05_q2",
      "question": "Milyen megújuló energiaforrást hasznosítanak sok szélturbinával a Kisalföldön?",
      "options": [
       "Napenergia",
-      "Szélenergia",
       "Vízenergia",
+      "Szélenergia",
       "Atomenergia"
      ],
-     "answer": 1,
-     "explanation": "A Kisalföld szeles vidék, ezért itt rengeteg szélerõmû épült."
+     "answer": 2,
+     "explanation": "A Kisalföld szeles vidék, ezért itt rengeteg szélerőmű épült."
     }
    ]
   },
   {
    "id": "kor4_tm06",
    "pack": 9,
+   "curriculum": true,
    "title": "A Dunántúli-dombvidék és a Mecsek",
-   "summary": "Hullámos dombságok, szõlõültetvények és a mediterrán hangulatú Mecsek-hegység jellemzi ezt a déli nagytájat.",
-   "everyday": "A villányi domboldalak tele vannak édes szõlõvel, Pécs városában pedig fügefák nõnek a meleg kertekben.",
-   "explanation": "A Dunántúli-dombvidék a Balatontól délre terül el: a Somogyi-, Tolnai- és Baranyai-dombság szelíd hullámai alkotják. Déli részébõl szigetként emelkedik ki a Mecsek és a Villányi-hegység. A Mecsek legmagasabb csúcsa a Zengõ (682 m). Ez hazánk egyik legmelegebb, legnaposabb vidéke, ahol még a szelídgesztenye és a mandula is jól érzi magát.",
-   "example": "Pécs fõterén a török dzsámi kupolája és a hegyoldalba épült csinos utcák igazi déli hangulatot árasztanak.",
-   "didYouKnow": "A Mecsekben él a bánáti bazsarózsa, egy gyönyörû bíborpiros vadvirág, amelynek a világon szinte az összes példánya a Zengõ oldalában nõ!",
+   "summary": "Hullámos dombságok, szőlőültetvények és a mediterrán hangulatú Mecsek-hegység jellemzi ezt a déli nagytájat.",
+   "everyday": "A villányi domboldalak tele vannak édes szőlővel, Pécs városában pedig fügefák nőnek a meleg kertekben.",
+   "explanation": "A Dunántúli-dombvidék a Balatontól délre terül el: a Somogyi-, Tolnai- és Baranyai-dombság szelíd hullámai alkotják. Déli részéből szigetként emelkedik ki a Mecsek és a Villányi-hegység. A Mecsek legmagasabb csúcsa a Zengő (682 m). Ez hazánk egyik legmelegebb, legnaposabb vidéke, ahol még a szelídgesztenye és a mandula is jól érzi magát.",
+   "example": "Pécs főterén a török dzsámi kupolája és a hegyoldalba épült csinos utcák igazi déli hangulatot árasztanak.",
+   "didYouKnow": "A Mecsekben él a bánáti bazsarózsa, egy gyönyörű bíborpiros vadvirág, amelynek a világon szinte az összes példánya a Zengő oldalában nő!",
    "takeaways": [
-    "A Dunántúli-dombvidék szelíd dombokból és gazdag termõföldekbõl áll.",
-    "Két kiemelkedõ hegycsoportja a Mecsek és a Villányi-hegység.",
-    "Meleg, napfényes éghajlatán remekül terem a szõlõ és a mandula."
+    "A Dunántúli-dombvidék szelíd dombokból és gazdag termőföldekből áll.",
+    "Két kiemelkedő hegycsoportja a Mecsek és a Villányi-hegység.",
+    "Meleg, napfényes éghajlatán remekül terem a szőlő és a mandula."
    ],
    "readTime": 2,
    "quiz": [
@@ -2752,36 +2758,37 @@
      "question": "Melyik a Mecsek legmagasabb csúcsa?",
      "options": [
       "Kékes",
-      "Zengõ",
-      "Írott-kõ",
+      "Zengő",
+      "Írott-kő",
       "Nagy-Eged"
      ],
      "answer": 1,
-     "explanation": "A Mecsek legmagasabb pontja a Zengõ (682 méter)."
+     "explanation": "A Mecsek legmagasabb pontja a Zengő (682 méter)."
     },
     {
      "id": "kor4_tm06_q2",
      "question": "Melyik nagy egyetemi és kulturális város fekszik a Mecsek déli lábánál?",
      "options": [
-      "Debrecen",
       "Pécs",
+      "Debrecen",
       "Miskolc",
-      "Gyõr"
+      "Győr"
      ],
-     "answer": 1,
-     "explanation": "Pécs, Baranya vármegye székhelye a Mecsek napsütötte lejtõire épült."
+     "answer": 0,
+     "explanation": "Pécs, Baranya vármegye székhelye a Mecsek napsütötte lejtőire épült."
     }
    ]
   },
   {
    "id": "kor4_tm07",
    "pack": 9,
+   "curriculum": true,
    "title": "A Dunántúli-középhegység és a Balaton",
-   "summary": "Délnyugatról északkelet felé húzódó mészkõhegységek láncolata, lábánál Közép-Európa legnagyobb tavával, a Balatonnal.",
+   "summary": "Délnyugatról északkelet felé húzódó mészkőhegységek láncolata, lábánál Közép-Európa legnagyobb tavával, a Balatonnal.",
    "everyday": "Nyáron a Balaton meleg vizében pancsolsz, a háttérben pedig a Badacsony és a Bakony zöld hegyei magasodnak.",
-   "explanation": "A Dunántúli-középhegység részei: Bakony (a legnagyobb), Vértes, Velencei-hegység és a Dunazug-hegység (a Pilissel). Legmagasabb pontja a Pilis-tetõ (756 m). Mészkõbõl és dolomitból áll, ezért sok a barlang és a karsztforrás. Déli lábánál hullámzik a Balaton (a 'magyar tenger') és a Velencei-tó. A Balaton-felvidéken híres bazalt tanúhegyek állnak (pl. Badacsony, Csobánc), amelyek egykori vulkánok maradványai.",
+   "explanation": "A Dunántúli-középhegység részei: Bakony (a legnagyobb), Vértes, Velencei-hegység és a Dunazug-hegység (a Pilissel). Legmagasabb pontja a Pilis-tető (756 m). Mészkőből és dolomitból áll, ezért sok a barlang és a karsztforrás. Déli lábánál hullámzik a Balaton (a 'magyar tenger') és a Velencei-tó. A Balaton-felvidéken híres bazalt tanúhegyek állnak (pl. Badacsony, Csobánc), amelyek egykori vulkánok maradványai.",
    "example": "A Tihanyi-félszigeten sétálva egyszerre láthatod az apátságot, a vulkáni gejzírkúpokat és az egész Balatont.",
-   "didYouKnow": "A Badacsony egy 'koporsó' alakú tanúhegy: a körülötte lévõ puha kõzeteket az esõ és a szél elhordta, de a kemény bazaltsapka megvédte a hegytetõt!",
+   "didYouKnow": "A Badacsony egy 'koporsó' alakú tanúhegy: a körülötte lévő puha kőzeteket az eső és a szél elhordta, de a kemény bazaltsapka megvédte a hegytetőt!",
    "takeaways": [
     "Részei: Bakony, Vértes, Velencei-hegység, Pilis.",
     "Lábánál fekszik a Balaton és a Velencei-tó.",
@@ -2791,43 +2798,44 @@
    "quiz": [
     {
      "id": "kor4_tm07_q1",
-     "question": "Melyik tó Közép-Európa legnagyobb édesvizû tava?",
+     "question": "Melyik tó Közép-Európa legnagyobb édesvizű tava?",
      "options": [
-      "Velencei-tó",
-      "Fertõ tó",
       "Balaton",
+      "Velencei-tó",
+      "Fertő tó",
       "Tisza-tó"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "A Balaton 592 négyzetkilométeres felületével Közép-Európa legnagyobb tava."
     },
     {
      "id": "kor4_tm07_q2",
-     "question": "Milyen kõzet sapkája védte meg a Badacsony tanúhegyét a lepusztulástól?",
+     "question": "Milyen kőzet sapkája védte meg a Badacsony tanúhegyét a lepusztulástól?",
      "options": [
       "Márvány",
+      "Homokkő",
       "Bazalt",
-      "Homokkõ",
-      "Kõsó"
+      "Kősó"
      ],
-     "answer": 1,
-     "explanation": "A vulkáni eredetû kemény bazalt nem engedte, hogy a víz és szél elkoptassa a hegy tetejét."
+     "answer": 2,
+     "explanation": "A vulkáni eredetű kemény bazalt nem engedte, hogy a víz és szél elkoptassa a hegy tetejét."
     }
    ]
   },
   {
    "id": "kor4_tm08",
    "pack": 9,
+   "curriculum": true,
    "title": "Az Északi-középhegység és a Kékes",
-   "summary": "Hazánk legmagasabb hegyvidéke, ahol Magyarország csúcsa, a Kékes-tetõ (1014 m) és a híres cseppkõbarlangok találhatók.",
+   "summary": "Hazánk legmagasabb hegyvidéke, ahol Magyarország csúcsa, a Kékes-tető (1014 m) és a híres cseppkőbarlangok találhatók.",
    "everyday": "Télen itt van a legtöbb hó, így a Mátrába vagy a Bükkbe sok gyerek jár szánkózni és síelni.",
-   "explanation": "A Dunakanyartól a Tisza felé húzódik: Visegrádi-hegység, Börzsöny, Cserhát, Mátra, Bükk, Zempléni-hegység és az Aggteleki-karszt. A Mátra ad otthont hazánk legmagasabb pontjának: a Kékes 1014 méter magas. A Bükk fennsíkján hatalmas tölgy- és bükkerdõk zúgnak, az Aggteleki Nemzeti Park mélyén pedig a Baradla-cseppkõbarlang csodás karsztképzõdményei bújnak meg.",
-   "example": "A Kékes csúcsán egy nemzetiszínû kõ jelöli a pontosan 1014 méteres magasságot.",
+   "explanation": "A Dunakanyartól a Tisza felé húzódik: Visegrádi-hegység, Börzsöny, Cserhát, Mátra, Bükk, Zempléni-hegység és az Aggteleki-karszt. A Mátra ad otthont hazánk legmagasabb pontjának: a Kékes 1014 méter magas. A Bükk fennsíkján hatalmas tölgy- és bükkerdők zúgnak, az Aggteleki Nemzeti Park mélyén pedig a Baradla-cseppkőbarlang csodás karsztképződményei bújnak meg.",
+   "example": "A Kékes csúcsán egy nemzetiszínű kő jelöli a pontosan 1014 méteres magasságot.",
    "didYouKnow": "Az Aggteleki Baradla-barlang olyan hatalmas, hogy több mint 25 kilométer hosszú, és átnyúlik a határ túloldalára, Szlovákiába is!",
    "takeaways": [
-    "Hazánk legmagasabb pontja a Kékes-tetõ (1014 m) a Mátrában.",
+    "Hazánk legmagasabb pontja a Kékes-tető (1014 m) a Mátrában.",
     "Hegységei: Börzsöny, Mátra, Bükk, Zemplén, Aggtelek.",
-    "Aggteleken található a világhírû Baradla-cseppkõbarlang."
+    "Aggteleken található a világhírű Baradla-cseppkőbarlang."
    ],
    "readTime": 2,
    "quiz": [
@@ -2841,53 +2849,54 @@
       "2000 m"
      ],
      "answer": 1,
-     "explanation": "A Mátrában magasodó Kékes-tetõ pontosan 1014 méterrel van a tengerszint felett."
+     "explanation": "A Mátrában magasodó Kékes-tető pontosan 1014 méterrel van a tengerszint felett."
     },
     {
      "id": "kor4_tm08_q2",
      "question": "Milyen barlangjáról híres az Aggteleki Nemzeti Park?",
      "options": [
       "Jégbarlang",
-      "Cseppkõbarlang (Baradla)",
       "Homokbarlang",
-      "Sóbarlang"
+      "Sóbarlang",
+      "Cseppkőbarlang (Baradla)"
      ],
-     "answer": 1,
-     "explanation": "A mészkõben kialakult Baradla-cseppkõbarlang lenyûgözõ függõ- és állócseppköveirõl ismert."
+     "answer": 3,
+     "explanation": "A mészkőben kialakult Baradla-cseppkőbarlang lenyűgöző függő- és állócseppköveiről ismert."
     }
    ]
   },
   {
    "id": "kor4_tm09",
    "pack": 9,
-   "title": "Az erdõ szintezete",
-   "summary": "Az erdõ olyan összetett életközösség, amely a fényt kihasználva egymás feletti szintekre tagozódik, mint egy emeletes ház.",
-   "everyday": "Amikor belépsz az erdõbe, a cipõd avarban gázol, a derekadig bokrok érnek, a fejed felett pedig zöld levéltetõ susog.",
-   "explanation": "Az erdõ szintjei alulról felfelé: 1. Talajszint: a gyökerek, vakondok és giliszták otthona. 2. Avarszint: a lehullott falevelek, gombák, bogarak és csigák világa. 3. Gyepszint: páfrányok, mohák és erdei virágok (pl. hóvirág, ibolya). 4. Cserjeszint: bogyós bokrok (pl. kökény, galagonya, vadrózsa), madárfészkek. 5. Lombkoronaszint: a fák lombja (tölgy, bükk), ahol mókusok és énekesmadarak ugrálnak.",
+   "curriculum": true,
+   "title": "Az erdő szintezete",
+   "summary": "Az erdő olyan összetett életközösség, amely a fényt kihasználva egymás feletti szintekre tagozódik, mint egy emeletes ház.",
+   "everyday": "Amikor belépsz az erdőbe, a cipőd avarban gázol, a derekadig bokrok érnek, a fejed felett pedig zöld levéltető susog.",
+   "explanation": "Az erdő szintjei alulról felfelé: 1. Talajszint: a gyökerek, vakondok és giliszták otthona. 2. Avarszint: a lehullott falevelek, gombák, bogarak és csigák világa. 3. Gyepszint: páfrányok, mohák és erdei virágok (pl. hóvirág, ibolya). 4. Cserjeszint: bogyós bokrok (pl. kökény, galagonya, vadrózsa), madárfészkek. 5. Lombkoronaszint: a fák lombja (tölgy, bükk), ahol mókusok és énekesmadarak ugrálnak.",
    "example": "Egy erdei harkály a lombkoronaszint törzsén kopogtatja a kérget rovarok után kutatva.",
-   "didYouKnow": "Egyetlen nagy tölgyfa lombkoronájában akár több száz különbözõ rovarfaj és tucatnyi madárfészek is elfér egyszerre!",
+   "didYouKnow": "Egyetlen nagy tölgyfa lombkoronájában akár több száz különböző rovarfaj és tucatnyi madárfészek is elfér egyszerre!",
    "takeaways": [
-    "Az erdõ szintjei: talaj, avar, gyep, cserje és lombkorona.",
+    "Az erdő szintjei: talaj, avar, gyep, cserje és lombkorona.",
     "Minden szinten más növények és állatok élnek.",
-    "A szintezettség segít, hogy a napfényt a lehetõ legjobban kihasználják."
+    "A szintezettség segít, hogy a napfényt a lehető legjobban kihasználják."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm09_q1",
-     "question": "Melyik szint található közvetlenül a cserjeszint felett az erdõben?",
+     "question": "Melyik szint található közvetlenül a cserjeszint felett az erdőben?",
      "options": [
+      "Lombkoronaszint",
       "Avarszint",
       "Gyepszint",
-      "Lombkoronaszint",
       "Talajszint"
      ],
-     "answer": 2,
-     "explanation": "A legfelsõ emelet a lombkoronaszint, amelyet a nagy fák ágai és levelei alkotnak."
+     "answer": 0,
+     "explanation": "A legfelső emelet a lombkoronaszint, amelyet a nagy fák ágai és levelei alkotnak."
     },
     {
      "id": "kor4_tm09_q2",
-     "question": "Melyik növény él az erdõ gyepszintjében?",
+     "question": "Melyik növény él az erdő gyepszintjében?",
      "options": [
       "Kökénybokor",
       "Hóvirág",
@@ -2895,23 +2904,24 @@
       "Tölgyfa"
      ],
      "answer": 1,
-     "explanation": "A hóvirág, az ibolya és a mohák a földfelszínhez közeli gyepszintben nõnek."
+     "explanation": "A hóvirág, az ibolya és a mohák a földfelszínhez közeli gyepszintben nőnek."
     }
    ]
   },
   {
    "id": "kor4_tm10",
    "pack": 9,
+   "curriculum": true,
    "title": "Tölgyesek, bükkösök és fenyvesek",
-   "summary": "A magasság és a hõmérséklet szerint hazánk erdei tölgyesekre, bükkösökre és fenyvesekre oszlanak.",
-   "everyday": "Õsszel a tölgyfák alatt makkot, a bükkösökben makkocskákat (bükkmakkot), a fenyvesekben tobozokat gyûjthetsz.",
-   "explanation": "Az alacsonyabb hegyvidékeken (200-600 méter) a melegkedvelõ tölgyesek élnek. A tölgyfa karéjos levelû, termése a kalapos makk. Magasabban (600 méter felett), ahol hûvösebb és párásabb a levegõ, a bükkösök nõnek. A bükk sima, szürke kérgû, egyenes törzsû fa, lombja olyan sûrû, hogy alatta alig van aljnövényzet. A fenyvesek tûlevelû örökzöldek, gyantás illatúak, tobozterméssel rendelkeznek.",
-   "example": "A Börzsöny alján még tölgyerdõben indulsz el túrázni, de a magas csúcsok felé közeledve már szürke törzsû bükkök vesznek körül.",
-   "didYouKnow": "A bükkfa olyan sötét árnyékot vet nyáron, hogy az avarban szinte semmilyen fû nem tud kinõni alatta!",
+   "summary": "A magasság és a hőmérséklet szerint hazánk erdei tölgyesekre, bükkösökre és fenyvesekre oszlanak.",
+   "everyday": "Ősszel a tölgyfák alatt makkot, a bükkösökben makkocskákat (bükkmakkot), a fenyvesekben tobozokat gyűjthetsz.",
+   "explanation": "Az alacsonyabb hegyvidékeken (200-600 méter) a melegkedvelő tölgyesek élnek. A tölgyfa karéjos levelű, termése a kalapos makk. Magasabban (600 méter felett), ahol hűvösebb és párásabb a levegő, a bükkösök nőnek. A bükk sima, szürke kérgű, egyenes törzsű fa, lombja olyan sűrű, hogy alatta alig van aljnövényzet. A fenyvesek tűlevelű örökzöldek, gyantás illatúak, tobozterméssel rendelkeznek.",
+   "example": "A Börzsöny alján még tölgyerdőben indulsz el túrázni, de a magas csúcsok felé közeledve már szürke törzsű bükkök vesznek körül.",
+   "didYouKnow": "A bükkfa olyan sötét árnyékot vet nyáron, hogy az avarban szinte semmilyen fű nem tud kinőni alatta!",
    "takeaways": [
-    "Tölgyes: melegebb lejtõk, karéjos levél, makk.",
-    "Bükkös: hûvös, párás hegytetõk, szürke sima kéreg.",
-    "Fenyves: tûlevelû örökzöld, toboztermés."
+    "Tölgyes: melegebb lejtők, karéjos levél, makk.",
+    "Bükkös: hűvös, párás hegytetők, szürke sima kéreg.",
+    "Fenyves: tűlevelű örökzöld, toboztermés."
    ],
    "readTime": 2,
    "quiz": [
@@ -2920,23 +2930,23 @@
      "question": "Milyen kérge van a bükkfának?",
      "options": [
       "Rücskös, mélyen barázdált",
-      "Sima, hamuszürke",
       "Pikkelyesen hámló fehér",
+      "Sima, hamuszürke",
       "Tüskés"
      ],
-     "answer": 1,
-     "explanation": "A bükkfa könnyen felismerhetõ oszlopszerû, sima ezüstszürke törzsérõl."
+     "answer": 2,
+     "explanation": "A bükkfa könnyen felismerhető oszlopszerű, sima ezüstszürke törzséről."
     },
     {
      "id": "kor4_tm10_q2",
      "question": "Mi a tölgyfa termése, amit a vaddisznók és mókusok is imádnak?",
      "options": [
       "Toboz",
-      "Makk",
       "Bogyó",
-      "Gubacs"
+      "Gubacs",
+      "Makk"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "A tölgyfa termése a kalapos makk, amely tele van tápanyaggal."
     }
    ]
@@ -2944,14 +2954,15 @@
   {
    "id": "kor4_tm11",
    "pack": 9,
-   "title": "Az erdõ állatvilága és a nagyvadak",
-   "summary": "Az erdei állatok tökéletesen alkalmazkodtak a fák közötti rejtõzködõ életmódhoz és a különbözõ évszakokhoz.",
-   "everyday": "Ha csendben sétálsz az erdei ösvényen kora reggel, láthatsz egy kecsesen átugró õzet vagy egy fára surranó mókust.",
-   "explanation": "Hazánk erdõinek legnagyobb növényevõi a gímszarvas és az õz. A szarvasbikák minden évben új agancsot növesztenek. A vaddisznó mindenevõ, erõs orrával (túrókarimájával) makkok, férgek és gyökerek után forgatja fel az avart. Az odvas fákban él a fakopáncs (az erdõ doktora), az éjszaka vadászó bagoly és a fürge pele. A ragadozókat a róka és a borz képviseli.",
-   "example": "A harkály erõs csõrével kopogtatja a beteg fát, majd hosszú, ragadós nyelvével kihúzza a fa kérge alatt rejtõzõ kártevõ lárvát.",
-   "didYouKnow": "A gímszarvas bika minden tél végén elhullatja a hatalmas agancsát, és tavaszra teljesen újat növeszt, ami naponta akár 2 centimétert is nõ!",
+   "curriculum": true,
+   "title": "Az erdő állatvilága és a nagyvadak",
+   "summary": "Az erdei állatok tökéletesen alkalmazkodtak a fák közötti rejtőzködő életmódhoz és a különböző évszakokhoz.",
+   "everyday": "Ha csendben sétálsz az erdei ösvényen kora reggel, láthatsz egy kecsesen átugró őzet vagy egy fára surranó mókust.",
+   "explanation": "Hazánk erdőinek legnagyobb növényevői a gímszarvas és az őz. A szarvasbikák minden évben új agancsot növesztenek. A vaddisznó mindenevő, erős orrával (túrókarimájával) makkok, férgek és gyökerek után forgatja fel az avart. Az odvas fákban él a fakopáncs (az erdő doktora), az éjszaka vadászó bagoly és a fürge pele. A ragadozókat a róka és a borz képviseli.",
+   "example": "A harkály erős csőrével kopogtatja a beteg fát, majd hosszú, ragadós nyelvével kihúzza a fa kérge alatt rejtőző kártevő lárvát.",
+   "didYouKnow": "A gímszarvas bika minden tél végén elhullatja a hatalmas agancsát, és tavaszra teljesen újat növeszt, ami naponta akár 2 centimétert is nő!",
    "takeaways": [
-    "Nagyvadak: gímszarvas, õz, vaddisznó.",
+    "Nagyvadak: gímszarvas, őz, vaddisznó.",
     "A harkály kopácsolásával gyógyítja a fákat a rovaroktól.",
     "A vaddisznó orrával túrja az avart táplálék után."
    ],
@@ -2959,26 +2970,26 @@
    "quiz": [
     {
      "id": "kor4_tm11_q1",
-     "question": "Melyik madarat hívják gyakran 'az erdõ doktorának'?",
+     "question": "Melyik madarat hívják gyakran 'az erdő doktorának'?",
      "options": [
-      "Erdei fülesbagoly",
       "Nagy fakopáncs",
+      "Erdei fülesbagoly",
       "Fácán",
       "Széncinege"
      ],
-     "answer": 1,
-     "explanation": "A fakopáncs megszabadítja a fák törzsét a fában kárt tevõ lárváktól és bogaraktól."
+     "answer": 0,
+     "explanation": "A fakopáncs megszabadítja a fák törzsét a fában kárt tevő lárváktól és bogaraktól."
     },
     {
      "id": "kor4_tm11_q2",
      "question": "Mit csinál a gímszarvas bika az agancsával minden tél végén?",
      "options": [
-      "Elhullatja, majd tavasszal újat növeszt",
       "Egész életében ugyanazt viseli",
+      "Elhullatja, majd tavasszal újat növeszt",
       "Kicseréli a nösténnyel",
-      "Fényesre csiszolja a kõhöz"
+      "Fényesre csiszolja a kőhöz"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "A szarvasok minden évben elhullatják agancsukat, és újat növesztenek."
     }
    ]
@@ -2986,142 +2997,146 @@
   {
    "id": "kor4_tm12",
    "pack": 9,
+   "curriculum": true,
    "title": "Tápláléklánc és egyensúly a természetben",
    "summary": "A növények és állatok láthatatlan láncszemekként kapcsolódnak össze: mindegyikük tápláléka egy másiknak.",
    "everyday": "A napfény növeszti a füvet, a füvet megeszi a mezei nyúl, a nyúlra pedig lecsap az ölyv.",
-   "explanation": "A tápláléklánc mindig a termelõkkel (zöld növényekkel) kezdõdik, amelyek a napfénybõl készítenek táplálékot. Õket követik a növényevõ fogyasztók (pl. hernyó, szarvas), rájuk vadásznak a ragadozók (pl. cinke, róka, sas). A lánc végén a lebontók (gombák, baktériumok, giliszták) állnak, akik a szerves maradványokat újra tápanyaggá alakítják a növények számára. Ha egy láncszem kiesik, felborulhat az erdei egyensúly.",
-   "example": "Tölgyfa makkja $\\rightarrow$ Erdei egér $\\rightarrow$ Erdei fülesbagoly. Ez egy klasszikus erdei tápláléklánc.",
-   "didYouKnow": "Ha egy erdõbõl eltûnnének a ragadozók (pl. a rókák és farkasok), a szarvasok és rágcsálók annyira elszaporodnának, hogy lerágnák az összes fiatal facsemetét!",
+   "explanation": "A tápláléklánc mindig a termelőkkel (zöld növényekkel) kezdődik, amelyek a napfényből készítenek táplálékot. Őket követik a növényevő fogyasztók (pl. hernyó, szarvas), rájuk vadásznak a ragadozók (pl. cinke, róka, sas). A lánc végén a lebontók (gombák, baktériumok, giliszták) állnak, akik a szerves maradványokat újra tápanyaggá alakítják a növények számára. Ha egy láncszem kiesik, felborulhat az erdei egyensúly.",
+   "example": "Tölgyfa makkja → Erdei egér → Erdei fülesbagoly. Ez egy klasszikus erdei tápláléklánc.",
+   "didYouKnow": "Ha egy erdőből eltűnnének a ragadozók (pl. a rókák és farkasok), a szarvasok és rágcsálók annyira elszaporodnának, hogy lerágnák az összes fiatal facsemetét!",
    "takeaways": [
-    "A tápláléklánc a növényekkel (termelõkkel) kezdõdik.",
-    "Növényevõk és ragadozók követik egymást.",
-    "A lebontók zárják a körforgást, termõvé téve a talajt."
+    "A tápláléklánc a növényekkel (termelőkkel) kezdődik.",
+    "Növényevők és ragadozók követik egymást.",
+    "A lebontók zárják a körforgást, termővé téve a talajt."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm12_q1",
-     "question": "Kik állnak mindig a táplálékláncok legelsõ helyén?",
+     "question": "Kik állnak mindig a táplálékláncok legelső helyén?",
      "options": [
       "Ragadozók",
-      "Zöld növények (termelõk)",
       "Lebontó gombák",
+      "Zöld növények (termelők)",
       "Nagyvadak"
      ],
-     "answer": 1,
-     "explanation": "A zöld növények a napfény energiáját felhasználva állítanak elõ szerves anyagot, õk a termelõk."
+     "answer": 2,
+     "explanation": "A zöld növények a napfény energiáját felhasználva állítanak elő szerves anyagot, ők a termelők."
     },
     {
      "id": "kor4_tm12_q2",
-     "question": "Melyik élõlény számít lebontónak a természetben?",
+     "question": "Melyik élőlény számít lebontónak a természetben?",
      "options": [
-      "Földigiliszta és gomba",
       "Gímszarvas",
       "Sas",
-      "Fakopáncs"
+      "Fakopáncs",
+      "Földigiliszta és gomba"
      ],
-     "answer": 0,
-     "explanation": "A giliszták és a gombák elhalt növényi részekkel táplálkoznak, és termõtalajjá bontják azokat."
+     "answer": 3,
+     "explanation": "A giliszták és a gombák elhalt növényi részekkel táplálkoznak, és termőtalajjá bontják azokat."
     }
    ]
   },
   {
    "id": "kor4_tm13",
    "pack": 9,
-   "title": "A mezõ és a rét élõvilága",
-   "summary": "Fák nélküli, napsütötte tájak, ahol fûfélék, szorgos rovarok, mezei futók és ragadozó madarak élnek.",
+   "curriculum": true,
+   "title": "A mező és a rét élővilága",
+   "summary": "Fák nélküli, napsütötte tájak, ahol fűfélék, szorgos rovarok, mezei futók és ragadozó madarak élnek.",
    "everyday": "Tavasszal a rét csupa szín: pipacsok, kamillák és pitypangok virágzanak, és ezerféle tücsök ciripelése hallatszik.",
-   "explanation": "A rétet és mezõt fõként lágyszárú növények és fûfélék borítják. Sok itt a gyógynövény (pl. cickafark, kamilla, mezei zsurló). Az állatoknak rejtõzködniük kell a nyílt terepen: a mezei nyúl és a fácán rejtõszínével olvad bele a száraz fûbe. A föld alatt ás a vakond és a védett ürge. A levegõben egerészölyvek és vércsék szitálnak (egyhelyben lebegnek a szélben), miközben pockokra vadásznak.",
+   "explanation": "A rétet és mezőt főként lágyszárú növények és fűfélék borítják. Sok itt a gyógynövény (pl. cickafark, kamilla, mezei zsurló). Az állatoknak rejtőzködniük kell a nyílt terepen: a mezei nyúl és a fácán rejtőszínével olvad bele a száraz fűbe. A föld alatt ás a vakond és a védett ürge. A levegőben egerészölyvek és vércsék szitálnak (egyhelyben lebegnek a szélben), miközben pockokra vadásznak.",
    "example": "A mezei nyúl nem ás üreget: a föld bemélyedésében lapul mozdulatlanul, bízva abban, hogy a róka nem veszi észre.",
    "didYouKnow": "A mezei pacsirta olyan magasra repül énekelve a rét felett, hogy a szemünkkel szinte alig látjuk, mégis tisztán hallani a csicsergését!",
    "takeaways": [
-    "Lágyszárúak és fûfélék uralják a napsütötte rétet.",
+    "Lágyszárúak és fűfélék uralják a napsütötte rétet.",
     "Jellegzetes állatok: mezei nyúl, ürge, fácán, tücsök.",
-    "Az egerészölyv a levegõbõl figyeli a rágcsálókat."
+    "Az egerészölyv a levegőből figyeli a rágcsálókat."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm13_q1",
-     "question": "Hogyan védekezik a mezei nyúl a ragadozók ellen a nyílt mezõn?",
+     "question": "Hogyan védekezik a mezei nyúl a ragadozók ellen a nyílt mezőn?",
      "options": [
       "Fára mászik",
-      "Rejtõszínével meglapul, vagy gyors cikcakkban menekül",
       "Barlangba bújik",
-      "Mérget lövell"
+      "Mérget lövell",
+      "Rejtőszínével meglapul, vagy gyors cikcakkban menekül"
      ],
-     "answer": 1,
-     "explanation": "Barnásszürke bundája miatt nehéz észrevenni a fûben, ha pedig felfedezik, akár 60 km/h-val is képes futni."
+     "answer": 3,
+     "explanation": "Barnásszürke bundája miatt nehéz észrevenni a fűben, ha pedig felfedezik, akár 60 km/h-val is képes futni."
     },
     {
      "id": "kor4_tm13_q2",
-     "question": "Melyik gyógynövény virágzik gyakran a réteken apró, sárga közepû fehér szirmokkal?",
+     "question": "Melyik gyógynövény virágzik gyakran a réteken apró, sárga közepű fehér szirmokkal?",
      "options": [
-      "Kamilla (orvosi székfû)",
       "Tölgyfa",
+      "Kamilla (orvosi székfű)",
       "Páfrány",
       "Csalán"
      ],
-     "answer": 0,
-     "explanation": "A kamilla kitûnõ gyulladáscsökkentõ tea alapanyaga, réteken és mezõkön vadon terem."
+     "answer": 1,
+     "explanation": "A kamilla kitűnő gyulladáscsökkentő tea alapanyaga, réteken és mezőkön vadon terem."
     }
    ]
   },
   {
    "id": "kor4_tm14",
    "pack": 9,
+   "curriculum": true,
    "title": "Haszonnövényeink a szántóföldön",
    "summary": "Az ember által termesztett növények, amelyek mindennapi kenyerünket, olajunkat és a háziállatok takarmányát adják.",
    "everyday": "A reggeli péksütemény lisztje a búzából, az étolaj a napraforgóból, a kristálycukor pedig a cukorrépából származik.",
-   "explanation": "A legfontosabb szántóföldi növények a gabonafélék: búza (a kenyér gabonája), rozs, árpa és kukorica. Száruk üreges bütykös szalmaszár, termésük a kalászban fejlõdõ szemtermés. Ipari növényünk a sárga tányérú napraforgó (étolaj) és a fehéres húsú cukorrépa. A háziállatok etetésére takarmánynövényeket vetnek, mint a lucerna és a silókukorica.",
-   "example": "A kombájn nyáron levágja a búzát, a szemeket a magtartályba gyûjti, a szárból pedig szalmabálát készít.",
-   "didYouKnow": "A napraforgó fiatal virága reggeltõl estig valóban követi a Nap járását az égen: keletrõl nyugat felé fordul a feje!",
+   "explanation": "A legfontosabb szántóföldi növények a gabonafélék: búza (a kenyér gabonája), rozs, árpa és kukorica. Száruk üreges bütykös szalmaszár, termésük a kalászban fejlődő szemtermés. Ipari növényünk a sárga tányérú napraforgó (étolaj) és a fehéres húsú cukorrépa. A háziállatok etetésére takarmánynövényeket vetnek, mint a lucerna és a silókukorica.",
+   "example": "A kombájn nyáron levágja a búzát, a szemeket a magtartályba gyűjti, a szárból pedig szalmabálát készít.",
+   "didYouKnow": "A napraforgó fiatal virága reggeltől estig valóban követi a Nap járását az égen: keletről nyugat felé fordul a feje!",
    "takeaways": [
     "Gabonák: búza, kukorica, árpa, rozs.",
-    "A búzából lisztet õrölnek a kenyérhez.",
+    "A búzából lisztet őrölnek a kenyérhez.",
     "Napraforgóból olaj, cukorrépából cukor készül."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm14_q1",
-     "question": "Melyik növénybõl õrlik a fehér lisztet mindennapi kenyerünkhöz?",
+     "question": "Melyik növényből őrlik a fehér lisztet mindennapi kenyerünkhöz?",
      "options": [
-      "Napraforgó",
       "Búza",
+      "Napraforgó",
       "Lucerna",
       "Repce"
      ],
-     "answer": 1,
-     "explanation": "A búza a legfontosabb kenyérgabona, a malomban finom lisztté õrlik a szemeit."
+     "answer": 0,
+     "explanation": "A búza a legfontosabb kenyérgabona, a malomban finom lisztté őrlik a szemeit."
     },
     {
      "id": "kor4_tm14_q2",
      "question": "Milyen szára van a búzaszálnak és a gabonaféléknek?",
      "options": [
       "Fás szár",
+      "Húsevő szár",
       "Bütykös szalmaszár",
-      "Húsevõ szár",
       "Kúszó inda"
      ],
-     "answer": 1,
-     "explanation": "A gabonák szára üreges, könnyû, mégis erõs szalmaszár, amit bütykök merevítenek."
+     "answer": 2,
+     "explanation": "A gabonák szára üreges, könnyű, mégis erős szalmaszár, amit bütykök merevítenek."
     }
    ]
   },
   {
    "id": "kor4_tm15",
    "pack": 9,
+   "curriculum": true,
    "title": "A vizek és vízpartok világa",
-   "summary": "Folyóink és tavaink partját nádasok és fûzfák szegélyezik, a vízben pedig gazdag állatvilág nyüzsög.",
+   "summary": "Folyóink és tavaink partját nádasok és fűzfák szegélyezik, a vízben pedig gazdag állatvilág nyüzsög.",
    "everyday": "A Balaton partján sétálva ringatózó nádszálakat, békabrekegést és a vízen úszó vadkacsákat figyelhetsz meg.",
-   "explanation": "A vízpartok növényei védik a partot a hullámveréstõl: a magas nád, a buzogányos gyékény és a sás. A mélyebb víz felszínén a gyönyörû fehér tündérrózsa és a vízitök levelei lebegnek. A víz alatt a hínár búvóhelyet ad a halaknak (ponty, csuka, harcsa). A part mentén fûz- és nyárfák hajolnak a víz fölé. A nádasban fészkel a nádirigó, a bölömbika és a récék.",
+   "explanation": "A vízpartok növényei védik a partot a hullámveréstől: a magas nád, a buzogányos gyékény és a sás. A mélyebb víz felszínén a gyönyörű fehér tündérrózsa és a vízitök levelei lebegnek. A víz alatt a hínár búvóhelyet ad a halaknak (ponty, csuka, harcsa). A part mentén fűz- és nyárfák hajolnak a víz fölé. A nádasban fészkel a nádirigó, a bölömbika és a récék.",
    "example": "A tündérrózsa levelei olyan viaszosak, hogy a rájuk hulló vízcseppek kis gyöngyökként gurulnak le róluk.",
-   "didYouKnow": "A gyékény barna 'buzogánya' valójában apró virágok ezreibõl áll, amelyek éretten vattaszerû puha szõrökké válnak, és a szél repíti el õket!",
+   "didYouKnow": "A gyékény barna 'buzogánya' valójában apró virágok ezreiből áll, amelyek éretten vattaszerű puha szőrökké válnak, és a szél repíti el őket!",
    "takeaways": [
-    "Partvédõ növények: nád, gyékény, fûzfa.",
-    "Vízben élõ halak: ponty, keszeg, csuka, harcsa.",
-    "A nádas számtalan madárfajnak nyújt biztonságos fészkelõhelyet."
+    "Partvédő növények: nád, gyékény, fűzfa.",
+    "Vízben élő halak: ponty, keszeg, csuka, harcsa.",
+    "A nádas számtalan madárfajnak nyújt biztonságos fészkelőhelyet."
    ],
    "readTime": 2,
    "quiz": [
@@ -3141,29 +3156,30 @@
      "id": "kor4_tm15_q2",
      "question": "Hogyan védi a partot a part menti nádas?",
      "options": [
-      "Megfékezi a hullámok romboló erejét",
       "Felforrósítja a vizet",
       "Elriasztja a halakat",
-      "Kiszárítja a medret"
+      "Kiszárítja a medret",
+      "Megfékezi a hullámok romboló erejét"
      ],
-     "answer": 0,
-     "explanation": "A sûrû nádszálak megtörik a hullámokat, és gyökereikkel erõsen összefogják a part talaját."
+     "answer": 3,
+     "explanation": "A sűrű nádszálak megtörik a hullámokat, és gyökereikkel erősen összefogják a part talaját."
     }
    ]
   },
   {
    "id": "kor4_tm16",
    "pack": 9,
+   "curriculum": true,
    "title": "A vizek szárnyas és négylábú vadjai",
-   "summary": "A vízpartok madarai és emlõsei speciális csõrrel, lábbal és bundával alkalmazkodtak a vízi élethez.",
-   "everyday": "A villanyoszlopok tetején kerepelõ fehér gólyákat és a Duna mentén bukdácsoló tőkés récéket mindenki ismeri.",
-   "explanation": "A vízimadarak teste tökéletesen alkalmazkodott a vízhez: a tőkés réce úszóhártyás lábával evez, zsíros tollazata sosem ázik át, és lemezes csõrével szûri ki a táplálékot a vízbõl. A fehér gólya hosszú lábú gázlómadár, hosszú piros csõrével békákra, halakra és pockokra vadászik. A vizek védett ragadozó emlõse az európai vidra, amely ujjai közötti úszóhártyájával és vízhatlan tömött bundájával villámgyorsan úszik a halak után.",
+   "summary": "A vízpartok madarai és emlősei speciális csőrrel, lábbal és bundával alkalmazkodtak a vízi élethez.",
+   "everyday": "A villanyoszlopok tetején kerepelő fehér gólyákat és a Duna mentén bukdácsoló tőkés récéket mindenki ismeri.",
+   "explanation": "A vízimadarak teste tökéletesen alkalmazkodott a vízhez: a tőkés réce úszóhártyás lábával evez, zsíros tollazata sosem ázik át, és lemezes csőrével szűri ki a táplálékot a vízből. A fehér gólya hosszú lábú gázlómadár, hosszú piros csőrével békákra, halakra és pockokra vadászik. A vizek védett ragadozó emlőse az európai vidra, amely ujjai közötti úszóhártyájával és vízhatlan tömött bundájával villámgyorsan úszik a halak után.",
    "example": "A gólya ősszel több ezer kilométert repül egészen Afrikáig, majd tavasszal pont ugyanabba a magyarországi fészekbe tér vissza.",
-   "didYouKnow": "A vidra bundája olyan rendkívül sûrû (egy négyzetcentiméteren 50 000 szõrszál van), hogy a hideg víz sosem éri el a bõrét!",
+   "didYouKnow": "A vidra bundája olyan rendkívül sűrű (egy négyzetcentiméteren 50 000 szőrszál van), hogy a hideg víz sosem éri el a bőrét!",
    "takeaways": [
-    "A réce úszóhártyás lábbal és lemezes csõrrel él a tavakon.",
+    "A réce úszóhártyás lábbal és lemezes csőrrel él a tavakon.",
     "A fehér gólya gázlómadár, Afrikába vonul télre.",
-    "A vidra védett vízi ragadozó emlõs."
+    "A vidra védett vízi ragadozó emlős."
    ],
    "readTime": 2,
    "quiz": [
@@ -3171,41 +3187,42 @@
      "id": "kor4_tm16_q1",
      "question": "Milyen szerve segíti a tőkés récét abban, hogy gyorsan evezzen a vízen?",
      "options": [
-      "Hosszú farktoll",
       "Ujjai közötti úszóhártya",
+      "Hosszú farktoll",
       "Éles karmok",
       "Hegyes pikkelyek"
      ],
-     "answer": 1,
-     "explanation": "A kacsák és récék lábujjait úszóhártya köti össze, ami lapátként mûködik a vízben."
+     "answer": 0,
+     "explanation": "A kacsák és récék lábujjait úszóhártya köti össze, ami lapátként működik a vízben."
     },
     {
      "id": "kor4_tm16_q2",
      "question": "Hova vonulnak a fehér gólyák a hideg téli hónapokban?",
      "options": [
-      "Afrikába",
-      "A sarki jégmezõkre",
+      "A sarki jégmezőkre",
       "A barlangokba aludni",
+      "Afrikába",
       "Dél-Amerikába"
      ],
-     "answer": 0,
-     "explanation": "A gólyák vándormadarak: augusztus végén elrepülnek a meleg Afrikába, ahol bõven találnak táplálékot."
+     "answer": 2,
+     "explanation": "A gólyák vándormadarak: augusztus végén elrepülnek a meleg Afrikába, ahol bőven találnak táplálékot."
     }
    ]
   },
   {
    "id": "kor4_tm17",
    "pack": 9,
+   "curriculum": true,
    "title": "A zöldséges- és gyümölcskert titkai",
-   "summary": "A kertekben friss zöldségek és zamatos gyümölcsök teremnek, miközben hasznos segítõtársak vigyázzák a termést.",
+   "summary": "A kertekben friss zöldségek és zamatos gyümölcsök teremnek, miközben hasznos segítőtársak vigyázzák a termést.",
    "everyday": "Egy saját kertben szedett roppanós paradicsom vagy édes szilva sokkal finomabb, mint a boltban vásárolt.",
-   "explanation": "A gyümölcsöket csoportosíthatjuk: csonthéjasok (szilva, cseresznye, barack - kemény maggal a közepén), almatermésûek (alma, körte - magházzal) és bogyósok (málna, eper, szõlõ). A zöldségeknél különbözõ növényi részeket eszünk: a sárgarépának a gyökerét, a salátának a levelét, a borsónak a magját, a paradicsomnak a bogyótermését. A kertben nem vagyunk egyedül: katicabogarak eszik a levéltetveket, a földigiliszták pedig lazítják a talajt.",
-   "example": "Amikor szilvát eszel, a húsos gyümölcs után a kemény csonthéjú maghoz érsz, amiben az igazi magocska rejtõzik.",
-   "didYouKnow": "Egyetlen katicabogár lárva és felnõtt korában akár több ezer kártékony levéltetvet is felfal, így a kertészek legjobb barátja!",
+   "explanation": "A gyümölcsöket csoportosíthatjuk: csonthéjasok (szilva, cseresznye, barack - kemény maggal a közepén), almatermésűek (alma, körte - magházzal) és bogyósok (málna, eper, szőlő). A zöldségeknél különböző növényi részeket eszünk: a sárgarépának a gyökerét, a salátának a levelét, a borsónak a magját, a paradicsomnak a bogyótermését. A kertben nem vagyunk egyedül: katicabogarak eszik a levéltetveket, a földigiliszták pedig lazítják a talajt.",
+   "example": "Amikor szilvát eszel, a húsos gyümölcs után a kemény csonthéjú maghoz érsz, amiben az igazi magocska rejtőzik.",
+   "didYouKnow": "Egyetlen katicabogár lárva és felnőtt korában akár több ezer kártékony levéltetvet is felfal, így a kertészek legjobb barátja!",
    "takeaways": [
-    "Gyümölcsfajták: csonthéjasok, almatermésûek, bogyósok.",
+    "Gyümölcsfajták: csonthéjasok, almatermésűek, bogyósok.",
     "Zöldségeknél más-más növényi részt (gyökér, levél, termés) fogyasztunk.",
-    "A katica és a földigiliszta hasznos kerti segítõtárs."
+    "A katica és a földigiliszta hasznos kerti segítőtárs."
    ],
    "readTime": 2,
    "quiz": [
@@ -3213,12 +3230,12 @@
      "id": "kor4_tm17_q1",
      "question": "Melyik gyümölcscsoportba tartozik a szilva és a cseresznye?",
      "options": [
-      "Almatermésûek",
-      "Csonthéjasok",
+      "Almatermésűek",
       "Bogyósok",
+      "Csonthéjasok",
       "Déligyümölcsök"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "A szilva, meggy és barack csonthéjas termés: a magot kemény, fás burok (csonthéj) védi."
     },
     {
@@ -3231,22 +3248,23 @@
       "A magját"
      ],
      "answer": 1,
-     "explanation": "A sárgarépa és a petrezselyem esetében a föld alatti raktározó fõgyökeret fogyasztjuk."
+     "explanation": "A sárgarépa és a petrezselyem esetében a föld alatti raktározó főgyökeret fogyasztjuk."
     }
    ]
   },
   {
    "id": "kor4_tm18",
    "pack": 9,
+   "curriculum": true,
    "title": "A komposztálás és az anyagok körforgása",
-   "summary": "A hervadt levelekbõl és konyhai zöldséghulladékból a természet erejével újra tápdús fekete föld, azaz komposzt lesz.",
-   "everyday": "Ha az almahéjat és a lehullott falevelet a komposztálóba dobod, jövõre szép virágföld lesz belõle a szobanövényeidnek.",
-   "explanation": "A természetben nincs szemét: ami elpusztul, abból új élet születik. A komposztálóba növényi konyhai hulladékot (almahéj, krumplihéj), kávézaccot, falevelet és lenyírt füvet tehetünk. Tilos viszont bele tenni mûanyagot, vegyszert, húst vagy fõtt ételmaradékot. A földben élõ mikrobák, gombák és giliszták néhány hónap alatt lebontják a szerves anyagokat, és morzsalékos, jó illatú humuszban gazdag virágföldet hoznak létre.",
+   "summary": "A hervadt levelekből és konyhai zöldséghulladékból a természet erejével újra tápdús fekete föld, azaz komposzt lesz.",
+   "everyday": "Ha az almahéjat és a lehullott falevelet a komposztálóba dobod, jövőre szép virágföld lesz belőle a szobanövényeidnek.",
+   "explanation": "A természetben nincs szemét: ami elpusztul, abból új élet születik. A komposztálóba növényi konyhai hulladékot (almahéj, krumplihéj), kávézaccot, falevelet és lenyírt füvet tehetünk. Tilos viszont bele tenni műanyagot, vegyszert, húst vagy főtt ételmaradékot. A földben élő mikrobák, gombák és giliszták néhány hónap alatt lebontják a szerves anyagokat, és morzsalékos, jó illatú humuszban gazdag virágföldet hoznak létre.",
    "example": "A kert sarkaiban álló fa komposztládában a giliszták fáradhatatlanul dolgoznak, átforgatva és megemésztve a száraz leveleket.",
    "didYouKnow": "A komposzt belsejében a lebontó baktériumok szorgos munkája miatt akár 50-60 Celsius-fokos meleg is keletkezhet!",
    "takeaways": [
     "A komposztálás szerves konyhai és kerti hulladékból készít tápdús földet.",
-    "Mûanyagot, fémet és húsmaradékot sosem szabad a komposztba tenni.",
+    "Műanyagot, fémet és húsmaradékot sosem szabad a komposztba tenni.",
     "A giliszták és mikrobák végzik a lebontást."
    ],
    "readTime": 2,
@@ -3255,17 +3273,17 @@
      "id": "kor4_tm18_q1",
      "question": "Mit szabad a kerti komposztálóba dobni?",
      "options": [
-      "Mûanyag flakont",
-      "Növényi hulladékot, gyümölcshéjat és falevelet",
+      "Műanyag flakont",
       "Elemeket és akkumulátorokat",
-      "Fém dobozokat"
+      "Fém dobozokat",
+      "Növényi hulladékot, gyümölcshéjat és falevelet"
      ],
-     "answer": 1,
-     "explanation": "Csak szerves, növényi eredetû dolgokat szabad komposztálni, mert a mikrobák csak ezeket tudják lebontani."
+     "answer": 3,
+     "explanation": "Csak szerves, növényi eredetű dolgokat szabad komposztálni, mert a mikrobák csak ezeket tudják lebontani."
     },
     {
      "id": "kor4_tm18_q2",
-     "question": "Milyen hasznos élõlény segít a legaktívabban a komposzt földdé alakításában?",
+     "question": "Milyen hasznos élőlény segít a legaktívabban a komposzt földdé alakításában?",
      "options": [
       "Földigiliszta",
       "Szúnyog",
@@ -3280,11 +3298,12 @@
   {
    "id": "kor4_tm19",
    "pack": 9,
+   "curriculum": true,
    "title": "Madárbarát kert és a téli madáretetés",
-   "summary": "Télen, amikor a hó befedi a tájat, apró magvakkal és madáretetõkkel megmenthetjük az itt telelõ énekesmadarakat.",
-   "everyday": "Képzeld el, hogy az ablakpárkányodra tett etetõbõl cinkék és zöldikék csipegetik a napraforgómagot pár centire tõled!",
-   "explanation": "Sok madár nálunk tölti a telet (pl. széncinege, kék cinege, mezei veréb, vörösbegy, feketerigó). Az etetést az elsõ fagyok beálltával (novemberben) kezdjük, és a tavasz beköszöntéig folyamatosan folytatni kell, mert a madarak megszokják a helyet. Adhatunk nekik fekete napraforgót, diót, almát és madárgolyót (faggyút). Soha ne adjunk nekik kenyeret, morzsát vagy sós szalonnát, mert az gyomorgyulladást okozhat náluk!",
-   "example": "A széncinege lábával megfogja a napraforgómagot a faágon, és erõs csõrével addig kopogtatja, míg szét nem pattan a héja.",
+   "summary": "Télen, amikor a hó befedi a tájat, apró magvakkal és madáretetőkkel megmenthetjük az itt telelő énekesmadarakat.",
+   "everyday": "Képzeld el, hogy az ablakpárkányodra tett etetőből cinkék és zöldikék csipegetik a napraforgómagot pár centire tőled!",
+   "explanation": "Sok madár nálunk tölti a telet (pl. széncinege, kék cinege, mezei veréb, vörösbegy, feketerigó). Az etetést az első fagyok beálltával (novemberben) kezdjük, és a tavasz beköszöntéig folyamatosan folytatni kell, mert a madarak megszokják a helyet. Adhatunk nekik fekete napraforgót, diót, almát és madárgolyót (faggyút). Soha ne adjunk nekik kenyeret, morzsát vagy sós szalonnát, mert az gyomorgyulladást okozhat náluk!",
+   "example": "A széncinege lábával megfogja a napraforgómagot a faágon, és erős csőrével addig kopogtatja, míg szét nem pattan a héja.",
    "didYouKnow": "Egy apró cinke téli hideg éjszakákon akár testsúlya 10%-át is elveszítheti csak azért, hogy melegen tartsa a testét – ezért reggel azonnal ennie kell!",
    "takeaways": [
     "Téli madáreleség: sótlan napraforgómag, dió, alma, cinkegolyó.",
@@ -3295,84 +3314,86 @@
    "quiz": [
     {
      "id": "kor4_tm19_q1",
-     "question": "Mit szabad adni a téli madáretetõben a cinkéknek?",
+     "question": "Mit szabad adni a téli madáretetőben a cinkéknek?",
      "options": [
       "Sózott szalonnát",
-      "Sótlan fekete napraforgómagot és almát",
       "Kenyérmorzsát",
-      "Csokoládét"
+      "Csokoládét",
+      "Sótlan fekete napraforgómagot és almát"
      ],
-     "answer": 1,
-     "explanation": "A sótlan olajos magvak (napraforgó, dió) és a gyümölcsök ideálisak a madaraknak, a só és a kenyér viszont megbetegíti õket."
+     "answer": 3,
+     "explanation": "A sótlan olajos magvak (napraforgó, dió) és a gyümölcsök ideálisak a madaraknak, a só és a kenyér viszont megbetegíti őket."
     },
     {
      "id": "kor4_tm19_q2",
-     "question": "Miért nem szabad abbahagyni az etetést a tél kellõs közepén, ha már elkezdtük?",
+     "question": "Miért nem szabad abbahagyni az etetést a tél kellős közepén, ha már elkezdtük?",
      "options": [
-      "Mert a madarak megszokják, és éhen halhatnak, ha üresen találják az etetõt",
+      "Mert a madarak megszokják, és éhen halhatnak, ha üresen találják az etetőt",
       "Mert a magok megromlanak",
       "Mert a szomszéd mérges lesz",
-      "Mert elolvad az etetõ"
+      "Mert elolvad az etető"
      ],
      "answer": 0,
-     "explanation": "A madarak számítanak a biztos táplálékra, és nagy hidegben nem biztos, hogy találnak máshol élelmet, mielõtt kihûlnének."
+     "explanation": "A madarak számítanak a biztos táplálékra, és nagy hidegben nem biztos, hogy találnak máshol élelmet, mielőtt kihűlnének."
     }
    ]
   },
   {
    "id": "kor4_tm20",
    "pack": 9,
+   "curriculum": true,
    "title": "Nemzeti parkjaink és a természetvédelem",
    "summary": "Magyarországon 10 nemzeti park óvja a különleges ritka növényeket, vadállatokat és a táj természeti kincseit.",
-   "everyday": "Amikor kirándulni mész a Bükkbe vagy a Balaton-felvidékre, táblák figyelmeztetnek: 'Védett terület! Ne térj le a kijelölt ösvényrõl!'",
-   "explanation": "A természetvédelem feladata, hogy megõrizze az élõhelyeket a jövõ generációknak. Hazánk legrégebbi nemzeti parkja a Hortobágyi (1973), a legnagyobb kiterjedésû a Bükki és a Duna–Dráva Nemzeti Park. A védett területeken szigorú szabályok érvényesek: tilos szemetelni, tilos virágot letépni, hangoskodni, és kutyát csak pórázon szabad sétáltatni. Számos állat (pl. parlagi sas, vidra, barna medve) és növény (pl. tavaszi hérics, kosborok) szigorúan védett eszmei értékkel bír.",
+   "everyday": "Amikor kirándulni mész a Bükkbe vagy a Balaton-felvidékre, táblák figyelmeztetnek: 'Védett terület! Ne térj le a kijelölt ösvényről!'",
+   "explanation": "A természetvédelem feladata, hogy megőrizze az élőhelyeket a jövő generációknak. Hazánk legrégebbi nemzeti parkja a Hortobágyi (1973), a legnagyobb kiterjedésű a Bükki és a Duna–Dráva Nemzeti Park. A védett területeken szigorú szabályok érvényesek: tilos szemetelni, tilos virágot letépni, hangoskodni, és kutyát csak pórázon szabad sétáltatni. Számos állat (pl. parlagi sas, vidra, barna medve) és növény (pl. tavaszi hérics, kosborok) szigorúan védett eszmei értékkel bír.",
    "example": "Ha kirándulás közben egy ritka orchideát látsz, ne tépd le, hanem készíts róla egy szép fotót!",
    "didYouKnow": "A parlagi sas hazánk egyik legféltettebb madara: eszmei értéke 1 000 000 forint, ami azt jelenti, hogy a törvény óriási büntetéssel védi!",
    "takeaways": [
-    "Magyarországon 10 nemzeti park mûködik.",
-    "Legelsõ nemzeti parkunk a Hortobágyi Nemzeti Park.",
+    "Magyarországon 10 nemzeti park működik.",
+    "Legelső nemzeti parkunk a Hortobágyi Nemzeti Park.",
     "Védett területen mindig a kijelölt turistaúton maradjunk!"
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm20_q1",
-     "question": "Melyik volt Magyarország legelsõ nemzeti parkja?",
+     "question": "Melyik volt Magyarország legelső nemzeti parkja?",
      "options": [
       "Bükki Nemzeti Park",
       "Hortobágyi Nemzeti Park",
-      "Fertõ-Hanság Nemzeti Park",
+      "Fertő-Hanság Nemzeti Park",
       "Aggteleki Nemzeti Park"
      ],
      "answer": 1,
-     "explanation": "A Hortobágyi Nemzeti Parkot 1973-ban alapították elsõként a puszta és az ottani pásztorhagyományok védelmére."
+     "explanation": "A Hortobágyi Nemzeti Parkot 1973-ban alapították elsőként a puszta és az ottani pásztorhagyományok védelmére."
     },
     {
      "id": "kor4_tm20_q2",
      "question": "Szabad-e védett vadvirágot letépni egy nemzeti parkban?",
      "options": [
       "Igen, ha hazavisszük vázába",
+      "Csak ha sok van belőle",
       "Nem, a természetben kell hagyni, mert védett és büntetés jár érte",
-      "Csak ha sok van belõle",
       "Csak vasárnap"
      ],
-     "answer": 1,
-     "explanation": "A védett növényeket tilos leszedni, meg kell õriznünk õket a természetben!"
+     "answer": 2,
+     "explanation": "A védett növényeket tilos leszedni, meg kell őriznünk őket a természetben!"
     }
    ]
   },
   {
    "id": "kor4_tm21",
    "pack": 9,
-   "title": "Szelektív hulladékgyûjtés és újrahasznosítás",
-   "summary": "Ha a szemetet anyaga szerint különválogatjuk, értékes alapanyag lesz belõle, megmentve az erdõket és az energiát.",
-   "everyday": "Nézd meg otthon a színes kukákat: sárga a mûanyagnak és fémnek, kék a papírnak, fehér és zöld az üvegnek.",
-   "explanation": "A hulladék nem szemét, ha újrahasznosítjuk! A kék kukába újságokat, füzeteket, kartondobozokat dobunk (ezekbõl újra papír lesz, és kevesebb fát kell kivágni). A sárga kukába mennek az üdítõs PET-palackok és a kimosott konzervdobozok (ezekbõl polár pulóver vagy új bicikliváz is készülhet). A veszélyes hulladékot (elem, gyógyszer, régi telefon) külön gyûjtõpontra kell vinni, mert mérgezik a talajvizet.",
-   "example": "Körülbelül 27 darab újrahasznosított mûanyag palackból pontosan egy meleg, puha téli polár pulóver készíthetõ!",
-   "didYouKnow": "Egy eldobott mûanyag palack a természetben akár 450-500 évig sem bomlik le teljesen, míg újrahasznosítva hetek alatt új tárgy válik belõle!",
+   "curriculum": true,
+   "title": "Szelektív hulladékgyűjtés és újrahasznosítás",
+   "summary": "Ha a szemetet anyaga szerint különválogatjuk, értékes alapanyag lesz belőle, megmentve az erdőket és az energiát.",
+   "everyday": "Nézd meg otthon a színes kukákat: sárga a műanyagnak és fémnek, kék a papírnak, fehér és zöld az üvegnek.",
+   "explanation": "A hulladék nem szemét, ha újrahasznosítjuk! A kék kukába újságokat, füzeteket, kartondobozokat dobunk (ezekből újra papír lesz, és kevesebb fát kell kivágni). A sárga kukába mennek az üdítős PET-palackok és a kimosott konzervdobozok (ezekből polár pulóver vagy új bicikliváz is készülhet). A veszélyes hulladékot (elem, gyógyszer, régi telefon) külön gyűjtőpontra kell vinni, mert mérgezik a talajvizet.",
+   "example": "Körülbelül 27 darab újrahasznosított műanyag palackból pontosan egy meleg, puha téli polár pulóver készíthető!",
+   "didYouKnow": "Egy eldobott műanyag palack a természetben akár 450-500 évig sem bomlik le teljesen, míg újrahasznosítva hetek alatt új tárgy válik belőle!",
    "takeaways": [
-    "Kék kuka = papír, sárga kuka = mûanyag és fém, zöld/fehér = üveg.",
-    "Az újrahasznosítás kíméli a Föld erõforrásait.",
+    "Kék kuka = papír, sárga kuka = műanyag és fém, zöld/fehér = üveg.",
+    "Az újrahasznosítás kíméli a Föld erőforrásait.",
     "Az elemeket sosem szabad a sima kukába dobni!"
    ],
    "readTime": 2,
@@ -3387,35 +3408,36 @@
       "Zöld kuka"
      ],
      "answer": 1,
-     "explanation": "A kék színû gyûjtõedénybe gyûjtjük a papírhulladékot."
+     "explanation": "A kék színű gyűjtőedénybe gyűjtjük a papírhulladékot."
     },
     {
      "id": "kor4_tm21_q2",
      "question": "Hova kell vinni a lemerült ceruzaelemeket?",
      "options": [
       "A kommunális kukába",
-      "Külön veszélyeshulladék-gyûjtõbe (pl. iskolákban, boltokban)",
       "A patak partjára",
-      "A papírgyûjtõbe"
+      "A papírgyűjtőbe",
+      "Külön veszélyeshulladék-gyűjtőbe (pl. iskolákban, boltokban)"
      ],
-     "answer": 1,
-     "explanation": "A nehézfémeket tartalmazó elemeket a boltokban vagy iskolákban elhelyezett külön elemgyûjtõ dobozokba kell dobni."
+     "answer": 3,
+     "explanation": "A nehézfémeket tartalmazó elemeket a boltokban vagy iskolákban elhelyezett külön elemgyűjtő dobozokba kell dobni."
     }
    ]
   },
   {
    "id": "kor4_tm22",
    "pack": 9,
+   "curriculum": true,
    "title": "A víz körforgása a természetben",
-   "summary": "A víz állandó körforgásban van a Földön: párolog, felhõvé áll össze, lehull csapadékként, majd visszajut a tengerekbe.",
-   "everyday": "Amikor egy tócsa felszárad a járdán a napsütésben, a víz nem tûnt el, hanem láthatatlan gõzzé vált az ég felé.",
-   "explanation": "A Nap melege felmelegíti az óceánok, tavak és a talaj vizét, ami gõzként felszáll a levegõbe (párolgás). A magasban a hideg levegõ hatására a vízgõz apró cseppekké hûl le (lecsapódás), és felhõket alkot. Amikor a cseppek túl nehezek lesznek, csapadékként (esõ, télen hó vagy jég) visszahullanak a földre. A víz egy része beszivárog a talajba (talajvíz), más része patakokba, folyókba folyik, és végül visszatér a tengerekbe.",
-   "example": "Forralj vizet egy lábasban fedõ alatt: a fedõ belsõ felén megjelenõ vízcseppek pontosan úgy keletkeznek, mint a felhõk az égen!",
-   "didYouKnow": "Ugyanazt a vizet isszuk ma, amit egykor a dinoszauruszok ittak évmilliókkal ezelõtt, mert a Föld vízkészlete zárt körforgásban kering!",
+   "summary": "A víz állandó körforgásban van a Földön: párolog, felhővé áll össze, lehull csapadékként, majd visszajut a tengerekbe.",
+   "everyday": "Amikor egy tócsa felszárad a járdán a napsütésben, a víz nem tűnt el, hanem láthatatlan gőzzé vált az ég felé.",
+   "explanation": "A Nap melege felmelegíti az óceánok, tavak és a talaj vizét, ami gőzként felszáll a levegőbe (párolgás). A magasban a hideg levegő hatására a vízgőz apró cseppekké hűl le (lecsapódás), és felhőket alkot. Amikor a cseppek túl nehezek lesznek, csapadékként (eső, télen hó vagy jég) visszahullanak a földre. A víz egy része beszivárog a talajba (talajvíz), más része patakokba, folyókba folyik, és végül visszatér a tengerekbe.",
+   "example": "Forralj vizet egy lábasban fedő alatt: a fedő belső felén megjelenő vízcseppek pontosan úgy keletkeznek, mint a felhők az égen!",
+   "didYouKnow": "Ugyanazt a vizet isszuk ma, amit egykor a dinoszauruszok ittak évmilliókkal ezelőtt, mert a Föld vízkészlete zárt körforgásban kering!",
    "takeaways": [
-    "A körforgás lépései: párolgás $\\rightarrow$ lecsapódás (felhõk) $\\rightarrow$ csapadék $\\rightarrow$ lefolyás.",
-    "Csapadékfajták: esõ, hó, jégesõ, ónos esõ, harmat, dér.",
-    "A víz sosem vész el a Földrõl, csak állandóan alakot vált."
+    "A körforgás lépései: párolgás → lecsapódás (felhők) → csapadék → lefolyás.",
+    "Csapadékfajták: eső, hó, jégeső, ónos eső, harmat, dér.",
+    "A víz sosem vész el a Földről, csak állandóan alakot vált."
    ],
    "readTime": 2,
    "quiz": [
@@ -3424,88 +3446,90 @@
      "question": "Mi történik a vízzel, amikor a Nap heve melegíti a tavak felszínét?",
      "options": [
       "Megfagy",
-      "Elpárolog és vízgõzzé alakul",
-      "Eltûnik a világûrbõl",
+      "Eltűnik a világűrből",
+      "Elpárolog és vízgőzzé alakul",
       "Olajjá válik"
      ],
-     "answer": 1,
-     "explanation": "A meleg hatására a folyékony víz láthatatlan légnemû gázzá, azaz vízgõzzé alakul és felszáll."
+     "answer": 2,
+     "explanation": "A meleg hatására a folyékony víz láthatatlan légnemű gázzá, azaz vízgőzzé alakul és felszáll."
     },
     {
      "id": "kor4_tm22_q2",
-     "question": "Milyen folyamat során keletkeznek a felhõk a magasban?",
+     "question": "Milyen folyamat során keletkeznek a felhők a magasban?",
      "options": [
-      "Lecsapódás (a hidegben a gõz apró cseppekké áll össze)",
+      "Lecsapódás (a hidegben a gőz apró cseppekké áll össze)",
       "Égés",
       "Fagyasztás",
       "Olvadás"
      ],
      "answer": 0,
-     "explanation": "A felszálló vízgõz a hûvös magas légkörben lecsapódik, azaz apró vízcseppekké és jégkristályokká válik."
+     "explanation": "A felszálló vízgőz a hűvös magas légkörben lecsapódik, azaz apró vízcseppekké és jégkristályokká válik."
     }
    ]
   },
   {
    "id": "kor4_tm23",
    "pack": 9,
+   "curriculum": true,
    "title": "A talaj: lábunk alatti kincs",
-   "summary": "A talaj a Föld legfelsõ, termékeny rétege, amely élelmet ad a növényeknek és ezermilliárd apró élõlénynek nyújt otthont.",
-   "everyday": "Ha egy marék kerti földet a kezedbe veszel, érzed a hûvös, puha, illatos anyagot, amibõl az összes virág és fa táplálkozik.",
-   "explanation": "A talaj évszázadok alatt alakul ki a kõzetek aprózódásából és az elpusztult növényekbõl képzõdõ humuszból. A humusz sötét színû, tápanyagban gazdag szerves anyag. A talajban víz, levegõ és szemcsék (homok, agyag) találhatók. Hazánk legértékesebb talaja a sötétbarna mezõségi talaj (csernozjom), amely az Alföldön kiváló termést biztosít a búzának és kukoricának. Óvnunk kell a talajt a vegyszerektõl és a széleróziótól!",
-   "example": "A növények a gyökereiken lévõ hajszálgyökerekkel szívják fel a talaj szemcséi közé szorult vizet és ásványi sókat.",
-   "didYouKnow": "Egyetlen teáskanálnyi jó minõségû kerti talajban több apró élõ mikroorganizmus lakik, mint ahány ember él az egész Földön!",
+   "summary": "A talaj a Föld legfelső, termékeny rétege, amely élelmet ad a növényeknek és ezermilliárd apró élőlénynek nyújt otthont.",
+   "everyday": "Ha egy marék kerti földet a kezedbe veszel, érzed a hűvös, puha, illatos anyagot, amiből az összes virág és fa táplálkozik.",
+   "explanation": "A talaj évszázadok alatt alakul ki a kőzetek aprózódásából és az elpusztult növényekből képződő humuszból. A humusz sötét színű, tápanyagban gazdag szerves anyag. A talajban víz, levegő és szemcsék (homok, agyag) találhatók. Hazánk legértékesebb talaja a sötétbarna mezőségi talaj (csernozjom), amely az Alföldön kiváló termést biztosít a búzának és kukoricának. Óvnunk kell a talajt a vegyszerektől és a széleróziótól!",
+   "example": "A növények a gyökereiken lévő hajszálgyökerekkel szívják fel a talaj szemcséi közé szorult vizet és ásványi sókat.",
+   "didYouKnow": "Egyetlen teáskanálnyi jó minőségű kerti talajban több apró élő mikroorganizmus lakik, mint ahány ember él az egész Földön!",
    "takeaways": [
-    "A talaj kõzetmálladékból, humuszból, levegõbõl és vízbõl áll.",
+    "A talaj kőzetmálladékból, humuszból, levegőből és vízből áll.",
     "A humusz adja a talaj termékenységét.",
-    "Hazánk legtermékenyebb talaja a mezõségi talaj (fekete föld)."
+    "Hazánk legtermékenyebb talaja a mezőségi talaj (fekete föld)."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm23_q1",
-     "question": "Mi az a sötét színû, szerves anyag a talajban, ami a termékenységet biztosítja?",
+     "question": "Mi az a sötét színű, szerves anyag a talajban, ami a termékenységet biztosítja?",
      "options": [
-      "Mészkõ",
-      "Humusz",
+      "Mészkő",
       "Kavics",
+      "Humusz",
       "Homok"
      ],
-     "answer": 1,
-     "explanation": "A humusz az elhalt növényi és állati részek lebomlásából keletkezõ, tápanyagokban leggazdagabb talajalkotó."
+     "answer": 2,
+     "explanation": "A humusz az elhalt növényi és állati részek lebomlásából keletkező, tápanyagokban leggazdagabb talajalkotó."
     },
     {
      "id": "kor4_tm23_q2",
      "question": "Miért van szüksége a talajlakó állatoknak és a növények gyökereinek arra, hogy laza legyen a föld?",
      "options": [
-      "Hogy levegõhöz és vízhez jussanak",
+      "Hogy levegőhöz és vízhez jussanak",
       "Hogy elszaladhassanak",
-      "Hogy ne süsse õket a Nap",
+      "Hogy ne süsse őket a Nap",
       "Hogy kifolyjon a víz"
      ],
      "answer": 0,
-     "explanation": "A laza talaj pórusaiban levegõ és nedvesség kering, amire a gyökereknek és élõlényeknek szükségük van a légzéshez."
+     "explanation": "A laza talaj pórusaiban levegő és nedvesség kering, amire a gyökereknek és élőlényeknek szükségük van a légzéshez."
     }
    ]
   },
   {
    "id": "kor4_tm24",
    "pack": 9,
-   "title": "Idõjárási elemek és a mérésük",
-   "summary": "A légkör pillanatnyi állapota az idõjárás, amelyet hõmérséklettel, széllel, csapadékkal és felhõzettel írunk le.",
-   "everyday": "Reggel kinézel az ablakon: felveszed a kabátot, mert a hõmérõ csak 8 fokot mutat, és viszel esernyõt, mert borús az ég.",
-   "explanation": "Az idõjárási elemeket mûszerekkel mérjük a meteorológiai állomásokon: 1. Hõmérséklet: Celsius-fokban (°C) mérjük hõmérõvel. 2. Csapadék mennyisége: milliméterben (mm) mérjük csapadékmérõ edénnyel (1 mm esõ = 1 liter víz négyzetméterenként). 3. Szél sebessége és iránya: szélmérõvel és szélkakassal. 4. Légnyomás: barométerrel. A napi elõrejelzés segít a gazdáknak, pilótáknak és nekünk is felöltözni.",
-   "example": "Ha a hõmérõ higanyszála a nulla fok alá süllyed, a lehulló esõcseppek helyett már hópelyhek szállingóznak.",
+   "curriculum": true,
+   "title": "Időjárási elemek és a mérésük",
+   "summary": "A légkör pillanatnyi állapota az időjárás, amelyet hőmérséklettel, széllel, csapadékkal és felhőzettel írunk le.",
+   "everyday": "Reggel kinézel az ablakon: felveszed a kabátot, mert a hőmérő csak 8 fokot mutat, és viszel esernyőt, mert borús az ég.",
+   "explanation": "Az időjárási elemeket műszerekkel mérjük a meteorológiai állomásokon: 1. Hőmérséklet: Celsius-fokban (°C) mérjük hőmérővel. 2. Csapadék mennyisége: milliméterben (mm) mérjük csapadékmérő edénnyel (1 mm eső = 1 liter víz négyzetméterenként). 3. Szél sebessége és iránya: szélmérővel és szélkakassal. 4. Légnyomás: barométerrel. A napi előrejelzés segít a gazdáknak, pilótáknak és nekünk is felöltözni.",
+   "example": "Ha a hőmérő higanyszála a nulla fok alá süllyed, a lehulló esőcseppek helyett már hópelyhek szállingóznak.",
    "didYouKnow": "A hópihék mind hatágú jégcsillagok, de a világon még soha senki nem talált két teljesen egyforma formájú hópelyhet!",
    "takeaways": [
-    "Fõ idõjárási elemek: hõmérséklet, csapadék, szél, légnyomás.",
-    "A hõmérsékletet Celsius-fokban (°C) mérjük.",
+    "Fő időjárási elemek: hőmérséklet, csapadék, szél, légnyomás.",
+    "A hőmérsékletet Celsius-fokban (°C) mérjük.",
     "A csapadék mennyiségét milliméterben fejezzük ki."
    ],
    "readTime": 2,
    "quiz": [
     {
      "id": "kor4_tm24_q1",
-     "question": "Milyen mértékegységben mérjük a levegõ hõmérsékletét Magyarországon?",
+     "question": "Milyen mértékegységben mérjük a levegő hőmérsékletét Magyarországon?",
      "options": [
       "Kilogramm",
       "Celsius-fok (°C)",
@@ -3513,33 +3537,34 @@
       "Kilométer"
      ],
      "answer": 1,
-     "explanation": "Hazánkban és Európában a Celsius-skála használatos a hõmérséklet megadására."
+     "explanation": "Hazánkban és Európában a Celsius-skála használatos a hőmérséklet megadására."
     },
     {
      "id": "kor4_tm24_q2",
-     "question": "Mit mérnek a csapadékmérõ edénnyel?",
+     "question": "Mit mérnek a csapadékmérő edénnyel?",
      "options": [
       "A szél erejét",
-      "A lehullott esõ vagy hó mennyiségét milliméterben",
-      "A felhõk magasságát",
-      "A napfényes órák számát"
+      "A felhők magasságát",
+      "A napfényes órák számát",
+      "A lehullott eső vagy hó mennyiségét milliméterben"
      ],
-     "answer": 1,
-     "explanation": "A csapadékmérõ megmutatja, hogy hány milliméternyi víz gyûlt össze a földfelszínen."
+     "answer": 3,
+     "explanation": "A csapadékmérő megmutatja, hogy hány milliméternyi víz gyűlt össze a földfelszínen."
     }
    ]
   },
   {
    "id": "kor4_tm25",
    "pack": 9,
+   "curriculum": true,
    "title": "Egészségünk és az érzékszerveink védelme",
    "summary": "Öt érzékszervünk – látás, hallás, szaglás, ízlelés, tapintás – kapcsol össze a külvilággal, vigyáznunk kell rájuk!",
    "everyday": "Látod a tankönyv színes képeit, hallod a tanító néni hangját, és érzed a finom kakaó illatát az uzsonnás dobozból.",
-   "explanation": "Érzékszerveink: szem (látás), fül (hallás), orr (szaglás), nyelv (ízlelés), bõr (tapintás, hideg-meleg érzékelés). Védelmük kulcsfontosságú a tanuláshoz és a mindennapokhoz: tanuláskor mindig legyen megfelelõ fény (lehetõleg balról jövõ természetes fény), ne nézzük túl közelrõl a képernyõt, és tartsunk 20 percenként szempihentetõ szünetet. A fülünket óvjuk a túlzott hangos zenétõl (fülhallgató), a bõrünket pedig erõs napsütésben naptejjel és sapkával.",
-   "example": "A 20-20-20 szabály szerint minden 20 perc képernyõnézés után 20 másodpercig nézz a távolba (legalább 6 méterre), hogy ellazuljanak a szemizmok.",
-   "didYouKnow": "A szemünkben lévõ lencsét apró izmok mozgatják oda-vissza a másodperc törtrésze alatt, hogy élesen lásd a közelebbi könyvet és a távoli táblát is!",
+   "explanation": "Érzékszerveink: szem (látás), fül (hallás), orr (szaglás), nyelv (ízlelés), bőr (tapintás, hideg-meleg érzékelés). Védelmük kulcsfontosságú a tanuláshoz és a mindennapokhoz: tanuláskor mindig legyen megfelelő fény (lehetőleg balról jövő természetes fény), ne nézzük túl közelről a képernyőt, és tartsunk 20 percenként szempihentető szünetet. A fülünket óvjuk a túlzott hangos zenétől (fülhallgató), a bőrünket pedig erős napsütésben naptejjel és sapkával.",
+   "example": "A 20-20-20 szabály szerint minden 20 perc képernyőnézés után 20 másodpercig nézz a távolba (legalább 6 méterre), hogy ellazuljanak a szemizmok.",
+   "didYouKnow": "A szemünkben lévő lencsét apró izmok mozgatják oda-vissza a másodperc törtrésze alatt, hogy élesen lásd a közelebbi könyvet és a távoli táblát is!",
    "takeaways": [
-    "5 érzékszerv: szem, fül, orr, nyelv, bõr.",
+    "5 érzékszerv: szem, fül, orr, nyelv, bőr.",
     "Tanuláskor ügyelj a jó megvilágításra és a szempihentetésre.",
     "Óvd a hallásodat a túl hangos fülhallgató használatától!"
    ],
@@ -3547,26 +3572,26 @@
    "quiz": [
     {
      "id": "kor4_tm25_q1",
-     "question": "Hány fõ érzékszervünk van?",
+     "question": "Hány fő érzékszervünk van?",
      "options": [
       "Három",
-      "Öt (szem, fül, orr, nyelv, bõr)",
+      "Öt (szem, fül, orr, nyelv, bőr)",
       "Tíz",
-      "Kettõ"
+      "Kettő"
      ],
      "answer": 1,
-     "explanation": "Öt fõ érzékszervünk a szem (látás), fül (hallás), orr (szaglás), nyelv (ízlelés) és bõr (tapintás)."
+     "explanation": "Öt fő érzékszervünk a szem (látás), fül (hallás), orr (szaglás), nyelv (ízlelés) és bőr (tapintás)."
     },
     {
      "id": "kor4_tm25_q2",
-     "question": "Melyik szabály segít megvédeni a szemedet a képernyõ fárasztó hatásától?",
+     "question": "Melyik szabály segít megvédeni a szemedet a képernyő fárasztó hatásától?",
      "options": [
-      "A 20-20-20 szabály (20 percenként 20 mp távolba nézés)",
       "Sötétben olvasás",
       "Nagyon közel hajolás a monitorhoz",
-      "Soha ne pislogj"
+      "Soha ne pislogj",
+      "A 20-20-20 szabály (20 percenként 20 mp távolba nézés)"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "A 20-20-20 szabály segít a szemizmok ellazításában a monitoros tanulás közben."
     }
    ]
