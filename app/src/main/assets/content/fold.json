@@ -1,0 +1,2837 @@
+{
+ "category": "EARTH",
+ "cards": [
+  {
+   "id": "ear_b01",
+   "pack": 0,
+   "title": "A Föld belseje",
+   "summary": "A Föld belseje rétegekből áll: kívül a vékony földkéreg, alatta a földköpeny, a közepén pedig a forró külső és belső mag.",
+   "everyday": "Ha kettévágsz egy őszibarackot, három részt látsz: a vékony héjat, a puha gyümölcshúst és a kemény magot. A Föld belseje is hasonlóan rétegekből épül fel, csak abba senki nem tud belenézni.",
+   "explanation": "A legkülső réteg a szilárd földkéreg, ezen élünk. Vastagsága az óceánok alatt csak 5–10 km, a kontinensek alatt átlagosan 30–40 km, a magas hegyek alatt még több. Alatta húzódik a csaknem 2900 km vastag földköpeny, amelynek forró kőzete szilárd, mégis nagyon lassan, évmilliók alatt áramolni képes. A Föld közepén van a főleg vasból és nikkelből álló mag. A külső mag folyékony, a belső mag viszont szilárd, mert hatalmas nyomás préseli össze, pedig több ezer fokos. A Föld középpontja körülbelül 6370 km mélyen van, a legmélyebb fúrás azonban csak körülbelül 12 km-ig jutott, vagyis még a kérget sem fúrta át.",
+   "example": "Mennyire mély a 12 km-es fúrás a Föld méretéhez képest? 6370 : 12 ≈ 530, vagyis a középpontig nagyjából 530-szor ilyen mélyre kellene fúrni. Ha a Föld közepéig vezető út egy 10 méter hosszú folyosó lenne, a legmélyebb fúrás alig 2 centimétert érne benne.",
+   "didYouKnow": "Honnan tudjuk, mi van odalent, ha senki sem járt ott? A földrengések hullámai másképp haladnak át a szilárd és a folyékony rétegeken, a tudósok ezekből a hullámokból rajzolták meg a Föld belsejének képét.",
+   "takeaways": [
+    "Rétegek: földkéreg, földköpeny, külső mag, belső mag.",
+    "A külső mag folyékony, a belső mag szilárd.",
+    "A legmélyebb fúrás kb. 12 km, a kérget sem érte át."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b01_q1",
+     "question": "Melyik a Föld legkülső, szilárd rétege, amelyen élünk?",
+     "options": [
+      "a földköpeny",
+      "a külső mag",
+      "a földkéreg",
+      "a belső mag"
+     ],
+     "answer": 2,
+     "explanation": "A földkéreg a Föld legkülső, szilárd rétege, ezen vannak a kontinensek és az óceánok."
+    },
+    {
+     "id": "ear_b01_q2",
+     "question": "Egy osztálytársad azt mondja, hogy ha elég mélyre ásna a kertben, eljutna a Föld magjáig. Miért nem lehetséges ez?",
+     "options": [
+      "mert a mag több ezer kilométer mélyen van",
+      "mert a kéreg alatt hatalmas üreg tátong",
+      "mert a mag csak a sarkok alatt található",
+      "mert a magot vastag jégréteg védi"
+     ],
+     "answer": 0,
+     "explanation": "A mag körülbelül 2900 km mélyen kezdődik, a legmélyebb fúrás is csak kb. 12 km-ig jutott."
+    }
+   ]
+  },
+  {
+   "id": "ear_b02",
+   "pack": 0,
+   "title": "Vándorló kontinensek",
+   "summary": "A kontinensek óriási kőzetlemezeken ülnek, amelyek évente néhány centimétert vándorolnak.",
+   "everyday": "Nézd meg a földgömbön Dél-Amerika keleti és Afrika nyugati partját! Úgy illenek egymáshoz, mint két kirakósdarab. Ez nem véletlen: valaha tényleg összeértek.",
+   "explanation": "A földkéreg nem egyetlen darab, hanem nagy kőzetlemezekből áll, mint egy megrepedt, de egyben maradt tojáshéj. A lemezek a forró, lassan áramló földköpenyen mozognak, évente néhány centiméterrel, nagyjából olyan gyorsan, ahogy a körmöd nő. Körülbelül 300 millió évvel ezelőtt a mai kontinensek egyetlen hatalmas őskontinensben, a Pangeában álltak össze. A Pangea körülbelül 200 millió éve kezdett széttöredezni, a darabjai pedig lassan a mai helyükre vándoroltak. A kontinensvándorlás gondolatát Alfred Wegener német tudós vetette fel több mint száz évvel ezelőtt. A vándorlás ma is tart: az Atlanti-óceán például évről évre egy kicsit szélesebb lesz.",
+   "example": "Az Atlanti-óceán évente nagyjából 2–3 centiméterrel szélesedik. Számoljunk 2 centiméterrel! 100 év alatt ez 200 cm, vagyis 2 méter. Egymillió év alatt már 20 kilométer, 100 millió év alatt pedig 2000 kilométer. Így lett egy keskeny repedésből hatalmas óceán.",
+   "didYouKnow": "Ugyanannak a kis vízi hüllőnek, a Mesosaurusnak a kövületeit Dél-Amerikában és Afrikában is megtalálták. Az óceánt nem úszhatta át, tehát a két kontinens egykor összeért.",
+   "takeaways": [
+    "A földkéreg mozgó kőzetlemezekből áll.",
+    "A lemezek évente néhány centimétert mozdulnak el.",
+    "Egykor minden kontinens a Pangeában volt együtt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b02_q1",
+     "question": "Mi volt a neve annak az őskontinensnek, amelyben egykor minden szárazföld együtt volt?",
+     "options": [
+      "Atlantisz",
+      "Eurázsia",
+      "Antarktisz",
+      "Pangea"
+     ],
+     "answer": 3,
+     "explanation": "A Pangea körülbelül 200 millió éve kezdett széttöredezni a mai kontinensekre."
+    },
+    {
+     "id": "ear_b02_q2",
+     "question": "Ha egy kőzetlemez évente 3 centimétert mozdul el, mekkora utat tesz meg 100 év alatt?",
+     "options": [
+      "30 centimétert",
+      "3 métert",
+      "300 métert",
+      "3 kilométert"
+     ],
+     "answer": 1,
+     "explanation": "100 · 3 cm = 300 cm, ami 3 méter: lassú, de évmilliók alatt óriási út lesz belőle."
+    }
+   ]
+  },
+  {
+   "id": "ear_b03",
+   "pack": 0,
+   "title": "A vulkánok",
+   "summary": "A vulkán olyan hegy vagy nyílás, ahol a Föld mélyéből izzó kőzetolvadék tör a felszínre.",
+   "everyday": "Ha egy felrázott szénsavas üdítős palackot kinyitsz, a habzó ital kitör belőle. A vulkán mélyén is nyomás gyűlik össze, és egyszer csak utat tör magának a felszín felé.",
+   "explanation": "A föld mélyén lévő olvadt kőzet a magma. A magma a vulkán belsejében, a kürtőn át emelkedik fel, és amikor a felszínre ömlik, már lávának hívjuk. A vulkán tetején tölcsér alakú mélyedés, a kráter található. Kitöréskor nemcsak láva, hanem hamu, gőz és gázok is kiszabadulnak. Működő az a vulkán, amely napjainkban is kitör; szunnyadó, amely hosszú ideje csendes, de még kitörhet; kialudt, amely soha többé nem tör ki. A Föld működő vulkánjainak nagy része a Csendes-óceánt körülölelő csendes-óceáni tűzgyűrű mentén sorakozik, ahol kőzetlemezek találkoznak. Magyarországon ma nincs működő vulkán, de több hegyünk egykori vulkáni működés nyomait őrzi.",
+   "example": "Döntsük el, melyik milyen vulkán! Az olaszországi Etna nagyon gyakran kitör, tehát működő. Ha egy vulkán több száz éve csendes, de a mélyében még magma van, akkor szunnyadó. A Badacsony és a Somoskő évmilliók óta nem tört ki, és nem is fog: ezek kialudt vulkánok maradványai, a kihűlt lávából keletkezett bazaltoszlopaik ma is láthatók.",
+   "didYouKnow": "A Hawaii-szigeteken álló Mauna Kea a tengerfenéken lévő lábától mérve több mint 10 000 méter magas, vagyis magasabb a Mount Everestnél. Nagyobbik része azonban a víz alatt rejtőzik.",
+   "takeaways": [
+    "A magma a mélyben, a láva a felszínen izzó kőzetolvadék.",
+    "Vulkán lehet működő, szunnyadó vagy kialudt.",
+    "Hazánkban csak kialudt vulkánok nyomai vannak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b03_q1",
+     "question": "Hogyan nevezzük a magmát, amikor már kiömlött a felszínre?",
+     "options": [
+      "kráter",
+      "láva",
+      "kürtő",
+      "hamu"
+     ],
+     "answer": 1,
+     "explanation": "A felszínre ömlő magmát lávának nevezzük."
+    },
+    {
+     "id": "ear_b03_q2",
+     "question": "Egy vulkán 400 éve nem tört ki, de a tudósok szerint a mélyében még izzik a magma. Milyen vulkán ez?",
+     "options": [
+      "kialudt",
+      "működő",
+      "szunnyadó",
+      "megkövesedett"
+     ],
+     "answer": 2,
+     "explanation": "Hosszú ideje csendes, de még kitörhet, ezért szunnyadó vulkán."
+    }
+   ]
+  },
+  {
+   "id": "ear_b04",
+   "pack": 0,
+   "title": "Földrengések és cunamik",
+   "summary": "Földrengés akkor keletkezik, amikor a kőzetlemezek a mélyben hirtelen elmozdulnak, és a talaj megremeg.",
+   "everyday": "Ha egy műanyag vonalzót egyre jobban meghajlítasz, egy darabig csak feszül, aztán hirtelen kicsúszik az ujjaid közül, és remegve kiegyenesedik. A kőzetlemezek is ilyen feszültséget gyűjtenek, mielőtt egy rántással elmozdulnak.",
+   "explanation": "A kőzetlemezek széle sokszor összeakad, ezért a mozgásuk nem egyenletes: évekig feszültség gyűlik bennük, majd egy pillanat alatt elmozdulnak. A mélyben azt a helyet, ahol a kőzet megreped és elmozdul, a rengés fészkének nevezzük. Innen hullámok indulnak minden irányba, ezek rázzák meg a felszínt. A rengéseket a szeizmográf nevű műszer érzékeli és rögzíti, így az erősségük is mérhető. Ha a rengés a tenger alatt történik, megemelheti a fölötte lévő víztömeget: így indul el a cunami, amely a part közelében, a sekély vízben hatalmas hullámmá magasodik. Ezért ha tengerparton erős rengést érzel, azonnal magasabban fekvő helyre kell menni. Magyarországon is előfordulnak rengések, de ezek többnyire gyengék, sokat csak a műszerek érzékelnek.",
+   "example": "Mit teszel, ha tanóra közben rengeni kezd a föld? Először nem rohansz ki, mert futás közben könnyebb megsérülni. Bebújsz a pad vagy az asztal alá, és kapaszkodsz a lábába. Távol maradsz az ablakoktól és a polcoktól, mert az üveg betörhet, a tárgyak leeshetnek. Ha a rengés elmúlt, a tanár vezetésével nyugodtan kimentek a szabadba, lépcsőn, és nem lifttel.",
+   "didYouKnow": "A cunami japán szó, a jelentése: kikötői hullám. A nyílt óceánon alig látszik, mégis akár egy repülőgép sebességével száguld.",
+   "takeaways": [
+    "A földrengést a kőzetlemezek hirtelen elmozdulása okozza.",
+    "A rengés fészke a mélyben van, a szeizmográf méri.",
+    "Rengéskor: asztal alá, távol az ablakoktól!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b04_q1",
+     "question": "Hogyan nevezzük azt a műszert, amely a földrengéseket érzékeli és rögzíti?",
+     "options": [
+      "barométer",
+      "szeizmográf",
+      "termométer",
+      "teleszkóp"
+     ],
+     "answer": 1,
+     "explanation": "A szeizmográf a talaj legkisebb rezgését is érzékeli és rögzíti."
+    },
+    {
+     "id": "ear_b04_q2",
+     "question": "Egy tengerparti strandon hirtelen erős földrengést érzel. Mi a legokosabb ezután?",
+     "options": [
+      "lemenni a vízpartra, és figyelni a hullámokat",
+      "beállni egy napernyő alá, és ott várni",
+      "beúszni a tengerbe, mert ott nem érződik",
+      "gyorsan magasabban fekvő helyre menni"
+     ],
+     "answer": 3,
+     "explanation": "Tenger alatti rengés után cunami érkezhet, ezért a parttól távol, magasabb helyen vagy biztonságban."
+    }
+   ]
+  },
+  {
+   "id": "ear_b05",
+   "pack": 0,
+   "title": "Hogyan születnek a hegyek?",
+   "summary": "A legmagasabb hegyek ott gyűrődnek fel, ahol két kőzetlemez lassan egymásnak feszül.",
+   "everyday": "Ha a szőnyeget a falhoz tolod, ráncokba gyűrődik, és púpok emelkednek rajta. A hegyek is hasonlóan születnek, csak a szőnyeg helyett kőzetrétegek gyűrődnek, és ehhez évmilliók kellenek.",
+   "explanation": "Amikor két kőzetlemez egymásnak ütközik, egyik sem tud kitérni, ezért a széleik összepréselődnek, meggyűrődnek és felemelkednek. Így jöttek létre a gyűrthegységek, például a Himalája, az Alpok és a Kárpátok. A Himalája ott emelkedik, ahol az indiai lemez Ázsiának nyomódik, és ez a mozgás ma is tart. Itt áll a Föld legmagasabb hegye, a Mount Everest, amelynek magasságát a 2020-as mérés 8849 méterben határozta meg. A hegyek azonban nemcsak nőnek, hanem kopnak is: az eső, a folyók, a szél és a fagy lassan lepusztítja őket. A repedésekbe szivárgó víz megfagy, kitágul, és szétfeszíti a sziklát. Ezért a régi hegyek alacsonyabbak és lekerekítettebbek, a fiatalok magasak és csipkézettek.",
+   "example": "Mennyit nő a Himalája? A mérések szerint évente néhány millimétert, számoljunk 4 milliméterrel. 250 év alatt ez 1000 mm, vagyis 1 méter. Egymillió év alatt már 4 kilométer lenne, ha a víz, a szél és a fagy közben nem koptatná a csúcsokat.",
+   "didYouKnow": "A Mount Everest csúcsán megkövesedett tengeri élőlények maradványait találták. A csúcs kőzete valaha egy ősi tenger fenekén rakódott le, és a lemezek ütközése emelte a magasba.",
+   "takeaways": [
+    "A gyűrthegységek kőzetlemezek ütközésével születnek.",
+    "A Mount Everest 8849 m magas (2020-as mérés).",
+    "A víz, a szél és a fagy lassan koptatja a hegyeket."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b05_q1",
+     "question": "Mi történik, amikor két kőzetlemez egymásnak ütközik?",
+     "options": [
+      "a lemezek megolvadnak, és tó keletkezik",
+      "a lemezek megállnak, és sivatag lesz",
+      "a lemezek elsüllyednek, és síkság lesz",
+      "a szélük meggyűrődik, és hegyek emelkednek"
+     ],
+     "answer": 3,
+     "explanation": "Az ütköző lemezek széle összepréselődik és felgyűrődik, így születnek a gyűrthegységek."
+    },
+    {
+     "id": "ear_b05_q2",
+     "question": "Egy kiránduláson két hegységet látsz: az egyik magas és csipkézett, a másik alacsony és lekerekített. Melyik lehet az idősebb?",
+     "options": [
+      "a magas, csipkézett",
+      "amelyiken több a fa",
+      "az alacsony, lekerekített",
+      "amelyiken több a hó"
+     ],
+     "answer": 2,
+     "explanation": "A víz, a szél és a fagy hosszú idő alatt lekoptatja a hegyeket, ezért a régiek alacsonyabbak."
+    }
+   ]
+  },
+  {
+   "id": "ear_b06",
+   "pack": 0,
+   "title": "Kőzetek és ásványok",
+   "summary": "A kőzetek ásványokból épülnek fel, és keletkezésük szerint magmás, üledékes vagy átalakult kőzetek lehetnek.",
+   "everyday": "Tettél már zsebre szép kavicsot egy patakparton? Ha jól megnézed, az egyikben csillogó szemcséket, a másikban vékony rétegeket látsz. Minden kő elárulja, hogyan született.",
+   "explanation": "A magmás kőzetek a megszilárduló magmából keletkeznek. A gránit a mélyben, lassan hűlt ki, ezért nagy, jól látható kristályszemcsék vannak benne; a bazalt a felszínen, gyorsan hűlt ki, ezért sötét és finomszemcsés. Az üledékes kőzetek lerakódott rétegekből állnak össze: a mészkő főleg tengeri élőlények mészvázából, a homokkő összecementálódott homokszemekből. Az átalakult kőzetek a mélyben, nagy hő és nyomás hatására változnak meg: így lesz a mészkőből márvány. A kőzeteket ásványok alkotják, például a kvarc, amelynek kristályai gyakran szabályos, hatszögletű oszlopok. A gyémánt a legkeményebb természetes anyag, minden más ásványt megkarcol.",
+   "example": "Kövessünk egy kvarcszemcsét! Egy gránitsziklából a víz és a fagy kimorzsolja, a patak a folyóba, a folyó a tengerbe sodorja. A tenger fenekén homokrétegbe kerül, amely évmilliók alatt homokkővé cementálódik. Ha a kőzet a mélybe süllyed, a hő és a nyomás átalakíthatja, sőt meg is olvaszthatja, és az olvadékból újra magmás kőzet lesz. Ez a kőzetek körforgása.",
+   "didYouKnow": "A gyémánt és a ceruzabél grafitja ugyanabból az anyagból, szénből áll. A különbség csak annyi, hogy az atomjaik másképp rendeződnek el.",
+   "takeaways": [
+    "Kőzetfajták: magmás, üledékes, átalakult.",
+    "A mészkőből hő és nyomás hatására márvány lesz.",
+    "A gyémánt a legkeményebb természetes anyag."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b06_q1",
+     "question": "Melyik kőzet keletkezik a mészkőből nagy hő és nyomás hatására?",
+     "options": [
+      "gránit",
+      "bazalt",
+      "márvány",
+      "homokkő"
+     ],
+     "answer": 2,
+     "explanation": "A mészkő a mélyben, hő és nyomás hatására márvánnyá alakul."
+    },
+    {
+     "id": "ear_b06_q2",
+     "question": "Egy magmás kőzetben szabad szemmel is jól látható, nagy kristályszemcséket találsz. Hogyan hűlt ki a magma?",
+     "options": [
+      "lassan, a föld mélyén",
+      "gyorsan, a felszínen",
+      "hirtelen, a tengervízben",
+      "gyorsan, egy kitörés közben"
+     ],
+     "answer": 0,
+     "explanation": "Lassú kihűléskor a kristályoknak van idejük nagyra nőni, így keletkezik például a gránit."
+    }
+   ]
+  },
+  {
+   "id": "ear_b07",
+   "pack": 0,
+   "title": "Ősmaradványok",
+   "summary": "Az ősmaradványok, vagyis kövületek, régen élt élőlények kővé vált maradványai vagy lenyomatai.",
+   "everyday": "Lehet, hogy egy kiránduláson már találtál olyan követ, amelyben egy kagyló vagy csiga formája rajzolódik ki. Ez nem véletlen alakzat: egy valaha élt állat nyoma, amely talán több millió évig várt rád.",
+   "explanation": "Amikor egy élőlény elpusztul, a maradványait általában lebontják. Ha viszont gyorsan betemeti az iszap vagy a homok, a kemény részei, a csontok, fogak és csigaházak megmaradhatnak. A rájuk rakódó rétegek alatt a vízben oldott ásványok lassan kitöltik és helyettesítik őket, így kővé válnak. Néha csak a lenyomat marad meg, például egy levél erezete vagy egy lábnyom a megkeményedett iszapban. A fák gyantájába ragadt rovarok a megkeményedett gyantában, a borostyánban őrződhettek meg. Az őslénykutatók, vagyis paleontológusok ecsettel, kis kalapáccsal, türelmesen bontják ki a leleteket, és ezekből rakják össze, milyen élőlények éltek a múltban, és milyen volt akkor a táj.",
+   "example": "Egy kőfejtő falán az alsó rétegben tengeri kagylókat, a fölötte lévőben levéllenyomatokat találsz. Mit árulnak el? A rétegek alulról fölfelé rakódtak le, tehát az alsó a régebbi. Vagyis itt először tenger volt, később a víz visszahúzódott, és szárazföldi növények nőttek a helyén.",
+   "didYouKnow": "Ipolytarnócon körülbelül 17 millió éves állati lábnyomokat és egy megkövesedett óriásfenyőt őriz a kő. Egy vulkánkitörés hamuja temette be őket, ezért a helyet ősvilági Pompejinek is nevezik.",
+   "takeaways": [
+    "A kövület egy ősi élőlény kővé vált maradványa vagy lenyomata.",
+    "A borostyánban ősi rovarok maradhattak meg.",
+    "Az alsó kőzetréteg általában a régebbi."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b07_q1",
+     "question": "Miben maradhattak meg évmilliókig az ősi rovarok?",
+     "options": [
+      "a bazaltban",
+      "a borostyánban",
+      "a márványban",
+      "a kvarcban"
+     ],
+     "answer": 1,
+     "explanation": "A fák gyantájába ragadt rovarok a megkeményedett gyantában, a borostyánban maradtak meg."
+    },
+    {
+     "id": "ear_b07_q2",
+     "question": "Egy hegy tetején a kőzetbe zárt, megkövesedett tengeri kagylókat találsz. Mire következtethetsz?",
+     "options": [
+      "egykor tenger borította ezt a helyet",
+      "a kagylók maguktól felmásztak ide",
+      "a madarak hordták fel őket a csúcsra",
+      "ezek a kagylók a hegyen szoktak élni"
+     ],
+     "answer": 0,
+     "explanation": "A kőzetbe zárt tengeri kagylók azt mutatják, hogy ez a kőzet egykor tengerfenéken rakódott le."
+    }
+   ]
+  },
+  {
+   "id": "ear_b08",
+   "pack": 0,
+   "title": "A légkör",
+   "summary": "A légkör a Földet körülvevő levegőburok, amely nélkül nem lehetne élet a bolygónkon.",
+   "everyday": "Amikor felfújsz egy léggömböt, levegővel töltöd meg. Nem látod, nincs szaga, mégis mindenhol ott van körülötted. Ez a levegő a légkör része, amely vastag takaróként öleli körül a Földet.",
+   "explanation": "A levegő gázok keveréke: körülbelül 78%-a nitrogén, 21%-a oxigén, a maradék 1% pedig főleg argon, kevés szén-dioxid, emellett változó mennyiségű vízgőz is van benne. A légkör legalsó rétege a troposzféra, amely a mi tájainkon körülbelül 10–12 km magasságig nyúlik. Itt képződnek a felhők, és itt alakul az időjárás. Fölötte található a sztratoszféra, benne az ózonréteg, amely elnyeli a Nap káros ultraibolya (UV) sugárzásának nagy részét. A troposzférában fölfelé haladva egyre hidegebb van: átlagosan 1000 méterenként körülbelül 6 fokkal csökken a hőmérséklet. A légkör azt is megakadályozza, hogy a Föld éjjel túlságosan lehűljön.",
+   "example": "Egy nyári napon a hegy lábánál, 200 méter magasan 24 fok van. Mennyi lehet az 1200 méteres csúcson? A csúcs 1000 méterrel magasabban van, ott tehát körülbelül 6 fokkal hidegebb, nagyjából 18 fok. Ezért érdemes a hegyi túrára pulóvert is vinni!",
+   "didYouKnow": "A repülőgépek körülbelül 10 kilométer magasan repülnek. Odakint a levegő ott gyakran mínusz 50 fok körüli, miközben lent a földön akár kánikula is lehet.",
+   "takeaways": [
+    "A levegő kb. 78% nitrogén és 21% oxigén.",
+    "A troposzférában alakul az időjárás.",
+    "Az ózonréteg véd az UV-sugárzástól."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b08_q1",
+     "question": "Melyik gáz van a legnagyobb arányban a levegőben?",
+     "options": [
+      "a nitrogén",
+      "az oxigén",
+      "a szén-dioxid",
+      "a hidrogén"
+     ],
+     "answer": 0,
+     "explanation": "A levegő körülbelül 78%-a nitrogén, és csak 21%-a oxigén."
+    },
+    {
+     "id": "ear_b08_q2",
+     "question": "Egy hegymászó 2000 méterrel feljebb mászik. Körülbelül mennyivel lesz hidegebb a csúcson, mint az indulásnál?",
+     "options": [
+      "körülbelül 2 fokkal",
+      "körülbelül 12 fokkal",
+      "körülbelül 20 fokkal",
+      "körülbelül 60 fokkal"
+     ],
+     "answer": 1,
+     "explanation": "1000 méterenként kb. 6 fokkal hűl a levegő, így 2000 méteren kb. 12 fokkal."
+    }
+   ]
+  },
+  {
+   "id": "ear_b09",
+   "pack": 0,
+   "title": "Felhők, eső, hó",
+   "summary": "A felhő a levegőben lebegő apró vízcseppekből vagy jégkristályokból áll, és a formája sokat elárul az időjárásról.",
+   "everyday": "Egy hideg téli reggelen, amikor kifújod a levegőt, kis fehér párafelhő lesz előtted. A leheletedben lévő láthatatlan vízgőz a hideg levegőn apró cseppekké csapódik le. Az égen is pontosan így születnek a felhők.",
+   "explanation": "A levegőben mindig van láthatatlan vízgőz. Amikor a levegő felemelkedik és lehűl, a vízgőz parányi vízcseppekké vagy jégkristályokká csapódik le, és felhő lesz belőle. A gomolyfelhő fehér, vattaszerű, szép időben úszik az égen; ha azonban magasra tornyosul, zivatart hozhat. A rétegfelhő szürke, egyenletes takaróként borítja be az eget, borongós időt, szemerkélő esőt hoz. A fátyolfelhő nagyon magasan, vékony, áttetsző rétegként húzódik, jégkristályokból áll, és gyakran azt jelzi, hogy hamarosan megváltozik az idő. Ha a felhőcseppek összeállnak, és túl nehézzé válnak, csapadék hullik: eső, hó, a zivatarfelhőből pedig jégeső is. A víz így jut vissza a földre, és folytatja a körforgását.",
+   "example": "Olvassunk az égből! Reggel fehér, kis gomolyfelhők úsznak: szép idő várható. Délutánra a gomolyfelhők sötét, magas tornyokká nőnek: zivatar közeleg, ideje hazaindulni. Ha viszont vékony, áttetsző fátyol húzódik az égen, és udvar látszik a Nap körül, gyakran egy-két napon belül esősebb idő jön.",
+   "didYouKnow": "Egyetlen esőcsepp nagyjából egymillió parányi felhőcseppből áll össze. A felhőcseppek olyan kicsik és könnyűek, hogy a levegő szinte lebegtetve tartja őket.",
+   "takeaways": [
+    "A felhő lecsapódott vízgőz: cseppek vagy jégkristályok.",
+    "Felhőfajták: gomoly-, réteg- és fátyolfelhő.",
+    "Csapadék: eső, hó, jégeső."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b09_q1",
+     "question": "Melyik felhő hozhat zivatart, ha magasra tornyosul?",
+     "options": [
+      "a rétegfelhő",
+      "a fátyolfelhő",
+      "a gomolyfelhő",
+      "a porfelhő"
+     ],
+     "answer": 2,
+     "explanation": "A magasra tornyosuló, sötétedő gomolyfelhőből zivatarfelhő lesz."
+    },
+    {
+     "id": "ear_b09_q2",
+     "question": "Egy kiránduláson délutánra a fehér gomolyfelhők sötét, magas tornyokká nőnek. Mit érdemes tenni?",
+     "options": [
+      "napozni, mert hamarosan kitisztul az ég",
+      "fedett helyre indulni, mert zivatar jöhet",
+      "felmenni a csúcsra, ahonnan jobb a kilátás",
+      "kimenni a tisztásra, és ott megvárni"
+     ],
+     "answer": 1,
+     "explanation": "A magasra tornyosuló, sötét gomolyfelhők zivatart jeleznek, ezért időben fedett helyre kell menni."
+    }
+   ]
+  },
+  {
+   "id": "ear_b10",
+   "pack": 0,
+   "title": "Viharok",
+   "summary": "A zivatarban villám cikázik és dörög az ég, a legerősebb viharok pedig a tornádók és a hurrikánok.",
+   "everyday": "Nyári estén villámlást látsz az ablakból, és csak néhány másodperccel később hallod a dörgést. Miért nem egyszerre érkezik a kettő? Mert a fény sokkal gyorsabb a hangnál.",
+   "explanation": "A zivatar hatalmas, magasra tornyosuló felhőben alakul ki, erős széllel, záporral, néha jégesővel. A felhőben elektromos töltések halmozódnak fel, és ezek hirtelen kisülése a villám. A villám egy pillanat alatt rendkívül forróra hevíti a levegőt, amely robbanásszerűen kitágul: ez a mennydörgés. A villám fénye szinte azonnal ideér, a hang viszont körülbelül 3 másodperc alatt tesz meg 1 kilométert. A tornádó a zivatarfelhőből a földig érő, sebesen forgó légtölcsér, amely kis területen, de nagy erővel pusztít. A hurrikán a meleg trópusi tengerek fölött születő, több száz kilométer átmérőjű forgószél, közepén egy nyugodt résszel, a vihar szemével. Zivatarban a legjobb hely egy épület vagy egy autó; magányos fa alá állni, fürdeni vagy hegytetőn maradni veszélyes.",
+   "example": "Villámlást látsz, és elkezdesz számolni: 1, 2, 3… 12-nél dörög. 12 : 3 = 4, tehát a villám körülbelül 4 km-re csapott le. Pár perc múlva már csak 6-ig jutsz: 6 : 3 = 2 km. A zivatar közeledik, ideje bemenni!",
+   "didYouKnow": "A villám csatornájában a levegő egy pillanatra sokkal forróbb lesz, mint a Nap felszíne.",
+   "takeaways": [
+    "A dörgésig eltelt másodpercek 3-mal osztva: a távolság km-ben.",
+    "Tornádó: forgó légtölcsér; hurrikán: óriási trópusi forgószél.",
+    "Zivatarban épületbe vagy autóba, ne magányos fa alá!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b10_q1",
+     "question": "Mi okozza a mennydörgést?",
+     "options": [
+      "a felhők összeütköznek, és nagyot csattannak",
+      "a jégszemek koppannak egymáson a felhőben",
+      "a villám hirtelen felhevíti és kitágítja a levegőt",
+      "a szél nekiütközik a felhők aljának"
+     ],
+     "answer": 2,
+     "explanation": "A villám egy pillanat alatt felforrósítja a levegőt, amely robbanásszerűen kitágul, ez a dörgés."
+    },
+    {
+     "id": "ear_b10_q2",
+     "question": "Villámlás után 15 másodperccel hallod a dörgést. Körülbelül milyen messze csapott le a villám?",
+     "options": [
+      "5 km-re",
+      "15 km-re",
+      "45 km-re",
+      "1 km-re"
+     ],
+     "answer": 0,
+     "explanation": "15 : 3 = 5, tehát a villám körülbelül 5 km-re csapott le."
+    }
+   ]
+  },
+  {
+   "id": "ear_b11",
+   "pack": 0,
+   "title": "Éghajlati övezetek",
+   "summary": "A Földet az Egyenlítőtől a sarkok felé haladva forró, mérsékelt és hideg éghajlati övezetekre osztjuk.",
+   "everyday": "Januárban, amikor nálunk havazik, az Amazonas esőerdejében ugyanúgy fülledt meleg van, mint az év bármely napján. Ugyanazon a napon, ugyanazon a bolygón ennyire más lehet az idő!",
+   "explanation": "A napsugarak az Egyenlítő környékén szinte merőlegesen érik a földfelszínt, ezért ott egész évben meleg van: ez a forró övezet. A sarkok felé haladva a napsugarak egyre ferdébben érkeznek, ugyanannyi fény egyre nagyobb területen oszlik el, ezért hidegebb van. A sarkok körül húzódnak a hideg övezetek, ahol a hó és a jég sok helyen egész évben megmarad. A kettő között a mérsékelt övezetek vannak, ahol jól elkülönül a négy évszak. Magyarország az északi mérsékelt övezetben fekszik. Fontos különbség: az időjárás a légkör pillanatnyi állapota, amely napról napra változik, az éghajlat pedig egy hely sok év alatt jellemző, átlagos időjárása.",
+   "example": "Próbáld ki egy zseblámpával! Ha merőlegesen világítasz az asztalra, kicsi, erős fényfoltot kapsz. Ha ferdén tartod, ugyanaz a fény nagyobb, halványabb foltban oszlik el. A Föld is így kapja a napfényt: az Egyenlítőnél az erős, kis folt, a sarkoknál a halvány, nagy folt melegít.",
+   "didYouKnow": "Az Egyenlítő mentén egész évben majdnem ugyanolyan hosszúak a nappalok és az éjszakák, nagyjából 12-12 órásak. Ott nem ismerik a mi hosszú nyári estéinket.",
+   "takeaways": [
+    "Övezetek: forró, mérsékelt, hideg.",
+    "Magyarország a mérsékelt övezetben van, négy évszakkal.",
+    "Időjárás: pillanatnyi állapot; éghajlat: sok év átlaga."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b11_q1",
+     "question": "Melyik éghajlati övezetben fekszik Magyarország?",
+     "options": [
+      "a forró övezetben",
+      "a hideg övezetben",
+      "a sivatagi övezetben",
+      "a mérsékelt övezetben"
+     ],
+     "answer": 3,
+     "explanation": "Magyarország az északi mérsékelt övezetben fekszik, ezért négy évszakunk van."
+    },
+    {
+     "id": "ear_b11_q2",
+     "question": "Egy osztálytársad azt mondja: egy áprilisi napon havazott, tehát Magyarország hideg éghajlatú. Mi a hiba a gondolatmenetében?",
+     "options": [
+      "egy nap időjárásából nem következik az éghajlat",
+      "Magyarországon tavasszal sosem eshet hó",
+      "a havazás valójában a forró övezet jellemzője",
+      "az éghajlat minden nap teljesen megváltozik"
+     ],
+     "answer": 0,
+     "explanation": "Az éghajlat sok év átlaga, egy havas tavaszi nap csak az időjárás pillanatnyi szeszélye."
+    }
+   ]
+  },
+  {
+   "id": "ear_b12",
+   "pack": 0,
+   "title": "Az óceánok",
+   "summary": "A Föld felszínének körülbelül 70%-át víz borítja, ezért nevezik a Földet kék bolygónak is.",
+   "everyday": "Ha nyaraláskor a tengerben fürödtél, és véletlenül nyeltél egy kortyot, érezted, mennyire sós. Ha pedig a tengerparton figyelted a vizet, láthattad, hogy néhány óra alatt hol feljebb kúszik, hol visszahúzódik.",
+   "explanation": "A Föld felszínének körülbelül 70%-át víz borítja, ennek túlnyomó része az óceánokban és a tengerekben található. A tengervíz sós: a folyók évmilliók óta oldott ásványi sókat szállítanak bele, a víz elpárolog, a só viszont ott marad. Egy liter tengervízben átlagosan körülbelül 35 gramm só van. A tenger szintje a legtöbb helyen naponta kétszer emelkedik (dagály) és kétszer süllyed (apály). Ezt az árapályt főleg a Hold vonzása okozza, kisebb részben a Napé. Az óceánok legmélyebb pontja a Csendes-óceánban, a Mariana-árokban van, körülbelül 11 km mélyen, ahol örök sötétség és óriási nyomás uralkodik.",
+   "example": "Elférne a Mount Everest a Mariana-árokban? Az Everest 8849 méter magas, az árok körülbelül 11 000 méter mély. 11 000 − 8849 = 2151, vagyis ha a hegyet a mélyedésbe állítanánk, a csúcsa fölött még körülbelül 2 kilométer víz hullámozna.",
+   "didYouKnow": "A Föld oxigéntermelésének nagyjából a felét az óceánokban lebegő parányi, szabad szemmel láthatatlan algák adják. A tenger tehát nemcsak a halaknak, hanem nekünk is fontos.",
+   "takeaways": [
+    "A felszín kb. 70%-át víz borítja, a tengervíz sós.",
+    "Az árapályt főleg a Hold vonzása okozza.",
+    "A legmélyebb pont a Mariana-árok, kb. 11 km."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b12_q1",
+     "question": "Mi okozza főként a tengerek árapályát?",
+     "options": [
+      "a szél fújása",
+      "a halak úszása",
+      "a folyók áradása",
+      "a Hold vonzása"
+     ],
+     "answer": 3,
+     "explanation": "Az árapályt főleg a Hold vonzása okozza, kisebb részben a Napé."
+    },
+    {
+     "id": "ear_b12_q2",
+     "question": "Egy hajón kifogyott az ivóvíz. Miért nem oltják a matrózok a szomjukat tengervízzel?",
+     "options": [
+      "mert túl sós, és még szomjasabbá tesz",
+      "mert a tengervíz mindig jéghideg",
+      "mert a tengervízben nincs oxigén",
+      "mert a tengervíz túlságosan édes"
+     ],
+     "answer": 0,
+     "explanation": "A tengervízben annyi a só, hogy a szervezet több vizet veszít miatta, mint amennyit kap."
+    }
+   ]
+  },
+  {
+   "id": "ear_b13",
+   "pack": 0,
+   "title": "A folyók útja",
+   "summary": "A folyó a forrástól a torkolatig felső, középső és alsó szakaszon halad át, és mindegyik szakaszon másképp viselkedik.",
+   "everyday": "Egy hegyi kiránduláson láthatod, ahogy a patak zúgva bukdácsol a kövek között. Lent a síkságon ugyanez a víz már széles, csendes folyóként kanyarog. Mintha nem is ugyanaz a víz lenne!",
+   "explanation": "A folyó általában egy forrásból ered, ahol a víz a föld alól a felszínre bukkan. A felső szakaszon, a hegyek között a víz gyors, köveket görget, és mély, V alakú völgyet váj. A középső szakaszon lassul, a völgy kiszélesedik, a folyó kanyarogni kezd. Az alsó szakaszon, a síkságon már lassan folyik, és lerakja a magával hozott homokot, iszapot, vagyis a hordalékot. A torkolatnál a folyó egy tengerbe, tóba vagy másik folyóba ömlik; ha sok hordalékot rak le, több ágra szakad, és delta alakul ki, mint a Duna-delta a Fekete-tengernél. A világ két leghosszabb folyója a Nílus és az Amazonas, mindkettő hosszabb 6000 kilométernél. A Duna Európa második leghosszabb folyója a Volga után.",
+   "example": "Melyik szakaszon járunk? Egy patak sebesen zúg a sziklák között, és nagy köveket görget: ez a felső szakasz. Egy széles, lassú folyó homokpadokat rak le a síkságon: ez az alsó szakasz. Egy folyó több ágra szakadva, nádas, mocsaras vidéken éri el a tengert: ez a torkolat, ahol delta alakult ki.",
+   "didYouKnow": "A Duna tíz ország területét érinti, többet, mint a világ bármely más folyója. Négy fővároson is keresztülfolyik: Bécsen, Pozsonyon, Budapesten és Belgrádon.",
+   "takeaways": [
+    "Szakaszok: felső, középső, alsó, végül a torkolat.",
+    "A delta a hordalékból épülő, sok ágú torkolat.",
+    "A Duna Európa második leghosszabb folyója."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b13_q1",
+     "question": "Hogyan nevezzük a folyó sok ágra szakadó, hordalékból épülő torkolatát?",
+     "options": [
+      "forrás",
+      "meder",
+      "delta",
+      "zuhatag"
+     ],
+     "answer": 2,
+     "explanation": "A delta nevét a görög delta betűről kapta, mert gyakran háromszög alakú."
+    },
+    {
+     "id": "ear_b13_q2",
+     "question": "Egy folyóban sebes a víz, nagy köveket görget, és szűk, mély völgyben rohan. Melyik szakaszán jársz?",
+     "options": [
+      "az alsó szakaszán",
+      "a torkolatánál",
+      "a deltájában",
+      "a felső szakaszán"
+     ],
+     "answer": 3,
+     "explanation": "A felső szakaszon a víz gyors, köveket görget, és mély, V alakú völgyet váj."
+    }
+   ]
+  },
+  {
+   "id": "ear_b14",
+   "pack": 0,
+   "title": "Gleccserek és jégkorszakok",
+   "summary": "A gleccser lassan mozgó jégár, a jégkorszakokban pedig hatalmas jégtakarók borították a szárazföldek jelentős részét.",
+   "everyday": "Ha télen hógolyót gyúrsz, és erősen összenyomod, a puha hóból kemény, szinte átlátszó jéggolyó lesz. A hegyekben a sok év alatt felgyűlő hó a saját súlya alatt pontosan így tömörödik jéggé.",
+   "explanation": "A magas hegyekben és a sarkvidékeken több hó esik, mint amennyi nyáron elolvad. A rétegek egymásra rakódnak, és a hó a saját súlya alatt jéggé préselődik. Ha a jég elég vastag, nagyon lassan lefelé kezd csúszni a völgyben: ez a gleccser, vagyis jégár. A gleccser a magával hurcolt kövekkel csiszolja a völgy alját és oldalát, és U alakú völgyet váj, szemben a folyók V alakú völgyével. A jégkorszakokban sokkal hidegebb volt, és hatalmas jégtakarók borították Észak-Európa és Észak-Amerika nagy részét. A legutóbbi jégkorszak hidege körülbelül 20 000 éve volt a legerősebb. Ma a Föld édesvizének több mint kétharmada jég formájában, főleg az Antarktisz és Grönland jégtakarójában van.",
+   "example": "Milyen gyorsan halad egy gleccser? Tegyük fel, hogy naponta 30 centimétert. 1 kilométer 100 000 centiméter, és 100 000 : 30 ≈ 3300 nap, ez körülbelül 9 év. Egy kő tehát kilenc évig utazik a jéggel, amíg egy kilométerrel lejjebb ér.",
+   "didYouKnow": "A legutóbbi jégkorszakban annyi víz volt jégbe zárva, hogy a tengerek szintje jóval alacsonyabb volt a mainál. Ázsia és Észak-Amerika között szárazföldi híd húzódott, amelyen gyalog is át lehetett kelni.",
+   "takeaways": [
+    "A gleccser lassan mozgó jégár, U alakú völgyet váj.",
+    "A jégkorszakokban hatalmas jégtakarók voltak.",
+    "Az édesvíz több mint kétharmada jégben van."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b14_q1",
+     "question": "Milyen alakú völgyet váj a gleccser?",
+     "options": [
+      "U alakút",
+      "V alakút",
+      "Z alakút",
+      "W alakút"
+     ],
+     "answer": 0,
+     "explanation": "A gleccser a völgy alját és oldalát is csiszolja, ezért széles, U alakú völgyet váj."
+    },
+    {
+     "id": "ear_b14_q2",
+     "question": "Egy túrán széles, lapos aljú, meredek falú völgyben jársz a hegyek között. Mi alakíthatta ki?",
+     "options": [
+      "egy egykori gleccser",
+      "egy gyors hegyi patak",
+      "egy régi vulkánkitörés",
+      "egy erős földrengés"
+     ],
+     "answer": 0,
+     "explanation": "A széles, U alakú völgy egykori gleccser munkája, a patakok V alakú völgyet vájnak."
+    }
+   ]
+  },
+  {
+   "id": "ear_b15",
+   "pack": 0,
+   "title": "Barlangok és cseppkövek",
+   "summary": "A barlangok többsége mészkőben alakul ki, ahol a beszivárgó víz évezredek alatt járatokat old ki, és cseppköveket épít.",
+   "everyday": "Ha egy kockacukrot vízbe teszel, lassan feloldódik és eltűnik. A mészkő is oldódik a vízben, csak sokkal-sokkal lassabban. Így születnek a föld alatti barlangok.",
+   "explanation": "Az esővíz a talajon átszivárogva szén-dioxidot vesz fel, és enyhén savassá válik. Ez a víz a mészkő repedéseibe jutva lassan feloldja a kőzetet, és évezredek alatt járatokat, termeket váj. A barlangban a mennyezetről csöpögő vízből a mész újra kiválik. A mennyezetről lefelé lógó cseppkő a függő cseppkő (sztalaktit), a földről felfelé növő az álló cseppkő (sztalagmit); ha a kettő összenő, cseppkőoszlop lesz belőlük. Hazánk leghíresebb cseppkőbarlangja az aggteleki Baradla-barlang. A budai hegyek alatt viszont egészen más barlangok vannak: ezeket nem felülről az esővíz, hanem alulról feltörő meleg vizek, hévizek oldották ki. Közülük a Pál-völgyi- és a Szemlő-hegyi-barlang látogatható is.",
+   "example": "Mennyi idő alatt nő meg egy cseppkő? Sokszor 100 év alatt is csak körülbelül 1 centimétert. Egy 2 méteres, vagyis 200 centiméteres cseppkőnek így 200 · 100 = 20 000 évre volt szüksége. Ezért tilos letörni vagy akár csak megérinteni: amit egy pillanat alatt tönkreteszünk, az évezredek alatt sem nő vissza.",
+   "didYouKnow": "A Baradla-barlangban hangversenyterem is van, ahol a cseppkövek között időnként koncerteket tartanak.",
+   "takeaways": [
+    "A víz évezredek alatt oldja ki a mészkövet.",
+    "Függő cseppkő: sztalaktit; álló cseppkő: sztalagmit.",
+    "A budai barlangokat feltörő hévizek alakították."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b15_q1",
+     "question": "Hogyan nevezzük a barlang aljáról felfelé növő cseppkövet?",
+     "options": [
+      "függő cseppkő",
+      "álló cseppkő",
+      "jégcsap",
+      "mészkőpad"
+     ],
+     "answer": 1,
+     "explanation": "Az álló cseppkő (sztalagmit) a padlóra csöppenő vízből nő felfelé."
+    },
+    {
+     "id": "ear_b15_q2",
+     "question": "Egy barlangban egy 1 méteres cseppkövet látsz. Ha 100 év alatt 1 centimétert nőtt, körülbelül hány éves lehet?",
+     "options": [
+      "körülbelül 100 éves",
+      "körülbelül 1000 éves",
+      "körülbelül 10 000 éves",
+      "körülbelül 10 éves"
+     ],
+     "answer": 2,
+     "explanation": "1 méter = 100 cm, és 100 · 100 év = 10 000 év."
+    }
+   ]
+  },
+  {
+   "id": "ear_b16",
+   "pack": 0,
+   "title": "Sivatagok",
+   "summary": "Sivatagnak azt a vidéket nevezzük, ahol nagyon kevés csapadék hull: nem a forróság, hanem a szárazság a döntő.",
+   "everyday": "Ha sivatagra gondolsz, valószínűleg forró homokdűnéket és tevéket képzelsz el. Pedig van olyan sivatag is, ahol szinte mindig fagy, és jég borítja a földet.",
+   "explanation": "A sivatagot a szárazság határozza meg: évente kevesebb mint 250 milliméter csapadék hull rajta, feleannyi sem, mint nálunk. A sivatagoknak csak egy részét borítja homok, sok helyen kősivatag van, ahol csupasz sziklák, vagy kavicssivatag, ahol apró kövek borítják a talajt. A forró sivatagokban nappal tűz a nap, éjjel viszont gyorsan lehűl a levegő, mert nincsenek felhők, amelyek a meleget visszatartanák. Ezért a hőmérséklet nappal és éjjel között akár 30 fokkal is eltérhet. Vannak hideg sivatagok is: a legnagyobb sivatag az Antarktisz, ahol a hideg levegőből alig hullik csapadék. A sivatagi élőlények különleges módon alkalmazkodnak: a kaktusz a szárában tárolja a vizet, sok állat pedig csak éjszaka indul útnak.",
+   "example": "Hasonlítsuk össze! Magyarországon évente átlagosan nagyjából 600 milliméter csapadék hull. Egy sivatagban, ahol évente csak 100 milliméter esik, 600 : 100 = 6, vagyis hatodannyi. Ha nálunk egy év alatt 6 vödörnyi esővíz gyűlne össze egy hordóban, ott ugyanannyi idő alatt csak 1 vödörnyi.",
+   "didYouKnow": "A dél-amerikai Atacama-sivatag egyes részein évekig egyetlen csepp eső sem esik. A táj annyira hasonlít a Mars felszínére, hogy a tudósok ott próbálnak ki Marsra szánt eszközöket.",
+   "takeaways": [
+    "A sivatagot a nagyon kevés csapadék határozza meg.",
+    "Homok-, kő- és kavicssivatag is van.",
+    "A legnagyobb sivatag a hideg Antarktisz."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b16_q1",
+     "question": "Melyik a Föld legnagyobb sivataga, ha a hideg sivatagokat is számoljuk?",
+     "options": [
+      "az Antarktisz",
+      "a Szahara",
+      "a Góbi",
+      "az Atacama"
+     ],
+     "answer": 0,
+     "explanation": "Az Antarktiszon nagyon kevés csapadék hull, ezért ez a legnagyobb, bár hideg sivatag."
+    },
+    {
+     "id": "ear_b16_q2",
+     "question": "Egy sivatagi táborban nappal 40 fok van. Mit érdemes este, lefekvés előtt tenni?",
+     "options": [
+      "fürdőruhában aludni, mert éjjel is hőség lesz",
+      "bekapcsolni a ventilátort egész éjszakára",
+      "meleg ruhát venni, mert éjjel erősen lehűl",
+      "kiönteni a vizet, mert éjjel nem kell majd"
+     ],
+     "answer": 2,
+     "explanation": "Felhők híján a sivatag éjjel gyorsan lehűl, akár fagyhat is."
+    }
+   ]
+  },
+  {
+   "id": "ear_b17",
+   "pack": 0,
+   "title": "A Föld rekordjai",
+   "summary": "A Föld legmagasabb, legmélyebb és legnagyobb helyei megmutatják, milyen változatos a bolygónk.",
+   "everyday": "Szereted a rekordokat? Ki a leggyorsabb az osztályban, ki ugrik a legmesszebbre? A Földnek is vannak bajnokai, és közülük néhány itthon, Magyarországon található.",
+   "explanation": "A Föld legmagasabb hegye a Himalájában álló Mount Everest, 8849 méter. A legmélyebb pont a Csendes-óceán Mariana-árka, körülbelül 11 kilométer mélyen. A legnagyobb óceán a Csendes-óceán, amely nagyobb, mint az összes szárazföld együttvéve. A legnagyobb forró sivatag az afrikai Szahara, a legnagyobb tó pedig a Kaszpi-tenger, amely a neve ellenére tó. Itthon a legmagasabb pont a Mátrában emelkedő Kékes, 1014 méter. A Balaton Közép-Európa legnagyobb tava, a legmélyebb pontunk pedig Szeged közelében van, alig 76 méterrel a tengerszint felett.",
+   "example": "Hány Magyarország férne el a Szaharában? A Szahara területe körülbelül 9 millió négyzetkilométer, Magyarországé nagyjából 93 ezer. Kerekítsünk: 9 000 000 : 90 000 = 100. Vagyis a Szaharában körülbelül 100 Magyarország férne el egymás mellett.",
+   "didYouKnow": "A Földön valaha mért leghidegebb levegő mínusz 89,2 fokos volt. Az Antarktiszon, a Vosztok nevű kutatóállomáson mérték 1983-ban.",
+   "takeaways": [
+    "Legmagasabb hegy: Mount Everest, 8849 m.",
+    "Legnagyobb óceán: a Csendes-óceán.",
+    "Hazánk legmagasabb pontja a Kékes, 1014 m."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ear_b17_q1",
+     "question": "Hol található a Föld legmélyebb pontja?",
+     "options": [
+      "a Kaszpi-tenger fenekén",
+      "a Szahara közepén",
+      "a Mount Everest lábánál",
+      "a Mariana-árokban"
+     ],
+     "answer": 3,
+     "explanation": "A Csendes-óceán Mariana-árka körülbelül 11 km mély, ez a Föld legmélyebb pontja."
+    },
+    {
+     "id": "ear_b17_q2",
+     "question": "Egy csapat a tengerszinttől indulva megmássza a Kékest, egy másik a Mount Everestet. Hány méterrel jut magasabbra a második csapat?",
+     "options": [
+      "9863 méterrel",
+      "7735 méterrel",
+      "6835 méterrel",
+      "7835 méterrel"
+     ],
+     "answer": 3,
+     "explanation": "8849 − 1014 = 7835, ennyivel magasabb a Mount Everest a Kékesnél."
+    }
+   ]
+  },
+  {
+   "id": "ear_b18",
+   "pack": 0,
+   "title": "Az éghajlatváltozás",
+   "summary": "A Föld lassan melegszik, mert az égetéskor keletkező szén-dioxid erősíti a légkör üvegházhatását, de sokat tehetünk ellene.",
+   "everyday": "Nyáron, ha egy napon parkoló autóba ülsz, belül sokkal melegebb van, mint kint. A napfény bejut az üvegen át, a meleg viszont bent reked. A Föld légköre is hasonlóan működik, csak sokkal nagyobb léptékben.",
+   "explanation": "Az üvegházban a napfény átjut az üvegen, felmelegíti a növényeket és a földet, a meleg nagy része pedig bent marad. A Föld légkörében a szén-dioxid, a metán és a vízgőz hasonlóan visszatartja a hő egy részét: ez az üvegházhatás. Ez természetes és hasznos, nélküle nagyon hideg lenne a Földön. Amikor azonban szenet, kőolajat és földgázt égetünk az erőművekben, az autókban és fűtéskor, egyre több szén-dioxid kerül a levegőbe, és egyre több hő marad bent. Emiatt a Föld átlagos hőmérséklete az 1800-as évek vége óta már több mint 1 fokkal emelkedett. Ennek következménye a gyakoribb hőség és aszály, a hevesebb záporok, a gleccserek olvadása és a tengerszint emelkedése. A jó hír, hogy egyre több ország termel áramot napból, szélből és vízből, és mi magunk is sokat segíthetünk.",
+   "example": "Számoljunk! Ha az iskolába vezető 2 kilométeres utat autó helyett kerékpárral vagy gyalog teszed meg, oda-vissza naponta 4 km autózás marad el. Egy héten, 5 tanítási napon ez 20 km, egy tanévben, körülbelül 36 héten át 720 km. Ez több, mint ha Budapestről Debrecenbe autóznátok, oda és vissza!",
+   "didYouKnow": "Az üvegházhatás nélkül a Föld átlaghőmérséklete körülbelül mínusz 18 fok lenne, így viszont nagyjából 15 fok. A baj tehát nem az üvegházhatással van, hanem azzal, ha túl erőssé válik.",
+   "takeaways": [
+    "Az üvegházhatás visszatartja a hőt, ez természetes.",
+    "Az égetésből származó szén-dioxid erősíti a melegedést.",
+    "Gyaloglás, kerékpár, tömegközlekedés, energiatakarékosság segít."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b18_q1",
+     "question": "Melyik gáz erősíti leginkább az üvegházhatást, amikor szenet, olajat vagy gázt égetünk?",
+     "options": [
+      "a szén-dioxid",
+      "az oxigén",
+      "a nitrogén",
+      "a hélium"
+     ],
+     "answer": 0,
+     "explanation": "Az égetéskor keletkező szén-dioxid visszatartja a hőt a légkörben."
+    },
+    {
+     "id": "ear_b18_q2",
+     "question": "Ha 1 km-re laksz az iskolától, melyik közlekedési mód kíméli leginkább az éghajlatot?",
+     "options": [
+      "naponta autóval, egyedül",
+      "taxival, a hátsó ülésen",
+      "gyalog vagy kerékpárral",
+      "motorkerékpárral, kerülővel"
+     ],
+     "answer": 2,
+     "explanation": "Gyalog és kerékpárral nem égetünk üzemanyagot, így nem kerül szén-dioxid a levegőbe."
+    }
+   ]
+  },
+  {
+   "id": "ear_b19",
+   "pack": 0,
+   "title": "A Föld kincsei",
+   "summary": "A kőolaj, a földgáz, a szén és a fémércek a Föld évmilliók alatt keletkezett kincsei, amelyek elfogyhatnak, ezért takarékosan kell bánni velük.",
+   "everyday": "Reggel gázzal melegített vízben mosakszol, a tízóraihoz vett üdítőd alumíniumdobozban van, a tolltartód kőolajból készült műanyag. Mindegyik a Föld mélyéből kibányászott kincsekből lett.",
+   "explanation": "A szén ősi mocsárerdők növényeiből keletkezett, amelyeket betemetett az iszap, és évmilliók alatt a hő és a nyomás szénné alakította. A kőolaj és a földgáz főleg ősi tengerek apró élőlényeinek maradványaiból jött létre, szintén évmilliók alatt. Ezek a fosszilis tüzelőanyagok nem megújulók: ami évmilliók alatt keletkezett, azt néhány száz év alatt elhasználhatjuk. A fémeket ércekből nyerik ki, a vasat vasércből, az alumíniumot bauxitból, sok hővel és energiával. Ezért éri meg újrahasznosítani: egy alumíniumdoboz újraolvasztásához körülbelül 95%-kal kevesebb energia kell, mint egy új doboz előállításához bauxitból. Az alumínium ráadásul minőségromlás nélkül újra és újra felhasználható.",
+   "example": "Tegyük fel, hogy 20 új doboz bauxitból való gyártásához 20 egységnyi energia kell. Újrahasznosított alumíniumból ugyanezt nagyjából 1 egységből el lehet készíteni, mert csak meg kell olvasztani a régi dobozokat. Vagyis ugyanannyi energiából hússzor annyi dobozt lehet gyártani. Ezért ne a vegyes kukába, hanem a szelektív gyűjtőbe dobd az üres dobozt!",
+   "didYouKnow": "Egy tonna régi mobiltelefonból több arany nyerhető ki, mint egy tonna aranyércből. Ezért a kidobott elektronikai eszközöket is érdemes külön gyűjtőbe vinni.",
+   "takeaways": [
+    "Szén, kőolaj, földgáz: évmilliók alatt keletkeztek, nem megújulók.",
+    "A fémeket ércekből nyerik, az alumíniumot bauxitból.",
+    "Az újrahasznosítás rengeteg energiát takarít meg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b19_q1",
+     "question": "Melyik ércből nyerik az alumíniumot?",
+     "options": [
+      "a bauxitból",
+      "a vasércből",
+      "a mészkőből",
+      "a gránitból"
+     ],
+     "answer": 0,
+     "explanation": "Az alumínium alapanyaga a bauxit, amelyet hazánkban a Bakonyban is bányásztak."
+    },
+    {
+     "id": "ear_b19_q2",
+     "question": "Osztálykiránduláson összegyűjtötök 40 üres alumíniumdobozt. Mi a legjobb, amit tehettek velük?",
+     "options": [
+      "elássuk őket az erdőben, ott majd lebomlanak",
+      "a tábortűzbe dobjuk őket, hogy elégjenek",
+      "szelektív gyűjtőbe tesszük, újrahasznosításra",
+      "a vegyes kukába dobjuk, az is ugyanaz"
+     ],
+     "answer": 2,
+     "explanation": "Az alumínium újraolvasztva újra felhasználható, és ehhez sokkal kevesebb energia kell."
+    }
+   ]
+  },
+  {
+   "id": "ear_b20",
+   "pack": 0,
+   "title": "Időzónák",
+   "summary": "Mivel a Föld forog, nem mindenhol van egyszerre dél, ezért a Földet időzónákra osztották.",
+   "everyday": "Ha egy rokonotok New Yorkban él, és este 8-kor felhívjátok, nála még csak délután 2 óra van. Ti már vacsoráztok, ő pedig még a délutáni programjánál tart. Hogyan lehet ez?",
+   "explanation": "A Föld nyugatról keletre forog a tengelye körül, és nagyjából 24 óra alatt fordul meg egyszer. Mindig csak az egyik fele néz a Nap felé, ezért amikor nálunk dél van, a Föld túloldalán éjfél. Hogy az órák nagyjából a Nap járásához igazodjanak, a Földet körülbelül 24 időzónára osztották, a szomszédos zónák között általában 1 óra a különbség. A zónahatárok gyakran az országhatárokat követik, ezért nem egyenes vonalak. Magyarország a közép-európai időzónában van, és nyári időszámítást is használunk: március végén egy órával előreállítjuk, október végén visszaállítjuk az órát. A Csendes-óceánon, nagyjából a 180. hosszúsági kör mentén húzódik a dátumválasztó vonal: ha nyugat felé átkelsz rajta, a naptárban egy napot előre kell lépni.",
+   "example": "Mennyi az idő máshol? Télen, amikor Budapesten dél van, New Yorkban 6 órával kevesebb, vagyis reggel 6 óra van. Tokióban 8 órával több, tehát este 8 óra. Ha egy japán barátoddal délután 4-kor szeretnél beszélni, nála már éjfél lesz, ezért inkább reggel 8-kor hívd, nála akkor délután 4 óra van.",
+   "didYouKnow": "Oroszország olyan hatalmas, hogy 11 időzónája van. Amikor az ország nyugati szélén este lefekszenek, a keleti végén már másnap reggel van.",
+   "takeaways": [
+    "A Föld forgása miatt máshol máskor van dél.",
+    "Kb. 24 időzóna van; hazánk a közép-európai zónában van.",
+    "A dátumválasztó vonal a Csendes-óceánon húzódik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_b20_q1",
+     "question": "Melyik időzónában van Magyarország?",
+     "options": [
+      "a nyugat-európai időzónában",
+      "a közép-európai időzónában",
+      "a kelet-európai időzónában",
+      "a moszkvai időzónában"
+     ],
+     "answer": 1,
+     "explanation": "Magyarország a közép-európai időzónában van, nyáron nyári időszámítással."
+    },
+    {
+     "id": "ear_b20_q2",
+     "question": "Télen Budapesten reggel 9 óra van. Hány óra van ekkor New Yorkban, ahol 6 órával kevesebb az idő?",
+     "options": [
+      "hajnali 3 óra",
+      "délután 3 óra",
+      "reggel 9 óra",
+      "este 6 óra"
+     ],
+     "answer": 0,
+     "explanation": "9 − 6 = 3, tehát New Yorkban hajnali 3 óra van, ott még mindenki alszik."
+    }
+   ]
+  },
+  {
+   "id": "ear_r01",
+   "pack": 1,
+   "title": "Hogyan mérték meg a Földet?",
+   "summary": "Már az ókorban, több mint kétezer éve kiszámolta egy görög tudós, Eratoszthenész, hogy körülbelül mekkora a Föld kerülete.",
+   "everyday": "Ma műholdakról fényképezik a Földet, és pontosan tudjuk a méreteit. De hogyan mérhette meg valaki a bolygót kétezer évvel ezelőtt, amikor még repülni sem tudtak, és a világ nagy része ismeretlen volt?",
+   "explanation": "Az ókori görögök már tudták, hogy a Föld gömb alakú: holdfogyatkozáskor a Föld árnyéka mindig kerek a Holdon. Eratoszthenész, az egyiptomi Alexandria tudósa, megfigyelte, hogy nyár közepén, délben egy déli városban a Nap pontosan függőlegesen süt le egy kút fenekére, Alexandriában viszont ugyanakkor egy bot kis árnyékot vet. Megmérte az árnyék szögét, és ebből kiszámolta, hogy a két város távolsága a teljes földkerület ötvened része. Ismerve a távolságot, megkapta, hogy a Föld kerülete körülbelül 40 000 kilométer, ami nagyon közel van a valódi értékhez. Ma tudjuk, hogy a Föld a sarkoknál kissé lapult gömb.",
+   "example": "Kövessük Eratoszthenész gondolatmenetét! Ha a két város közötti távolság a kör ötvened része, és ez körülbelül 800 kilométer, akkor a teljes kör 800 · 50 = 40 000 kilométer. Ez a Föld kerülete az Egyenlítő mentén.",
+   "didYouKnow": "Ha az Egyenlítő mentén körbe lehetne autózni a Földet óránként 100 kilométerrel, megállás nélkül, a 40 000 kilométeres út 400 órán, vagyis több mint 16 napon át tartana.",
+   "takeaways": [
+    "A Föld gömb alakú, a sarkoknál kissé lapult.",
+    "Eratoszthenész árnyékok alapján számolta ki a kerületét.",
+    "A Föld kerülete kb. 40 000 km."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r01_q1",
+     "question": "Körülbelül mekkora a Föld kerülete az Egyenlítő mentén?",
+     "options": [
+      "körülbelül 40 000 km",
+      "körülbelül 4000 km",
+      "körülbelül 400 000 km",
+      "körülbelül 400 km"
+     ],
+     "answer": 0,
+     "explanation": "A Föld kerülete az Egyenlítő mentén körülbelül 40 000 kilométer."
+    },
+    {
+     "id": "ear_r01_q2",
+     "question": "Holdfogyatkozáskor a Föld árnyéka mindig kerek a Holdon. Mit bizonyít ez?",
+     "options": [
+      "hogy a Hold lapos",
+      "hogy a Nap kicsi",
+      "hogy a Föld nem forog",
+      "hogy a Föld gömb alakú"
+     ],
+     "answer": 3,
+     "explanation": "Csak egy gömb vet minden helyzetben kerek árnyékot, ezért a kerek árnyék a Föld gömb alakját bizonyítja."
+    }
+   ]
+  },
+  {
+   "id": "ear_r02",
+   "pack": 1,
+   "title": "A szivárvány",
+   "summary": "A szivárvány akkor jelenik meg, amikor a napfény az esőcseppekben megtörik és visszaverődik, és színeire bomlik.",
+   "everyday": "Egy nyári zápor után, amikor a felhők szakadozni kezdenek, és kisüt a nap, színes ív jelenhet meg az égen. Ha szerencséd van, egy második, halványabb ívet is látsz fölötte.",
+   "explanation": "A napfény fehérnek látszik, de valójában sok szín keveréke. Amikor egy esőcseppbe lép, megtörik, a csepp hátsó falán visszaverődik, majd kilépve újra megtörik. A különböző színek kicsit más szögben törnek meg, ezért szétválnak. A szivárványt csak akkor láthatjuk, ha a Nap a hátunk mögött van, előttünk pedig esőcseppek lebegnek. A színek sorrendje kívülről befelé: vörös, narancs, sárga, zöld, kék, ibolya. Ha a cseppekben kétszer verődik vissza a fény, egy halványabb, külső mellékszivárvány is megjelenik, amelyben a színek sorrendje fordított.",
+   "example": "Készíts szivárványt! Egy napos délután állj háttal a Napnak, és a kerti locsolócsővel permetezz finom vízpermetet magad elé. A permetben megjelenik egy kis szivárvány. Ha a Nap felé fordulsz, eltűnik, mert a szivárványhoz a Napnak mögötted kell lennie.",
+   "didYouKnow": "A szivárvány valójában teljes kör, de a földről nézve az alsó részét eltakarja a talaj. Repülőgépből néha a teljes kört is látni lehet.",
+   "takeaways": [
+    "A napfény az esőcseppekben megtörik és színeire bomlik.",
+    "A szivárványhoz a Napnak a hátunk mögött kell lennie.",
+    "Kívül vörös, belül ibolya."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r02_q1",
+     "question": "Hol kell lennie a Napnak, hogy szivárványt láss?",
+     "options": [
+      "a hátad mögött",
+      "pontosan előtted",
+      "közvetlenül a fejed fölött",
+      "a felhők mögött elbújva"
+     ],
+     "answer": 0,
+     "explanation": "A szivárványt akkor látod, ha a Nap mögötted van, előtted pedig esőcseppek lebegnek."
+    },
+    {
+     "id": "ear_r02_q2",
+     "question": "Egy dupla szivárványt látsz. Mi igaz a külső, halványabb ívre?",
+     "options": [
+      "csak fekete és fehér színű",
+      "ugyanolyan sorrendben vannak a színek",
+      "fordított benne a színek sorrendje",
+      "teljesen egyszínű"
+     ],
+     "answer": 2,
+     "explanation": "A mellékszivárványban a fény kétszer verődik vissza a cseppekben, ezért a színek sorrendje fordított."
+    }
+   ]
+  },
+  {
+   "id": "ear_r03",
+   "pack": 1,
+   "title": "A világ híres vízesései",
+   "summary": "A vízesések ott keletkeznek, ahol egy folyó hirtelen nagy szintkülönbségen zuhan le, és lassan, évszázadok alatt hátrafelé vándorolnak.",
+   "everyday": "Ha egy kiránduláson egy kis vízeséshez érsz, hallod a víz zúgását, és érzed az arcodon a finom permetet. Képzeld el, milyen lehet egy olyan vízesés, amely magasabb egy felhőkarcolónál, vagy szélesebb egy egész városrésznél!",
+   "explanation": "A vízesés ott alakul ki, ahol a folyó kemény kőzetrétegről puhább kőzetre ér. A víz a puha kőzetet gyorsabban kimossa, így lépcső keletkezik, amelyről a víz lezuhan. A világ legmagasabb vízesése a venezuelai Angel-vízesés, csaknem 1000 méter magas. A Niagara-vízesés az Egyesült Államok és Kanada határán hatalmas mennyiségű vizet zúdít le. Az afrikai Viktória-vízesés olyan nagy permetfelhőt kelt, hogy messziről füstnek látszik; a helyiek neve azt jelenti: mennydörgő füst. A zuhanó víz a vízesés alját is kivájja, ezért a vízesések lassan hátrébb húzódnak.",
+   "example": "Mennyire magas az Angel-vízesés? Egy tízemeletes ház körülbelül 30 méter magas. 979 : 30 ≈ 33, vagyis a vízesés több mint 30 tízemeletes ház magasságú. A víz egy része zuhanás közben finom párává porlad, mielőtt leérne.",
+   "didYouKnow": "A Niagara-vízesés az elmúlt több ezer évben a kimosás miatt több kilométert vándorolt visszafelé a folyó mentén.",
+   "takeaways": [
+    "A vízesés kemény és puha kőzet határán keletkezik.",
+    "Legmagasabb: az Angel-vízesés, csaknem 1000 m.",
+    "A vízesések lassan hátrafelé vándorolnak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r03_q1",
+     "question": "Melyik a világ legmagasabb vízesése?",
+     "options": [
+      "a Niagara-vízesés",
+      "a Viktória-vízesés",
+      "a Rajna-vízesés",
+      "az Angel-vízesés"
+     ],
+     "answer": 3,
+     "explanation": "A venezuelai Angel-vízesés csaknem 1000 méter magas, ez a világ legmagasabb vízesése."
+    },
+    {
+     "id": "ear_r03_q2",
+     "question": "Miért vándorol lassan hátrafelé egy vízesés?",
+     "options": [
+      "mert a folyó egyre lassabban folyik",
+      "mert a hegy egyre magasabbra nő",
+      "mert a halak visszafelé úsznak",
+      "mert a zuhanó víz kimossa alatta a kőzetet"
+     ],
+     "answer": 3,
+     "explanation": "A lezúduló víz kimossa a vízesés alját és peremét, így a lépcső lassan hátrébb kerül."
+    }
+   ]
+  },
+  {
+   "id": "ear_r04",
+   "pack": 1,
+   "title": "A Föld tetején: az Everest megmászása",
+   "summary": "A Mount Everestet először 1953-ban mászta meg az új-zélandi Edmund Hillary és a serpa Tendzing Norgay.",
+   "everyday": "Ha egy magas hegyre túrázol, a csúcs közelében kifulladsz, a levegő hűvösebb, és nehezebb a járás. Képzeld el, milyen lehet közel 9 kilométer magasan, ahol a levegő olyan ritka, hogy minden lépés hatalmas erőfeszítés.",
+   "explanation": "A Mount Everest a Föld legmagasabb hegye a Himalájában, Nepál és Kína határán. Sok expedíció próbálkozott a meghódításával, míg végül 1953. május 29-én Edmund Hillary új-zélandi hegymászó és Tendzing Norgay serpa feljutott a csúcsra. A serpák a Himalája magashegyi vidékén élő nép, akik kiválóan bírják a ritka levegőt, ezért sok expedíciót segítenek. 8000 méter fölött a levegőben olyan kevés az oxigén, hogy a test nem tud alkalmazkodni: ezt a részt halálzónának is nevezik, ezért a legtöbb hegymászó oxigénpalackot használ. Az első magyar, aki feljutott az Everest csúcsára, Erőss Zsolt volt 2002-ben.",
+   "example": "Mennyi oxigén van a csúcson? A csúcson a levegő nyomása körülbelül harmada a tengerszintinek, ezért minden lélegzettel körülbelül harmadannyi oxigént veszünk, mint lent. Ha a tengerparton egy lélegzettel 3 egységnyi oxigén jut a tüdődbe, a csúcson csak körülbelül 1.",
+   "didYouKnow": "A hegymászók hetekig a hegyen maradnak, és lassan, lépcsőzetesen haladnak feljebb, hogy a testük hozzászokjon a ritka levegőhöz.",
+   "takeaways": [
+    "Az Everestet 1953-ban mászta meg Hillary és Tendzing.",
+    "8000 m fölött nagyon kevés az oxigén.",
+    "Az első magyar Everest-mászó Erőss Zsolt volt, 2002-ben."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r04_q1",
+     "question": "Kik jutottak fel elsőként a Mount Everest csúcsára 1953-ban?",
+     "options": [
+      "Edmund Hillary és Tendzing Norgay",
+      "Roald Amundsen és Robert Scott",
+      "Neil Armstrong és Buzz Aldrin",
+      "Kolumbusz Kristóf és Magellán"
+     ],
+     "answer": 0,
+     "explanation": "1953. május 29-én Edmund Hillary és Tendzing Norgay ért fel elsőként az Everest csúcsára."
+    },
+    {
+     "id": "ear_r04_q2",
+     "question": "Miért használ a legtöbb Everest-mászó oxigénpalackot a csúcs közelében?",
+     "options": [
+      "mert ott a levegő mérgező",
+      "mert a palack melegen tartja őket",
+      "mert a palack könnyebbé teszi a hátizsákot",
+      "mert ott nagyon ritka a levegő, kevés benne az oxigén"
+     ],
+     "answer": 3,
+     "explanation": "8000 méter fölött olyan kevés az oxigén, hogy a test nem tud alkalmazkodni, ezért a palack segít."
+    }
+   ]
+  },
+  {
+   "id": "ear_r05",
+   "pack": 1,
+   "title": "Becsapódási kráterek a Földön",
+   "summary": "A Földbe is csapódtak kisbolygók és meteoritok, és némelyik hatalmas krátert hagyott maga után.",
+   "everyday": "A Hold felszíne tele van kráterekkel. Felmerülhet benned a kérdés: ha a Holdat ennyi becsapódás érte, a Földet miért nem borítják ugyanígy kráterek?",
+   "explanation": "A Föld is rengeteg becsapódást szenvedett el a története során, de az eső, a szél, a folyók, a növényzet és a kőzetlemezek mozgása a legtöbb krátert idővel elkoptatta vagy betemette. Néhány azonban ma is látható. Az arizonai Meteor-kráter körülbelül 50 000 éve keletkezett, több mint egy kilométer átmérőjű, és nagyon jól megmaradt. A legismertebb a mexikói Yucatán-félszigeten rejtőző, körülbelül 180 kilométeres Chicxulub-kráter, amely körülbelül 66 millió éve keletkezett. A tudósok szerint ez a becsapódás okozta a dinoszauruszok kihalását. Ma a csillagászok figyelik a Föld közelébe kerülő kisbolygókat, hogy időben észrevegyék, ha valamelyik veszélyes lenne.",
+   "example": "Miért nagyobb a kráter, mint a becsapódó kő? Ha egy kavicsot nagy erővel a homokba dobsz, a gödör sokkal nagyobb lesz, mint maga a kavics. Egy kisbolygó óriási sebességgel érkezik, és a becsapódáskor felszabaduló energia robbanásszerűen kivájja a talajt. Ezért egy néhány tíz méteres kőből több száz méteres vagy kilométeres kráter lesz.",
+   "didYouKnow": "2022-ben egy űrszondát szándékosan egy kisbolygóholdnak vezettek, és a becsapódás valóban megváltoztatta a pályáját. Ezzel azt próbálták ki, hogyan lehetne egyszer egy veszélyes kisbolygót eltéríteni.",
+   "takeaways": [
+    "A földi krátereket az időjárás és a víz eltünteti.",
+    "A Chicxulub-kráter becsapódása okozta a dinoszauruszok kihalását.",
+    "A csillagászok figyelik a veszélyes kisbolygókat."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r05_q1",
+     "question": "Miért látunk sokkal kevesebb krátert a Földön, mint a Holdon?",
+     "options": [
+      "mert a Földre soha nem esett kisbolygó",
+      "mert az időjárás, a víz és a növényzet eltünteti őket",
+      "mert a földi kráterek mind tengerek lettek",
+      "mert a Föld túl kemény, nem lehet benne kráter"
+     ],
+     "answer": 1,
+     "explanation": "A Földön az eső, a szél, a víz és a növényzet évmilliók alatt elkoptatja és betemeti a krátereket."
+    },
+    {
+     "id": "ear_r05_q2",
+     "question": "Melyik becsapódás okozta a tudósok szerint a dinoszauruszok kihalását?",
+     "options": [
+      "az arizonai Meteor-kráter becsapódása",
+      "a kabai meteorit lehullása",
+      "a mexikói Chicxulub-kráter becsapódása",
+      "egy holdbéli becsapódás"
+     ],
+     "answer": 2,
+     "explanation": "Körülbelül 66 millió éve a Chicxulub-krátert létrehozó becsapódás okozta a dinoszauruszok kihalását."
+    }
+   ]
+  },
+  {
+   "id": "ear_r06",
+   "pack": 2,
+   "title": "Szélességi és hosszúsági körök",
+   "summary": "A szélességi és hosszúsági körök hálója segítségével a Föld bármely pontjának pontos címet, koordinátát adhatunk.",
+   "everyday": "Ha levelet küldesz, megírod a címet: város, utca, házszám. A Föld minden pontjának is van ilyen címe, két számból áll, és ezekkel a hajósok, a pilóták és a telefonos térképek is pontosan megtalálják a helyeket.",
+   "explanation": "A szélességi körök a földgömbön vízszintesen, az Egyenlítővel párhuzamosan futnak. Az Egyenlítő a 0 fokos szélességi kör, az Északi-sark 90 fok északi, a Déli-sark 90 fok déli szélesség. A hosszúsági körök az egyik sarktól a másikig futnak. A kezdő, 0 fokos hosszúsági kör az angliai Greenwichen halad át, ettől keletre és nyugatra 180 fokig számolunk. Egy hely koordinátája megmondja, hány fokkal van északra vagy délre az Egyenlítőtől, és hány fokkal keletre vagy nyugatra Greenwichtől. Budapest körülbelül az északi szélesség 47,5. fokán és a keleti hosszúság 19. fokán fekszik.",
+   "example": "Keressük meg a földgömbön! Ha egy hely koordinátája 0 fok szélesség és 0 fok hosszúság, akkor ott van, ahol az Egyenlítő és a greenwichi kezdő hosszúsági kör találkozik: ez az Atlanti-óceánban, Afrika partjai előtt van. Ha egy hely 90 fok északi szélességen van, az az Északi-sark, mindegy, mennyi a hosszúság.",
+   "didYouKnow": "A greenwichi csillagvizsgálóban a kezdő hosszúsági kört egy vonal jelzi a földön, és a látogatók egyik lábukkal a keleti, a másikkal a nyugati félgömbön állhatnak.",
+   "takeaways": [
+    "A szélességi körök az Egyenlítővel párhuzamosak.",
+    "A kezdő hosszúsági kör Greenwichen halad át.",
+    "Budapest kb. é. sz. 47,5° és k. h. 19° körül van."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r06_q1",
+     "question": "Melyik a 0 fokos szélességi kör?",
+     "options": [
+      "az Egyenlítő",
+      "a greenwichi kör",
+      "az Északi-sarkkör",
+      "a Ráktérítő"
+     ],
+     "answer": 0,
+     "explanation": "Az Egyenlítő a 0 fokos szélességi kör, ettől északra és délre számoljuk a szélességet."
+    },
+    {
+     "id": "ear_r06_q2",
+     "question": "Egy hajó helyzete: 90 fok északi szélesség. Hol van a hajó?",
+     "options": [
+      "az Egyenlítőn",
+      "Greenwichben",
+      "az Északi-sarkon",
+      "a Déli-sarkon"
+     ],
+     "answer": 2,
+     "explanation": "A 90 fok északi szélesség maga az Északi-sark."
+    }
+   ]
+  },
+  {
+   "id": "ear_r07",
+   "pack": 2,
+   "title": "Sarki éj és éjféli nap",
+   "summary": "A sarkkörökön túl nyáron van olyan nap, amikor egyáltalán nem megy le a Nap, télen pedig olyan, amikor fel sem kel.",
+   "everyday": "Képzeld el, hogy nyáron éjfélkor is kint játszhatsz napfényben, télen viszont délben is sötét van. Észak-Norvégiában vagy Finnország északi részén ez minden évben így van.",
+   "explanation": "A sarkkörök körülbelül a 66,5. északi és déli szélességi körön húzódnak. A földtengely ferdesége miatt nyáron a sarkvidék a Nap felé hajlik, ezért a sarkkörön túl van legalább egy olyan nap, amikor a Nap éjfélkor sem nyugszik le: ez az éjféli nap. Télen a sarkvidék elhajlik a Naptól, ezért van olyan időszak, amikor a Nap fel sem kel: ez a sarki éj. Minél közelebb vagyunk a sarkhoz, annál hosszabb ez az időszak. Magán az Északi- és a Déli-sarkon fél évig tart a nappal, és fél évig az éjszaka.",
+   "example": "Számoljunk a sarkon! Ha egy évben körülbelül fél év a nappal és fél év az éjszaka, akkor a sarkon egy nap valójában egy év hosszú. Egy kutató, aki szeptembertől márciusig a Déli-sarkon dolgozik, a teljes nyári nappalt végig napfényben tölti, a sarkon ugyanis ilyenkor van nyár.",
+   "didYouKnow": "A sarki éj idején sem mindig koromsötét: a sarkkör közelében délben kékes szürkület dereng, és gyakran látszik a sarki fény.",
+   "takeaways": [
+    "A sarkkörök kb. a 66,5. szélességi körön vannak.",
+    "Éjféli nap: nyáron nem nyugszik le a Nap.",
+    "Sarki éj: télen nem kel fel a Nap."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r07_q1",
+     "question": "Hol láthatja valaki nyáron az éjféli napot, amikor a Nap éjfélkor sem nyugszik le?",
+     "options": [
+      "a sarkkörökön túl",
+      "az Egyenlítő mentén",
+      "a Szahara közepén",
+      "a Balaton partján"
+     ],
+     "answer": 0,
+     "explanation": "A sarkkörökön túl nyáron van olyan időszak, amikor a Nap éjfélkor sem nyugszik le."
+    },
+    {
+     "id": "ear_r07_q2",
+     "question": "Egy finn kislány decemberben azt írja, hogy délben is sötét van náluk. Hol lakhat?",
+     "options": [
+      "Finnország legdélebbi városában",
+      "az Egyenlítő mentén",
+      "a sarkkörön túl, Finnország északi részén",
+      "a Déli-sarkon, ahol éppen nyár van"
+     ],
+     "answer": 2,
+     "explanation": "A sarkkörön túl télen van olyan időszak, amikor a Nap egyáltalán nem kel fel: ez a sarki éj."
+    }
+   ]
+  },
+  {
+   "id": "ear_r08",
+   "pack": 2,
+   "title": "Drágakövek és a keménységi skála",
+   "summary": "A drágakövek szép színű, ritka és kemény ásványok; a keménységüket a tízfokozatú Mohs-skálán mérjük.",
+   "everyday": "Egy ékszerbolt kirakatában csillogó köveket látsz: piros rubint, kék zafírt, zöld smaragdot és ragyogó gyémántot. Ezek nemcsak szépek, hanem különlegesen kemények is.",
+   "explanation": "A drágakövek olyan ásványok, amelyek szép színűek, átlátszóak vagy ragyogóak, ritkák és elég kemények ahhoz, hogy ne karcolódjanak meg. Az ásványok keménységét Friedrich Mohs német tudós 10 fokozatú skálájával mérjük: az 1-es a legpuhább, a talk, a 10-es a legkeményebb, a gyémánt. Minden ásvány megkarcolja a nála puhábbat. A körmöd körülbelül 2,5-ös, az üveg körülbelül 5,5-ös, a kvarc 7-es. A rubin és a zafír ugyanannak az ásványnak, a korundnak két színváltozata, keménységük 9. A drágaköveket csiszolással teszik ragyogóvá, mert a sok kis sík lap megtöri és visszaveri a fényt.",
+   "example": "Vizsgáld meg, melyik keményebb! Ha egy ásvány megkarcolja az üveget, legalább 5,5-ös keménységű. Ha a körmöddel meg tudod karcolni, 2,5-nél puhább. Egy kvarckristály megkarcolja az üveget, de egy zafír a kvarcot is megkarcolja, mert keményebb nála.",
+   "didYouKnow": "A gyémánt olyan kemény, hogy csak egy másik gyémánttal lehet csiszolni. Ezért használnak gyémántport a fúrófejeken és a vágókorongokon is.",
+   "takeaways": [
+    "A Mohs-skála 1-től 10-ig méri a keménységet.",
+    "Legpuhább a talk, legkeményebb a gyémánt.",
+    "A rubin és a zafír ugyanannak az ásványnak a változata."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r08_q1",
+     "question": "Melyik ásvány a legkeményebb a Mohs-skálán?",
+     "options": [
+      "a gyémánt",
+      "a talk",
+      "a kvarc",
+      "a rubin"
+     ],
+     "answer": 0,
+     "explanation": "A Mohs-skála 10-es foka, a legkeményebb ásvány a gyémánt."
+    },
+    {
+     "id": "ear_r08_q2",
+     "question": "Egy ismeretlen ásvány megkarcolja az üveget, de a kvarcot nem. Körülbelül mekkora a keménysége?",
+     "options": [
+      "5,5 és 7 között",
+      "2,5-nél kisebb",
+      "pontosan 10",
+      "9 és 10 között"
+     ],
+     "answer": 0,
+     "explanation": "Az üvegnél (5,5) keményebb, de a kvarcnál (7) puhább, tehát a keménysége 5,5 és 7 között van."
+    }
+   ]
+  },
+  {
+   "id": "ear_r09",
+   "pack": 2,
+   "title": "Kristálynövesztés otthon",
+   "summary": "A kristályok szabályos alakú, sík lapokkal határolt szilárd testek, és egy telített sóoldatból otthon is növeszthetsz ilyet.",
+   "everyday": "Ha nagyítóval megnézel néhány sószemet, apró kockákat látsz. A hópelyhek hatágú csillagok. Ezek a szabályos formák nem véletlenek: a kristályok így épülnek fel.",
+   "explanation": "A kristályokban az anyag legapróbb részecskéi szabályos rendben, ismétlődő mintázatban sorakoznak, ezért a kristálynak sík lapjai és szabályos alakja van. A konyhasó kristályai kocka alakúak, a kvarc hatszögletű oszlopokat alkot, a hópelyhek hatágú csillagok. Kristályok akkor keletkeznek, amikor egy olvadék lassan kihűl, vagy amikor egy oldatból elpárolog a víz, és a feloldott anyag kiválik. Minél lassabban zajlik ez, annál nagyobbak és szebbek lesznek a kristályok. Így keletkeztek a barlangokban és a kőzetek üregeiben talált gyönyörű kristálycsoportok is.",
+   "example": "Növessz sókristályt! Egy felnőtt segítségével oldj fel meleg vízben annyi sót, amennyi csak feloldódik, amíg az alján egy kevés már feloldatlanul marad. Öntsd át egy tiszta pohárba, és lógass bele egy cérnát egy ceruzára kötve. Tedd nyugodt helyre: néhány nap alatt, ahogy a víz párolog, apró kocka alakú kristályok nőnek a cérnán.",
+   "didYouKnow": "A legnagyobb ismert kristályok egy mexikói barlangban vannak: ezek a gipszkristályok több méter hosszúak, nagyobbak egy embernél.",
+   "takeaways": [
+    "A kristályban a részecskék szabályos rendben sorakoznak.",
+    "A só kocka, a hópehely hatágú csillag alakú.",
+    "A lassú kristályosodás nagyobb kristályokat ad."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r09_q1",
+     "question": "Milyen alakúak a konyhasó kristályai?",
+     "options": [
+      "gömb alakúak",
+      "hatágú csillagok",
+      "kocka alakúak",
+      "hosszú tűk"
+     ],
+     "answer": 2,
+     "explanation": "A konyhasó kristályai kocka alakúak, nagyítóval jól láthatók."
+    },
+    {
+     "id": "ear_r09_q2",
+     "question": "Két pohár sóoldatból kristályt növesztesz: az egyik a meleg radiátoron, a másik egy hűvös polcon párolog lassan. Hol lesznek nagyobbak a kristályok?",
+     "options": [
+      "a radiátoron, ahol gyorsabban párolog",
+      "mindkettőben pontosan egyformák lesznek",
+      "egyikben sem lesz kristály",
+      "a hűvös polcon, ahol lassabban párolog"
+     ],
+     "answer": 3,
+     "explanation": "Minél lassabban válik ki az anyag, annál nagyobb és szebb kristályok nőnek."
+    }
+   ]
+  },
+  {
+   "id": "ear_r10",
+   "pack": 2,
+   "title": "Hévizek és gyógyfürdők",
+   "summary": "Magyarország a melegvízforrások és gyógyfürdők országa, mert a föld mélyéből sok helyen meleg víz tör fel.",
+   "everyday": "Egy téli napon a szabadtéri termálmedencében ülve a víz kellemesen meleg, a levegőben gőz száll, körülötted pedig hó fekszik. Honnan jön ez a meleg víz a föld alól?",
+   "explanation": "Minél mélyebbre megyünk a föld alá, annál melegebb van. Magyarország alatt a földkéreg vékonyabb az átlagosnál, ezért itt a mélység felé gyorsabban nő a hőmérséklet. A föld alatt keringő víz felmelegszik, és ásványi anyagokat old ki a kőzetekből; ahol a felszínre tör vagy kútból feltörtetik, ott hévíz, vagyis termálvíz lesz belőle. A hévizek közül sok gyógyhatású is. Budapestet a fürdők városának is nevezik. A Hévízi-tó a világ legnagyobb, természetes, biológiailag aktív termáltava: a tó alján forrás táplálja, ezért vize télen is kellemesen meleg.",
+   "example": "Mennyivel melegebb a mélyben? Magyarországon a föld alatt nagyjából 100 méterenként körülbelül 5 fokkal nő a hőmérséklet. Ha a felszíni talaj 10 fokos, akkor 1000 méter mélyen körülbelül 10 + 10 · 5 = 60 fok lehet, ezért a mély kutakból forró víz tör fel.",
+   "didYouKnow": "Zsigmondy Vilmos mérnök a 19. században a Városligetben fúrt kutat, amelyből több mint 70 fokos víz tört fel; erre épült később a Széchenyi fürdő.",
+   "takeaways": [
+    "Hazánk alatt vékony a földkéreg, ezért sok a hévíz.",
+    "Budapestet a fürdők városának is nevezik.",
+    "A Hévízi-tó a legnagyobb biológiailag aktív termáltó."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r10_q1",
+     "question": "Miért olyan gazdag Magyarország termálvízben?",
+     "options": [
+      "mert itt működő vulkánok vannak",
+      "mert a Balaton vize melegíti fel a földet",
+      "mert alatta vékonyabb a földkéreg, és hamar melegszik a mélység",
+      "mert itt nagyon forrók a nyarak"
+     ],
+     "answer": 2,
+     "explanation": "Hazánk alatt vékonyabb a földkéreg, ezért a mélyben gyorsabban nő a hőmérséklet, és a víz felmelegszik."
+    },
+    {
+     "id": "ear_r10_q2",
+     "question": "Egy kútfúrásnál 800 méter mélyen találnak vizet. Ha a felszín 10 fokos, és 100 méterenként 5 fokkal melegebb, hány fokos lehet?",
+     "options": [
+      "körülbelül 15 fokos",
+      "körülbelül 80 fokos",
+      "körülbelül 50 fokos",
+      "körülbelül 410 fokos"
+     ],
+     "answer": 2,
+     "explanation": "800 méter 8-szor 100 méter, tehát 10 + 8 · 5 = 50 fok."
+    }
+   ]
+  },
+  {
+   "id": "ear_r11",
+   "pack": 3,
+   "title": "A Pannon-tenger öröksége",
+   "summary": "A Kárpát-medencét évmilliókkal ezelőtt egy nagy, sekély belső tó, a Pannon-tenger borította, amelynek üledékei ma is a talajunk alatt vannak.",
+   "everyday": "Ha egy alföldi homokbányában vagy egy dunántúli agyagfalban kagylóhéjakat találsz, egy ősi vízfenéken állsz. Hazánk nagy része valaha víz alatt volt.",
+   "explanation": "Körülbelül 12 millió évvel ezelőtt a Kárpát-medencében egy hatalmas, sekély, enyhén sós vizű belső tó jött létre, amelyet Pannon-tengernek vagy Pannon-tónak neveznek. A körülötte emelkedő Kárpátok és Alpok folyói évmilliókon át hordták bele a homokot, iszapot és agyagot, és lassan feltöltötték. Néhány millió év alatt teljesen feltöltődött, és a helyén szárazföld lett. Az Alföld síksága nagyrészt ezeknek a vastag üledékeknek köszönheti a létét. A Pannon-tenger üledékeiben ma is gyakran találnak kagylókat, csigákat, és ezek a rétegek tárolják hazánk termálvizének egy részét is.",
+   "example": "Hogyan töltötték fel a folyók a tavat? Tegyél egy tál vízbe egy kanál homokos földet, és keverd meg: a szemcsék lassan leülepednek az aljára. Ha minden nap egy kanállal teszel bele, a tál egyszer megtelik. A folyók évmilliókon át minden évben rengeteg hordalékot raktak le, így lett a tóból síkság.",
+   "didYouKnow": "A Balaton-felvidéken és máshol a Pannon-tenger partján egykor élt kagylók megkövesedett héjait ma is gyűjthetik a kirándulók; egyes helyeken a régi kecskeköröm nevű kagylóteknő is előkerül.",
+   "takeaways": [
+    "Kb. 12 millió éve a Pannon-tenger borította a medencét.",
+    "A folyók hordaléka töltötte fel.",
+    "Az Alföld nagyrészt ezekre az üledékekre épül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r11_q1",
+     "question": "Mi töltötte fel a Pannon-tengert?",
+     "options": [
+      "a vulkánokból kiömlő láva",
+      "a környező hegyekből érkező folyók hordaléka",
+      "a sarkvidékről érkező jég",
+      "a szél által hordott hó"
+     ],
+     "answer": 1,
+     "explanation": "A Kárpátok és az Alpok folyói évmilliókon át homokot, iszapot és agyagot raktak le benne."
+    },
+    {
+     "id": "ear_r11_q2",
+     "question": "Egy alföldi homokbányában kagylóhéjakat találsz. Mit árulnak el?",
+     "options": [
+      "hogy a kagylók a szárazföldön is élnek",
+      "hogy a madarak hozták ide őket",
+      "hogy itt egykor víz borította a tájat",
+      "hogy a homokbánya alatt tenger van ma is"
+     ],
+     "answer": 2,
+     "explanation": "A kagylóhéjak azt mutatják, hogy a terület valaha víz alatt volt, a Pannon-tenger fenekén."
+    }
+   ]
+  },
+  {
+   "id": "ear_r12",
+   "pack": 3,
+   "title": "Hogyan születnek a tavak?",
+   "summary": "A tavak sokféleképpen keletkezhetnek: a földkéreg süllyedésével, gleccserek vájta mélyedésekben, vulkáni kráterekben vagy folyók levágott kanyarulataiban.",
+   "everyday": "Hazánkban is sok tó van: a Balaton, a Velencei-tó, a Fertő, a Tisza-tó, és rengeteg kis bányató, holtág. Mindegyiknek más a születéstörténete.",
+   "explanation": "A Balaton a földkéreg süllyedésével kialakult mélyedésben jött létre, és a földtörténeti időkben fiatalnak számít. A gleccserek a jégkorszakban mélyedéseket vájtak, ezekben az olvadás után tavak maradtak, például Finnországban és az Alpokban. Egyes kialudt vulkánok kráterébe esővíz gyűlik: így keletkezett az erdélyi Szent Anna-tó. Ha egy folyó levágja egy kanyarulatát, a régi kanyar holtágként, tóként marad meg. Vannak mesterséges tavak is, például a Tisza-tó, amelyet egy duzzasztógát hozott létre. A tavak nem örökéletűek: lassan feltöltődnek iszappal és növényi maradványokkal, és mocsárrá, majd szárazfölddé válnak.",
+   "example": "Döntsd el, milyen tó! Egy tó egy kerek, hegytetőn lévő mélyedésben fekszik, és nem folyik bele patak: valószínűleg vulkáni krátertó. Egy patkó alakú tó egy folyó mellett: levágott kanyarulat, vagyis holtág. Egy hosszú, egyenes partú tó egy gát mögött: mesterséges víztározó.",
+   "didYouKnow": "A Szent Anna-tó az egyetlen épen megmaradt vulkáni krátertó a Kárpát-medencében, vizét csak az eső és a hólé táplálja.",
+   "takeaways": [
+    "A Balaton a földkéreg süllyedésével jött létre.",
+    "Vannak gleccser-, kráter-, holtág- és mesterséges tavak.",
+    "A tavak lassan feltöltődnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ear_r12_q1",
+     "question": "Hogyan keletkezik egy holtág?",
+     "options": [
+      "a folyó levágja egy kanyarulatát, és az tóként marad meg",
+      "egy vulkán krátere megtelik esővízzel",
+      "egy gleccser kivájja a völgyet",
+      "egy gát elzárja a folyót"
+     ],
+     "answer": 0,
+     "explanation": "Ha a folyó levágja egy kanyarulatát, a régi meder patkó alakú tóként, holtágként marad meg."
+    },
+    {
+     "id": "ear_r12_q2",
+     "question": "Egy kerek, hegytetőn fekvő tóba nem folyik be patak, vizét csak az eső táplálja. Milyen tó lehet?",
+     "options": [
+      "folyó holtága",
+      "mesterséges halastó",
+      "tengeröböl",
+      "vulkáni krátertó"
+     ],
+     "answer": 3,
+     "explanation": "A hegytetőn lévő kerek mélyedés egy kialudt vulkán krátere, amelyet az esővíz tölt meg."
+    }
+   ]
+  },
+  {
+   "id": "ear_r13",
+   "pack": 3,
+   "title": "A világ nagy tavai",
+   "summary": "A Föld nagy tavai között van a legmélyebb és legrégebbi Bajkál-tó, és a Holt-tenger, amelyben nem lehet elmerülni.",
+   "everyday": "Ha a Balatonban fürödsz, sok helyen még a part közelében is leér a lábad. A világ egyes tavai viszont annyira mélyek, hogy egy felhőkarcolót is el lehetne süllyeszteni bennük.",
+   "explanation": "A szibériai Bajkál-tó a Föld legmélyebb tava: legmélyebb pontja több mint 1600 méter. Ez a legrégebbi tó is, több tízmillió éves, és benne van a Föld folyékony felszíni édesvizének nagyjából ötöde. Vize nagyon tiszta, és sok olyan állat él benne, amely sehol máshol, például a bajkáli fóka. A legnagyobb területű édesvízi tó az észak-amerikai Felső-tó. A Holt-tenger valójában sós tó Izrael és Jordánia határán, partja a szárazföld legmélyebb pontja, több mint 400 méterrel a tengerszint alatt. Vize olyan sós, hogy az ember elmerülni sem tud benne, hanem szinte magától lebeg.",
+   "example": "Mennyivel mélyebb a Bajkál a Balatonnál? A Balaton átlagos mélysége csak körülbelül 3 méter, a Bajkál legmélyebb pontja pedig 1600 méter fölött van. 1600 : 3 ≈ 533, vagyis a Bajkál legmélyebb pontja több mint ötszázszor olyan mély, mint a Balaton átlagos mélysége.",
+   "didYouKnow": "A Holt-tenger nevét onnan kapta, hogy a nagy sótartalom miatt halak és növények nem élnek benne, csak néhány apró mikroba.",
+   "takeaways": [
+    "A Bajkál a legmélyebb és legrégebbi tó.",
+    "A Holt-tengerben a sós víz miatt nem lehet elmerülni.",
+    "A legnagyobb édesvízi tó területre a Felső-tó."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r13_q1",
+     "question": "Melyik a Föld legmélyebb tava?",
+     "options": [
+      "a Balaton",
+      "a Holt-tenger",
+      "a Bajkál-tó",
+      "a Felső-tó"
+     ],
+     "answer": 2,
+     "explanation": "A szibériai Bajkál-tó legmélyebb pontja több mint 1600 méter, ez a Föld legmélyebb tava."
+    },
+    {
+     "id": "ear_r13_q2",
+     "question": "Miért lebeg szinte magától az ember a Holt-tengerben?",
+     "options": [
+      "mert a vize nagyon forró",
+      "mert a tó fenekén szél fúj",
+      "mert a vízben sok hal tolja felfelé",
+      "mert a vize nagyon sós, ezért sűrű"
+     ],
+     "answer": 3,
+     "explanation": "A nagyon sós víz sűrűbb az édesvíznél, ezért jobban fenntartja a testet."
+    }
+   ]
+  },
+  {
+   "id": "ear_r14",
+   "pack": 3,
+   "title": "Hogyan születnek a szigetek?",
+   "summary": "A szigetek születhetnek vulkánkitörésből, korallzátonyokból, vagy egykor a szárazföldhöz tartozó területekből.",
+   "everyday": "Egy nyaraláson hajóval átkelsz egy szigetre. Talán elgondolkodtál már azon, honnan kerül egy darab szárazföld a tenger közepére.",
+   "explanation": "A vulkáni szigetek a tenger fenekén kitörő vulkánokból születnek: a láva rétegről rétegre halmozódik, míg végül kiemelkedik a vízből. Így jöttek létre például a Hawaii-szigetek. A trópusi meleg tengerekben a korallok apró mészvázaiból épülő zátonyok is szigetekké nőhetnek; a gyűrű alakú korallszigetet atollnak nevezik. Más szigetek egykor a szárazföldhöz tartoztak, de a tengerszint emelkedése vagy a földkéreg mozgása elválasztotta őket, ilyen Nagy-Britannia. A Föld legnagyobb szigete Grönland. Új szigetek ma is születnek: 1963-ban Izland partjainál egy tenger alatti kitörés hozta létre a Surtsey-szigetet.",
+   "example": "Hogyan lesz egy vulkáni szigetből atoll? Egy trópusi vulkáni sziget körül korallzátony nő. A kialudt vulkán évmilliók alatt lassan lesüllyed és lekopik, a korallok viszont folyamatosan felfelé építkeznek. Végül a vulkán eltűnik a víz alatt, és csak a korallgyűrű marad meg egy lagúnával a közepén. Ezt a magyarázatot Charles Darwin találta ki.",
+   "didYouKnow": "Magyarország legnagyobb szigete a Csepel-sziget a Dunán, de nagy szigetünk a Szentendrei-sziget is.",
+   "takeaways": [
+    "Vulkáni szigetek: tenger alatti kitörésekből.",
+    "Atoll: gyűrű alakú korallsziget.",
+    "A legnagyobb sziget Grönland."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ear_r14_q1",
+     "question": "Mi az atoll?",
+     "options": [
+      "egy működő vulkán csúcsa",
+      "egy jéghegy a tengerben",
+      "gyűrű alakú korallsziget lagúnával a közepén",
+      "egy folyó torkolata"
+     ],
+     "answer": 2,
+     "explanation": "Az atoll korallokból épült, gyűrű alakú sziget, közepén lagúnával."
+    },
+    {
+     "id": "ear_r14_q2",
+     "question": "Egy tenger közepén lévő sziget fekete, megszilárdult lávából áll. Hogyan keletkezhetett?",
+     "options": [
+      "egy korallzátonyból",
+      "a szárazföldről vált le",
+      "egy tenger alatti vulkán kitöréséből",
+      "folyami hordalékból"
+     ],
+     "answer": 2,
+     "explanation": "A fekete, megszilárdult láva vulkáni eredetre utal: a sziget egy tenger alatti kitörésből nőtt ki."
+    }
+   ]
+  },
+  {
+   "id": "ear_r15",
+   "pack": 3,
+   "title": "A tengerpart formálói",
+   "summary": "A tengerpartot a hullámok formálják: a sziklás partokon barlangokat, kapukat és sziklatornyokat vájnak, máshol homokos strandot építenek.",
+   "everyday": "Egy tengerparti nyaraláson láthatsz égbe nyúló sziklafalakat, a sziklába vájt barlangokat, sőt olyan sziklaíveket, amelyeken a tenger átfolyik. Ezeket a hullámok faragták ki, nagyon lassan.",
+   "explanation": "A hullámok nap mint nap nekicsapódnak a partnak, és a homokkal, kavicsokkal együtt koptatják a sziklákat. A gyengébb kőzetben a víz előbb mélyedést, majd barlangot váj. Ha egy szikla kiugró nyelvén két oldalról összeér két barlang, sziklakapu keletkezik. Ha a kapu teteje beomlik, egy magányos sziklatorony marad a vízben. Ahol a part sekély és a hullámok gyengébbek, a víz homokot és kavicsot rak le, így alakul ki a strand. A hullámok a homokot a part mentén is vándoroltatják, ezért egyes strandok idővel fogynak, mások nőnek.",
+   "example": "Rakjuk sorba egy sziklafok történetét! Először a hullámok repedést és kis mélyedést vájnak a sziklába. Évszázadok alatt ebből barlang lesz. Ha a túloldalon is barlang nő, és összeérnek, kapu keletkezik. Végül a kapu teteje leszakad, és egy magányos sziklatorony marad a tengerben.",
+   "didYouKnow": "Egy nagy viharban a hullámok olyan erővel csapódnak a partra, hogy több tonnás sziklákat is elmozdíthatnak.",
+   "takeaways": [
+    "A hullámok koptatják és formálják a partot.",
+    "Barlang, sziklakapu, sziklatorony: egy folyamat lépései.",
+    "A sekély, nyugodt partokon homokos strand épül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r15_q1",
+     "question": "Mi alakítja ki a tengerparti sziklakapukat?",
+     "options": [
+      "az ember, aki alagutat fúr",
+      "a hullámok, amelyek két oldalról kivájják a sziklát",
+      "a szél, amely homokot fúj rájuk",
+      "a vulkánok kitörései"
+     ],
+     "answer": 1,
+     "explanation": "A hullámok két oldalról barlangot vájnak, és ha ezek összeérnek, sziklakapu keletkezik."
+    },
+    {
+     "id": "ear_r15_q2",
+     "question": "Egy tengerparton egy magányos sziklaoszlop áll a vízben. Mi lehetett korábban?",
+     "options": [
+      "egy világítótorony romja",
+      "egy sziklakapu, amelynek a teteje beomlott",
+      "egy kitört vulkán csúcsa",
+      "egy kővé vált fa"
+     ],
+     "answer": 1,
+     "explanation": "A sziklatorony a sziklakapu utolsó maradványa, miután a kapu teteje beomlott."
+    }
+   ]
+  },
+  {
+   "id": "ear_r16",
+   "pack": 4,
+   "title": "Hogyan készül az időjárás-előrejelzés?",
+   "summary": "A meteorológusok mérőállomások, ballonok, műholdak és radarok adataiból, számítógépes modellekkel készítik az előrejelzést.",
+   "everyday": "Este a híradó végén a meteorológus megmondja, holnap esik-e az eső, és hány fok lesz. De honnan tudja előre? Senki sem lát bele a jövőbe, mégis legtöbbször eltalálják.",
+   "explanation": "Az időjárás-előrejelzéshez először sok adatot kell gyűjteni: az időjárás-mérő állomások a hőmérsékletet, a légnyomást, a szelet, a csapadékot mérik. Időjárási ballonok szállnak fel naponta, és a magasban is mérnek. A műholdak a felhőket figyelik, az időjárási radarok pedig az esőt és a zivatarokat mutatják. Ezeket az adatokat nagy teljesítményű számítógépekbe táplálják, amelyek a légkör működését leíró szabályok alapján kiszámolják, hogyan változik az időjárás. A meteorológusok értékelik az eredményeket, és elkészítik az előrejelzést. Néhány napra elég pontos, de minél távolabbra néz, annál bizonytalanabb.",
+   "example": "Miért bizonytalanabb a jövő heti előrejelzés? A légkör olyan, mint egy hatalmas, kavargó rendszer, amelyben egy kis eltérés idővel egyre nagyobb változást okoz. Holnapra még jól látható, merre tart egy front. Egy hét múlva viszont sok apró változás összeadódik, és több lehetséges kimenetel is van.",
+   "didYouKnow": "A régi parasztemberek a természet jeleiből is próbáltak időjárást jósolni. Egyes megfigyeléseik ma is beválnak, például a magasra tornyosuló gomolyfelhők valóban zivatart jeleznek.",
+   "takeaways": [
+    "Adatok: mérőállomások, ballonok, műholdak, radarok.",
+    "Számítógépes modellek számolják ki az előrejelzést.",
+    "Minél távolabbra néz, annál bizonytalanabb."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r16_q1",
+     "question": "Miből készítik a meteorológusok az időjárás-előrejelzést?",
+     "options": [
+      "a csillagok állásából",
+      "a fecskék repüléséből",
+      "a tavalyi időjárásból",
+      "mérések adataiból, számítógépes modellek segítségével"
+     ],
+     "answer": 3,
+     "explanation": "A mérőállomások, ballonok, műholdak és radarok adatait számítógépes modellekkel dolgozzák fel."
+    },
+    {
+     "id": "ear_r16_q2",
+     "question": "Melyik előrejelzés a legpontosabb?",
+     "options": [
+      "a három hét múlvai",
+      "a két hónap múlvai",
+      "a holnapi",
+      "a jövő évi"
+     ],
+     "answer": 2,
+     "explanation": "Minél közelebbi időre szól az előrejelzés, annál pontosabb."
+    }
+   ]
+  },
+  {
+   "id": "ear_r17",
+   "pack": 4,
+   "title": "Miért fúj a szél?",
+   "summary": "A szél a levegő mozgása, amely a nagyobb légnyomású helyről a kisebb légnyomású hely felé áramlik.",
+   "everyday": "Ha egy felfújt lufit kiengedsz, a benne lévő levegő kiáramlik, mert bent nagyobb a nyomás, mint kint. A szél is valami hasonló: a levegő a nagyobb nyomású helyről a kisebb nyomású hely felé igyekszik.",
+   "explanation": "A Nap nem egyformán melegíti a Föld felszínét: a szárazföld gyorsabban melegszik, mint a víz, a sötét talaj jobban, mint a hó. A meleg levegő könnyebb, ezért felemelkedik, és ott a talaj közelében kisebb lesz a légnyomás. A hidegebb, nehezebb levegő nagyobb nyomással nyomul a helyére: ez a szél. Minél nagyobb a nyomáskülönbség, annál erősebb a szél. A tengerparton nappal a tenger felől fúj a szél, mert a szárazföld felmelegszik, éjjel pedig fordítva. A szél erősségét a 13 fokozatú Beaufort-skálán is jelölik, a 0 a szélcsend, a 12 az orkán.",
+   "example": "Figyeld meg a tengerparti szelet! Nappal a homok gyorsan felforrósodik, fölötte a levegő felemelkedik, a tenger felől pedig hűvös levegő áramlik a helyére: a tenger felől fúj a szél. Éjjel a szárazföld gyorsan lehűl, a tenger viszont meleg marad, ezért a szél megfordul, és a szárazföld felől fúj a tenger felé.",
+   "didYouKnow": "A szélzsák, amelyet repülőtereken és autópályák hídjain látsz, egyszerre mutatja a szél irányát és erősségét: minél vízszintesebben áll, annál erősebb a szél.",
+   "takeaways": [
+    "A szél a nagyobb nyomású helyről a kisebb felé fúj.",
+    "A Nap egyenetlen melegítése okozza.",
+    "Erőssége: Beaufort-skála, 0-tól 12-ig."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r17_q1",
+     "question": "Merre áramlik a levegő, amikor szél fúj?",
+     "options": [
+      "a nagyobb légnyomású helyről a kisebb felé",
+      "a kisebb légnyomású helyről a nagyobb felé",
+      "mindig északról délre",
+      "mindig a Hold felé"
+     ],
+     "answer": 0,
+     "explanation": "A szél a nagyobb légnyomású helyről a kisebb légnyomású hely felé fúj."
+    },
+    {
+     "id": "ear_r17_q2",
+     "question": "Egy nyári délutánon a tengerparton állsz. Merről fúj valószínűleg a szél?",
+     "options": [
+      "a tenger felől, mert a szárazföld jobban felmelegszik",
+      "a szárazföld felől, mert a tenger melegebb",
+      "a magasból, egyenesen lefelé",
+      "sehonnan, mert nappal mindig szélcsend van"
+     ],
+     "answer": 0,
+     "explanation": "Nappal a szárazföld felmelegszik, fölötte a levegő felszáll, és a tenger felől hűvösebb levegő áramlik a helyére."
+    }
+   ]
+  },
+  {
+   "id": "ear_r18",
+   "pack": 4,
+   "title": "Hogyan mérjük a hőmérsékletet?",
+   "summary": "A hőmérsékletet hőmérővel mérjük, nálunk Celsius-fokban, és a meteorológusok mindig árnyékban, a talaj fölött mérik.",
+   "everyday": "Nyáron a napon parkoló autó műszerfala azt mutatja, hogy kint 45 fok van, a rádió szerint viszont csak 33. Melyik az igaz? Mindkettő mér valamit, de nem ugyanazt.",
+   "explanation": "Nálunk a hőmérsékletet Celsius-fokban mérjük. A skálát Anders Celsius svéd tudós alkotta meg a 18. században: a víz fagyáspontja 0 fok, a forráspontja tengerszinten 100 fok. Az Egyesült Államokban a Fahrenheit-skálát használják, ott a víz 32 fokon fagy meg. A meteorológusok a levegő hőmérsékletét árnyékban, a talaj fölött körülbelül két méterrel, egy szellős, fehér színű műszerházban mérik. A napon álló hőmérő ugyanis a napsugárzástól felmelegszik, és sokkal többet mutat, mint amennyi a levegő valódi hőmérséklete. Magyarországon a valaha mért legmelegebb érték 41,9 fok volt, a leghidegebb mínusz 35 fok.",
+   "example": "Hasonlítsd össze a két skálát! Ha egy amerikai barátod azt írja, hogy náluk 32 fok van, ne irigykedj: Fahrenheitben ez a fagyáspont, vagyis 0 Celsius-fok. A 212 Fahrenheit-fok pedig a víz forráspontja, 100 Celsius-fok.",
+   "didYouKnow": "Magyarország hőmérsékleti csúcsát, 41,9 fokot 2007 nyarán Kiskunhalason mérték.",
+   "takeaways": [
+    "Celsius-skála: a víz 0 fokon fagy, 100 fokon forr.",
+    "A levegő hőmérsékletét árnyékban, 2 m magasan mérik.",
+    "A napon álló hőmérő többet mutat a valóságosnál."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ear_r18_q1",
+     "question": "Hány Celsius-fokon fagy meg a víz?",
+     "options": [
+      "32 fokon",
+      "100 fokon",
+      "mínusz 10 fokon",
+      "0 fokon"
+     ],
+     "answer": 3,
+     "explanation": "A Celsius-skálán a víz fagyáspontja 0 fok, a forráspontja 100 fok."
+    },
+    {
+     "id": "ear_r18_q2",
+     "question": "Miért mérik a meteorológusok a levegő hőmérsékletét árnyékban?",
+     "options": [
+      "mert a napon a hőmérőt a napsugárzás is melegíti",
+      "mert az árnyékban pontosabb a hőmérő óraműve",
+      "mert a napon a hőmérő elolvad",
+      "mert így olcsóbb a mérés"
+     ],
+     "answer": 0,
+     "explanation": "A napon a hőmérő a napsugárzástól felmelegszik, és nem a levegő valódi hőmérsékletét mutatja."
+    }
+   ]
+  },
+  {
+   "id": "ear_r19",
+   "pack": 4,
+   "title": "Köd, harmat, dér és zúzmara",
+   "summary": "Ha a levegő lehűl, a benne lévő vízgőz kicsapódik: ködként lebeg, harmatként vagy dérként lerakódik a tárgyakra.",
+   "everyday": "Egy kora őszi reggelen a fű nedves, pedig éjjel nem esett az eső. Egy téli reggelen a kocsik szélvédőjét fehér jégréteg borítja, a fák ágai pedig mintha cukorral lennének beszórva. Honnan jön ez a víz és jég?",
+   "explanation": "A levegőben mindig van láthatatlan vízgőz. Minél hidegebb a levegő, annál kevesebb vízgőzt tud megtartani. Tiszta, szélcsendes éjszakákon a talaj és a fű erősen lehűl, a mellette lévő levegőből pedig a vízgőz apró cseppekként kicsapódik: ez a harmat. Ha fagypont alá hűl, a vízgőz közvetlenül jégkristályokká válik: ez a dér. Ha a levegő a talaj közelében hűl le, a cseppek a levegőben lebegnek: ez a köd. Ha fagyos ködben a túlhűlt cseppek a fákra, kerítésekre fagynak, zúzmara keletkezik, amely tüskés, fehér kristályokkal vonja be az ágakat.",
+   "example": "Próbáld ki a konyhában! Vegyél ki a hűtőből egy hideg üdítős dobozt, és tedd az asztalra. Néhány perc múlva apró vízcseppek jelennek meg a doboz oldalán. A doboz lehűtötte a mellette lévő levegőt, és a vízgőz kicsapódott rajta, pontosan úgy, ahogy a harmat a fűszálakon.",
+   "didYouKnow": "A sivatagokban egyes bogarak a reggeli ködből gyűjtenek vizet: a hátukon kicsapódó cseppek lecsorognak a szájukba.",
+   "takeaways": [
+    "A lehűlő levegőből a vízgőz kicsapódik.",
+    "Harmat: cseppek; dér: jégkristályok a tárgyakon.",
+    "Köd: lebegő cseppek; zúzmara: fagyos ködből."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r19_q1",
+     "question": "Mi a különbség a harmat és a dér között?",
+     "options": [
+      "a harmat jég, a dér vízcsepp",
+      "a harmat csak nyáron, a dér csak tavasszal van",
+      "a harmat vízcsepp, a dér jégkristály",
+      "a kettő ugyanaz, csak más a neve"
+     ],
+     "answer": 2,
+     "explanation": "A harmat a lehűlt tárgyakon kicsapódó vízcsepp, a dér fagypont alatt keletkező jégkristály."
+    },
+    {
+     "id": "ear_r19_q2",
+     "question": "Kiveszel a hűtőből egy hideg dobozt, és néhány perc múlva vízcseppek jelennek meg rajta. Honnan jönnek?",
+     "options": [
+      "a levegő vízgőzéből, amely a hideg dobozon kicsapódott",
+      "a dobozból szivárgott ki az üdítő",
+      "a hűtőből hozta magával a doboz",
+      "a konyhai csapból fröccsent rá"
+     ],
+     "answer": 0,
+     "explanation": "A hideg doboz lehűtötte a mellette lévő levegőt, és a benne lévő vízgőz cseppekké csapódott ki."
+    }
+   ]
+  },
+  {
+   "id": "ear_r20",
+   "pack": 4,
+   "title": "Aszály és vízhiány",
+   "summary": "Az aszály a hosszan tartó csapadékhiány és hőség, amely kiszárítja a talajt, és nagy kárt okoz a természetben és a mezőgazdaságban.",
+   "everyday": "Egy forró, esőtlen nyár végén a pázsit sárgára ég, a kukorica levele összepöndörödik, a patak kiszárad, a talajon pedig mély repedések nyílnak. Ilyenkor aszályról beszélünk.",
+   "explanation": "Aszály akkor alakul ki, amikor hosszú ideig kevés eső esik, és közben meleg van, ezért a víz gyorsan elpárolog. A talaj kiszárad, a növények nem kapnak elég vizet, a termés gyenge lesz, a kutakban és a patakokban csökken a víz. Hazánkban a Duna–Tisza közén, a Homokhátságon különösen nagy gondot okoz a szárazság, mert ott a homokos talaj rosszul tartja a vizet, és a talajvíz szintje is süllyed. Az aszály ellen segít, ha a csapadékot nem engedjük azonnal elfolyni, hanem tavakban, árkokban visszatartjuk, ha fákat ültetünk, és takarékosan öntözünk.",
+   "example": "Miért fontos a vizet visszatartani? Ha tavasszal a hóolvadás és az esők vizét gyorsan elvezetik a csatornák, nyárra semmi sem marad belőle. Ha viszont tavakban, mélyedésekben megtartják, lassan beszivárog a talajba, feltölti a talajvizet, és nyáron is jut belőle a növényeknek.",
+   "didYouKnow": "Egy nagy, lombos fa egy nyári napon több száz liter vizet is elpárologtat a leveleivel, ezért a fák árnyéka alatt hűvösebb a levegő.",
+   "takeaways": [
+    "Az aszály hosszú csapadékhiány és hőség.",
+    "A Homokhátságon különösen nagy a szárazság.",
+    "A víz visszatartása és a fásítás segít."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r20_q1",
+     "question": "Mi okozza az aszályt?",
+     "options": [
+      "egy erős földrengés",
+      "hosszan tartó csapadékhiány és hőség",
+      "a túl sok eső",
+      "a hideg, havas tél"
+     ],
+     "answer": 1,
+     "explanation": "Az aszály akkor alakul ki, ha sokáig kevés eső esik, és közben meleg van."
+    },
+    {
+     "id": "ear_r20_q2",
+     "question": "Egy település a tavaszi esővizet nem vezeti el, hanem egy tóban gyűjti össze. Miért jó ez?",
+     "options": [
+      "mert így hamarabb kiszárad a talaj",
+      "mert a tó elriasztja az esőt",
+      "mert így több szúnyog lesz",
+      "mert a víz lassan beszivárog, és nyáron is jut a növényeknek"
+     ],
+     "answer": 3,
+     "explanation": "A visszatartott víz lassan beszivárog a talajba, és nyáron is ad vizet a növényeknek."
+    }
+   ]
+  },
+  {
+   "id": "ear_r21",
+   "pack": 5,
+   "title": "Erdőtüzek",
+   "summary": "Az erdőtűzhöz éghető anyag, hő és oxigén kell; a legtöbbet emberi gondatlanság okozza, ezért szárazságban tilos a tűzgyújtás.",
+   "everyday": "Egy forró, száraz nyári napon a hírekben azt hallod, hogy erdőtűz pusztít, és tűzgyújtási tilalmat rendeltek el. Hogyan kezdődhet egy ekkora tűz, és mit tehetünk ellene?",
+   "explanation": "A tűzhöz három dolog kell egyszerre: éghető anyag, például száraz fű, avar, ágak, elég nagy hő a lángra lobbanáshoz, és oxigén a levegőből; ezt tűzháromszögnek nevezzük. Ha bármelyiket elvesszük, a tűz kialszik. Száraz, meleg, szeles időben az erdők és a mezők különösen könnyen meggyulladnak, és a szél gyorsan terjeszti a lángokat. Az erdőtüzek nagy részét emberek okozzák: eldobott csikk, felügyelet nélkül hagyott tábortűz, tarlóégetés. Ezért aszályos időben tűzgyújtási tilalmat rendelnek el. Egyes növények alkalmazkodtak a tűzhöz: bizonyos fenyők tobozai csak a tűz hevében nyílnak ki.",
+   "example": "Hogyan oltják el a tüzet a tűzháromszög alapján? A tűzoltók vízzel hűtenek, vagyis elveszik a hőt. Homokkal vagy takaróval letakarják, így elzárják az oxigént. Az erdőben tűzpásztát, vagyis növényzet nélküli sávot vágnak, így a tűz elől elfogy az éghető anyag. Mindhárom módszer a háromszög egyik oldalát veszi el.",
+   "didYouKnow": "Az erdőtüzek után a leégett területen már néhány hét múlva új növények kelnek ki a hamuban, mert a hamu tápanyagokban gazdag.",
+   "takeaways": [
+    "Tűzháromszög: éghető anyag, hő, oxigén.",
+    "Az erdőtüzek nagy részét az ember okozza.",
+    "Tűzgyújtási tilalom idején tilos tüzet rakni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r21_q1",
+     "question": "Mi alkotja a tűzháromszöget?",
+     "options": [
+      "éghető anyag, hő és oxigén",
+      "víz, szél és homok",
+      "fa, kő és vas",
+      "nap, hold és csillag"
+     ],
+     "answer": 0,
+     "explanation": "A tűzhöz egyszerre kell éghető anyag, elég hő és oxigén; ha bármelyik hiányzik, a tűz kialszik."
+    },
+    {
+     "id": "ear_r21_q2",
+     "question": "Egy kis tábortűz oltásához nincs vized. Mit tehetsz?",
+     "options": [
+      "még több száraz ágat teszel rá",
+      "legyezed, hogy gyorsabban leégjen",
+      "otthagyod, magától úgyis kialszik",
+      "homokkal letakarod, hogy ne jusson hozzá oxigén"
+     ],
+     "answer": 3,
+     "explanation": "A homok elzárja az oxigént, így a tűz kialszik; tüzet soha nem szabad felügyelet nélkül hagyni."
+    }
+   ]
+  },
+  {
+   "id": "ear_r22",
+   "pack": 5,
+   "title": "Az ózonlyuk: egy sikertörténet",
+   "summary": "Az ózonréteg elvékonyodását bizonyos vegyi anyagok okozták, de a világ országai összefogtak, betiltották ezeket, és az ózonréteg lassan gyógyul.",
+   "everyday": "A környezetvédelmi hírek gyakran szomorúak. Van azonban egy történet, amely azt mutatja, hogy ha az emberek összefognak, meg tudnak oldani egy nagy problémát: ez az ózonlyuk története.",
+   "explanation": "Az ózonréteg a légkör magasabb részén elnyeli a Nap káros ultraibolya sugárzásának nagy részét. Az 1980-as években a kutatók felfedezték, hogy az Antarktisz fölött tavasszal nagyon elvékonyodik: ezt nevezték ózonlyuknak. Kiderült, hogy a hűtőszekrényekben és a spray-k hajtógázaiban használt bizonyos vegyi anyagok bontják le az ózont. 1987-ben a világ országai aláírták a Montreali egyezményt, amelyben megállapodtak, hogy fokozatosan betiltják ezeket az anyagokat. Ma már a Föld szinte minden országa csatlakozott. Az ózonréteg lassan gyógyul, és a kutatók szerint a század közepére-második felére nagyrészt helyreállhat.",
+   "example": "Miért tart ilyen sokáig a gyógyulás? Az ózont bontó anyagok, amelyek már a légkörbe kerültek, évtizedekig ott maradnak, mielőtt elbomlanak. Ha egy csapból szivárgó vizet elzárunk, a padló még egy ideig nedves marad, amíg fel nem szárad. Az ózonréteg is lassan heverheti ki a korábbi károkat.",
+   "didYouKnow": "A Montreali egyezményt a világtörténelem egyik legsikeresebb nemzetközi környezetvédelmi megállapodásának tartják.",
+   "takeaways": [
+    "Az ózonréteg elnyeli a káros UV-sugárzást.",
+    "Bizonyos vegyi anyagok elvékonyították, főleg az Antarktisz fölött.",
+    "1987: Montreali egyezmény, azóta gyógyul az ózonréteg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r22_q1",
+     "question": "Melyik egyezményben tiltották be az ózonréteget bontó anyagokat?",
+     "options": [
+      "a Montreali egyezményben",
+      "a trianoni békeszerződésben",
+      "az olimpiai chartában",
+      "a szatmári békében"
+     ],
+     "answer": 0,
+     "explanation": "1987-ben a Montreali egyezményben állapodtak meg az ózont bontó anyagok fokozatos betiltásáról."
+    },
+    {
+     "id": "ear_r22_q2",
+     "question": "Mit mutat az ózonlyuk története?",
+     "options": [
+      "hogy összefogással egy nagy környezeti gondot is meg lehet oldani",
+      "hogy a környezetvédelem mindig hiábavaló",
+      "hogy az ózonréteg magától soha nem gyógyul",
+      "hogy a spray-k jót tesznek a légkörnek"
+     ],
+     "answer": 0,
+     "explanation": "A világ országai összefogtak, betiltották a káros anyagokat, és az ózonréteg gyógyulni kezdett."
+    }
+   ]
+  },
+  {
+   "id": "ear_r23",
+   "pack": 5,
+   "title": "Légszennyezés és szmog",
+   "summary": "A közlekedés, a fűtés és az ipar szennyező anyagai rontják a levegőt, és szélcsendes időben szmog alakulhat ki a városok fölött.",
+   "everyday": "Egy hideg, szélcsendes téli napon a város fölött szürkés, ködös fátyol ül, és a hírekben szmogriadót jelentenek be. Ilyenkor a levegő szennyezett, és ez az egészségre is káros.",
+   "explanation": "A levegőt szennyezik az autók kipufogógázai, a fűtés füstje, különösen ha valaki rossz minőségű tüzelőt vagy szemetet éget, valamint az ipari üzemek. A levegőben apró porszemcsék és káros gázok kerülnek, amelyek belélegezve a tüdőt is károsíthatják. Télen, szélcsendes időben gyakran a hideg levegő a talaj közelében reked, fölötte melegebb réteg van, amely mint egy fedő, nem engedi elszállni a szennyezést: ilyenkor alakul ki a szmog. Ha a szennyezettség nagyon nagy, a hatóságok szmogriadót rendelnek el. Segít a kevesebb autózás, a tömegközlekedés, a kerékpározás, és az, ha szemetet soha nem égetünk.",
+   "example": "Miért fontos, hogy ne égessünk szemetet a kályhában? A műanyag, a festett fa vagy a háztartási hulladék égetésekor mérgező anyagok kerülnek a levegőbe, amelyeket a szomszédok is belélegeznek. A kályhába csak száraz tűzifa vagy megfelelő tüzelőanyag való, a szemét pedig a kukába.",
+   "didYouKnow": "1952 decemberében Londonban napokig olyan sűrű szmog ült a városon, hogy alig lehetett látni. Ezután Angliában törvényt hoztak a levegő tisztaságának védelméről.",
+   "takeaways": [
+    "Az autók, a fűtés és az ipar szennyezik a levegőt.",
+    "Szélcsendes, hideg időben szmog alakulhat ki.",
+    "Szemetet soha ne égess!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r23_q1",
+     "question": "Mikor alakul ki leggyakrabban szmog a városokban?",
+     "options": [
+      "szeles, esős időben",
+      "tavaszi zivatarok után",
+      "napsütéses, szeles hegyi napokon",
+      "hideg, szélcsendes téli napokon"
+     ],
+     "answer": 3,
+     "explanation": "Szélcsendben a szennyezett levegő a talaj közelében reked, és nem tud elszállni."
+    },
+    {
+     "id": "ear_r23_q2",
+     "question": "Szmogriadó van a városodban. Mit tehet a családod a levegő védelméért?",
+     "options": [
+      "minden nap többször autózik a boltba",
+      "autó helyett tömegközlekedést vagy kerékpárt választ",
+      "szemetet éget a kályhában",
+      "kinyit minden ablakot, és fűt"
+     ],
+     "answer": 1,
+     "explanation": "A kevesebb autózás csökkenti a kipufogógázokat, így kevesebb szennyezés kerül a levegőbe."
+    }
+   ]
+  },
+  {
+   "id": "ear_r24",
+   "pack": 5,
+   "title": "Műanyag a tengerekben",
+   "summary": "A tengerekbe kerülő műanyag nagyon lassan bomlik le, apró darabokra törik, és veszélyezteti a tengeri élőlényeket.",
+   "everyday": "Egy tengerparti sétán a homokban színes kupakokat, zacskódarabokat, palackokat találsz. Ezek nem a tengerből nőttek ki: valahol, valaki eldobta őket, és a víz ide sodorta.",
+   "explanation": "Évente sok millió tonna műanyag kerül a tengerekbe a folyókon keresztül, a partokról és a hajókról. A műanyag nem bomlik le úgy, mint a fa vagy a papír: egy műanyag palack több száz évig is megmarad. A napfény és a hullámok apró darabokra, mikroműanyaggá törik, amelyet a halak, a kagylók megesznek, és így a táplálékláncba kerül. A tengeráramlatok a hulladékot egyes helyeken hatalmas szemétfoltokba gyűjtik össze, például a Csendes-óceán közepén. A tengeri teknősök, madarak és emlősök összetévesztik a műanyagot a táplálékkal, vagy belegabalyodnak.",
+   "example": "Mi lesz egy eldobott palackkal? Ha egy műanyag palackot a folyópartra dobnak, egy árvíz a folyóba sodorja, a folyó pedig a tengerbe viszi. Ott a hullámok és a napfény évtizedek alatt egyre kisebb darabokra törik, de el nem tűnik: apró szemcsékként évszázadokig a vízben marad.",
+   "didYouKnow": "Kutatók a világ legmélyebb pontján, a Mariana-árok fenekén is találtak már műanyag zacskót.",
+   "takeaways": [
+    "A műanyag nagyon lassan, évszázadok alatt bomlik.",
+    "Mikroműanyaggá törik, és a táplálékláncba kerül.",
+    "A tengeri állatok összetévesztik a táplálékkal."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r24_q1",
+     "question": "Körülbelül mennyi idő alatt bomlik le egy műanyag palack a természetben?",
+     "options": [
+      "akár több száz év alatt",
+      "néhány nap alatt",
+      "egy hónap alatt",
+      "egy év alatt"
+     ],
+     "answer": 0,
+     "explanation": "A műanyag palack több száz évig is megmarad, csak apró darabokra törik."
+    },
+    {
+     "id": "ear_r24_q2",
+     "question": "Mit tehetsz, hogy kevesebb műanyag kerüljön a tengerbe?",
+     "options": [
+      "minden nap új műanyag palackot veszel",
+      "a szemetet a folyóba dobod",
+      "újratölthető kulacsot használsz, és szelektíven gyűjtöd a szemetet",
+      "a műanyagot elásod a kertben"
+     ],
+     "answer": 2,
+     "explanation": "Ha kevesebb eldobható műanyagot használsz, és szelektíven gyűjtöd a hulladékot, kevesebb jut a vizekbe."
+    }
+   ]
+  },
+  {
+   "id": "ear_r25",
+   "pack": 5,
+   "title": "A tajga és a tundra",
+   "summary": "Az északi tájakon húzódik a tajga, a hatalmas fenyőerdők öve, attól északra pedig a fátlan, fagyos tundra.",
+   "everyday": "Ha egy térképen északra haladsz Európában vagy Ázsiában, a lombos erdők után sötétzöld fenyőerdők következnek, ameddig a szem ellát. Még északabbra a fák elmaradnak, és csak mohák, zuzmók, alacsony cserjék borítják a tájat.",
+   "explanation": "A tajga a Föld legnagyobb szárazföldi erdőövezete, amely Észak-Európán, Szibérián és Kanadán át húzódik. Leginkább fenyők, lucfenyők és vörösfenyők alkotják, amelyek bírják a hosszú, hideg telet. Itt él a jávorszarvas, a barna medve, a farkas és a hiúz. A tajgától északra a tundra következik: itt olyan hideg és rövid a nyár, hogy fák nem nőnek. A talaj mélyebb része egész évben fagyott, ezt örök fagynak nevezik, nyáron csak a felső rétege enged fel. A tundrán rénszarvasok, sarki rókák és lemmingek élnek, nyáron pedig rengeteg vonuló madár költ.",
+   "example": "Miért nem nőnek fák a tundrán? Gondold végig: a fáknak mély gyökér kell, de a talaj mélyén egész évben fagy van, ezért a gyökerek nem tudnak lehatolni. Ráadásul a nyár olyan rövid, hogy egy nagy fa nem tudna elég nőni. A kis termetű mohák, zuzmók és cserjék viszont gyorsan kihasználják a rövid nyarat.",
+   "didYouKnow": "A tundrán élő lemmingek száma néhány évenként hatalmasan megnő, majd hirtelen lecsökken, és ez a sarki róka és a hóbagoly életét is befolyásolja.",
+   "takeaways": [
+    "A tajga a legnagyobb szárazföldi erdőövezet, főleg fenyőkből.",
+    "A tundra fátlan, talaja mélyen egész évben fagyott.",
+    "Tundrai állatok: rénszarvas, sarki róka, lemming."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r25_q1",
+     "question": "Miért nem nőnek fák a tundrán?",
+     "options": [
+      "mert ott túl sok az eső",
+      "mert a talaj mélye egész évben fagyott, és rövid a nyár",
+      "mert a rénszarvasok mind megeszik a fákat",
+      "mert ott túl forró a nyár"
+     ],
+     "answer": 1,
+     "explanation": "Az örök fagy miatt a gyökerek nem tudnak lehatolni, és a rövid nyár sem elég a fák növekedéséhez."
+    },
+    {
+     "id": "ear_r25_q2",
+     "question": "Egy útleírásban ezt olvasod: végtelen fenyőerdő, jávorszarvasok, hiúzok, hosszú, kemény tél. Melyik tájon jár az utazó?",
+     "options": [
+      "a tajgán",
+      "a tundrán",
+      "a szavannán",
+      "a trópusi esőerdőben"
+     ],
+     "answer": 0,
+     "explanation": "A hatalmas fenyőerdők, a jávorszarvas és a hiúz a tajgára jellemzők."
+    }
+   ]
+  },
+  {
+   "id": "ear_r26",
+   "pack": 6,
+   "title": "A Nílus és az Amazonas",
+   "summary": "A Nílus és az Amazonas a Föld két leghosszabb folyója; az Amazonas viszi a legtöbb vizet, a Nílus pedig a sivatagban teremtett életet.",
+   "everyday": "Melyik a világ leghosszabb folyója? Erre a kérdésre a földrajzkönyvek régóta azt felelik: a Nílus. Egyes kutatók szerint viszont az Amazonas a hosszabb. A két óriás versenye ma is tart.",
+   "explanation": "A Nílus Afrikában folyik, a nagy kelet-afrikai tavak vidékéről indul, és dél felől északra haladva, a Szaharán át a Földközi-tengerbe ömlik. Hossza körülbelül 6600 kilométer. Partján alakult ki az ókori Egyiptom, mert a sivatagban ez volt az egyetlen bőséges vízforrás. Az Amazonas Dél-Amerikában, az Andokból ered, és a világ legnagyobb esőerdején keresztül folyik az Atlanti-óceánba. Hossza a mérések szerint 6400 és 7000 kilométer között van, attól függően, hol jelölik ki a forrását. Az Amazonas messze a legbővizűbb folyó: a Föld összes folyóvizének mintegy ötödét szállítja.",
+   "example": "Miért nehéz eldönteni, melyik a hosszabb? A hosszúság attól függ, melyik kis patakot tekintjük a folyó forrásának, és a torkolatnál hol húzzuk meg a végpontot. Ha egy folyónak több forráspatakja is van, és mindegyiket máshogy mérik, akár száz kilométerekkel is eltérhet az eredmény.",
+   "didYouKnow": "Az Amazonas olyan sok édesvizet önt a tengerbe, hogy a torkolat előtt még messze, a nyílt tengeren is kevésbé sós a víz.",
+   "takeaways": [
+    "A Nílus és az Amazonas a két leghosszabb folyó.",
+    "Az Amazonas a legbővizűbb folyó.",
+    "A Nílus a sivatagban teremtett életet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r26_q1",
+     "question": "Melyik a világ legbővizűbb folyója?",
+     "options": [
+      "az Amazonas",
+      "a Nílus",
+      "a Duna",
+      "a Mississippi"
+     ],
+     "answer": 0,
+     "explanation": "Az Amazonas szállítja a legtöbb vizet, a Föld folyóvizének mintegy ötödét."
+    },
+    {
+     "id": "ear_r26_q2",
+     "question": "Miért nehéz pontosan eldönteni, hogy a Nílus vagy az Amazonas a hosszabb?",
+     "options": [
+      "mert a mérés attól függ, hol jelölik ki a forrást és a torkolatot",
+      "mert a folyók minden nap más hosszúak",
+      "mert senki sem járt még a partjukon",
+      "mert mindkettő a föld alatt folyik"
+     ],
+     "answer": 0,
+     "explanation": "A folyók hossza attól függ, melyik forráspatakot és melyik torkolati pontot választják, ezért eltérhetnek a mérések."
+    }
+   ]
+  },
+  {
+   "id": "ear_r27",
+   "pack": 6,
+   "title": "A Föld története egy év alatt",
+   "summary": "Ha a Föld 4,6 milliárd éves történetét egyetlen évbe sűrítjük, az ember csak szilveszter este, néhány perccel éjfél előtt jelenik meg.",
+   "everyday": "Nehéz elképzelni, mekkora idő 4,6 milliárd év. Egy jó trükk: zsugorítsuk az egészet egyetlen naptári évbe, amely január 1-jén a Föld születésével kezdődik, és december 31-én éjfélkor ér véget, a mai nappal.",
+   "explanation": "Ebben a naptárban minden nap körülbelül 12,6 millió évnek felel meg. Január elején születik meg a Föld, forró, vulkanikus bolygóként. Az első egyszerű élőlények, apró egysejtűek már tavasszal megjelennek a tengerekben. Hosszú hónapokig csak egysejtű élet van. A szemmel látható, összetett állatok csak november közepén jelennek meg. A dinoszauruszok december közepén lépnek színre, és karácsony után, december 26-a körül tűnnek el. A mai ember, a Homo sapiens csak december 31-én, este fél tizenkettő körül jelenik meg, az egész írott történelem pedig az utolsó fél percbe fér bele.",
+   "example": "Számoljuk ki, mikor tűnnek el a dinoszauruszok! Ha egy nap 12,6 millió év, akkor a 66 millió évvel ezelőtti kihalás 66 : 12,6 ≈ 5,2 nappal az év vége előtt történt. December 31-től visszaszámolva ez nagyjából december 26-a. Ugyanígy számolva az ember 300 000 éves története csak körülbelül fél órát tesz ki.",
+   "didYouKnow": "Ha valaki ebben a naptárban az ember megjelenésétől az év végéig figyelné az órát, alig fél órát kellene várnia, a dinoszauruszok viszont több mint egy hétig uralták a Földet.",
+   "takeaways": [
+    "A Föld körülbelül 4,6 milliárd éves.",
+    "Hosszú ideig csak egysejtű élőlények éltek.",
+    "Az ember a naptár utolsó fél órájában jelenik meg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r27_q1",
+     "question": "Körülbelül hány éves a Föld?",
+     "options": [
+      "körülbelül 6000 éves",
+      "körülbelül 66 millió éves",
+      "körülbelül 4,6 milliárd éves",
+      "körülbelül 13,8 milliárd éves"
+     ],
+     "answer": 2,
+     "explanation": "A Föld körülbelül 4,6 milliárd éves; a 13,8 milliárd év a világegyetem kora."
+    },
+    {
+     "id": "ear_r27_q2",
+     "question": "A Föld-naptárban egy nap kb. 12,6 millió év. Körülbelül mikor jelentek meg a dinoszauruszok, ha 230 millió éve éltek az elsők?",
+     "options": [
+      "január elején",
+      "december közepén",
+      "július közepén",
+      "december 31-én este"
+     ],
+     "answer": 1,
+     "explanation": "230 : 12,6 ≈ 18 nap, tehát az év vége előtt körülbelül 18 nappal, december közepén."
+    }
+   ]
+  },
+  {
+   "id": "ear_r28",
+   "pack": 6,
+   "title": "Amundsen és a Déli-sark meghódítása",
+   "summary": "A Déli-sarkra elsőként a norvég Roald Amundsen és csapata jutott el, 1911. december 14-én.",
+   "everyday": "A 20. század elején a Föld két legnehezebben elérhető pontja a két sark volt. A Déli-sarkért egy valóságos verseny zajlott két csapat között, a világ leghidegebb, legzordabb kontinensén.",
+   "explanation": "A Déli-sark az Antarktisz jégtakaróján, csaknem 3000 méter magasan fekszik, ahol a hőmérséklet a nyári hónapokban is mélyen fagypont alatt van. 1911-ben két expedíció indult el felé: a norvég Roald Amundsen és a brit Robert Scott csapata. Amundsen alaposan felkészült: kutyaszánokat, síléceket használt, és a sarkvidéki népektől tanult öltözködési és túlélési módszereket alkalmazott. Csapata 1911. december 14-én érte el a Déli-sarkot, és épségben vissza is tért. Scott csapata körülbelül öt héttel később ért oda, és a visszaúton a rettenetes hidegben életét vesztette. Ma a Déli-sarkon kutatóállomás működik.",
+   "example": "Mit tanulhatunk Amundsentől? A siker titka a gondos felkészülés volt: kipróbált felszerelés, jól megválasztott útvonal, élelmiszer-raktárak előre elhelyezve az út mentén, és a helyi népek tapasztalatainak megbecsülése. Ugyanez igaz egy hosszabb túra vagy akár egy nagy iskolai feladat esetén is.",
+   "didYouKnow": "Amundsen később az Északi-sark fölött is átrepült egy léghajóval, így ő lehetett az első ember, aki mindkét sarkot látta.",
+   "takeaways": [
+    "Amundsen 1911. december 14-én érte el a Déli-sarkot.",
+    "Kutyaszánt, sílécet és sarkvidéki tapasztalatokat használt.",
+    "A siker titka a gondos felkészülés volt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r28_q1",
+     "question": "Ki jutott el elsőként a Déli-sarkra?",
+     "options": [
+      "Roald Amundsen",
+      "Robert Scott",
+      "Edmund Hillary",
+      "Kolumbusz Kristóf"
+     ],
+     "answer": 0,
+     "explanation": "Elsőként a norvég Roald Amundsen és csapata érte el a Déli-sarkot 1911. december 14-én."
+    },
+    {
+     "id": "ear_r28_q2",
+     "question": "Mi segítette leginkább Amundsen csapatának sikerét?",
+     "options": [
+      "a szerencse, hogy nem volt hideg",
+      "hogy repülőgéppel vitték őket a sarkra",
+      "a gondos felkészülés és a sarkvidéki népek tapasztalatai",
+      "hogy egyenesen a sarkon szálltak partra"
+     ],
+     "answer": 2,
+     "explanation": "Amundsen kipróbált felszereléssel, kutyaszánokkal, előre elhelyezett raktárakkal és a helyi népek tudásával készült fel."
+    }
+   ]
+  },
+  {
+   "id": "ear_r29",
+   "pack": 6,
+   "title": "Utazás a tenger legmélyére",
+   "summary": "1960-ban a Trieste nevű mélytengeri merülőhajó két emberrel elérte a Mariana-árok legmélyebb pontját, a Challenger-mélységet.",
+   "everyday": "A Föld legmagasabb pontján, az Everesten több ezer ember járt már. A legmélyebb pontján, közel 11 kilométerrel a tengerszint alatt viszont alig néhány tucat. Miért olyan nehéz lejutni oda?",
+   "explanation": "A mélytengerben óriási a nyomás: a Mariana-árok alján minden négyzetcentiméterre körülbelül annyi súly nehezedik, mintha egy autó állna rajta. Ezt csak különleges, vastag falú merülőjárművek bírják ki. 1960. január 23-án a Trieste nevű merülőhajó Jacques Piccard és Don Walsh vezetésével lejutott a Challenger-mélységbe. A leereszkedés körülbelül öt óráig tartott, és csak rövid ideig maradtak lent. 2012-ben James Cameron filmrendező egyedül merült le egy saját tervezésű merülőhajóval. Ma távirányítású robotok is kutatják a mélyet, és szinte minden úton új élőlényeket fedeznek fel.",
+   "example": "Mennyi idő a leereszkedés? Ha egy merülőhajó percenként körülbelül 35 métert süllyed, a 10 900 méteres mélységig 10 900 : 35 ≈ 311 perc kell, vagyis több mint 5 óra. A felszínre jutás is órákig tart, ezért egy ilyen merülés egy egész napot igénybe vesz.",
+   "didYouKnow": "A Trieste utasai egy alig két méter átmérőjű, vastag falú acélgömbben ültek, amelyben éppen csak elfért a két ember.",
+   "takeaways": [
+    "1960: a Trieste elérte a Challenger-mélységet.",
+    "A mélyben óriási a nyomás.",
+    "2012-ben James Cameron egyedül merült le."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r29_q1",
+     "question": "Melyik merülőhajó jutott le elsőként a Mariana-árok legmélyebb pontjára 1960-ban?",
+     "options": [
+      "az Apollo–11",
+      "a Titanic",
+      "a Trieste",
+      "a Voyager–1"
+     ],
+     "answer": 2,
+     "explanation": "1960. január 23-án a Trieste merülőhajó két emberrel elérte a Challenger-mélységet."
+    },
+    {
+     "id": "ear_r29_q2",
+     "question": "Miért kell a mélytengeri merülőjárműveknek nagyon vastag falúnak lenniük?",
+     "options": [
+      "mert a halak megrágnák a falukat",
+      "mert a mélyben nagyon forró a víz",
+      "mert a mélyben óriási a víz nyomása",
+      "mert a sötétben nem látnak a kapitányok"
+     ],
+     "answer": 2,
+     "explanation": "A mélyben a víz hatalmas nyomása összeroppantana egy gyengébb szerkezetet."
+    }
+   ]
+  },
+  {
+   "id": "ear_r30",
+   "pack": 6,
+   "title": "Barlangkutatás és barlangi élővilág",
+   "summary": "A barlangokat barlangkutatók tárják fel, és a sötét mélyben különleges, vak és színtelen állatok is élnek.",
+   "everyday": "Egy barlangtúrán sisakkal, fejlámpával indulsz a sötét járatokba. Ha a vezető egy pillanatra lekapcsolja a lámpákat, olyan sötétséget tapasztalsz, amilyet a felszínen soha. Vajon élhet-e itt bármi?",
+   "explanation": "A barlangkutatók feltérképezik a föld alatti járatokat, termeket, patakokat, és sokszor még ismeretlen részeket fedeznek fel. Ehhez kötéltechnikára, búvárfelszerelésre és nagyon szigorú biztonsági szabályokra van szükség: soha nem mennek egyedül, mindig elmondják, hová indulnak, és tartalék lámpát visznek. A barlangok mélyén örök sötétség és állandó hőmérséklet van. Itt alkalmazkodott élőlények élnek: sokuknak nincs szeme, vagy nem lát, a testük sápadt, színtelen, érzékeny tapogatóik és csápjaik vannak. A barlangok bejárata közelében denevérek telelnek. A barlangok védettek, a cseppköveket és az állatokat nem szabad bántani.",
+   "example": "Miért nincs szemük sok barlangi állatnak? A teljes sötétségben a szem semmit sem lát, tehát nem segít. A sok nemzedék alatt azok az állatok maradtak sikeresek, amelyeknek jó a tapintása és a szaglása. A szem elsorvadt, a színes bőr pedig felesleges lett, hiszen nincs fény, amely ellen védeni kellene.",
+   "didYouKnow": "A szlovéniai és horvátországi barlangok vakgőtéje egy vak, rózsaszínes, kígyószerű kétéltű, amely akár száz évig is élhet.",
+   "takeaways": [
+    "A barlangkutatók szigorú biztonsági szabályokkal dolgoznak.",
+    "A barlangi állatok gyakran vakok és színtelenek.",
+    "A barlangok és élőviláguk védett."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r30_q1",
+     "question": "Miért vak sok barlangi állat?",
+     "options": [
+      "mert a barlangban túl erős a fény",
+      "mert a denevérek kiszúrják a szemüket",
+      "mert a hideg víz tönkreteszi a szemet",
+      "mert a teljes sötétségben a szem nem hasznos"
+     ],
+     "answer": 3,
+     "explanation": "A teljes sötétben a látás nem segít, ezért sok barlangi állatnál a szem elsorvadt."
+    },
+    {
+     "id": "ear_r30_q2",
+     "question": "Barlangtúrára készülsz. Melyik a legfontosabb biztonsági szabály?",
+     "options": [
+      "egyedül menj, hogy senki ne zavarjon",
+      "soha ne menj egyedül, és szólj, hová indulsz",
+      "elég egyetlen lámpa, tartalék nem kell",
+      "a térképet hagyd otthon, úgyis megtalálod az utat"
+     ],
+     "answer": 1,
+     "explanation": "A barlangkutatók soha nem mennek egyedül, és mindig elmondják, hová indulnak, hogy baj esetén segítséget kaphassanak."
+    }
+   ]
+  },
+  {
+   "id": "ear_r31",
+   "pack": 7,
+   "title": "Az erózió és a talaj védelme",
+   "summary": "Az erózió a talaj és a kőzetek lepusztulása a víz és a szél hatására; a növényzet gyökerei védik meg a talajt.",
+   "everyday": "Egy nagy zápor után a domboldali szántóföldről barna, iszapos víz folyik le az útra. Ezzel a vízzel a föld legértékesebb része, a termékeny talaj távozik.",
+   "explanation": "A talaj a Föld vékony, termékeny felső rétege, amelyben a növények gyökereznek. Nagyon lassan keletkezik: egy centiméternyi talaj kialakulása akár több száz évig is tarthat. Az erózió során az esővíz és a szél elhordja a talajt, különösen ott, ahol nincs rajta növényzet. A növények gyökerei hálóként tartják össze a talajt, a levelek pedig felfogják az esőcseppeket. Ezért veszélyes, ha egy domboldalról kivágják az erdőt, vagy a szántót csupaszon hagyják. Segít a fásítás, a domboldalakon a teraszos művelés és az, ha a földeken minél tovább van növényzet.",
+   "example": "Próbáld ki! Tegyél két tálcát enyhén ferdén: az egyikre csupasz földet, a másikra füves gyepdarabot. Öntsd le mindkettőt ugyanannyi vízzel egy locsolókannából. A csupasz földről barna, iszapos víz folyik le, és sok föld is vele megy, a gyepdarabról viszont szinte tiszta víz csorog le, mert a gyökerek megtartják a talajt.",
+   "didYouKnow": "A szél is óriási erővel hordja a talajt: az 1930-as években az Egyesült Államokban a kiszáradt, felszántott prériről a szél akkora porviharokat kavart, hogy a por a tengerpartig eljutott.",
+   "takeaways": [
+    "Az erózió a talaj lepusztulása víz és szél hatására.",
+    "A talaj nagyon lassan, évszázadok alatt keletkezik.",
+    "A növényzet gyökerei védik a talajt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r31_q1",
+     "question": "Mi védi a legjobban a domboldal talaját az eróziótól?",
+     "options": [
+      "a csupasz, felszántott föld",
+      "a beton és az aszfalt",
+      "a növényzet, amelynek gyökerei összetartják",
+      "a minél gyorsabban lefolyó víz"
+     ],
+     "answer": 2,
+     "explanation": "A növények gyökerei hálóként tartják össze a talajt, a levelek pedig felfogják az esőt."
+    },
+    {
+     "id": "ear_r31_q2",
+     "question": "Egy meredek domboldalon kivágták az erdőt. Mi történhet a következő nagy esőknél?",
+     "options": [
+      "a talaj vastagabb lesz",
+      "több fa nő a helyén magától, azonnal",
+      "az esővíz elhordja a talajt",
+      "semmi, a talajt nem érinti az eső"
+     ],
+     "answer": 2,
+     "explanation": "Növényzet nélkül a víz könnyen elhordja a talajt a domboldalról."
+    }
+   ]
+  },
+  {
+   "id": "ear_r32",
+   "pack": 7,
+   "title": "A szél munkája: dűnék és lösz",
+   "summary": "A szél homokdűnéket épít és vándoroltat, a jégkorszakban pedig finom port hordott össze, amelyből lösz lett.",
+   "everyday": "Ha egy homokos tengerparton vagy egy sivatagról szóló filmben a homokdűnék hullámzó vonalát látod, mintha a homok is tenger lenne. A szél formálta őket, és lassan, de folyamatosan formálja ma is.",
+   "explanation": "Ahol sok a laza homok, és erős szél fúj, a szél a homokszemeket felkapja, és máshol lerakja: így épülnek a homokdűnék. A dűnék a szél felőli oldalukon lankásak, a szélárnyékos oldalukon meredekek, és lassan vándorolnak a szél irányában. Hazánkban a Kiskunságban és a Nyírségben is vannak régi homokbuckák, amelyeket ma már növényzet köt meg. A jégkorszakban a szél a jégtakaró peremvidékéről rengeteg finom port hordott a Kárpát-medencébe, ebből lett a lösz, egy sárgás, finom, de jól megálló kőzet. A löszfalakban a gyurgyalagok és a partifecskék vájnak fészket.",
+   "example": "Melyik irányból fújt a szél? Egy dűne egyik oldala lankás, a másik meredek. A szél a lankás oldalon hajtja fel a homokot, és a tetején átbukva a meredek oldalon rakja le. Tehát a szél a lankás oldal felől fújt, és a dűne a meredek oldal irányába vándorol.",
+   "didYouKnow": "A világ legmagasabb homokdűnéi több száz méter magasak, ilyenek vannak az afrikai Namíb-sivatagban.",
+   "takeaways": [
+    "A szél homokdűnéket épít és vándoroltat.",
+    "A dűne a szél felőli oldalán lankás, a másikon meredek.",
+    "A lösz a jégkorszakban a szél hordta porból lett."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r32_q1",
+     "question": "Miből keletkezett a lösz?",
+     "options": [
+      "megszilárdult vulkáni lávából",
+      "a jégkorszakban a szél által összehordott finom porból",
+      "tengeri kagylók héjából",
+      "elpusztult fák törzséből"
+     ],
+     "answer": 1,
+     "explanation": "A lösz a jégkorszakban a szél által a Kárpát-medencébe hordott finom porból keletkezett."
+    },
+    {
+     "id": "ear_r32_q2",
+     "question": "Egy dűne bal oldala lankás, a jobb oldala meredek. Merről fújt a szél?",
+     "options": [
+      "a jobb oldal, vagyis a meredek oldal felől",
+      "felülről, egyenesen lefelé",
+      "a dűne alól, a föld felől",
+      "a bal oldal, vagyis a lankás oldal felől"
+     ],
+     "answer": 3,
+     "explanation": "A szél a lankás oldalon hajtja fel a homokot, és a meredek oldalon rakja le, tehát a lankás oldal felől fújt."
+    }
+   ]
+  },
+  {
+   "id": "ear_r33",
+   "pack": 7,
+   "title": "Hogyan olvas a geológus a kőzetekben?",
+   "summary": "A kőzetrétegek olyanok, mint egy könyv lapjai: alul a régebbi, felül az újabb rétegek mesélnek a Föld múltjáról.",
+   "everyday": "Egy útbevágás falában vagy egy kőfejtőben különböző színű, csíkos rétegeket látsz egymás fölött. Egy geológus ezekből a csíkokból kiolvassa, mi történt ezen a helyen több millió év alatt.",
+   "explanation": "Az üledékes kőzetek rétegesen rakódnak le: a víz vagy a szél újabb és újabb réteget terít a régebbiekre. Ezért ha a rétegeket nem zavarta meg semmi, a legalsó a legrégebbi, a legfelső a legfiatalabb. Minden réteg elárul valamit a keletkezése idejéről: a tengeri kagylókat tartalmazó mészkő tengerről, a homokkő folyókról vagy sivatagról, a vulkáni hamu egy kitörésről mesél. A geológusok a rétegekben talált kövületekből is megállapítják a korukat. Az amerikai Grand Canyon falában közel kétmilliárd év kőzetrétegei láthatók egymás fölött.",
+   "example": "Olvassunk egy falat! Alul szürke mészkő tengeri kagylókkal: itt tenger volt. Fölötte vörös homokkő: később folyók vagy sivatag. Fölötte egy vékony, fekete réteg vulkáni hamuból: egyszer egy vulkán tört ki a közelben. Legfelül a mai talaj. Alulról felfelé olvasva a hely története.",
+   "didYouKnow": "Néha a hegyképződés során a kőzetrétegek meggyűrődnek, sőt átfordulnak, és ilyenkor a régebbi réteg kerülhet felülre. Ezt a geológusok a kövületekből ismerik fel.",
+   "takeaways": [
+    "Az alsó réteg régebbi, a felső fiatalabb.",
+    "Minden réteg a keletkezése korának körülményeiről mesél.",
+    "A Grand Canyon falában közel kétmilliárd év rétegei láthatók."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r33_q1",
+     "question": "Ha a rétegeket nem zavarta meg semmi, melyik a legrégebbi?",
+     "options": [
+      "a legfelső",
+      "a legalsó",
+      "a középső",
+      "az, amelyik a legvastagabb"
+     ],
+     "answer": 1,
+     "explanation": "A rétegek egymásra rakódnak, ezért a legalsó rakódott le legelőször, az a legrégebbi."
+    },
+    {
+     "id": "ear_r33_q2",
+     "question": "Egy kőfejtő falában egy vékony, fekete hamuréteget találsz. Mire utal?",
+     "options": [
+      "egy régi tengerre",
+      "egy régi vulkánkitörésre",
+      "egy jégkorszakra",
+      "egy erdőtelepítésre"
+     ],
+     "answer": 1,
+     "explanation": "A vulkáni hamuréteg azt mutatja, hogy a közelben egykor vulkán tört ki."
+    }
+   ]
+  },
+  {
+   "id": "ear_r34",
+   "pack": 7,
+   "title": "A Föld forog: a Foucault-inga",
+   "summary": "1851-ben Léon Foucault egy hosszú ingával kísérletileg bebizonyította, hogy a Föld forog a tengelye körül.",
+   "everyday": "Tudjuk, hogy a Föld forog, de egyáltalán nem érezzük. Hogyan lehetne ezt bebizonyítani anélkül, hogy kirepülnénk az űrbe, és onnan néznénk?",
+   "explanation": "Léon Foucault francia fizikus 1851-ben Párizsban, a Panthéon kupolájáról egy hosszú drótra nehéz fémgolyót függesztett, és lengésbe hozta. Az inga mindig ugyanabban a síkban leng, ha semmi sem zavarja. A nézők azonban azt látták, hogy órák alatt a lengés iránya lassan elfordul a padlóhoz képest. Valójában nem az inga fordult el, hanem alatta a padló, az egész épülettel és a Földdel együtt. Ez volt az első kísérlet, amely az épületen belül, közvetlenül megmutatta a Föld forgását. A sarkon az inga lengési síkja egy nap alatt teljesen körbefordulna, az Egyenlítőn egyáltalán nem fordulna el.",
+   "example": "Képzeld el, hogy egy forgatható körhinta közepén lóg egy inga, és előre-hátra leng. Ha lassan forgatni kezdik a körhintát, a rajta ülők azt látják, hogy az inga lengése elfordul hozzájuk képest. Kívülről nézve azonban az inga mindig ugyanarra leng, csak a körhinta fordul alatta. A Földön mi ülünk a körhintán.",
+   "didYouKnow": "Foucault-ingát ma is sok múzeumban és egyetemen láthatsz, ahol a lengő golyó a padlóra állított kis bábukat sorban feldönti, ahogy a Föld forog alatta.",
+   "takeaways": [
+    "Foucault 1851-ben ingával bizonyította a Föld forgását.",
+    "Az inga lengési síkja nem változik, a Föld fordul alatta.",
+    "A sarkon egy nap alatt teljesen körbefordulna."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r34_q1",
+     "question": "Mit bizonyított Foucault ingája 1851-ben?",
+     "options": [
+      "hogy a Föld gömb alakú",
+      "hogy a Hold a Föld körül kering",
+      "hogy a Nap forró",
+      "hogy a Föld forog a tengelye körül"
+     ],
+     "answer": 3,
+     "explanation": "Az inga lengési síkja elfordult a padlóhoz képest, mert a Föld forog alatta."
+    },
+    {
+     "id": "ear_r34_q2",
+     "question": "Egy múzeumban a Foucault-inga körül bábuk állnak, és a golyó órák alatt sorban feldönti őket. Mi okozza ezt?",
+     "options": [
+      "a Föld forgása elfordítja alatta a padlót",
+      "a golyó egyre erősebben leng",
+      "a teremőr titokban forgatja az ingát",
+      "a szél fújja oldalra a golyót"
+     ],
+     "answer": 0,
+     "explanation": "Az inga ugyanabban a síkban leng, de a Föld, és vele a padló meg a bábuk, lassan elfordul alatta."
+    }
+   ]
+  },
+  {
+   "id": "ear_r35",
+   "pack": 7,
+   "title": "Az iránytű és a mágneses pólusok",
+   "summary": "Az iránytű nem pontosan a földrajzi Északi-sarkra, hanem a mágneses északi pólus felé mutat, és ez a pólus lassan vándorol.",
+   "everyday": "Ha egy erdei tájékozódási versenyen iránytűvel dolgozol, az iránytű tűje északra mutat. De tudtad, hogy ez az észak egy kicsit más, mint a térkép észak iránya?",
+   "explanation": "A Földnek két északi pontja van. A földrajzi Északi-sark az, ahol a földtengely átdöfi a felszínt. A mágneses északi pólus pedig az a pont, amely felé az iránytű tűje fordul. A kettő nem esik egybe, a mágneses pólus Kanada északi része és Szibéria között található, és évente sok kilométert vándorol, mert a Föld belsejében, a folyékony külső magban mozog az anyag. A földtörténet során a Föld mágneses tere többször meg is fordult: az észak és a dél helyet cserélt. Ezt a régi kőzetekbe dermedt apró mágneses ásványok irányából tudják a kutatók.",
+   "example": "Miért kell erre figyelni? Magyarországon az iránytű csak néhány fokkal tér el a földrajzi északtól, ezért egy rövid erdei túrán ez nem okoz nagy hibát. Egy pilóta vagy egy hajós azonban több száz kilométert tesz meg, és ott néhány fok eltérés is sok kilométeres hibát jelenthet. Ezért a térképeken feltüntetik az eltérés mértékét.",
+   "didYouKnow": "A régi vulkáni kőzetekben a megdermedt láva apró mágneses ásványai olyanok, mint iránytűk, amelyek megőrizték, merre mutatott a Föld mágneses tere a megszilárdulásuk idején.",
+   "takeaways": [
+    "A földrajzi és a mágneses északi pólus nem ugyanott van.",
+    "A mágneses pólus lassan vándorol.",
+    "A Föld mágneses tere a múltban többször megfordult."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r35_q1",
+     "question": "Pontosan hová mutat az iránytű tűje?",
+     "options": [
+      "a mágneses északi pólus felé",
+      "pontosan a földrajzi Északi-sarkra",
+      "mindig a Nap felé",
+      "a legközelebbi hegy felé"
+     ],
+     "answer": 0,
+     "explanation": "Az iránytű a mágneses északi pólus felé fordul, amely nem esik egybe a földrajzi Északi-sarkkal."
+    },
+    {
+     "id": "ear_r35_q2",
+     "question": "Miért írják fel a repülőtéri térképekre, mennyivel tér el a mágneses észak a földrajzitól?",
+     "options": [
+      "mert a pilóták nem ismerik az iránytűt",
+      "mert az eltérés minden nap teljesen más",
+      "mert hosszú úton a kis eltérés is nagy hibát okozhat",
+      "mert a repülőgépeken nincs iránytű"
+     ],
+     "answer": 2,
+     "explanation": "Nagy távolságon néhány fok eltérés is sok kilométeres hibát jelent, ezért figyelembe kell venni."
+    }
+   ]
+  },
+  {
+   "id": "ear_r36",
+   "pack": 8,
+   "title": "A víz kincs: víztakarékosság",
+   "summary": "A Földön rengeteg víz van, de ennek csak nagyon kis része iható édesvíz, ezért takarékosan kell bánnunk vele.",
+   "everyday": "Ha megnyitod a csapot, tiszta víz folyik belőle, és ez magától értetődőnek tűnik. A világon azonban sok helyen az embereknek kilométereket kell gyalogolniuk egy vödör vízért.",
+   "explanation": "A Föld vizének túlnyomó része sós tengervíz. Az édesvíz csak körülbelül 3 százalék, és ennek is nagy része jégbe fagyott, vagy mélyen a föld alatt van. A könnyen elérhető, iható édesvíz így a teljes vízkészletnek csak nagyon apró része. A tiszta víz előállítása, tisztítása és a lakásokba juttatása energiába és munkába kerül. Ezért fontos, hogy ne pazaroljuk: egy csöpögő csap egy év alatt sok ezer liter vizet elfolyat. Fogmosás közben zárd el a csapot, kád helyett zuhanyozz röviden, és a kertet esővízzel öntözzétek.",
+   "example": "Számoljunk! Ha fogmosás közben folyik a csap, percenként körülbelül 6 liter víz folyik el. Napi kétszer 2 percig mosol fogat, ez 4 perc, vagyis 4 · 6 = 24 liter naponta. Egy év alatt 24 · 365 = 8760 liter, ennyi víz megtakarítható csak azzal, ha fogmosás közben elzárod a csapot.",
+   "didYouKnow": "Ha a Föld összes vizét egy 5 literes kannába öntenénk, az iható, könnyen elérhető édesvíz alig néhány csepp lenne benne.",
+   "takeaways": [
+    "A Föld vizének csak kb. 3 százaléka édesvíz.",
+    "Az iható édesvíz nagyon kis rész.",
+    "Fogmosás közben zárd el a csapot!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r36_q1",
+     "question": "A Föld vizének körülbelül mekkora része édesvíz?",
+     "options": [
+      "körülbelül a fele",
+      "körülbelül 90 százaléka",
+      "körülbelül 3 százaléka",
+      "az egész"
+     ],
+     "answer": 2,
+     "explanation": "A Föld vizének túlnyomó része sós tengervíz, az édesvíz csak körülbelül 3 százalék."
+    },
+    {
+     "id": "ear_r36_q2",
+     "question": "Fogmosás közben percenként 6 liter víz folyik el. Mennyit takarítasz meg egy nap alatt, ha napi 4 perc fogmosás közben elzárod a csapot?",
+     "options": [
+      "6 litert",
+      "10 litert",
+      "240 litert",
+      "24 litert"
+     ],
+     "answer": 3,
+     "explanation": "4 perc · 6 liter = 24 liter vizet takarítasz meg naponta."
+    }
+   ]
+  },
+  {
+   "id": "ear_r37",
+   "pack": 8,
+   "title": "Szelektív hulladékgyűjtés",
+   "summary": "Ha a hulladékot fajtánként külön gyűjtjük, az anyagok újrahasznosíthatók, és kevesebb szemét kerül a lerakókba.",
+   "everyday": "Otthon talán több kuka is van: egy a papírnak, egy a műanyagnak, és egy a vegyes szemétnek. Elsőre bonyolultnak tűnhet, de minden külön dobott palack és újság egy kis lépés a tisztább Föld felé.",
+   "explanation": "Magyarországon a szelektív gyűjtésnél általában a kék edénybe kerül a papír, a sárgába a műanyag és a fém csomagolás, az üveget pedig a gyűjtőszigeteken, külön harangokba dobjuk. A palackokat és dobozokat érdemes laposra taposni, hogy kevesebb helyet foglaljanak. A papírból újra papír, a műanyagból új termékek, az üvegből újra üveg készülhet; az üveg minőségromlás nélkül újra és újra beolvasztható. 2024 óta Magyarországon az italos palackok és dobozok nagy részét az üzletekben visszaválthatjuk, és a betétdíjat visszakapjuk. A legjobb azonban, ha kevesebb hulladékot termelünk: kulacsot, vászontáskát használunk.",
+   "example": "Mit hová dobj? Egy üres tejesdobozt kiöblítve a sárga kukába, egy régi újságot a kékbe, egy üres befőttesüveget a gyűjtősziget üvegharangjába, az almacsutkát a komposztba. A visszaváltható italos palackot pedig vidd vissza a boltba, és megkapod érte a betétdíjat.",
+   "didYouKnow": "Egy újrahasznosított üvegből készült új üveg előállításához kevesebb energia kell, mint ha homokból és más nyersanyagokból készítenék újonnan.",
+   "takeaways": [
+    "Kék: papír; sárga: műanyag és fém; üvegharang: üveg.",
+    "Az üveg minőségromlás nélkül újrahasznosítható.",
+    "A legjobb kevesebb hulladékot termelni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r37_q1",
+     "question": "Melyik szelektív gyűjtőbe kerül általában az újságpapír?",
+     "options": [
+      "a sárga edénybe",
+      "az üveggyűjtő harangba",
+      "a komposztba",
+      "a kék edénybe"
+     ],
+     "answer": 3,
+     "explanation": "Magyarországon a papírt általában a kék edényben gyűjtik."
+    },
+    {
+     "id": "ear_r37_q2",
+     "question": "Melyik anyag olvasztható be újra és újra minőségromlás nélkül?",
+     "options": [
+      "az üveg",
+      "a papír",
+      "a fa",
+      "a textil"
+     ],
+     "answer": 0,
+     "explanation": "Az üveg minőségromlás nélkül újra és újra beolvasztható, és új üveg készülhet belőle."
+    }
+   ]
+  },
+  {
+   "id": "ear_r38",
+   "pack": 8,
+   "title": "A komposztálás",
+   "summary": "A komposztálás során a konyhai és kerti zöldhulladékot apró élőlények értékes, tápanyagban gazdag földdé alakítják.",
+   "everyday": "Egy nagymamai kert sarkában gyakran van egy deszkákból összetákolt láda, tele levelekkel, fűvel, zöldséghéjjal. Ez nem szeméttelep, hanem egy kis gyár, ahol a hulladékból újra föld lesz.",
+   "explanation": "A komposztálás a természet újrahasznosítása. A komposztba kerülhet a zöldség- és gyümölcshéj, a kávézacc, a tojáshéj, a falevél, a lenyírt fű, az apróra vágott ágak. A kupacban baktériumok, gombák, giliszták és apró ízeltlábúak lebontják a szerves anyagokat, és néhány hónap alatt, legfeljebb egy-két év alatt sötét, morzsalékos, földillatú komposzt lesz belőle. A komposzt a kertben trágyaként táplálja a növényeket, és javítja a talajt. Nem való bele hús, csont, főtt étel, tejtermék és műanyag. A háztartási hulladék jelentős része zöldhulladék, ezért a komposztálással sokkal kevesebb szemét kerül a kukába.",
+   "example": "Hogyan kezdj hozzá? Válassz a kert egy árnyas sarkát, és rakj le egy réteg ágat, hogy levegő jusson alulra. Erre felváltva tegyél zöld, nedves anyagot, például zöldséghéjat és füvet, meg barna, száraz anyagot, például leveleket. Időnként forgasd át, hogy levegő jusson bele, és ha nagyon száraz, locsold meg egy kicsit.",
+   "didYouKnow": "Egy jól működő komposztkupac belseje magától felmelegszik, mert a lebontó élőlények munka közben hőt termelnek, és télen néha még gőzölög is.",
+   "takeaways": [
+    "A komposzt a zöldhulladékból készült tápanyagdús föld.",
+    "Lebontók dolgoznak benne: baktériumok, gombák, giliszták.",
+    "Hús, főtt étel, tejtermék és műanyag nem való bele."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r38_q1",
+     "question": "Mi kerülhet a komposztba?",
+     "options": [
+      "csont és húsmaradék",
+      "zöldséghéj, falevél és kávézacc",
+      "műanyag zacskó",
+      "konzervdoboz"
+     ],
+     "answer": 1,
+     "explanation": "A növényi eredetű hulladék, a zöldséghéj, a falevél és a kávézacc kerülhet a komposztba."
+    },
+    {
+     "id": "ear_r38_q2",
+     "question": "Egy komposztkupac belseje télen gőzölög. Mi ennek az oka?",
+     "options": [
+      "valaki forró vizet öntött rá",
+      "a nap éjjel is melegíti",
+      "a komposzt alatt vulkán van",
+      "a lebontó élőlények munka közben hőt termelnek"
+     ],
+     "answer": 3,
+     "explanation": "A baktériumok és más lebontók munka közben hőt termelnek, ettől melegszik fel a kupac belseje."
+    }
+   ]
+  },
+  {
+   "id": "ear_r39",
+   "pack": 8,
+   "title": "Felkészülés a természeti veszélyekre",
+   "summary": "Ha előre felkészülünk, a természeti veszélyek, mint az árvíz, a vihar vagy a hőség, sokkal kisebb bajt okoznak.",
+   "everyday": "Egy nyári éjszakán vihar söpör végig a környéken, és órákra elmegy az áram. Ha nincs otthon zseblámpa, és senki sem tudja, hol vannak a gyertyák, kellemetlen percek következnek. Ha viszont minden kéznél van, nyugodtan kivárjátok, amíg helyreáll.",
+   "explanation": "Magyarországon a leggyakoribb természeti veszélyek a nyári viharok, az árvizek, a hőhullámok és a téli hóviharok. A felkészülés egyik legfontosabb eszköze a vészhelyzeti csomag, amelyben ivóvíz, tartós élelmiszer, zseblámpa, elem, elsősegélycsomag, a fontos iratok másolata és egy elemes rádió van. Érdemes megbeszélni a családdal, hol találkoztok, ha nem vagytok együtt, és mindenkinek tudnia kell a segélyhívó számot, a 112-t. Figyeljétek az időjárási figyelmeztetéseket: hőségriasztás idején sokat kell inni, és a legmelegebb órákban árnyékban kell maradni.",
+   "example": "Állítsátok össze a családi vészhelyzeti csomagot! Egy dobozba tegyetek néhány liter vizet palackban, konzerveket, kekszet, zseblámpát tartalék elemekkel, elsősegélycsomagot, gyertyát és gyufát egy felnőtt felügyeletével. Írjátok fel egy papírra a fontos telefonszámokat is, mert ha lemerül a telefon, nem fogtok emlékezni rájuk.",
+   "didYouKnow": "A hőségriasztás idején sok helyen ingyenes, légkondicionált hűsölőhelyeket nyitnak, és az idős emberekre különösen figyelni kell.",
+   "takeaways": [
+    "Gyakori veszélyek: vihar, árvíz, hőség, hóvihar.",
+    "Vészhelyzeti csomag: víz, élelem, lámpa, elsősegély.",
+    "Beszéljétek meg a családi találkozási pontot!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r39_q1",
+     "question": "Mi tartozik egy vészhelyzeti csomagba?",
+     "options": [
+      "játékkonzol és társasjáték",
+      "friss tejtermékek és hús",
+      "díszpárnák és virágok",
+      "ivóvíz, tartós élelmiszer, zseblámpa, elsősegélycsomag"
+     ],
+     "answer": 3,
+     "explanation": "A vészhelyzeti csomagban víz, tartós élelem, zseblámpa, elem és elsősegélycsomag van."
+    },
+    {
+     "id": "ear_r39_q2",
+     "question": "Hőségriasztást rendeltek el. Mi a helyes viselkedés?",
+     "options": [
+      "a déli napon futóedzést tartani",
+      "egész nap inni sem kell",
+      "a forró autóban várakozni",
+      "sokat inni, és délben árnyékban maradni"
+     ],
+     "answer": 3,
+     "explanation": "Hőségben sok folyadék kell, és a legmelegebb órákban árnyékban kell maradni."
+    }
+   ]
+  },
+  {
+   "id": "ear_r40",
+   "pack": 8,
+   "title": "A Föld napja",
+   "summary": "Április 22. a Föld napja, amikor világszerte arra emlékeztetünk, hogy egyetlen bolygónk van, és vigyáznunk kell rá.",
+   "everyday": "Az iskolákban a Föld napja körül szemétszedést, faültetést, rajzpályázatot szerveznek. Talán te is részt vettél már egy ilyen akcióban, ahol a csapat a nap végére több zsák szemetet gyűjtött össze.",
+   "explanation": "A Föld napját először 1970. április 22-én tartották az Egyesült Államokban, amikor milliók vonultak az utcára a tisztább környezetért. Azóta a világ szinte minden országában megemlékeznek róla, Magyarországon is. A cél az, hogy felhívja a figyelmet a környezet védelmére: a tiszta levegőre és vízre, az erdők, az élőlények megóvására, a hulladék csökkentésére. A nagy változások sok kis lépésből állnak össze: ha sok ember spórol a vízzel, szelektíven gyűjt, gyalogol, fát ültet, az együtt hatalmas különbséget jelent.",
+   "example": "Számoljunk! Ha egy osztály 25 tanulója mindegyike ültet egy fát a Föld napján, az 25 fa. Ha az iskola 16 osztálya mind így tesz, 25 · 16 = 400 fa. Ha 100 iskola csatlakozik, 400 · 100 = 40 000 fa, egyetlen nap alatt!",
+   "didYouKnow": "A Föld napja mellett más zöld jeles napok is vannak, például március 22. a víz világnapja, június 5. pedig a környezetvédelmi világnap.",
+   "takeaways": [
+    "Április 22. a Föld napja, először 1970-ben tartották.",
+    "A környezet védelmére hívja fel a figyelmet.",
+    "Sok kis lépés együtt nagy változást hoz."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ear_r40_q1",
+     "question": "Melyik napon van a Föld napja?",
+     "options": [
+      "április 22-én",
+      "március 15-én",
+      "október 23-án",
+      "december 24-én"
+     ],
+     "answer": 0,
+     "explanation": "A Föld napja április 22., először 1970-ben tartották."
+    },
+    {
+     "id": "ear_r40_q2",
+     "question": "Egy iskola 400 tanulója mind ültet egy fát. Ha 50 iskola tesz ugyanígy, hány fa lesz?",
+     "options": [
+      "450",
+      "2000",
+      "20 000",
+      "200 000"
+     ],
+     "answer": 2,
+     "explanation": "400 · 50 = 20 000 fa."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Mount Everest",
+   "b": "8849 m"
+  },
+  {
+   "a": "Mariana-árok",
+   "b": "kb. 11 km"
+  },
+  {
+   "a": "Kékes",
+   "b": "Mátra"
+  },
+  {
+   "a": "Pangea",
+   "b": "őskontinens"
+  },
+  {
+   "a": "gránit",
+   "b": "magmás kőzet"
+  },
+  {
+   "a": "mészkő",
+   "b": "üledékes kőzet"
+  },
+  {
+   "a": "márvány",
+   "b": "átalakult kőzet"
+  },
+  {
+   "a": "gyémánt",
+   "b": "legkeményebb"
+  },
+  {
+   "a": "sztalaktit",
+   "b": "függő cseppkő"
+  },
+  {
+   "a": "sztalagmit",
+   "b": "álló cseppkő"
+  },
+  {
+   "a": "szeizmográf",
+   "b": "rengésmérő"
+  },
+  {
+   "a": "troposzféra",
+   "b": "időjárás"
+  },
+  {
+   "a": "ózonréteg",
+   "b": "UV-védelem"
+  },
+  {
+   "a": "Szahara",
+   "b": "forró sivatag"
+  },
+  {
+   "a": "Antarktisz",
+   "b": "hideg sivatag"
+  },
+  {
+   "a": "gleccser",
+   "b": "U alakú völgy"
+  },
+  {
+   "a": "hegyi patak",
+   "b": "V alakú völgy"
+  },
+  {
+   "a": "Hold",
+   "b": "árapály"
+  },
+  {
+   "a": "bauxit",
+   "b": "alumínium"
+  },
+  {
+   "a": "borostyán",
+   "b": "megkövült gyanta"
+  },
+  {
+   "a": "Duna-delta",
+   "b": "Fekete-tenger"
+  },
+  {
+   "a": "Eratoszthenész",
+   "b": "Föld kerülete"
+  },
+  {
+   "a": "Hillary",
+   "b": "Everest 1953"
+  },
+  {
+   "a": "Amundsen",
+   "b": "Déli-sark"
+  },
+  {
+   "a": "Bajkál",
+   "b": "legmélyebb tó"
+  },
+  {
+   "a": "Angel-vízesés",
+   "b": "legmagasabb"
+  },
+  {
+   "a": "Hévízi-tó",
+   "b": "termáltó"
+  },
+  {
+   "a": "Greenwich",
+   "b": "0. hosszúság"
+  },
+  {
+   "a": "Mohs",
+   "b": "keménységi skála"
+  },
+  {
+   "a": "Foucault",
+   "b": "inga"
+  },
+  {
+   "a": "Montreal",
+   "b": "ózonvédelem"
+  },
+  {
+   "a": "tajga",
+   "b": "fenyőerdő"
+  },
+  {
+   "a": "tundra",
+   "b": "örök fagy"
+  },
+  {
+   "a": "lösz",
+   "b": "szélhordta por"
+  },
+  {
+   "a": "Chicxulub",
+   "b": "kisbolygó-kráter"
+  },
+  {
+   "a": "Trieste",
+   "b": "Challenger-mélység"
+  },
+  {
+   "a": "atoll",
+   "b": "korallsziget"
+  }
+ ],
+ "words": [
+  {
+   "word": "VULKÁN",
+   "hint": "Tűzhányó hegy",
+   "lang": "hu"
+  },
+  {
+   "word": "LÁVA",
+   "hint": "A felszínre ömlő izzó kőzetolvadék",
+   "lang": "hu"
+  },
+  {
+   "word": "MAGMA",
+   "hint": "Olvadt kőzet a föld mélyén",
+   "lang": "hu"
+  },
+  {
+   "word": "KRÁTER",
+   "hint": "Tölcsér a tűzhányó tetején",
+   "lang": "hu"
+  },
+  {
+   "word": "KÉREG",
+   "hint": "A Föld legkülső, szilárd rétege",
+   "lang": "hu"
+  },
+  {
+   "word": "GLECCSER",
+   "hint": "Lassan mozgó jégár",
+   "lang": "hu"
+  },
+  {
+   "word": "BARLANG",
+   "hint": "Föld alatti üreg, járatokkal",
+   "lang": "hu"
+  },
+  {
+   "word": "CUNAMI",
+   "hint": "Tenger alatti rengés keltette óriáshullám",
+   "lang": "hu"
+  },
+  {
+   "word": "FELHŐ",
+   "hint": "Vízcseppekből áll, az égen úszik",
+   "lang": "hu"
+  },
+  {
+   "word": "VILLÁM",
+   "hint": "Zivatarban cikázó, fényes kisülés",
+   "lang": "hu"
+  },
+  {
+   "word": "SIVATAG",
+   "hint": "Itt alig hullik csapadék",
+   "lang": "hu"
+  },
+  {
+   "word": "DELTA",
+   "hint": "Sok ágra szakadó folyótorkolat",
+   "lang": "hu"
+  },
+  {
+   "word": "ÁSVÁNY",
+   "hint": "A kvarc és a gyémánt is ilyen",
+   "lang": "hu"
+  },
+  {
+   "word": "ÉGHAJLAT",
+   "hint": "Sok év átlagos időjárása",
+   "lang": "hu"
+  },
+  {
+   "word": "LÉGKÖR",
+   "hint": "A Földet körülvevő levegőburok",
+   "lang": "hu"
+  },
+  {
+   "word": "ÉRC",
+   "hint": "Fémet rejtő kőzet",
+   "lang": "hu"
+  },
+  {
+   "word": "KÖVÜLET",
+   "hint": "Kővé vált ősi élőlény",
+   "lang": "hu"
+  },
+  {
+   "word": "IDŐZÓNA",
+   "hint": "Sáv, ahol ugyanannyit mutatnak az órák",
+   "lang": "hu"
+  },
+  {
+   "word": "SZIVÁRVÁNY",
+   "hint": "Színes ív az égen eső után",
+   "lang": "hu"
+  },
+  {
+   "word": "VÍZESÉS",
+   "hint": "Itt zuhan le a folyó vize",
+   "lang": "hu"
+  },
+  {
+   "word": "DRÁGAKŐ",
+   "hint": "Ritka, csillogó, kemény ásvány",
+   "lang": "hu"
+  },
+  {
+   "word": "KRISTÁLY",
+   "hint": "Szabályos alakú, sík lapú szilárd test",
+   "lang": "hu"
+  },
+  {
+   "word": "HÉVÍZ",
+   "hint": "Föld mélyéből feltörő meleg víz",
+   "lang": "hu"
+  },
+  {
+   "word": "SZIGET",
+   "hint": "Vízzel körülvett szárazföld",
+   "lang": "hu"
+  },
+  {
+   "word": "DŰNE",
+   "hint": "A szél épített homokdomb",
+   "lang": "hu"
+  },
+  {
+   "word": "HARMAT",
+   "hint": "Reggeli vízcsepp a fűszálakon",
+   "lang": "hu"
+  },
+  {
+   "word": "ASZÁLY",
+   "hint": "Hosszú szárazság és hőség",
+   "lang": "hu"
+  },
+  {
+   "word": "TAJGA",
+   "hint": "Északi fenyőerdők öve",
+   "lang": "hu"
+  },
+  {
+   "word": "TUNDRA",
+   "hint": "Fátlan, fagyos északi táj",
+   "lang": "hu"
+  },
+  {
+   "word": "KOMPOSZT",
+   "hint": "Zöldhulladékból lett jó föld",
+   "lang": "hu"
+  },
+  {
+   "word": "EGYENLÍTŐ",
+   "hint": "A 0 fokos szélességi kör",
+   "lang": "hu"
+  },
+  {
+   "word": "ERÓZIÓ",
+   "hint": "A talaj lepusztulása",
+   "lang": "hu"
+  }
+ ]
+}

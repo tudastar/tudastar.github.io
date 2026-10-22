@@ -1,0 +1,2751 @@
+{
+ "category": "ARTS_EMOTIONS",
+ "cards": [
+  {
+   "id": "art_b01",
+   "pack": 0,
+   "title": "A színkör titkai",
+   "summary": "Három alapszínből szinte az összes szín kikeverhető; a színkör megmutatja, hogyan kapcsolódnak egymáshoz.",
+   "everyday": "Ha a vízfestékkel a sárgába egy kis kéket keversz, zöld lesz. Ha pirosat sárgával, narancssárga. Mintha varázsolnál, pedig csak a színek szabályait használod.",
+   "explanation": "Az alapszínek a festészetben: piros, sárga, kék. Ezeket nem lehet más színekből kikeverni. Ha két alapszínt összekeverünk, másodlagos színt kapunk: piros és sárga → narancs; sárga és kék → zöld; kék és piros → lila. A színkörön egymással szemben álló színek a kiegészítő színek, például piros és zöld, kék és narancs, sárga és lila. Egymás mellett ezek ragyogóbbnak látszanak.",
+   "example": "Szeretnél egy feltűnő plakátot rajzolni? Válassz kiegészítő színpárt! Egy narancssárga cím kék háttéren messziről is kiugrik. Ha nyugodt hatást szeretnél, a színkörön egymás mellett lévő színeket használd, például kéket és zöldet.",
+   "didYouKnow": "A számítógép és a telefon képernyője másképp kever: ott piros, zöld és kék fényből áll össze minden szín. Ha mindhármat teljes erővel bekapcsolják, fehéret látunk.",
+   "takeaways": [
+    "Alapszínek: piros, sárga, kék.",
+    "Másodlagos színek: narancs, zöld, lila.",
+    "Kiegészítő színek: a színkörön szemben állnak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b01_q1",
+     "question": "Melyik szín NEM alapszín a festészetben?",
+     "options": [
+      "piros",
+      "zöld",
+      "sárga",
+      "kék"
+     ],
+     "answer": 1,
+     "explanation": "A zöld másodlagos szín: sárgából és kékből keverjük ki. Az alapszínek a piros, a sárga és a kék."
+    },
+    {
+     "id": "art_b01_q2",
+     "question": "Milyen színt kapsz, ha kéket és pirosat keversz?",
+     "options": [
+      "zöldet",
+      "narancsot",
+      "lilát",
+      "barnát"
+     ],
+     "answer": 2,
+     "explanation": "Kék és piros keveréke lila. Sárga és kék keveréke zöld, piros és sárga keveréke narancs."
+    }
+   ]
+  },
+  {
+   "id": "art_b02",
+   "pack": 0,
+   "title": "Meleg és hideg színek",
+   "summary": "A színek hangulatot keltenek: a meleg színek élénkek és energikusak, a hideg színek nyugodtak és csendesek.",
+   "everyday": "Egy narancssárga és piros árnyalatú naplementén szinte érzed a nyári meleget. Egy kék és zöld árnyalatú téli tájképen viszont mintha hideg fuvallat érne. Pedig csak színeket látsz.",
+   "explanation": "A meleg színek a piros, a narancs és a sárga: a tűzre, a napra emlékeztetnek. Vidámságot, izgalmat, energiát fejeznek ki, és mintha közelebb jönnének hozzánk. A hideg színek a kék, a zöldeskék és a lila: a vízre, a jégre, az árnyékra emlékeztetnek. Nyugalmat, csendet, olykor szomorúságot fejeznek ki, és távolabbinak tűnnek. A festők ezzel a hatással tudatosan játszanak.",
+   "example": "Rajzolj két szobát! Az egyiket piros-narancssárga színekkel, a másikat kék-zöld színekkel színezd ki. Melyikben pihennél szívesebben, és melyikben bulizna szívesebben az egész osztály? Ugye, a színek már elárulják a hangulatot?",
+   "didYouKnow": "Picasso spanyol festőnek volt egy úgynevezett kék korszaka, amikor szomorú hangulatában szinte csak kék színekkel festett. Később következett a rózsaszín korszaka, vidámabb színekkel.",
+   "takeaways": [
+    "Meleg színek: piros, narancs, sárga.",
+    "Hideg színek: kék, zöldeskék, lila.",
+    "A színekkel hangulatot fejezhetünk ki."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b02_q1",
+     "question": "Melyik meleg szín?",
+     "options": [
+      "narancs",
+      "kék",
+      "lila",
+      "zöldeskék"
+     ],
+     "answer": 0,
+     "explanation": "A narancs meleg szín, a tűzre és a napra emlékeztet. A kék, a lila és a zöldeskék hideg színek."
+    },
+    {
+     "id": "art_b02_q2",
+     "question": "Nyugodt, álmos esti hangulatú képet szeretnél festeni. Milyen színeket választasz?",
+     "options": [
+      "élénk pirosat és narancsot",
+      "csak rikító sárgát",
+      "hideg színeket, például kéket és lilát",
+      "csupa különböző meleg színt"
+     ],
+     "answer": 2,
+     "explanation": "A hideg színek nyugalmat, csendet fejeznek ki, ezért illenek egy esti képhez."
+    }
+   ]
+  },
+  {
+   "id": "art_b03",
+   "pack": 0,
+   "title": "Vincent van Gogh",
+   "summary": "Van Gogh holland festő vibráló színekkel és kavargó ecsetvonásokkal festett, a képei ma a világ legismertebb festményei közé tartoznak.",
+   "everyday": "Láttad már a Csillagos éjt? A kék égen óriási, kavargó csillagok és örvények táncolnak. Nem pontosan úgy néz ki, mint a valódi égbolt, mégis mindenki érzi, milyen varázslatos lehetett az az éjszaka.",
+   "explanation": "Vincent van Gogh a 19. század végén élt. Vastagon felvitt festékkel, jól látható, lendületes ecsetvonásokkal festett. Nem a valóságot akarta pontosan lemásolni, hanem azt, amit érzett. Kedvelte az élénk sárgát és a mély kéket. Híres képei a Napraforgók, a Csillagos éj és a Hálószoba Arles-ban. Életében alig vették meg a festményeit, ma viszont a legértékesebb festmények közé tartoznak.",
+   "example": "Fess Van Gogh módjára! Válassz egy egyszerű témát, például egy fát! Ne egyenletesen színezd ki, hanem rövid, ívelt vonalkákkal, sok egymás melletti színnel fesd meg az eget is, mintha mozogna. Érezni fogod, hogy a kép életre kel.",
+   "didYouKnow": "Van Gogh rengeteg levelet írt testvérének, Theónak, aki mindig támogatta. Ezekből a levelekből tudjuk, mit gondolt a festészetről és a színekről.",
+   "takeaways": [
+    "Van Gogh holland festő, a 19. század végén élt.",
+    "Kavargó ecsetvonások, élénk sárga és kék színek.",
+    "Híres képe: Csillagos éj, Napraforgók."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b03_q1",
+     "question": "Melyik festményt festette Van Gogh?",
+     "options": [
+      "a Csillagos éjt",
+      "a Mona Lisát",
+      "A magányos cédrust",
+      "a Sixtus-kápolna mennyezetét"
+     ],
+     "answer": 0,
+     "explanation": "A Csillagos éj Van Gogh festménye. A Mona Lisát Leonardo, A magányos cédrust Csontváry festette."
+    },
+    {
+     "id": "art_b03_q2",
+     "question": "Mi jellemző Van Gogh festési stílusára?",
+     "options": [
+      "csak fekete-fehér rajzok",
+      "fényképszerűen pontos részletek",
+      "csak egyetlen színnel festett",
+      "lendületes, jól látható ecsetvonások és élénk színek"
+     ],
+     "answer": 3,
+     "explanation": "Van Gogh vastag festékkel, kavargó ecsetvonásokkal és élénk színekkel festett."
+    }
+   ]
+  },
+  {
+   "id": "art_b04",
+   "pack": 0,
+   "title": "Leonardo da Vinci",
+   "summary": "Leonardo da Vinci festő, feltaláló és tudós volt egyszerre; a Mona Lisa az ő műve.",
+   "everyday": "Ha egy múzeumban állsz a Mona Lisa előtt, úgy érzed, hogy a nő titokzatosan mosolyog rád, és a tekintete követ, bárhová mész. Ezt a hatást Leonardo különleges festési módszere hozza létre.",
+   "explanation": "Leonardo da Vinci a reneszánsz korban élt Itáliában, több mint ötszáz évvel ezelőtt. Festő, szobrász, mérnök, feltaláló és tudós volt. Leghíresebb festményei a Mona Lisa és Az utolsó vacsora. Jegyzetfüzeteiben repülő szerkezeteket, tankot, búvárruhát tervezett, és pontos rajzokat készített az emberi testről. A Mona Lisa arcán a lágy, elmosódó átmenetek miatt nehéz eldönteni, mosolyog-e.",
+   "example": "Hogyan figyelt meg Leonardo? Órákig nézte a madarakat, hogyan mozgatják a szárnyukat repülés közben, és lerajzolta. Ebből próbált repülő szerkezetet tervezni. Te is kipróbálhatod: figyelj meg egy állatot öt percig, és rajzold le a mozdulatait!",
+   "didYouKnow": "Leonardo sok jegyzetét tükörírással írta: jobbról balra, fordított betűkkel. Tükörrel könnyen elolvashatók. Hogy miért, azt ma sem tudjuk biztosan; talán mert balkezes volt, és így nem kente el a tintát.",
+   "takeaways": [
+    "Leonardo festő, feltaláló és tudós volt a reneszánsz korban.",
+    "Leghíresebb festménye a Mona Lisa.",
+    "Jegyzeteit tükörírással írta."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b04_q1",
+     "question": "Melyik híres festmény Leonardo da Vinci műve?",
+     "options": [
+      "a Csillagos éj",
+      "a Napraforgók",
+      "a Mona Lisa",
+      "A magányos cédrus"
+     ],
+     "answer": 2,
+     "explanation": "A Mona Lisát Leonardo da Vinci festette. A Csillagos éj és a Napraforgók Van Gogh képei."
+    },
+    {
+     "id": "art_b04_q2",
+     "question": "Mit tervezett Leonardo a jegyzetfüzeteiben?",
+     "options": [
+      "okostelefont",
+      "villanykörtét",
+      "repülő szerkezeteket",
+      "golyóstollat"
+     ],
+     "answer": 2,
+     "explanation": "Leonardo a madarak megfigyelése alapján repülő szerkezeteket tervezett, több száz évvel az első repülőgép előtt."
+    }
+   ]
+  },
+  {
+   "id": "art_b05",
+   "pack": 0,
+   "title": "Michelangelo",
+   "summary": "Michelangelo itáliai szobrász és festő volt, aki márványból emberalakokat faragott, és kifestette a Sixtus-kápolna mennyezetét.",
+   "everyday": "Képzeld el, hogy éveken át egy magas állványon, hátrahajolva, felfelé nyújtózkodva festesz egy hatalmas mennyezetet, a festék a szemedbe csöpög. Michelangelo pontosan ezt csinálta, és elkészült a világ egyik leghíresebb műalkotása.",
+   "explanation": "Michelangelo a reneszánsz korban élt, Leonardóval egy időben. Legszívesebben szobrász volt: márványtömbből faragta ki alakjait. Leghíresebb szobra a Dávid, amely több mint öt méter magas. A pápa kérésére négy év alatt kifestette a római Sixtus-kápolna mennyezetét, rajta a Biblia történeteivel, például Ádám teremtésével.",
+   "example": "Hogyan látott Michelangelo egy kőtömbben szobrot? Egy neki tulajdonított mondás szerint a szobor már benne van a kőben, ő csak lefaragja róla a fölösleget. Próbáld ki szappanból vagy gyurmából: képzeld el a figurát, és óvatosan, kis darabonként távolítsd el, ami nem tartozik hozzá!",
+   "didYouKnow": "A Dávid szobor olyan márványtömbből készült, amelyet korábban más szobrászok rossz minőségűnek tartottak, és félbehagytak. Michelangelo mégis remekművet faragott belőle.",
+   "takeaways": [
+    "Michelangelo szobrász és festő volt a reneszánsz korban.",
+    "Leghíresebb szobra a Dávid.",
+    "Kifestette a Sixtus-kápolna mennyezetét."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b05_q1",
+     "question": "Melyik szobor Michelangelo műve?",
+     "options": [
+      "a Dávid",
+      "a Szabadság-szobor",
+      "a Gondolkodó",
+      "a Szfinx"
+     ],
+     "answer": 0,
+     "explanation": "A több mint ötméteres Dávid-szobrot Michelangelo faragta márványból."
+    },
+    {
+     "id": "art_b05_q2",
+     "question": "Mit festett ki Michelangelo Rómában?",
+     "options": [
+      "az Eiffel-tornyot",
+      "a Parlament kupoláját",
+      "a Sixtus-kápolna mennyezetét",
+      "a Kínai Nagy Falat"
+     ],
+     "answer": 2,
+     "explanation": "Michelangelo négy év alatt festette ki a Sixtus-kápolna mennyezetét."
+    }
+   ]
+  },
+  {
+   "id": "art_b06",
+   "pack": 0,
+   "title": "Wolfgang Amadeus Mozart",
+   "summary": "Mozart csodagyerek volt: kisgyerekként már zongorázott, hegedült és zenét szerzett, és rövid élete alatt több száz művet írt.",
+   "everyday": "Te mit csináltál ötévesen? Valószínűleg rajzoltál, játszottál, talán már betűket tanultál. Mozart ebben a korban már saját zenedarabokat szerzett!",
+   "explanation": "Wolfgang Amadeus Mozart a 18. században élt, Salzburgban született, a mai Ausztria területén. Édesapja zenész volt, aki korán észrevette a tehetségét. Hatévesen már Európa uralkodói előtt koncertezett. Felnőttként több mint hatszáz zeneművet szerzett: szimfóniákat, zongoradarabokat, operákat. Egyik legismertebb operája A varázsfuvola, amely tele van mesés szereplőkkel.",
+   "example": "Mi a különbség a zeneszerző és az előadó között? A zeneszerző kitalálja és lekottázza a zenét, az előadó pedig eljátssza vagy elénekli. Mozart mindkettő volt: maga is fellépett, és a saját műveit is eljátszotta.",
+   "didYouKnow": "Mozart rendkívüli zenei emlékezettel rendelkezett. Egy történet szerint egy hosszú egyházi zeneművet egyetlen hallás után emlékezetből lekottázott.",
+   "takeaways": [
+    "Mozart csodagyerek volt, ötévesen már zenét szerzett.",
+    "Salzburgban született, a 18. században élt.",
+    "Több mint 600 zeneművet szerzett, például A varázsfuvolát."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b06_q1",
+     "question": "Hány éves korában szerzett Mozart már saját zenét?",
+     "options": [
+      "húszévesen",
+      "negyvenévesen",
+      "körülbelül ötévesen",
+      "csak felnőttként, idős korában"
+     ],
+     "answer": 2,
+     "explanation": "Mozart már körülbelül ötévesen szerzett zenét, igazi csodagyerek volt."
+    },
+    {
+     "id": "art_b06_q2",
+     "question": "Mi a különbség a zeneszerző és az előadó között?",
+     "options": [
+      "a zeneszerző mindig énekel, az előadó sosem",
+      "a zeneszerző kitalálja a zenét, az előadó eljátssza",
+      "nincs különbség, a kettő ugyanaz",
+      "az előadó írja a kottát, a zeneszerző hallgatja"
+     ],
+     "answer": 1,
+     "explanation": "A zeneszerző alkotja meg a zenét, az előadó szólaltatja meg. Mozart mindkettő volt."
+    }
+   ]
+  },
+  {
+   "id": "art_b07",
+   "pack": 0,
+   "title": "Bartók Béla és a népdalgyűjtés",
+   "summary": "Bartók Béla világhírű magyar zeneszerző volt, aki falvakról falvakra járva gyűjtötte a népdalokat.",
+   "everyday": "Régen nem volt rádió, telefon vagy internet, mégis a falvakban minden nagymama tudott több tucat dalt. Ezeket senki nem írta le, csak szájról szájra adták tovább. Bartók Béla felismerte, hogy ha nem gyűjtik össze őket, örökre elveszhetnek.",
+   "explanation": "Bartók Béla a 20. század elején fonográffal járta a falvakat. Ez a gép viaszhengerre rögzítette a hangot. Az idős emberek elénekelték a dalokat, ő pedig felvette és lekottázta őket. Több ezer népdalt gyűjtött, nemcsak magyarokat, hanem szlovák, román és más népdalokat is. A népdalok dallamait beépítette saját műveibe, így született meg egyedülálló zenei stílusa. Gyerekeknek is írt zongoradarabokat.",
+   "example": "Hogyan működött a fonográf? Az énekes egy tölcsérbe énekelt, a hang rezgése egy tűt mozgatott, amely a forgó viaszhengerbe barázdát karcolt. Visszajátszáskor a tű végigfutott a barázdán, és újra megszólalt a dal, igaz, kissé recsegve.",
+   "didYouKnow": "Bartók Béla és Kodály Zoltán jó barátok voltak, sokszor együtt gyűjtöttek népdalokat. Bartók gyerekeknek írt zongoradarabjait ma is sok kezdő zongorista játssza.",
+   "takeaways": [
+    "Bartók Béla fonográffal gyűjtötte a népdalokat.",
+    "Több ezer népdalt gyűjtött, más népekét is.",
+    "A népdalok dallamait beépítette a műveibe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b07_q1",
+     "question": "Milyen géppel rögzítette Bartók Béla a népdalokat?",
+     "options": [
+      "okostelefonnal",
+      "televízióval",
+      "írógéppel",
+      "fonográffal"
+     ],
+     "answer": 3,
+     "explanation": "A fonográf viaszhengerre rögzítette a hangot. Bartók ezzel vette fel a népdalokat."
+    },
+    {
+     "id": "art_b07_q2",
+     "question": "Miért volt fontos a népdalgyűjtés?",
+     "options": [
+      "mert a dalokat el akarták adni külföldre",
+      "mert tilos volt énekelni",
+      "mert a falvakban nem volt zene",
+      "mert a le nem írt dalok örökre elveszhettek volna"
+     ],
+     "answer": 3,
+     "explanation": "A népdalokat csak szájról szájra adták tovább. Ha nem gyűjtik össze őket, sok közülük feledésbe merült volna."
+    }
+   ]
+  },
+  {
+   "id": "art_b08",
+   "pack": 0,
+   "title": "Kodály Zoltán és a szolmizáció",
+   "summary": "Kodály Zoltán azt akarta, hogy minden gyerek megtanuljon énekelni és kottát olvasni; módszerét ma az egész világon használják.",
+   "everyday": "Ha az énekórán azt énekled: dó, ré, mi, fá, szó, lá, ti, dó, és közben kézjeleket mutatsz, akkor Kodály Zoltán módszerével tanulsz. Ezt Japánban, Amerikában és Ausztráliában is tanítják!",
+   "explanation": "Kodály Zoltán zeneszerző és zenepedagógus volt. Híres jelmondata: Legyen a zene mindenkié! Módszerének lényege, hogy a zenetanulás az énekléssel kezdődjön, a gyerekek anyanyelvű népdalaival. A szolmizációs hangok (dó, ré, mi, fá, szó, lá, ti) segítenek a dallam hangjait megnevezni, a kézjelek pedig láthatóvá teszik, hogy a dallam felfelé vagy lefelé lép. A Kodály-módszer a hungarikumok közé tartozik.",
+   "example": "Énekeld el a kézjelekkel! A dó-nál a kezed ökölben van, a szó-nál nyitott tenyérrel oldalra mutat. Ha a dallam felfelé lép, a kezed is feljebb kerül. Így a szemeddel is látod, amit a füleddel hallasz.",
+   "didYouKnow": "Az UNESCO 2016-ban a jó megőrzési gyakorlatok listájára vette fel a Kodály-koncepciót, vagyis a népzenei hagyomány megőrzésének kodályi módszerét.",
+   "takeaways": [
+    "Kodály Zoltán: Legyen a zene mindenkié!",
+    "Szolmizáció: dó, ré, mi, fá, szó, lá, ti.",
+    "A kézjelek megmutatják a dallam lépéseit."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b08_q1",
+     "question": "Kinek a jelmondata: Legyen a zene mindenkié!",
+     "options": [
+      "Mozart",
+      "Van Gogh",
+      "Kodály Zoltán",
+      "Leonardo da Vinci"
+     ],
+     "answer": 2,
+     "explanation": "Kodály Zoltán szerint a zene mindenkié, ezért minden gyereknek meg kell tanulnia énekelni és kottát olvasni."
+    },
+    {
+     "id": "art_b08_q2",
+     "question": "Melyik a helyes szolmizációs hangsor?",
+     "options": [
+      "dó, mi, ré, szó, fá, ti, lá",
+      "lá, ti, dó, ré, mi, fá, szó, zé",
+      "á, bé, cé, dé, é, ef, gé",
+      "dó, ré, mi, fá, szó, lá, ti"
+     ],
+     "answer": 3,
+     "explanation": "A szolmizációs hangok sorrendje: dó, ré, mi, fá, szó, lá, ti, és újra dó."
+    }
+   ]
+  },
+  {
+   "id": "art_b09",
+   "pack": 0,
+   "title": "A szimfonikus zenekar",
+   "summary": "A szimfonikus zenekarban négy hangszercsalád játszik együtt, a karmester irányításával.",
+   "everyday": "Egy koncerten akár száz zenész is ül a színpadon, és mégis mind tökéletesen együtt játszik. Hogyan lehetséges ez? A karmester pálcájával jelzi a tempót, a hangerőt, és hogy ki mikor lépjen be.",
+   "explanation": "A zenekar hangszercsaládjai: a vonósok (hegedű, brácsa, cselló, nagybőgő), amelyeken vonóval vagy pengetéssel szólaltatják meg a húrokat; a fafúvósok (fuvola, oboa, klarinét, fagott); a rézfúvósok (trombita, kürt, harsona, tuba); és az ütőhangszerek (üstdob, cintányér, triangulum). A vonósok ülnek legelöl és vannak a legtöbben. A karmester háttal áll a közönségnek, mert neki és a zenészeknek látniuk kell egymást.",
+   "example": "Miért szól mélyebben a nagybőgő, mint a hegedű? Mert a húrjai sokkal hosszabbak és vastagabbak, és a teste is nagyobb. Minél nagyobb egy hangszer, annál mélyebb hangot ad. Ez igaz a fúvósokra is: a tuba mélyebben szól, mint a trombita.",
+   "didYouKnow": "A fuvola a fafúvósok közé tartozik, pedig ma már általában fémből készül. Azért sorolják ide, mert a régi fuvolák fából voltak, és a hangképzése is a fafúvósokéhoz hasonló.",
+   "takeaways": [
+    "Négy hangszercsalád: vonósok, fafúvósok, rézfúvósok, ütők.",
+    "A karmester irányítja a zenekart.",
+    "Minél nagyobb a hangszer, annál mélyebb a hangja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b09_q1",
+     "question": "Melyik hangszercsaládba tartozik a cselló?",
+     "options": [
+      "a rézfúvósok közé",
+      "az ütőhangszerek közé",
+      "a fafúvósok közé",
+      "a vonósok közé"
+     ],
+     "answer": 3,
+     "explanation": "A cselló vonós hangszer, a húrjait vonóval szólaltatják meg."
+    },
+    {
+     "id": "art_b09_q2",
+     "question": "Melyik hangszer szól a legmélyebben?",
+     "options": [
+      "a trombita",
+      "a fuvola",
+      "a hegedű",
+      "a tuba"
+     ],
+     "answer": 3,
+     "explanation": "A tuba a legnagyobb rézfúvós hangszer, ezért nagyon mélyen szól."
+    }
+   ]
+  },
+  {
+   "id": "art_b10",
+   "pack": 0,
+   "title": "A matyó és a kalocsai népművészet",
+   "summary": "A magyar népművészet egyik legszínesebb ága a hímzés és a falfestés; a matyó és a kalocsai minták világhírűek.",
+   "everyday": "Láttál már rózsákkal, tulipánokkal teli, színpompás hímzett terítőt, blúzt vagy mézeskalácsot? Ezek a minták a magyar falvak asszonyainak keze munkáját őrzik.",
+   "explanation": "A matyók Mezőkövesd és környéke lakói. Hímzéseik élénk színű, sűrű virágmintákból állnak; a leghíresebb motívum a matyórózsa. A matyó népművészet az UNESCO szellemi kulturális örökségének része. Kalocsán a pingáló asszonyok a házak falát, bútorait is virágmintákkal festették ki, ezt nevezik pingálásnak. A kalocsai minták élénk színű, apró virágokból állnak, gyakran fehér alapon.",
+   "example": "Rajzolj magad is népművészeti mintát! Kezdd egy nagy, kerek rózsával a közepén, köré tegyél kisebb leveleket és bimbókat, majd ismételd meg a mintát szimmetrikusan mindkét oldalon. A népművészetben a minták gyakran tükörképei egymásnak.",
+   "didYouKnow": "Egy mezőkövesdi legenda szerint az ördög csak egy kötény virágért adta vissza egy matyó legény elrabolt kedvesét. Tél volt, nem nyílt virág, ezért a lányok kötényére hímezték rá a virágokat. Persze ez csak monda, de jól mutatja, mennyire fontos volt a matyóknak a virágminta.",
+   "takeaways": [
+    "A matyók Mezőkövesd környékén élnek, híres a matyórózsa.",
+    "Kalocsán a pingáló asszonyok falakat festettek.",
+    "A népművészeti minták gyakran szimmetrikusak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b10_q1",
+     "question": "Melyik városhoz kötődik a matyó népművészet?",
+     "options": [
+      "Mohácshoz",
+      "Mezőkövesdhez",
+      "Herendhez",
+      "Szegedhez"
+     ],
+     "answer": 1,
+     "explanation": "A matyók Mezőkövesd és környéke lakói. Mohács a busójárásról, Herend a porcelánról híres."
+    },
+    {
+     "id": "art_b10_q2",
+     "question": "Mit csináltak a kalocsai pingáló asszonyok?",
+     "options": [
+      "kenyeret sütöttek a piacra",
+      "virágmintákkal festették ki a falakat és bútorokat",
+      "népdalokat gyűjtöttek fonográffal",
+      "porcelánt égettek"
+     ],
+     "answer": 1,
+     "explanation": "A pingáló asszonyok a házak falát és bútorait színes virágmintákkal díszítették."
+    }
+   ]
+  },
+  {
+   "id": "art_b11",
+   "pack": 0,
+   "title": "Csontváry Kosztka Tivadar",
+   "summary": "Csontváry magyar festő gyógyszerészként kezdte, aztán egy különös belső hang hatására festő lett, és monumentális képeket alkotott.",
+   "everyday": "Előfordult már, hogy egy hirtelen ötlet egész nap nem hagyott nyugodni? Csontváry Kosztka Tivadarral is ez történt, és az ötlet egész életét megváltoztatta.",
+   "explanation": "Csontváry 1853-ban született, és gyógyszerész volt. 1880-ban egy nyári napon azt érezte, hogy egy belső hang megszólal benne: Te leszel a világ legnagyobb napút festője, nagyobb Raffaelnél. Évekig dolgozott és gyűjtögetett, hogy festészetet tanulhasson. Hatalmas, ragyogó színű képeket festett tájakról, városokról. Leghíresebb műve A magányos cédrus. Képeinek nagy része ma Pécsen, a Csontváry Múzeumban látható.",
+   "example": "Mit jelent a napút festője? Csontváry a napfény ragyogását, a nap útján megvilágított tájakat akarta megfesteni. Ezért használt olyan élénk, szinte izzó színeket: a cédrus mögött az ég és a táj fényben úszik.",
+   "didYouKnow": "Életében kevesen értették meg a művészetét. Halála után a képeit majdnem fuvarozási ponyvának adták el, de egy fiatal építész az utolsó pillanatban megvásárolta és megmentette őket.",
+   "takeaways": [
+    "Csontváry gyógyszerészből lett festő.",
+    "Leghíresebb képe A magányos cédrus.",
+    "Képei Pécsen, a Csontváry Múzeumban láthatók."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b11_q1",
+     "question": "Melyik Csontváry leghíresebb festménye?",
+     "options": [
+      "a Mona Lisa",
+      "a Csillagos éj",
+      "a Napraforgók",
+      "A magányos cédrus"
+     ],
+     "answer": 3,
+     "explanation": "A magányos cédrus Csontváry Kosztka Tivadar leghíresebb műve."
+    },
+    {
+     "id": "art_b11_q2",
+     "question": "Mi volt Csontváry eredeti foglalkozása?",
+     "options": [
+      "pék",
+      "hajóskapitány",
+      "tanító",
+      "gyógyszerész"
+     ],
+     "answer": 3,
+     "explanation": "Csontváry gyógyszerész volt, csak később lett festő."
+    }
+   ]
+  },
+  {
+   "id": "art_b12",
+   "pack": 0,
+   "title": "A mozi születése",
+   "summary": "A mozgókép 1895-ben született meg, amikor a Lumière fivérek Párizsban először vetítettek filmet közönségnek.",
+   "everyday": "Ha moziba mész, vagy rajzfilmet nézel, a kép folyamatosan mozog. Valójában azonban sok-sok állókép követi egymást nagyon gyorsan. A szemed és az agyad ügyesen összerakja őket mozgássá.",
+   "explanation": "A film állóképek gyors egymásutánjából áll. Ha másodpercenként legalább 16–24 kép villan fel, az agyunk már folyamatos mozgásnak érzékeli. A Lumière fivérek 1895. december 28-án Párizsban tartották az első nyilvános, belépődíjas mozielőadást. Rövid, néhány perces filmeket vetítettek, például munkásokat, akik kilépnek a gyárból, és egy vonatot, amely beérkezik az állomásra. A rajzfilm is így készül: minden képet külön megrajzolnak.",
+   "example": "Készíts lapozó mozit! Egy kis füzet minden lapjára rajzolj egy pálcikaembert, minden lapon kicsit más mozdulattal: például a kezét egyre feljebb emeli. Ha gyorsan átpörgeted a lapokat, a figura integetni kezd!",
+   "didYouKnow": "A legenda szerint a vonat beérkezését bemutató film vetítésekor a nézők megijedtek, és felugráltak a székükből, mert azt hitték, a vonat kijön a vászonról. Hogy ez valóban így történt-e, azt ma is vitatják.",
+   "takeaways": [
+    "A film gyorsan egymást követő állóképekből áll.",
+    "Az első mozielőadás: 1895, Párizs, Lumière fivérek.",
+    "A rajzfilm minden képét külön megrajzolják."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b12_q1",
+     "question": "Kik tartották az első nyilvános mozielőadást 1895-ben?",
+     "options": [
+      "a Lumière fivérek",
+      "a Wright fivérek",
+      "a Grimm fivérek",
+      "a Mozart testvérek"
+     ],
+     "answer": 0,
+     "explanation": "A Lumière fivérek 1895. december 28-án Párizsban vetítettek először filmet közönségnek."
+    },
+    {
+     "id": "art_b12_q2",
+     "question": "Hogyan látunk mozgást a filmen?",
+     "options": [
+      "a vászon magától mozog",
+      "sok állókép gyorsan követi egymást",
+      "a vetítő egyetlen képet ráz",
+      "a nézők hunyorognak"
+     ],
+     "answer": 1,
+     "explanation": "Ha a képek elég gyorsan követik egymást, az agyunk folyamatos mozgásnak érzékeli őket."
+    }
+   ]
+  },
+  {
+   "id": "art_b13",
+   "pack": 0,
+   "title": "A barátság",
+   "summary": "A jó barátság kölcsönös: a barátok figyelnek egymásra, segítenek, és őszinték egymással.",
+   "everyday": "Ha szomorú vagy, és egy barátod leül melléd, és megkérdezi, mi a baj, máris könnyebb. Ha pedig sikerül valami, ő az első, akinek el akarod mesélni. A barátság olyan, mint egy kincs, amit mindkét félnek ápolnia kell.",
+   "explanation": "A jó barát meghallgat, és nem nevet ki. Számíthatsz rá, és ő is számíthat rád. A barátok között is lehet vita, de meg tudják beszélni, és ki tudnak békülni. Barátnak lenni azt is jelenti, hogy örülsz a másik sikerének, és nem vagy rá irigy. Egy jó barát nem kér olyat, ami neked rossz vagy veszélyes.",
+   "example": "Mit tehetsz, ha új vagy egy osztályban, és szeretnél barátot szerezni? Figyeld meg, ki szereti ugyanazt, mint te: rajzolást, focit, egy könyvet. Kérdezz rá: Mit rajzolsz? Megmutatod? A közös érdeklődés jó kezdet egy barátsághoz.",
+   "didYouKnow": "A kutatók szerint a barátságok egészségesebbé és boldogabbá teszik az embereket. Már egy jó beszélgetés is javítja a hangulatot.",
+   "takeaways": [
+    "A barátság kölcsönös: adunk és kapunk.",
+    "A jó barát meghallgat, és őszinte.",
+    "A vitákat meg lehet beszélni és ki lehet békülni."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b13_q1",
+     "question": "Melyik viselkedés illik egy jó baráthoz?",
+     "options": [
+      "kinevet, ha hibázol",
+      "meghallgat, ha szomorú vagy",
+      "csak akkor beszél veled, ha kell valami",
+      "titkaidat elmondja másoknak"
+     ],
+     "answer": 1,
+     "explanation": "A jó barát meghallgat, megért, és számíthatsz rá."
+    },
+    {
+     "id": "art_b13_q2",
+     "question": "A barátod első helyezést ért el egy rajzversenyen, te nem nyertél. Mi a barátságos reakció?",
+     "options": [
+      "nem szólsz hozzá egy hétig",
+      "azt mondod, hogy csak szerencséje volt",
+      "megpróbálod elrontani a rajzát",
+      "gratulálsz neki, és örülsz a sikerének"
+     ],
+     "answer": 3,
+     "explanation": "A jó barát örül a másik sikerének. A saját csalódottságodat később nyugodtan megbeszélheted vele."
+    }
+   ]
+  },
+  {
+   "id": "art_b14",
+   "pack": 0,
+   "title": "Ha valami nem sikerül",
+   "summary": "A hibákból lehet a legtöbbet tanulni; a még szó segít, hogy ne add fel.",
+   "everyday": "Az első biciklizéskor biztosan elestél párszor. Mégsem mondtad, hogy soha nem fogsz megtanulni biciklizni! Gyakoroltál, és egyszer csak sikerült. Ugyanez igaz a matekra, a zongorázásra vagy bármi másra.",
+   "explanation": "Ha valami nem sikerül, természetes, hogy csalódott vagy. Fontos azonban, hogyan gondolkodsz róla. Ha azt mondod: Én ezt nem tudom, könnyen feladod. Ha azt mondod: Ezt még nem tudom, akkor már benne van, hogy meg fogod tanulni. Az agyunk tanulás közben fejlődik, mint egy izom, amit edzünk. A hibából pedig megtudhatod, mit csinálj legközelebb másképp.",
+   "example": "Rossz jegyet kaptál matekból. Ahelyett, hogy azt mondanád: Hülye vagyok a matekhoz, kérdezd meg magadtól: Melyik feladatnál hibáztam? Mit nem értettem? Kitől kérhetek segítséget? Ezzel a hibából tanulsághoz jutsz, és legközelebb jobban fog menni.",
+   "didYouKnow": "Thomas Edisonnak rengeteg kísérlete nem sikerült, mielőtt elkészült a jól működő villanykörte. Egy mondás szerint azt felelte: nem kudarcot vallottam, hanem rengeteg olyan megoldást találtam, ami nem működik.",
+   "takeaways": [
+    "A hiba a tanulás része.",
+    "Mondd: Ezt még nem tudom!",
+    "Kérdezd meg: mit csináljak legközelebb másképp?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b14_q1",
+     "question": "Melyik gondolat segít, ha valami nem sikerül?",
+     "options": [
+      "Én ezt soha nem fogom tudni.",
+      "Ezt csak a szerencsések tudják.",
+      "Inkább meg sem próbálom újra.",
+      "Ezt még nem tudom, de gyakorlással meg fogom tanulni."
+     ],
+     "answer": 3,
+     "explanation": "A még szó azt fejezi ki, hogy tanulással és gyakorlással fejlődni fogsz."
+    },
+    {
+     "id": "art_b14_q2",
+     "question": "A zongoraórán többször eltévesztesz egy nehéz részt. Mit érdemes tenni?",
+     "options": [
+      "örökre abbahagyni a zongorázást",
+      "dühösen rácsapni a billentyűkre",
+      "lassabban, kis részekben gyakorolni",
+      "azt mondani, hogy a zongora rossz"
+     ],
+     "answer": 2,
+     "explanation": "A nehéz részt érdemes lassan, kis darabokban gyakorolni. Így fokozatosan sikerülni fog."
+    }
+   ]
+  },
+  {
+   "id": "art_b15",
+   "pack": 0,
+   "title": "Az empátia",
+   "summary": "Az empátia azt jelenti, hogy beleéljük magunkat a másik helyzetébe, és megértjük, mit érez.",
+   "everyday": "Ha látod, hogy egy osztálytársad egyedül ül az udvaron, és szomorúan néz, talán eszedbe jut, milyen volt, amikor te érezted magad egyedül. Ez az érzés segít abban, hogy odamenj hozzá.",
+   "explanation": "Az empátia képessége abban segít, hogy jobban megértsük egymást. Ehhez figyelni kell a másik arcára, testtartására, hangjára: ezek elárulják, mit érez. Feltehetjük magunknak a kérdést: Én mit éreznék a helyében? Az empátia nem azt jelenti, hogy mindenben egyet kell értenünk, hanem azt, hogy tiszteletben tartjuk a másik érzéseit.",
+   "example": "A barátod kutyája elveszett, és ő nagyon szomorú. Mit mondhatsz? Ne azt, hogy Ugyan, csak egy kutya!, hanem: Nagyon sajnálom, biztosan nagyon hiányzik neked. Segíthetek plakátot készíteni? Így érzi, hogy megérted, és nincs egyedül.",
+   "didYouKnow": "Már a kisbabák is mutatják az empátia jeleit: ha egy másik baba sír, ők is gyakran sírni kezdenek. Az empátia a gyakorlással egész életünkben fejlődik.",
+   "takeaways": [
+    "Empátia: beleélni magunkat a másik helyzetébe.",
+    "Figyeld a másik arcát, hangját, testtartását!",
+    "Kérdezd meg magadtól: én mit éreznék a helyében?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b15_q1",
+     "question": "Mit jelent az empátia?",
+     "options": [
+      "mindig mindenben egyetérteni",
+      "elmondani, hogy mi a jó válasz",
+      "nem foglalkozni mások érzéseivel",
+      "beleélni magunkat a másik érzéseibe"
+     ],
+     "answer": 3,
+     "explanation": "Az empátia azt jelenti, hogy megértjük, mit érez a másik, és tiszteletben tartjuk az érzéseit."
+    },
+    {
+     "id": "art_b15_q2",
+     "question": "Egy osztálytársad elesett az udvaron, és sír. Mi az empatikus reakció?",
+     "options": [
+      "odamész, és megkérdezed, segíthetsz-e",
+      "kineveted, mert vicces volt",
+      "úgy teszel, mintha nem láttad volna",
+      "elmondod mindenkinek, hogy sírt"
+     ],
+     "answer": 0,
+     "explanation": "Az empatikus ember észreveszi a másik bajt, és segítséget ajánl."
+    }
+   ]
+  },
+  {
+   "id": "art_b16",
+   "pack": 0,
+   "title": "A kedvesség ereje",
+   "summary": "A kedvesség apró gesztusai is nagy örömet szereznek, és visszahatnak arra is, aki adja őket.",
+   "everyday": "Emlékszel, amikor valaki egyszer csak rád mosolygott, ajtót nyitott neked, vagy kölcsönadta a radírját, amikor a tiéd elveszett? Kis dolog volt, mégis jólesett. A kedvesség ilyen apró, de erős varázslat.",
+   "explanation": "A kedvesség azt jelenti, hogy jót teszünk másokkal anélkül, hogy cserébe valamit várnánk. Lehet egy kedves szó, egy segítség, egy dicséret vagy egy mosoly. A kutatások szerint a kedves cselekedet nemcsak annak jó, aki kapja, hanem annak is, aki adja: boldogabbnak érezzük magunkat. A kedvesség ragadós: aki kapja, gyakran továbbadja.",
+   "example": "Próbáld ki a kedvesség hetét! Minden nap tegyél egy apró jót: hétfőn dicsérd meg valakinek a rajzát, kedden segíts anyának teríteni, szerdán köszönj rá a portásra mosolyogva. A hét végén írd le, hogyan érezted magad közben!",
+   "didYouKnow": "November 13. a kedvesség világnapja, amelyet sok országban ünnepelnek. Magyarországon ugyanezen a napon van a magyar nyelv napja is.",
+   "takeaways": [
+    "A kedvesség jótett, amiért nem várunk cserébe semmit.",
+    "Annak is jó, aki adja.",
+    "A kedvesség ragadós, továbbadódik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b16_q1",
+     "question": "Melyik napon van a kedvesség világnapja?",
+     "options": [
+      "január 1-jén",
+      "május 1-jén",
+      "november 13-án",
+      "december 24-én"
+     ],
+     "answer": 2,
+     "explanation": "November 13. a kedvesség világnapja."
+    },
+    {
+     "id": "art_b16_q2",
+     "question": "Melyik kedves cselekedet?",
+     "options": [
+      "elveszed a másik helyét a sorban",
+      "kölcsönadod a ceruzádat annak, akinek nincs",
+      "kicsúfolod a másik rajzát",
+      "nem köszönsz vissza"
+     ],
+     "answer": 1,
+     "explanation": "A kedvesség segítség vagy jó szó, amiért nem várunk cserébe semmit."
+    }
+   ]
+  },
+  {
+   "id": "art_b17",
+   "pack": 0,
+   "title": "Félelem és bátorság",
+   "summary": "A félelem természetes érzés, amely óvatosságra int; a bátorság nem a félelem hiánya, hanem az, hogy szembenézünk vele.",
+   "everyday": "A tornaórán fel kell mászni a kötélen, és összeszorul a gyomrod. Vagy szerepelned kell az iskolai ünnepségen, és remeg a hangod. Ilyenkor mindenki fél egy kicsit, még a felnőttek is.",
+   "explanation": "A félelem jelez, hogy veszély lehet a közelben, ezért fontos érzés: megvéd minket. Van olyan félelem, amely valódi veszélyre figyelmeztet, például ha egy forgalmas úton akarnál átszaladni. Máskor a félelem csak az ismeretlentől tart vissza. Ilyenkor segít, ha kis lépésekben haladsz, mélyeket lélegzel, és elmondod valakinek, mitől félsz. A bátor ember is fél, de ennek ellenére megteszi, amit fontosnak tart.",
+   "example": "Félsz a szerepléstől? Gyakorold a szöveget otthon a tükör előtt, aztán a családodnak. A színpadra lépés előtt vegyél három mély lélegzetet: lassan be az orrodon, lassan ki a szádon. A légzés megnyugtatja a szívverést. Utána mondd magadnak: Készültem, menni fog!",
+   "didYouKnow": "Sok híres színész és zenész is izgul fellépés előtt. Azt mondják, egy kis izgalom jól is jön: élesebbé teszi a figyelmet.",
+   "takeaways": [
+    "A félelem természetes, megvéd a veszélytől.",
+    "A bátorság: félünk, de mégis megtesszük.",
+    "Segít a mély légzés, a gyakorlás, és ha beszélünk róla."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b17_q1",
+     "question": "Mi a bátorság?",
+     "options": [
+      "ha soha semmitől nem félünk",
+      "ha veszélyes dolgokat csinálunk mások szórakoztatására",
+      "ha félünk, de mégis megtesszük, amit fontosnak tartunk",
+      "ha kinevetjük azt, aki fél"
+     ],
+     "answer": 2,
+     "explanation": "A bátor ember is fél, de szembenéz a félelmével. A felelőtlen veszélyvállalás nem bátorság."
+    },
+    {
+     "id": "art_b17_q2",
+     "question": "Izgulsz egy szereplés előtt. Mi segíthet megnyugodni?",
+     "options": [
+      "gyors futás körbe-körbe",
+      "kiabálás",
+      "néhány lassú, mély lélegzet",
+      "a szöveg elfelejtése szándékosan"
+     ],
+     "answer": 2,
+     "explanation": "A lassú, mély légzés megnyugtatja a szívverést, és segít összeszedni a gondolatokat."
+    }
+   ]
+  },
+  {
+   "id": "art_b18",
+   "pack": 0,
+   "title": "Hogyan oldjunk meg egy vitát?",
+   "summary": "A vitákat kiabálás nélkül, egymás meghallgatásával és közös megoldás keresésével lehet a legjobban megoldani.",
+   "everyday": "A testvéreddel ugyanazt a mesét szeretnétek nézni, csak éppen mást-mást. Kiabáltok, egyikőtök elveszi a távirányítót, és a végén senki sem néz semmit. Lehetne ezt másképp is?",
+   "explanation": "Egy vitában mindkét félnek vannak érzései és szempontjai. A megoldás lépései: 1. Nyugodj le, mielőtt beszélsz! 2. Mondd el, mit érzel, én-üzenettel: Én szomorú vagyok, mert… ahelyett, hogy Te mindig…! 3. Hallgasd meg a másikat, és ne vágj a szavába! 4. Keressetek együtt olyan megoldást, amely mindkettőtöknek elfogadható.",
+   "example": "A távirányítós vitában így is lehet: Én nagyon szeretném megnézni a kedvenc mesémet, mert egész nap vártam rá. Te mit szeretnél? Aztán közösen döntsetek: ma az egyik mese megy, holnap a másik. Vagy válasszatok egy harmadikat, amit mindketten szerettek.",
+   "didYouKnow": "Az olyan megoldást, ahol mindkét fél nyer valamit, nyer-nyer megoldásnak hívják. A felnőttek is így tárgyalnak egymással a munkában, sőt az országok vezetői is.",
+   "takeaways": [
+    "Először nyugodj le, aztán beszélj!",
+    "Én-üzenet: Én azt érzem, hogy…",
+    "Keress olyan megoldást, ami mindkettőtöknek jó."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b18_q1",
+     "question": "Melyik egy én-üzenet?",
+     "options": [
+      "Te mindig elfoglalod a helyemet!",
+      "Te vagy a legrosszabb!",
+      "Én szomorú vagyok, mert nem jutott nekem hely.",
+      "Senki sem figyel rám soha!"
+     ],
+     "answer": 2,
+     "explanation": "Az én-üzenet a saját érzéseinkről szól, nem a másikat hibáztatja. Így a másik könnyebben meghallgat."
+    },
+    {
+     "id": "art_b18_q2",
+     "question": "Mi legyen az első lépés egy vitában?",
+     "options": [
+      "megnyugodni, mielőtt beszélünk",
+      "minél hangosabban kiabálni",
+      "azonnal elvenni, amit akarunk",
+      "megsértődni és elszaladni"
+     ],
+     "answer": 0,
+     "explanation": "Dühösen nehéz jól gondolkodni, ezért először érdemes megnyugodni."
+    }
+   ]
+  },
+  {
+   "id": "art_b19",
+   "pack": 0,
+   "title": "A düh megszelídítése",
+   "summary": "A düh erős érzés, ami mindenkinél előfordul; a közlekedési lámpa módszerrel meg lehet szelídíteni.",
+   "everyday": "Valaki ellökte a tornyot, amit egy órán át építettél. Érzed, ahogy elönt a forróság, ökölbe szorul a kezed, és legszívesebben kiabálnál. Ez a düh.",
+   "explanation": "A düh nem rossz érzés, csak jelzi, hogy valami igazságtalannak vagy bántónak tűnik. A baj akkor van, ha a düh irányít minket, és olyat teszünk, amit később megbánunk. A közlekedési lámpa módszer: Piros: állj meg! Ne csinálj semmit, vegyél mély levegőt, számolj tízig. Sárga: gondolkodj! Mi történt? Mit érzek? Milyen megoldások vannak? Zöld: cselekedj! Válaszd a legjobb megoldást, és tedd meg nyugodtan.",
+   "example": "Valaki ellökte a tornyodat. Piros: megállsz, és lassan számolsz tízig. Sárga: Lehet, hogy nem szándékosan tette. Mit tehetek? Megmondhatom neki, vagy szólhatok a tanító néninek. Zöld: Nyugodt hangon: Ez rosszul esett, egy órán át építettem. Segítesz újraépíteni?",
+   "didYouKnow": "Ha nagyon dühös vagy, a mozgás is segít: ugrálj, fuss egy kört, vagy gyúrj gyurmát. A testedből így távozik a feszültség.",
+   "takeaways": [
+    "A düh természetes érzés, de nem szabad, hogy irányítson.",
+    "Piros: állj meg! Sárga: gondolkodj! Zöld: cselekedj!",
+    "A mozgás és a mély légzés is segít."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b19_q1",
+     "question": "Mit jelent a piros a közlekedési lámpa módszerben?",
+     "options": [
+      "azonnal kiabálj",
+      "állj meg, és vegyél mély levegőt",
+      "cselekedj gyorsan",
+      "szaladj el"
+     ],
+     "answer": 1,
+     "explanation": "A piros azt jelenti: állj meg, ne csinálj semmit, vegyél mély levegőt."
+    },
+    {
+     "id": "art_b19_q2",
+     "question": "Melyik lépés következik a sárga, gondolkodó lépés után?",
+     "options": [
+      "újra a piros",
+      "a kiabálás",
+      "a zöld: a legjobb megoldás nyugodt megtétele",
+      "a sértődés"
+     ],
+     "answer": 2,
+     "explanation": "A sorrend: piros (megállok), sárga (gondolkodom), zöld (cselekszem)."
+    }
+   ]
+  },
+  {
+   "id": "art_b20",
+   "pack": 0,
+   "title": "Öröm és hála",
+   "summary": "A hála azt jelenti, hogy észrevesszük a jó dolgokat az életünkben; ez boldogabbá tesz.",
+   "everyday": "Este lefekvés előtt eszedbe jut, hogy a barátod megosztotta veled az uzsonnáját, nagyi palacsintát sütött, és a kutyád örömmel ugrott eléd. Ha ezekre gondolsz, mosolyogva alszol el.",
+   "explanation": "A hála érzése akkor születik, amikor észrevesszük, mi jó történt velünk, és ki tett értünk valamit. A köszönöm szó ennek kifejezése. A kutatások szerint akik rendszeresen gondolnak arra, amiért hálásak, vidámabbak és jobban alszanak. Hálát érezhetünk apró dolgokért is: a napsütésért, egy jó könyvért, egy ölelésért.",
+   "example": "Kezdj hálanaplót! Minden este írj le három dolgot, aminek aznap örültél. Például: 1. Megdicsérték a fogalmazásomat. 2. Anyával sütit sütöttünk. 3. Sütött a nap a szünetben. Egy hét múlva olvasd vissza: látni fogod, mennyi jó dolog történt!",
+   "didYouKnow": "Köszönöm a világ nyelvein: angolul thank you, németül danke, franciául merci, olaszul grazie, japánul arigató.",
+   "takeaways": [
+    "A hála: észrevenni a jót az életünkben.",
+    "A köszönöm a hála kifejezése.",
+    "Hálanapló: esténként három jó dolog."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_b20_q1",
+     "question": "Mi a hálanapló?",
+     "options": [
+      "egy lista a házi feladatokról",
+      "egy naptár a születésnapokhoz",
+      "egy füzet, amelybe leírod, aminek örültél",
+      "egy könyv a hibáidról"
+     ],
+     "answer": 2,
+     "explanation": "A hálanaplóba esténként feljegyzed, mi jó történt veled aznap."
+    },
+    {
+     "id": "art_b20_q2",
+     "question": "Hogyan mondják japánul, hogy köszönöm?",
+     "options": [
+      "merci",
+      "arigató",
+      "danke",
+      "grazie"
+     ],
+     "answer": 1,
+     "explanation": "Japánul arigató. A merci francia, a danke német, a grazie olasz köszönöm."
+    }
+   ]
+  },
+  {
+   "id": "art_r01",
+   "pack": 1,
+   "title": "Seurat és a pöttyökből álló kép",
+   "summary": "Georges Seurat francia festő apró színes pöttyökből rakta össze képeit, amelyek távolról egységes színekké olvadnak össze.",
+   "everyday": "Ha egy képernyőt nagyítóval nézel, apró színes pontokat látsz. Ha eltávolodsz, ezekből egységes kép lesz. Egy francia festő már több mint százharminc éve így festett!",
+   "explanation": "Seurat a 19. század végén élt. Nem keverte össze a színeket a palettán, hanem egymás mellé tett apró, tiszta színű pöttyöket. A néző szeme távolról maga keveri össze őket: a kék és sárga pöttyökből például zöld hatás lesz. Ezt a módszert pointillizmusnak hívjuk, a francia pont szóból. Leghíresebb képe a Vasárnap délután a Grande Jatte szigetén, amelyen több évig dolgozott.",
+   "example": "Fess te is pöttyökből! Mártsd egy fültisztító pálcika végét festékbe, és csak pöttyöket tégy a lapra. Egy narancs színhez tegyél egymás mellé piros és sárga pöttyöket. Ha messziről nézed, narancssárgának fogod látni.",
+   "didYouKnow": "Seurat leghíresebb képe körülbelül két méter magas és három méter széles. Becslések szerint több millió pötty van rajta.",
+   "takeaways": [
+    "Seurat apró, tiszta színű pöttyökkel festett.",
+    "A szem távolról keveri össze a színeket.",
+    "Ez a pointillizmus."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r01_q1",
+     "question": "Hogyan festett Seurat?",
+     "options": [
+      "apró, tiszta színű pöttyöket tett egymás mellé",
+      "csak fekete tussal rajzolt",
+      "nagy, egyszínű foltokat festett",
+      "fényképeket ragasztott a vászonra"
+     ],
+     "answer": 0,
+     "explanation": "Seurat apró pöttyökből rakta össze a képeit, ezt hívjuk pointillizmusnak."
+    },
+    {
+     "id": "art_r01_q2",
+     "question": "Milyen színt látsz távolról, ha kék és sárga pöttyök vannak egymás mellett?",
+     "options": [
+      "pirosat",
+      "zöldet",
+      "lilát",
+      "fehéret"
+     ],
+     "answer": 1,
+     "explanation": "A szem a kék és a sárga pöttyöket összekeveri, és zöldnek látja."
+    }
+   ]
+  },
+  {
+   "id": "art_r02",
+   "pack": 1,
+   "title": "Monet és a fény festése",
+   "summary": "Claude Monet a fény és a pillanat festője volt; képeiről kapta nevét az impresszionizmus.",
+   "everyday": "Ugyanaz a fa reggel aranyosan csillog, délben élesen világít, este narancssárgába borul. Egy francia festő éppen ezt akarta megörökíteni: hogyan változik a táj a fénytől.",
+   "explanation": "Claude Monet a 19. század második felében élt. A szabadban festett, gyors, laza ecsetvonásokkal, hogy elkapja a pillanatnyi fényt és hangulatot. Egyik képének címe Impresszió, a felkelő nap volt, és erről nevezték el a stílust impresszionizmusnak. Az impresszió benyomást jelent. Monet ugyanazt a témát, például egy szénaboglyát vagy egy templomot, sokszor megfestette különböző napszakokban és évszakokban.",
+   "example": "Próbáld ki az impresszionisták módszerét! Fesd le ugyanazt az ablakból látható fát reggel, délben és este. Figyeld meg, hogyan változnak a színek és az árnyékok. Ne a részletekre figyelj, hanem a fényre!",
+   "didYouKnow": "Monet élete második felében a kertjében festett, amelyet maga tervezett meg, japán stílusú híddal és vízililiomos tóval. A vízililiomokat több mint kétszázötven képen örökítette meg.",
+   "takeaways": [
+    "Monet a fény és a pillanat festője.",
+    "Az impresszionizmus az Impresszió, a felkelő nap című képről kapta nevét.",
+    "Ugyanazt a témát sokféle fényben festette meg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r02_q1",
+     "question": "Miről kapta a nevét az impresszionizmus?",
+     "options": [
+      "egy francia városról",
+      "Monet Impresszió, a felkelő nap című képéről",
+      "egy hangszerről",
+      "egy tudós nevéről"
+     ],
+     "answer": 1,
+     "explanation": "Monet Impresszió, a felkelő nap című képéről nevezték el a stílust."
+    },
+    {
+     "id": "art_r02_q2",
+     "question": "Mit akart megörökíteni Monet a képein?",
+     "options": [
+      "a gépek pontos felépítését",
+      "csak sötét, éjszakai jeleneteket",
+      "fényképszerű, apró részleteket",
+      "a pillanatnyi fényt és hangulatot"
+     ],
+     "answer": 3,
+     "explanation": "Monet a fény változását, a pillanat hangulatát festette, laza ecsetvonásokkal."
+    }
+   ]
+  },
+  {
+   "id": "art_r03",
+   "pack": 1,
+   "title": "Frida Kahlo és az önarckép",
+   "summary": "Frida Kahlo mexikói festőnő élénk színű önarcképeiről lett híres, amelyekben az érzéseit és a mexikói kultúrát mutatta meg.",
+   "everyday": "Előfordult már, hogy egy rajzzal könnyebb volt kifejezni, mit érzel, mint szavakkal? Frida Kahlo is ezt tette: önmagát festette meg, és a képein mesélt az örömeiről és a nehézségeiről.",
+   "explanation": "Frida Kahlo a 20. század első felében élt Mexikóban. Fiatalon súlyos balesetet szenvedett, és hosszú ideig ágyban kellett feküdnie. Ekkor kezdett festeni: az ágya fölé tükröt szereltek, így önmagát festette. Képein élénk színek, mexikói népviselet, virágok, állatok és szimbólumok jelennek meg. Az önarckép olyan kép, amelyen a festő önmagát ábrázolja.",
+   "example": "Készíts önarcképet! Ülj le egy tükör elé, és rajzold le az arcod. Ne törekedj tökéletességre! Tégy a képre olyan dolgokat is, amelyek fontosak neked: a kedvenc állatodat, színedet, egy hobbit. Így a kép nemcsak az arcodat, hanem téged is bemutat.",
+   "didYouKnow": "Frida Kahlo sok önarcképén kedvenc állatai, majmok, papagájok és kutyák is szerepelnek. Kék színű mexikói házát ma múzeumként lehet meglátogatni.",
+   "takeaways": [
+    "Frida Kahlo mexikói festőnő, főleg önarcképeket festett.",
+    "Képein élénk színek és mexikói motívumok vannak.",
+    "Az önarckép a festő önmagáról készült képe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r03_q1",
+     "question": "Mi az önarckép?",
+     "options": [
+      "olyan kép, amelyen a festő önmagát ábrázolja",
+      "egy tájkép a festő szülőfalujáról",
+      "egy csendélet gyümölcsökkel",
+      "egy kép egy híres királyról"
+     ],
+     "answer": 0,
+     "explanation": "Az önarckép a festő önmagáról készített képe."
+    },
+    {
+     "id": "art_r03_q2",
+     "question": "Hogyan festhette meg magát Frida Kahlo, amikor ágyban kellett feküdnie?",
+     "options": [
+      "fényképről másolta",
+      "a barátai írták le neki az arcát",
+      "az ágya fölé szerelt tükörbe nézve",
+      "emlékezetből, csukott szemmel"
+     ],
+     "answer": 2,
+     "explanation": "Az ágya fölé tükröt szereltek, abban látta magát, és így festette meg."
+    }
+   ]
+  },
+  {
+   "id": "art_r04",
+   "pack": 1,
+   "title": "Picasso és a kubizmus",
+   "summary": "Pablo Picasso spanyol festő a kubizmus egyik megalkotója volt: a tárgyakat egyszerre több nézőpontból, mértani formákra bontva festette meg.",
+   "everyday": "Ha egy széket elölről, oldalról és felülről is lerajzolsz, három különböző képet kapsz. Mi lenne, ha mindhárom nézetet egyetlen képre tennéd? Picasso pontosan ezt tette.",
+   "explanation": "Pablo Picasso a 20. század egyik legnagyobb hatású művésze volt. Georges Braque-kal együtt alkották meg a kubizmust. A kubista képeken a tárgyak és arcok kockákra, háromszögekre, síkokra bomlanak, és egyszerre több oldalról látjuk őket: egy arcon például az orr oldalról, a szem szemből látszik. Picasso festett, szobrokat készített, kerámiákat formált, és egész életében új utakat keresett.",
+   "example": "Rajzolj kubista arcot! Rajzold le az arc körvonalát, aztán az egyik szemet szemből, a másikat oldalról, az orrot profilból. Oszd fel az arcot mértani foltokra, és mindegyiket színezd ki más színnel. Egy egészen új, játékos portrét kapsz!",
+   "didYouKnow": "Picasso teljes neve rendkívül hosszú volt, sok keresztnévből állt. Rengeteg művet alkotott: festményeket, rajzokat, szobrokat, kerámiákat, összesen több tízezret.",
+   "takeaways": [
+    "Picasso a kubizmus egyik megalkotója.",
+    "A kubista kép a tárgyat egyszerre több nézőpontból mutatja.",
+    "A formák mértani síkokra bomlanak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r04_q1",
+     "question": "Mi jellemző a kubista festményekre?",
+     "options": [
+      "a tárgyakat egyszerre több nézőpontból, mértani formákra bontják",
+      "fényképszerűen pontosak",
+      "csak egyetlen színt használnak",
+      "csak tájakat ábrázolnak"
+     ],
+     "answer": 0,
+     "explanation": "A kubista képeken a formák síkokra bomlanak, és egyszerre több oldalról látjuk őket."
+    },
+    {
+     "id": "art_r04_q2",
+     "question": "Melyik festő a kubizmus egyik megalkotója?",
+     "options": [
+      "Claude Monet",
+      "Pablo Picasso",
+      "Leonardo da Vinci",
+      "Vincent van Gogh"
+     ],
+     "answer": 1,
+     "explanation": "A kubizmust Pablo Picasso és Georges Braque alkották meg."
+    }
+   ]
+  },
+  {
+   "id": "art_r05",
+   "pack": 1,
+   "title": "Rippl-Rónai József",
+   "summary": "Rippl-Rónai József a magyar festészet megújítója volt, aki Párizs után Kaposváron festette meg az otthon meghitt pillanatait.",
+   "everyday": "Egy festményen az asszony egy kanapén ül, körülötte színes párnák, kockás és pöttyös mintás terítők, a falon képek. Szinte érzed a szoba meleg, otthonos hangulatát. Ez Rippl-Rónai világa.",
+   "explanation": "Rippl-Rónai József Kaposváron született, és sok évet töltött Párizsban, ahol a modern francia festőkkel barátkozott. Hazatérve Kaposváron élt, és a családja, barátai mindennapi életét festette. A kukoricás korszakában rövid, vastag festékfoltokat, színes pöttyöket használt, amelyek kukoricaszemekre emlékeztetnek. Képein élénk színek és sok minta jelenik meg.",
+   "example": "Hogyan festhetnél egy kukoricás képet? Válassz egy egyszerű témát, például a szobád sarkát. Ne húzz vonalakat, hanem rövid, kerek festékfoltokból rakd ki a formákat, mintha mozaik lenne. Használj élénk, vidám színeket!",
+   "didYouKnow": "Kaposváron ma is látogatható Rippl-Rónai villája, ahol élt és dolgozott, a bútoraival és a festményeivel együtt.",
+   "takeaways": [
+    "Rippl-Rónai Kaposváron született, Párizsban is élt.",
+    "A kukoricás korszakában rövid, pöttyszerű foltokkal festett.",
+    "Az otthon meghitt pillanatait festette."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r05_q1",
+     "question": "Melyik városhoz kötődik leginkább Rippl-Rónai József?",
+     "options": [
+      "Kaposvárhoz",
+      "Szegedhez",
+      "Debrecenhez",
+      "Sopronhoz"
+     ],
+     "answer": 0,
+     "explanation": "Rippl-Rónai Kaposváron született, és hazatérése után ott élt és alkotott."
+    },
+    {
+     "id": "art_r05_q2",
+     "question": "Miről kapta a nevét Rippl-Rónai kukoricás korszaka?",
+     "options": [
+      "a kukoricaszemekre hasonlító, rövid, pöttyszerű ecsetvonásokról",
+      "arról, hogy csak kukoricát festett",
+      "arról, hogy kukoricaszárral festett",
+      "egy kukoricaföldről, ahol lakott"
+     ],
+     "answer": 0,
+     "explanation": "A rövid, vastag, kerek festékfoltok kukoricaszemekre emlékeztetnek."
+    }
+   ]
+  },
+  {
+   "id": "art_r06",
+   "pack": 2,
+   "title": "Munkácsy Mihály",
+   "summary": "Munkácsy Mihály a 19. század világhírű magyar festője volt, akinek hatalmas képe, a Honfoglalás az Országházban látható.",
+   "everyday": "Ha az Országházban jársz, egy óriási festmény előtt állhatsz meg: Árpád fehér lovon ül, és fogadja a vidék népét. Ez Munkácsy Mihály Honfoglalás című képe.",
+   "explanation": "Munkácsy Mihály szegény családból származott, gyerekként asztalosinas volt. Később festészetet tanult, és Párizsban élve világhírű lett. Sötét tónusú, drámai, érzelmekkel teli képeket festett. Híres művei a Siralomház, a Krisztus-trilógia és a Honfoglalás. Az utóbbit a millenniumi ünnepségekre festette, ma az Országházban látható.",
+   "example": "Hogyan teszi drámaivá Munkácsy a képeit? A háttér gyakran sötét, és a fény egyetlen fontos részre esik, például a főszereplő arcára. A néző szeme így oda vándorol. Figyeld meg egy fényképen is: ahol a legvilágosabb a kép, oda nézünk először.",
+   "didYouKnow": "Munkácsy születési neve Lieb Mihály volt. A Munkácsy nevet szülővárosa, Munkács után vette fel.",
+   "takeaways": [
+    "Munkácsy Mihály világhírű magyar festő.",
+    "Honfoglalás című képe az Országházban látható.",
+    "Drámai, sötét tónusú képeket festett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r06_q1",
+     "question": "Hol látható Munkácsy Mihály Honfoglalás című képe?",
+     "options": [
+      "a Louvre-ban",
+      "az Országházban",
+      "a Sixtus-kápolnában",
+      "a Halászbástyán"
+     ],
+     "answer": 1,
+     "explanation": "A Honfoglalás az Országházban, Budapesten látható."
+    },
+    {
+     "id": "art_r06_q2",
+     "question": "Hogyan irányítja Munkácsy a néző figyelmét a képein?",
+     "options": [
+      "mindenhol egyforma fényt fest",
+      "nyilakat rajzol a képre",
+      "a fény a legfontosabb részre esik, a háttér sötét",
+      "csak fekete-fehérben fest"
+     ],
+     "answer": 2,
+     "explanation": "A sötét háttér előtt a megvilágított rész vonzza a tekintetet."
+    }
+   ]
+  },
+  {
+   "id": "art_r07",
+   "pack": 2,
+   "title": "Szinyei Merse Pál: Majális",
+   "summary": "Szinyei Merse Pál Majális című képe a magyar festészet egyik legderűsebb alkotása, tele napfénnyel és tavaszi színekkel.",
+   "everyday": "Egy napsütéses tavaszi napon a barátaiddal kint ültök a zöld füvön, piknikeztek, nevettek. Ezt a hangulatot festette meg Szinyei Merse Pál, és szinte érezni lehet a meleg napsütést.",
+   "explanation": "Szinyei Merse Pál a 19. század második felében élt. Majális című képét 1873-ban festette: egy csoport fiatal pihen a szabadban, a füvön, élénk napfényben. A kép világos, ragyogó színei, az erős zöld és a kék ég akkoriban szokatlanok voltak, mert a festők többnyire sötét, barnás színekkel dolgoztak. Szinyei a szabad levegőn festett, hogy a természetes fényt adja vissza. Másik híres képe a Pacsirta.",
+   "example": "Hogyan érzékelteti Szinyei a napsütést? Világos, telített színekkel: élénkzöld fűvel, kék éggel, fehér ruhákkal, amelyek szinte világítanak. Az árnyékok sem feketék, hanem színesek, kékes-zöldesek. Figyeld meg: a valóságban is színesek az árnyékok!",
+   "didYouKnow": "A Majálist első bemutatásakor sokan nem értették, túl színesnek tartották. Ma a Magyar Nemzeti Galéria egyik legkedveltebb képe.",
+   "takeaways": [
+    "Szinyei Merse Pál Majális című képe 1873-ban készült.",
+    "Világos, ragyogó színekkel festett.",
+    "A szabadban festett, a természetes fényt adta vissza."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r07_q1",
+     "question": "Mit ábrázol Szinyei Merse Pál Majális című képe?",
+     "options": [
+      "fiatalokat, akik a szabadban, a füvön pihennek",
+      "egy viharos tengert",
+      "egy csatát",
+      "egy éjszakai várost"
+     ],
+     "answer": 0,
+     "explanation": "A Majális egy csoport fiatalt ábrázol egy napsütéses tavaszi napon a szabadban."
+    },
+    {
+     "id": "art_r07_q2",
+     "question": "Miért volt szokatlan a Majális a maga korában?",
+     "options": [
+      "mert fekete-fehér volt",
+      "mert világos, ragyogó színekkel festették",
+      "mert nem volt rajta ember",
+      "mert kerek vászonra készült"
+     ],
+     "answer": 1,
+     "explanation": "A festők akkoriban főleg sötét színekkel dolgoztak, Szinyei viszont ragyogó színeket használt."
+    }
+   ]
+  },
+  {
+   "id": "art_r08",
+   "pack": 2,
+   "title": "Az építészet építőkövei",
+   "summary": "Az épületek alapvető elemei, az oszlop, a boltív és a kupola évezredek óta segítik az építészeket abban, hogy erős és szép házakat építsenek.",
+   "everyday": "Ha egy régi templomba lépsz, felnézel a magas, íves mennyezetre, és csodálkozol: hogyan tud ilyen hatalmas tér fennmaradni oszlopok nélkül? A titok a boltívben rejlik.",
+   "explanation": "Az oszlop egy függőleges tartóelem, amely a tetőt vagy a födémet tartja. Az ókori görögök gyönyörű díszítésű oszlopokat építettek. A boltív ív alakú szerkezet: a kövek egymásnak feszülnek, és a terhet oldalra, az oszlopok felé vezetik le, így nagy nyílásokat lehet áthidalni. A kupola félgömb alakú boltozat, amely tágas, oszlop nélküli teret fed be. A rómaiak mesterei voltak a boltívnek és a kupolának.",
+   "example": "Próbáld ki! Rakj egy ívet könyvekből vagy cukorkockákból. Ha jól illesztve támaszkodnak egymásnak, az ív megáll, és még egy kis súlyt is elbír. Ha kiveszed a legfelső, ék alakú zárókövet, az egész összeomlik.",
+   "didYouKnow": "A római Pantheon kupolája csaknem kétezer éve áll, és sokáig a világ legnagyobb kupolája volt. A közepén egy kerek nyílás van, amelyen át a napfény és az eső is beesik.",
+   "takeaways": [
+    "Oszlop: függőleges tartóelem.",
+    "Boltív: a kövek egymásnak feszülnek, a terhet oldalra vezetik.",
+    "Kupola: félgömb alakú boltozat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r08_q1",
+     "question": "Mi tartja meg a boltív köveit?",
+     "options": [
+      "ragasztó",
+      "kötelek",
+      "mágnesek",
+      "egymásnak feszülnek, és oldalra vezetik a terhet"
+     ],
+     "answer": 3,
+     "explanation": "A boltív kövei egymásnak támaszkodnak, és a terhet oldalra, az oszlopokra vezetik."
+    },
+    {
+     "id": "art_r08_q2",
+     "question": "Mi a kupola?",
+     "options": [
+      "egy függőleges oszlop",
+      "egy lépcső",
+      "egy ablakfajta",
+      "félgömb alakú boltozat"
+     ],
+     "answer": 3,
+     "explanation": "A kupola félgömb alakú boltozat, amely nagy teret fed be oszlop nélkül."
+    }
+   ]
+  },
+  {
+   "id": "art_r09",
+   "pack": 2,
+   "title": "Makovecz Imre és az organikus építészet",
+   "summary": "Makovecz Imre magyar építész épületei olyanok, mintha a természetből nőttek volna ki: fából, kőből, élő formákkal.",
+   "everyday": "Egyes magyar városokban olyan épületeket látsz, amelyeknek a teteje madárszárnyra vagy fára hasonlít, a belsejük pedig olyan, mint egy erdő: faoszlopok ágaznak szét a mennyezet alatt. Ezek Makovecz Imre épületei.",
+   "explanation": "Makovecz Imre a 20. század második felének egyik legismertebb magyar építésze volt. Az organikus építészet képviselője: épületei a természet formáit, az élőlények növekedését utánozzák. Előszeretettel használt fát, követ és más természetes anyagokat, és a magyar népművészet motívumait is beépítette. Ismert művei például a makói Hagymaház és a paksi katolikus templom.",
+   "example": "Mit jelent az organikus szó? Azt, hogy élő, szerves. Az organikus épület nem egy merev doboz, hanem úgy alakul, mint egy növény: a tetővonal hullámzik, az oszlopok ágakká bomlanak, a terek egymásba folynak.",
+   "didYouKnow": "Makovecz épületeiben gyakran megjelenik az életfa motívuma, amely a magyar népművészetben is fontos jelkép, és az ég és a föld összekapcsolását jelenti.",
+   "takeaways": [
+    "Makovecz Imre az organikus építészet mestere.",
+    "Természetes anyagokat és élő formákat használt.",
+    "Ismert épülete a makói Hagymaház."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r09_q1",
+     "question": "Mit jelent az organikus építészet?",
+     "options": [
+      "olyan épület, amely csak üvegből áll",
+      "csak felhőkarcolók építése",
+      "olyan építészet, amely a természet és az élőlények formáit követi",
+      "föld alatti házak építése"
+     ],
+     "answer": 2,
+     "explanation": "Az organikus építészet a természet élő formáit utánozza."
+    },
+    {
+     "id": "art_r09_q2",
+     "question": "Milyen anyagokat használt előszeretettel Makovecz Imre?",
+     "options": [
+      "csak műanyagot",
+      "fát és követ",
+      "csak üveget és acélt",
+      "papírt"
+     ],
+     "answer": 1,
+     "explanation": "Makovecz természetes anyagokat, fát és követ használt."
+    }
+   ]
+  },
+  {
+   "id": "art_r10",
+   "pack": 2,
+   "title": "A Zsolnay kerámia",
+   "summary": "A pécsi Zsolnay-gyár színpompás kerámiái és fagyálló díszei számos híres épületet ékesítenek.",
+   "everyday": "Ha Budapesten felnézel a Mátyás-templom tetejére vagy az Iparművészeti Múzeumra, csillogó, színes cserepeket látsz. Ezek a pécsi Zsolnay-gyárban készültek.",
+   "explanation": "A Zsolnay-gyárat Pécsen alapították a 19. században, és Zsolnay Vilmos tette világhírűvé. A gyár különleges anyaga a pirogránit: fagyálló, kemény kerámia, amelyből épületdíszek, tetőcserepek, kutak készültek. Másik híres találmányuk az eozin máz, amely a fényben szivárványosan, fémesen csillog. A Zsolnay kerámiák a hungarikumok közé tartoznak.",
+   "example": "Miért fontos, hogy a tetőcserép fagyálló legyen? Mert ha a cserépbe víz szivárog, és megfagy, a jég kitágul, és szétrepeszti az anyagot. A pirogránit nem engedi be a vizet, ezért télen sem reped meg, és évszázadokig díszítheti az épületeket.",
+   "didYouKnow": "Pécsen ma is meglátogatható a Zsolnay Kulturális Negyed, ahol a gyár régi épületeiben múzeumok, kiállítások és műhelyek működnek.",
+   "takeaways": [
+    "A Zsolnay-gyár Pécsen működik.",
+    "A pirogránit fagyálló épületkerámia.",
+    "Az eozin máz szivárványosan csillog."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r10_q1",
+     "question": "Melyik városban alapították a Zsolnay-gyárat?",
+     "options": [
+      "Herenden",
+      "Pécsen",
+      "Kalocsán",
+      "Debrecenben"
+     ],
+     "answer": 1,
+     "explanation": "A Zsolnay-gyár Pécsen működik. Herend a porcelánjáról, Kalocsa a pingálásról híres."
+    },
+    {
+     "id": "art_r10_q2",
+     "question": "Miért reped szét a nem fagyálló cserép télen?",
+     "options": [
+      "mert a beszivárgó víz megfagy és kitágul",
+      "mert a hó túl nehéz",
+      "mert a madarak megcsipkedik",
+      "mert a nap felmelegíti"
+     ],
+     "answer": 0,
+     "explanation": "A jég nagyobb helyet foglal el, mint a víz, ezért szétrepeszti az anyagot."
+    }
+   ]
+  },
+  {
+   "id": "art_r11",
+   "pack": 3,
+   "title": "A szobrászat anyagai",
+   "summary": "A szobrászok sokféle anyagból dolgoznak: kőből faragnak, fából vésnek, agyagból mintáznak, bronzból öntenek.",
+   "everyday": "Egy parkban sétálva láthatsz márványszobrot, bronzszobrot és fából faragott padot is. Mindegyik másképp készült, és más eszköz kellett hozzá.",
+   "explanation": "A szobrászat két fő módja a faragás és a mintázás. Faragáskor egy tömbből elvesszük a fölösleget: így dolgoznak a kőfaragók és a fafaragók vésővel, kalapáccsal. Mintázáskor hozzáadunk: agyagból, gipszből építjük fel a formát. A bronzszobrot öntéssel készítik: először agyagból mintáznak, abból öntőformát készítenek, és a forró, olvadt bronzot belé öntik. A bronz szobor évszázadokig kibírja az időjárást.",
+   "example": "Gyurmával kipróbálhatod mindkét módot! Mintázás: kis golyókból és rudakból építs fel egy állatot. Faragás: egy nagy gyurmatömbből egy műanyag késsel faragd ki ugyanazt. Melyik volt könnyebb? A faragásnál nem lehet visszaragasztani, ami egyszer lejött!",
+   "didYouKnow": "A régi bronzszobrok idővel zöldes színűek lesznek, mert a levegő hatására a felületükön patina képződik. Ez a réteg meg is védi a fémet.",
+   "takeaways": [
+    "Faragás: elveszünk az anyagból (kő, fa).",
+    "Mintázás: hozzáadunk (agyag, gipsz).",
+    "A bronzszobrot öntéssel készítik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r11_q1",
+     "question": "Hogyan készül a bronzszobor?",
+     "options": [
+      "öntéssel, olvadt fémből",
+      "faragással egy kőtömbből",
+      "papírból hajtogatva",
+      "fából szögeléssel"
+     ],
+     "answer": 0,
+     "explanation": "A bronzszobrot olvadt bronzból öntik egy előre elkészített öntőformába."
+    },
+    {
+     "id": "art_r11_q2",
+     "question": "Miért zöldül meg idővel a bronzszobor?",
+     "options": [
+      "mert befestik",
+      "mert moha nő rajta",
+      "mert a fű tükröződik benne",
+      "mert a levegő hatására patina képződik rajta"
+     ],
+     "answer": 3,
+     "explanation": "A bronz felületén a levegő hatására zöldes patina képződik, ami védi a fémet."
+    }
+   ]
+  },
+  {
+   "id": "art_r12",
+   "pack": 3,
+   "title": "Moholy-Nagy László és a fény",
+   "summary": "Moholy-Nagy László magyar művész a fénnyel, a fotográfiával és a mozgással kísérletezett, és a modern művészet egyik úttörője lett.",
+   "everyday": "Ha zseblámpával rajzolsz a levegőbe egy sötét szobában, miközben valaki hosszú záridővel fényképez, a fotón fénycsíkokból rajzolt kép jelenik meg. Ilyen fényjátékokkal kísérletezett Moholy-Nagy László is.",
+   "explanation": "Moholy-Nagy László Magyarországon született, majd Németországban, a Bauhaus nevű híres művészeti iskolában tanított. Ott a művészetet és a technikát akarták összekapcsolni: a tárgyaknak egyszerre kell szépnek és hasznosnak lenniük. Moholy-Nagy fényképezőgép nélkül is készített képeket: tárgyakat helyezett fényérzékeny papírra, és megvilágította, így árnyékképek keletkeztek. Fénnyel és mozgással működő szobrot is épített.",
+   "example": "Készíts árnyékképet! Napos időben tegyél egy színes papírra leveleket, kulcsot, ollót, és hagyd néhány órán át a napon. Amikor leveszed róla a tárgyakat, a helyük világosabb marad, mert a nap kifakította körülöttük a papírt. Ez a fotogram egyszerű változata.",
+   "didYouKnow": "A Bauhaus iskola tervezői alkották meg sok ma is használt bútor és tárgy egyszerű, letisztult formáját, például a csőből hajlított széket.",
+   "takeaways": [
+    "Moholy-Nagy László a fény és a fotográfia kísérletezője.",
+    "A Bauhaus iskolában tanított.",
+    "Fényképezőgép nélkül is készített képeket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r12_q1",
+     "question": "Melyik híres művészeti iskolában tanított Moholy-Nagy László?",
+     "options": [
+      "a Bauhausban",
+      "a Sixtus-kápolnában",
+      "a Zeneakadémián",
+      "a Louvre-ban"
+     ],
+     "answer": 0,
+     "explanation": "Moholy-Nagy László a németországi Bauhaus iskolában tanított."
+    },
+    {
+     "id": "art_r12_q2",
+     "question": "Mit akartak összekapcsolni a Bauhaus iskolában?",
+     "options": [
+      "a művészetet és a technikát",
+      "a sportot és a főzést",
+      "a zenét és a földrajzot",
+      "a mesét és a matematikát"
+     ],
+     "answer": 0,
+     "explanation": "A Bauhausban azt akarták, hogy a tárgyak egyszerre legyenek szépek és hasznosak."
+    }
+   ]
+  },
+  {
+   "id": "art_r13",
+   "pack": 3,
+   "title": "A magyar rajzfilm",
+   "summary": "A magyar rajzfilmeknek gazdag hagyománya van: a Pannónia Filmstúdióban készült többek között a Vuk és a Magyar népmesék sorozat.",
+   "everyday": "Talán te is láttad a kis rókáról, Vukról szóló rajzfilmet, vagy a Magyar népmesék sorozat egyik meséjét a jellegzetes, népművészeti mintákra emlékeztető rajzokkal. Ezek magyar alkotók munkái.",
+   "explanation": "A Pannónia Filmstúdió a 20. század második felében a magyar animáció központja volt. Itt készült a Vuk egész estés rajzfilm Fekete István regénye alapján, a Mézga család, a Kockásfülű nyúl és sok más sorozat. A Magyar népmesék sorozat rajzai a népművészet motívumait idézik: virágos mintákat, színes, egyszerű formákat. Egy rajzfilm elkészítése sok ember hosszú munkája: forgatókönyvírók, rajzolók, színészek, zeneszerzők dolgoznak rajta.",
+   "example": "Hány rajz kell egy rajzfilmhez? Ha másodpercenként 12 különböző rajzot vetítünk, egy 10 perces mesénél ez 12 · 60 · 10 = 7200 rajz! Ezért dolgozott egy-egy filmen egy egész csapat rajzoló.",
+   "didYouKnow": "A magyar animációs filmek közül kettő is Oscar-díjat nyert: Rófusz Ferenc A légy című filmje és Deák Kristóf Mindenki című filmje.",
+   "takeaways": [
+    "A Pannónia Filmstúdió a magyar animáció központja volt.",
+    "Itt készült a Vuk és a Mézga család.",
+    "Egy rajzfilmhez rengeteg rajz kell."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r13_q1",
+     "question": "Kinek a regénye alapján készült a Vuk című rajzfilm?",
+     "options": [
+      "Benedek Elek",
+      "Petőfi Sándor",
+      "Fekete István",
+      "Csukás István"
+     ],
+     "answer": 2,
+     "explanation": "A Vuk Fekete István regénye alapján készült."
+    },
+    {
+     "id": "art_r13_q2",
+     "question": "Hány rajz kell egy 10 perces rajzfilmhez, ha másodpercenként 12 rajzot vetítenek?",
+     "options": [
+      "120",
+      "7200",
+      "720",
+      "600"
+     ],
+     "answer": 1,
+     "explanation": "12 rajz · 60 másodperc · 10 perc = 7200 rajz."
+    }
+   ]
+  },
+  {
+   "id": "art_r14",
+   "pack": 3,
+   "title": "Beethoven és az Örömóda",
+   "summary": "Ludwig van Beethoven a zenetörténet egyik legnagyobb zeneszerzője volt, aki megsüketülve is halhatatlan műveket alkotott.",
+   "everyday": "Képzeld el, hogy imádsz zenélni, és lassan elveszíted a hallásodat. Beethovennel pontosan ez történt, mégsem adta fel: fejben hallotta a zenét, és tovább komponált.",
+   "explanation": "Ludwig van Beethoven Németországban, Bonnban született, és Bécsben alkotott. Fiatalon kiváló zongorista volt, később fokozatosan megsüketült. Ennek ellenére írta meg legnagyobb műveit, köztük a IX. szimfóniát. Ennek utolsó tételében hangzik el az Örömóda, amelynek dallama ma az Európai Unió himnusza. Híres zongoradarabja a Für Elise.",
+   "example": "Hogyan komponálhatott egy süket zeneszerző? Beethoven fejben pontosan hallotta a hangokat, mert ismerte minden hangszer hangját, és értette a zene szabályait. Ahogy te is el tudod képzelni egy ismert dal dallamát, ha csak a kottáját látod, vagy eszedbe jut.",
+   "didYouKnow": "Amikor a IX. szimfónia először felhangzott, a teljesen süket Beethoven nem hallotta a hatalmas tapsot. Az egyik énekesnő megfordította, hogy lássa a lelkesedő közönséget.",
+   "takeaways": [
+    "Beethoven megsüketülve is komponált.",
+    "A IX. szimfónia Örömódája az EU himnusza.",
+    "Híres zongoradarabja a Für Elise."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r14_q1",
+     "question": "Melyik Beethoven-dallam ma az Európai Unió himnusza?",
+     "options": [
+      "a Für Elise",
+      "az Örömóda",
+      "A kék Duna",
+      "a Varázsfuvola nyitánya"
+     ],
+     "answer": 1,
+     "explanation": "A IX. szimfónia Örömódájának dallama az Európai Unió himnusza."
+    },
+    {
+     "id": "art_r14_q2",
+     "question": "Hogyan tudott Beethoven süketen is zenét szerezni?",
+     "options": [
+      "egy géppel hangosította fel a zenét",
+      "valaki más írta helyette",
+      "fejben hallotta a zenét, mert ismerte a hangszerek hangját",
+      "csak dobokra írt"
+     ],
+     "answer": 2,
+     "explanation": "Beethoven a belső hallásával, fejben képzelte el a zenét."
+    }
+   ]
+  },
+  {
+   "id": "art_r15",
+   "pack": 3,
+   "title": "Liszt Ferenc",
+   "summary": "Liszt Ferenc a 19. század leghíresebb zongoraművésze volt, aki magyar rapszódiáiban a magyar zenét is világhírűvé tette.",
+   "everyday": "Ha Liszt Ferenc koncertet adott, a terem zsúfolásig megtelt, és a közönség tombolt a lelkesedéstől. Olyan sztár volt, mint ma egy világhírű popénekes.",
+   "explanation": "Liszt Ferenc 1811-ben született Doborjánban. Csodagyerekként már kilencévesen koncertezett. Felnőttként Európa-szerte ünnepelt zongoraművész lett, aki elképesztő technikával játszott. Zeneszerzőként is jelentős: magyar rapszódiáiban magyar dallamokat dolgozott fel. Ő volt a budapesti Zeneakadémia első elnöke, amely ma is az ő nevét viseli.",
+   "example": "Mi a rapszódia? Szabad formájú zenemű, amely gyakran népi dallamokat dolgoz fel, és lassú, ábrándos részek váltakoznak benne gyors, tüzes részekkel. Liszt magyar rapszódiáiban a lassú rész a lassú magyar nótákra, a gyors rész a friss csárdásra emlékeztet.",
+   "didYouKnow": "Liszt Ferenc nagylelkű ember volt: koncertjeinek bevételét gyakran jótékony célra ajánlotta fel, például a pesti árvíz károsultjainak megsegítésére.",
+   "takeaways": [
+    "Liszt Ferenc a 19. század leghíresebb zongoraművésze.",
+    "Magyar rapszódiáiban magyar dallamokat dolgozott fel.",
+    "A Zeneakadémia első elnöke volt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r15_q1",
+     "question": "Melyik intézmény viseli Liszt Ferenc nevét?",
+     "options": [
+      "a Magyar Tudományos Akadémia",
+      "a budapesti Zeneakadémia",
+      "az Országház",
+      "a Szépművészeti Múzeum"
+     ],
+     "answer": 1,
+     "explanation": "Liszt Ferenc a Zeneakadémia első elnöke volt, ma is az ő nevét viseli."
+    },
+    {
+     "id": "art_r15_q2",
+     "question": "Mi jellemző Liszt magyar rapszódiáira?",
+     "options": [
+      "csak egyetlen hangot ismételnek",
+      "csak dobokra íródtak",
+      "teljesen csendesek",
+      "lassú, ábrándos és gyors, tüzes részek váltakoznak bennük"
+     ],
+     "answer": 3,
+     "explanation": "A rapszódiákban a lassú és a gyors, tüzes részek váltakoznak, magyar dallamokkal."
+    }
+   ]
+  },
+  {
+   "id": "art_r16",
+   "pack": 4,
+   "title": "Erkel Ferenc",
+   "summary": "Erkel Ferenc zenésítette meg a Himnuszt, és ő a magyar nemzeti opera megteremtője.",
+   "everyday": "Amikor az iskolai ünnepségen felállva a Himnuszt énekeljük, Erkel Ferenc dallamát énekeljük. Ez a dallam immár másfél évszázada egyesíti a magyarokat.",
+   "explanation": "Erkel Ferenc 1810-ben született Gyulán. 1844-ben egy pályázaton az ő zenéje nyert Kölcsey Ferenc Himnuszára, azóta ez a nemzeti himnuszunk dallama. Erkel operákat is írt magyar történelmi témákról: a Hunyadi László és a Bánk bán a magyar nemzeti opera legfontosabb művei. Az opera olyan színházi előadás, amelyben a szereplők énekelnek, és zenekar kíséri őket.",
+   "example": "Hogyan szólal meg a nemzeti érzés Erkel operáiban? A zenébe magyaros dallamokat, verbunkos ritmusokat szőtt. A Bánk bánban például egy cimbalom is megszólal, ami ritkaság az operában, és magyar színt ad a zenének.",
+   "didYouKnow": "Budapesten az Erkel Színház viseli a nevét, szülővárosában, Gyulán pedig emlékház őrzi az emlékét.",
+   "takeaways": [
+    "Erkel Ferenc zenésítette meg a Himnuszt 1844-ben.",
+    "Ő a magyar nemzeti opera megteremtője.",
+    "Operái: Hunyadi László, Bánk bán."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r16_q1",
+     "question": "Ki szerezte a Himnusz zenéjét?",
+     "options": [
+      "Liszt Ferenc",
+      "Erkel Ferenc",
+      "Kodály Zoltán",
+      "Bartók Béla"
+     ],
+     "answer": 1,
+     "explanation": "A Himnusz zenéjét Erkel Ferenc szerezte 1844-ben."
+    },
+    {
+     "id": "art_r16_q2",
+     "question": "Mi az opera?",
+     "options": [
+      "egy festmény fajtája",
+      "egy hangszer",
+      "színházi előadás, amelyben a szereplők énekelnek, zenekar kíséretével",
+      "egy szoborcsoport"
+     ],
+     "answer": 2,
+     "explanation": "Az operában a szereplők énekelve adják elő a történetet, zenekar kíséri őket."
+    }
+   ]
+  },
+  {
+   "id": "art_r17",
+   "pack": 4,
+   "title": "Johann Sebastian Bach",
+   "summary": "Johann Sebastian Bach a barokk kor nagy zeneszerzője volt; orgonaművei és dallamai ma is a zene csúcsai közé tartoznak.",
+   "everyday": "Egy templomban felcsendül az orgona: mély és magas hangok kígyóznak egymás körül, összefonódnak, mintha több ember beszélgetne egyszerre. Lehet, hogy éppen Bach zenéjét hallod.",
+   "explanation": "Johann Sebastian Bach a 18. század első felében élt Németországban. Orgonista, karmester és tanár volt, élete nagy részét Lipcsében töltötte. Több mint ezer művet írt: orgonaműveket, kantátákat, versenyműveket. Zenéjében gyakran több dallam szól egyszerre, és ezek szabályosan követik, utánozzák egymást, mint egy kánonban. A matematikai pontosság és a mély érzelem egyszerre van jelen benne.",
+   "example": "Mi a kánon? Amikor ugyanazt a dallamot többen éneklik, de egymás után, eltolva kezdik. Válasszatok egy rövid, ismert dalt, és énekeljétek kánonban: amikor az első csoport a második sorhoz ér, a második csoport elkezdi az elejét. A dallamok összefonódnak, ahogy Bach zenéjében is.",
+   "didYouKnow": "Bach nagy családban élt, húsz gyermeke született, és közülük többen is híres zeneszerzők lettek.",
+   "takeaways": [
+    "Bach a barokk kor nagy zeneszerzője.",
+    "Zenéjében több dallam szól egyszerre, és utánozzák egymást.",
+    "Lipcsében élt, híres orgonaművei vannak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r17_q1",
+     "question": "Melyik hangszerre írt Bach sok híres művet, amely templomokban szól?",
+     "options": [
+      "az orgonára",
+      "az elektromos gitárra",
+      "a dobra",
+      "a szájharmonikára"
+     ],
+     "answer": 0,
+     "explanation": "Bach orgonista volt, és sok híres orgonaművet írt."
+    },
+    {
+     "id": "art_r17_q2",
+     "question": "Mi a kánon?",
+     "options": [
+      "egy dallamot csak egy ember énekel",
+      "ugyanazt a dallamot többen, eltolva kezdve éneklik",
+      "a dallamot visszafelé éneklik",
+      "hangszer nélküli suttogás"
+     ],
+     "answer": 1,
+     "explanation": "A kánonban ugyanaz a dallam eltolva szólal meg, és a szólamok összefonódnak."
+    }
+   ]
+  },
+  {
+   "id": "art_r18",
+   "pack": 4,
+   "title": "A magyar népzene hangszerei",
+   "summary": "A magyar népzene jellegzetes hangszerei a duda, a citera, a tekerőlant, a furulya és a cimbalom.",
+   "everyday": "Egy falusi lakodalomban vagy táncházban felcsendül a zene: a hegedű vezeti a dallamot, a bőgő mélyen dübörög, a cimbalom csilingel. Ez a magyar népzene hangja.",
+   "explanation": "A furulya egyszerű, fából készült fúvós hangszer, a pásztorok kedvence volt. A duda bőrzsákból és sípokból áll. A citera húros hangszer, amelyet az ölben vagy asztalon tartva pengetnek. A tekerőlant húrjait egy kerék szólaltatja meg, amelyet egy kurbli forgat. A cimbalom húrjait két kis ütővel ütik; a pedálos, hangversenycimbalmot Schunda József tökéletesítette Budapesten.",
+   "example": "Hogyan szól a citera? Egyik kezeddel egy kis pálcikával lefogod a dallamhúrokat, a másikkal egy lúdtollal vagy pengetővel végigpengeted az összes húrt. A dallamhúrok mellett a kísérőhúrok is zengenek, ezért olyan gazdag a hangja.",
+   "didYouKnow": "A tekerőlantot régen vándor muzsikusok hordták magukkal vásárokon, búcsúkon. Hangja hasonlít a dudáéhoz, mert mindkettőnek van egy folyamatosan zúgó kísérőhangja.",
+   "takeaways": [
+    "Népi hangszerek: furulya, duda, citera, tekerőlant, cimbalom.",
+    "A cimbalom húrjait ütőkkel szólaltatják meg.",
+    "A tekerőlantot kerék szólaltatja meg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r18_q1",
+     "question": "Hogyan szólaltatják meg a cimbalom húrjait?",
+     "options": [
+      "vonóval húzzák",
+      "fújják",
+      "tekerik",
+      "két kis ütővel ütik"
+     ],
+     "answer": 3,
+     "explanation": "A cimbalom húrjait két kis ütővel ütik meg."
+    },
+    {
+     "id": "art_r18_q2",
+     "question": "Mi szólaltatja meg a tekerőlant húrjait?",
+     "options": [
+      "egy forgó kerék",
+      "egy vonó",
+      "a zenész lehelete",
+      "egy dob"
+     ],
+     "answer": 0,
+     "explanation": "A tekerőlantban egy kurblival forgatott kerék dörzsöli a húrokat."
+    }
+   ]
+  },
+  {
+   "id": "art_r19",
+   "pack": 4,
+   "title": "A kotta és a hangjegyek értéke",
+   "summary": "A kottában a hangjegyek alakja megmutatja, mennyi ideig tart egy hang: ez a hangjegy értéke, és hasonlít a törtekhez.",
+   "everyday": "Ha egy dalt kottából játszol, nemcsak azt kell tudni, milyen magas a hang, hanem azt is, mennyi ideig szóljon. Ezt a hangjegy alakja árulja el.",
+   "explanation": "Az egész hang üres karika, négy negyedig tart. A félhang üres karika szárral, két negyedig tart. A negyedhang teli karika szárral, egy negyedig tart. A nyolcadhang teli karika szárral és zászlóval, fél negyedig tart. A hangjegyek értékei úgy viszonyulnak egymáshoz, mint a törtek: 1 egész = 2 fél = 4 negyed = 8 nyolcad. A szünetnek is van jele.",
+   "example": "Számoljunk! Egy ütemben 4 negyed fér el. Ezt kitöltheti 1 egész hang, vagy 2 félhang, vagy 4 negyedhang, vagy 2 negyed és 4 nyolcad. Ritmusnyelven a negyed: tá, a nyolcadpár: ti-ti.",
+   "didYouKnow": "A kottaírás alapjait egy Guido d'Arezzo nevű olasz szerzetes dolgozta ki közel ezer évvel ezelőtt. Ő javasolta a vonalrendszert, amelyen a hangok magasságát jelölik.",
+   "takeaways": [
+    "Egész = 2 fél = 4 negyed = 8 nyolcad.",
+    "A hangjegy alakja mutatja meg a hang hosszát.",
+    "Ritmusnyelven: negyed = tá, nyolcadpár = ti-ti."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r19_q1",
+     "question": "Hány negyedhang ér annyit, mint egy egészhang?",
+     "options": [
+      "2",
+      "8",
+      "1",
+      "4"
+     ],
+     "answer": 3,
+     "explanation": "Az egészhang négy negyedig tart, ezért 4 negyedhang ér annyit."
+    },
+    {
+     "id": "art_r19_q2",
+     "question": "Hogyan nevezzük ritmusnyelven a nyolcadpárt?",
+     "options": [
+      "tá",
+      "tá-á",
+      "szün",
+      "ti-ti"
+     ],
+     "answer": 3,
+     "explanation": "A nyolcadpár ritmusneve ti-ti, a negyedé tá."
+    }
+   ]
+  },
+  {
+   "id": "art_r20",
+   "pack": 4,
+   "title": "Ritmus és tempó",
+   "summary": "A ritmus a hangok hosszának és hangsúlyainak rendje, a tempó pedig a zene sebessége.",
+   "everyday": "Egy altatódal lassan, ringatóan szól, egy induló viszont lendületesen, gyorsan. Mindkettőnek van ritmusa, de a tempójuk egészen más.",
+   "explanation": "A ritmus a rövid és hosszú hangok, hangsúlyok váltakozása. Az egyenletes alapot az egyenletes lüktetés adja, amelyet tapssal vagy lépéssel is követhetünk. A tempó a zene sebessége. A zenészek olasz szavakkal jelölik: largo nagyon lassú, andante lassú, sétáló, moderato mérsékelt, allegro gyors, presto nagyon gyors. A metronóm egy eszköz, amely egyenletes kattogással mutatja a tempót.",
+   "example": "Kísérletezz! Tapsold el ugyanazt a mondókát, például az Egy, kettő, három, négy kezdetűt, lassan, andante tempóban, aztán gyorsan, allegróban. Figyeld meg: a ritmus ugyanaz maradt, csak a tempó változott.",
+   "didYouKnow": "A szívünk is egyenletes ritmusban ver. Nyugalomban egy gyerek szíve percenként nagyjából 70–100-at dobban, ez közel áll a mérsékelt zenei tempóhoz.",
+   "takeaways": [
+    "Ritmus: rövid és hosszú hangok rendje.",
+    "Tempó: a zene sebessége.",
+    "Andante lassú, allegro gyors."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r20_q1",
+     "question": "Mit jelent zenében az allegro?",
+     "options": [
+      "nagyon lassú tempó",
+      "halk hang",
+      "hangos hang",
+      "gyors tempó"
+     ],
+     "answer": 3,
+     "explanation": "Az allegro gyors tempót jelöl, az andante lassút."
+    },
+    {
+     "id": "art_r20_q2",
+     "question": "Mi változik, ha ugyanazt a mondókát gyorsabban tapsolod el?",
+     "options": [
+      "a ritmus",
+      "a szöveg",
+      "a tempó",
+      "a dallam magassága"
+     ],
+     "answer": 2,
+     "explanation": "A ritmus ugyanaz marad, csak a sebesség, vagyis a tempó változik."
+    }
+   ]
+  },
+  {
+   "id": "art_r21",
+   "pack": 5,
+   "title": "Opera és balett",
+   "summary": "Az operában énekelve, a balettben táncolva mesélik el a történetet, zenekar kíséretével.",
+   "everyday": "Egy színházban felmegy a függöny, és a szereplők nem beszélnek, hanem énekelnek, vagy egy szót sem szólnak, csak táncolnak. Mégis pontosan érted, mi történik.",
+   "explanation": "Az opera olyan színpadi mű, amelyben a szereplők énekelve adják elő a történetet, zenekar kíséretével. A balettben a táncosok mozdulatokkal, tánccal mesélnek, szöveg nélkül. Mindkettőhöz díszlet és jelmez is tartozik. A budapesti Operaház 1884-ben nyílt meg, Ybl Miklós tervezte. Híres balett Csajkovszkij A diótörő című műve, amelyet karácsony táján sokszor előadnak.",
+   "example": "Hogyan mesél a balett szavak nélkül? A táncosok mozdulatai, arckifejezése és a zene együtt mutatja meg az érzelmeket: az ugrások az örömöt, a lassú, hajló mozdulatok a szomorúságot. A zene tempója is elárulja, izgalmas vagy nyugodt pillanat következik.",
+   "didYouKnow": "A balett-táncosok a lábujjhegyükön is táncolnak, különleges, megerősített orrú balettcipőben, a spicc-cipőben. Ehhez évekig tartó gyakorlás kell.",
+   "takeaways": [
+    "Opera: énekelve mesélt színpadi mű.",
+    "Balett: tánccal, szavak nélkül mesélt mű.",
+    "A budapesti Operaház 1884-ben nyílt meg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r21_q1",
+     "question": "Miben különbözik a balett az operától?",
+     "options": [
+      "a balettben a szereplők csak énekelnek",
+      "a balettben tánccal, szavak nélkül mesélnek",
+      "a balettnek nincs zenéje",
+      "a balettet csak szabad ég alatt adják elő"
+     ],
+     "answer": 1,
+     "explanation": "A balettben a táncosok mozdulatokkal mesélnek, az operában énekelnek."
+    },
+    {
+     "id": "art_r21_q2",
+     "question": "Ki tervezte a budapesti Operaházat?",
+     "options": [
+      "Ybl Miklós",
+      "Steindl Imre",
+      "Makovecz Imre",
+      "Erkel Ferenc"
+     ],
+     "answer": 0,
+     "explanation": "A budapesti Operaházat Ybl Miklós tervezte, 1884-ben nyílt meg."
+    }
+   ]
+  },
+  {
+   "id": "art_r22",
+   "pack": 5,
+   "title": "Néptánc és a táncház",
+   "summary": "A magyar néptánc sokféle tájegységi táncot őriz, a táncház-mozgalom pedig a városokban is újra népszerűvé tette.",
+   "everyday": "Egy táncházban nem kell színpadon fellépned: mindenki együtt táncol, a tapasztaltak megtanítják a kezdőknek a lépéseket, és élő zene szól. Gyerekek, szülők, nagyszülők is ott vannak.",
+   "explanation": "A magyar néptáncok tájegységenként különböznek: a legényes a fiúk ügyességi tánca, a csárdás páros tánc, a karikázó a lányok körtánca. A táncokat régen a falvakban, lakodalmakban, ünnepeken tanulták egymástól. Az 1970-es években indult el a táncház-mozgalom: a városi fiatalok falusi zenészektől és táncosoktól tanulták meg a hagyományos táncokat, és táncházakat szerveztek. A táncház-módszer az UNESCO jó gyakorlatainak listáján szerepel.",
+   "example": "Hogyan kezdődik a csárdás? Általában egy lassú résszel, ahol a párok egymással szemben, ringatózva lépkednek, majd felgyorsul a zene, és a friss részben pörgősen, forogva táncolnak. A lassú és a gyors rész váltakozása a magyar zenére jellemző.",
+   "didYouKnow": "A legényes tánc során a fiúk bonyolult lépéseket és csapásokat mutatnak be, a csizmájukat ütögetve. Régen így mutatták meg ügyességüket a lányoknak.",
+   "takeaways": [
+    "Néptáncok: legényes, csárdás, karikázó.",
+    "A táncház-mozgalom az 1970-es években indult.",
+    "A táncház-módszer az UNESCO jó gyakorlatai között szerepel."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r22_q1",
+     "question": "Melyik magyar néptánc a lányok körtánca?",
+     "options": [
+      "a legényes",
+      "a karikázó",
+      "a keringő",
+      "a tangó"
+     ],
+     "answer": 1,
+     "explanation": "A karikázó a lányok körtánca, a legényes a fiúk ügyességi tánca."
+    },
+    {
+     "id": "art_r22_q2",
+     "question": "Mi a táncház?",
+     "options": [
+      "egy táncstúdió épülete, ahol csak versenyeznek",
+      "egy színházi előadás nézők számára",
+      "olyan alkalom, ahol élő népzenére mindenki együtt táncol és tanul",
+      "egy táncos cipőbolt"
+     ],
+     "answer": 2,
+     "explanation": "A táncházban élő népzenére együtt táncolnak, a tapasztaltak tanítják a kezdőket."
+    }
+   ]
+  },
+  {
+   "id": "art_r23",
+   "pack": 5,
+   "title": "A kórus hangfajai",
+   "summary": "A kórusban négy fő hangfaj szól együtt: a szoprán, az alt, a tenor és a basszus.",
+   "everyday": "Egy kórus koncertjén a magas női hangok csengenek, a mély férfihangok dübörögnek, és együtt olyan gazdag hangzás születik, amire egyetlen ember nem lenne képes.",
+   "explanation": "Az emberi hangokat magasságuk szerint hangfajokba soroljuk. A női és gyerekhangok közül a magasabb a szoprán, a mélyebb az alt. A férfihangok közül a magasabb a tenor, a mélyebb a basszus. A vegyes kórusban mind a négy szólam szól, mindegyik más dallamot énekel, és ezek együtt adják a harmóniát. A kórus vezetője a karnagy.",
+   "example": "Hogyan ismered fel a hangfajokat? Hallgass meg egy kórusművet, és figyeld: a legmagasabb dallamot, amely gyakran a fődallam, a szopránok éneklik. Alattuk az altok, majd a tenorok, legalul a basszusok mély hangja szól, mint egy alap, amire minden épül.",
+   "didYouKnow": "Magyarországon nagy hagyománya van a gyermekkórusoknak, Kodály Zoltán módszere nyomán. Sok magyar gyermekkórus nemzetközi versenyeken is díjat nyert.",
+   "takeaways": [
+    "Női hangok: szoprán (magas), alt (mély).",
+    "Férfihangok: tenor (magas), basszus (mély).",
+    "A kórus vezetője a karnagy."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r23_q1",
+     "question": "Melyik a legmélyebb férfihang?",
+     "options": [
+      "a basszus",
+      "a szoprán",
+      "az alt",
+      "a tenor"
+     ],
+     "answer": 0,
+     "explanation": "A basszus a legmélyebb férfihang, a tenor a magasabb."
+    },
+    {
+     "id": "art_r23_q2",
+     "question": "Hogyan nevezzük a kórus vezetőjét?",
+     "options": [
+      "kapitány",
+      "bíró",
+      "edző",
+      "karnagy"
+     ],
+     "answer": 3,
+     "explanation": "A kórust a karnagy vezeti."
+    }
+   ]
+  },
+  {
+   "id": "art_r24",
+   "pack": 5,
+   "title": "Az alapérzelmek",
+   "summary": "Az alapérzelmek, az öröm, a szomorúság, a düh, a félelem, az undor és a meglepődés, minden emberben megvannak, és mindegyiknek fontos szerepe van.",
+   "everyday": "Egyetlen nap alatt is sokféle érzést átélhetsz: örülsz egy jó jegynek, megijedsz egy hirtelen zajtól, mérges leszel, ha elveszik a helyed, és meglepődsz, ha váratlan ajándékot kapsz.",
+   "explanation": "A kutatók szerint vannak alapérzelmek, amelyeket a világ minden táján hasonló arckifejezéssel mutatnak az emberek: öröm, szomorúság, düh, félelem, undor és meglepődés. Minden érzelemnek van feladata. A félelem megvéd a veszélytől, az undor a romlott ételtől, a düh jelzi az igazságtalanságot, a szomorúság segít feldolgozni a veszteséget, az öröm pedig erőt ad. Nincsenek rossz érzelmek, csak az számít, mit kezdünk velük.",
+   "example": "Játssz érzelem-találóst! Valaki egy arckifejezést mutat, a többiek kitalálják, melyik érzés az. A szomorúnál lefelé görbül a száj, a meglepődésnél felszalad a szemöldök, és kerekre nyílik a szem. Az arcunk sokat elárul!",
+   "didYouKnow": "Már a néhány hónapos kisbabák arcán is felismerhetők az alapérzelmek, például az öröm és a meglepődés.",
+   "takeaways": [
+    "Alapérzelmek: öröm, szomorúság, düh, félelem, undor, meglepődés.",
+    "Minden érzelemnek fontos feladata van.",
+    "Az számít, mit kezdünk az érzéseinkkel."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r24_q1",
+     "question": "Mire figyelmeztet minket az undor?",
+     "options": [
+      "a jó jegyre",
+      "a születésnapunkra",
+      "a vakációra",
+      "például a romlott ételre"
+     ],
+     "answer": 3,
+     "explanation": "Az undor megvéd attól, hogy romlott, ártalmas dolgot együnk."
+    },
+    {
+     "id": "art_r24_q2",
+     "question": "Mi árulkodik a meglepődésről az arcon?",
+     "options": [
+      "összeszorul a fog",
+      "lefelé görbül a száj",
+      "összeráncolódik az orr",
+      "felszalad a szemöldök, és kerekre nyílik a szem"
+     ],
+     "answer": 3,
+     "explanation": "Meglepődéskor a szemöldök felszalad, a szem és gyakran a száj is kinyílik."
+    }
+   ]
+  },
+  {
+   "id": "art_r25",
+   "pack": 5,
+   "title": "Ha szomorú vagy",
+   "summary": "A szomorúság természetes érzés, és könnyebb elviselni, ha beszélünk róla valakivel, akiben megbízunk.",
+   "everyday": "Elköltözött a legjobb barátod egy másik városba, és nagyon hiányzik. Szomorú vagy, és semmi sincs kedved. Ilyenkor jólesik, ha valaki leül melléd, és meghallgat.",
+   "explanation": "A szomorúság akkor jön, amikor elveszítünk valamit vagy valakit, vagy amikor valami nem úgy alakul, ahogy szerettük volna. Természetes, hogy ilyenkor sírunk, vagy egyedül szeretnénk lenni egy kicsit. Segít, ha elmondod valakinek, akiben megbízol: szüleidnek, nagyszüleidnek, egy tanárnak vagy egy barátnak. A rajzolás, a naplóírás, a mozgás és a szeretett tevékenységek is könnyíthetnek. A szomorúság idővel enyhül.",
+   "example": "Mit mondhatsz, ha szomorú vagy? Például: Szomorú vagyok, mert hiányzik a barátom. Leülnél velem egy kicsit? Ha pedig valaki más szomorú, elég, ha azt mondod: Itt vagyok veled. Nem kell mindent megoldani, már a jelenlét is segít.",
+   "didYouKnow": "A sírás nem a gyengeség jele. A könnyek segítenek levezetni a feszültséget, és sokan sírás után megkönnyebbülést éreznek.",
+   "takeaways": [
+    "A szomorúság természetes érzés.",
+    "Segít, ha elmondod valakinek, akiben megbízol.",
+    "A szomorúság idővel enyhül."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r25_q1",
+     "question": "Mi segíthet, ha szomorú vagy?",
+     "options": [
+      "titokban tartani mindenki elől örökre",
+      "másokat bántani",
+      "soha többé nem játszani",
+      "elmondani valakinek, akiben megbízol"
+     ],
+     "answer": 3,
+     "explanation": "Ha beszélünk az érzéseinkről valakivel, akiben megbízunk, könnyebb lesz."
+    },
+    {
+     "id": "art_r25_q2",
+     "question": "Mit mondhatsz egy szomorú barátodnak?",
+     "options": [
+      "Ne sírj, ez nevetséges!",
+      "Engem nem érdekel.",
+      "Itt vagyok veled, ha szeretnéd, elmesélheted.",
+      "Majd holnap beszélünk, most hagyj!"
+     ],
+     "answer": 2,
+     "explanation": "A barátság és az együttérzés kimutatása sokat segít a szomorú embernek."
+    }
+   ]
+  },
+  {
+   "id": "art_r26",
+   "pack": 6,
+   "title": "Türelem és várakozás",
+   "summary": "A türelem azt jelenti, hogy képesek vagyunk várni valamire, és ez sok mindenben segít az életben.",
+   "everyday": "A sütemény illata betölti a konyhát, de még nem hűlt ki, nem lehet megenni. Vársz, és vársz… Nehéz, igaz? Mégis megéri, mert kihűlve sokkal finomabb.",
+   "explanation": "A türelem azt jelenti, hogy nyugodtan várunk, akkor is, ha szeretnénk valamit azonnal. Egy híres kísérletben a gyerekek választhattak: megeszik most az egy mályvacukrot, vagy várnak egy kicsit, és akkor kettőt kapnak. Akik kitalálták, hogyan tölthetik el a várakozást, például énekeltek vagy elfordultak, könnyebben kivárták. A türelmet gyakorolni lehet, mint egy hangszert.",
+   "example": "Hogyan tanulhatsz türelmet? Ültess egy babot egy pohárba vattára, és figyeld napról napra! Nem nő meg egyik óráról a másikra, de türelmesen locsolva egy-két hét alatt hosszú szárat hajt. Közben jegyezd fel, mennyit nőtt.",
+   "didYouKnow": "A sok gyakorlást igénylő tevékenységek, mint a hangszeres zene, a kirakós vagy a kertészkedés, mind fejlesztik a türelmet.",
+   "takeaways": [
+    "A türelem: nyugodtan várni.",
+    "Ha elfoglalod magad, könnyebb várni.",
+    "A türelem gyakorolható."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r26_q1",
+     "question": "Mi segített a gyerekeknek kivárni a mályvacukor-kísérletben?",
+     "options": [
+      "folyamatosan nézték a cukrot",
+      "megszagolták a cukrot",
+      "sírtak",
+      "elfoglalták magukat, például énekeltek vagy elfordultak"
+     ],
+     "answer": 3,
+     "explanation": "Akik elterelték a figyelmüket, könnyebben kivárták a második cukrot."
+    },
+    {
+     "id": "art_r26_q2",
+     "question": "Melyik tevékenység fejleszti a türelmet?",
+     "options": [
+      "azonnal feladni, ha nehéz",
+      "kiabálni, ha várni kell",
+      "mindent azonnal követelni",
+      "egy nagy kirakós összerakása"
+     ],
+     "answer": 3,
+     "explanation": "A kirakós sok idő és figyelem, ezért fejleszti a türelmet."
+    }
+   ]
+  },
+  {
+   "id": "art_r27",
+   "pack": 6,
+   "title": "Irigység",
+   "summary": "Az irigység az az érzés, amikor szeretnénk, ami a másiknak van; ha felismerjük, át tudjuk alakítani céllá és örömmé.",
+   "everyday": "Az osztálytársad új, menő biciklit kapott, és te is szeretnél ilyet. Furcsa, szúró érzés van a gyomrodban, és talán még örülni sem tudsz neki. Ez az irigység.",
+   "explanation": "Az irigység természetes érzés: mindenki átéli néha. Akkor jön, amikor valakinek van valamije vagy valami sikere, amire mi is vágyunk. Ha hagyjuk, hogy irányítson, elronthatja a barátságot. Segít, ha kimondjuk magunknak: irigy vagyok. Aztán gondolkodhatunk: mit tehetek azért, hogy nekem is sikerüljön? Gyűjthetek rá? Gyakorolhatok? És ha valami nem lehet a miénk, örülhetünk annak, amink van.",
+   "example": "Alakítsd át az irigységet! A barátod szebben rajzol. Ahelyett, hogy irigykednél, kérdezd meg: Megmutatod, hogyan rajzolod ilyen szépre a lovakat? Így tanulsz tőle, ő pedig örül, hogy érdeklődsz. Az irigységből tanulás és barátság lett.",
+   "didYouKnow": "Gyakran csak a mások sikereit látjuk, a nehézségeiket nem. Lehet, hogy a barátod, aki szépen rajzol, sokszor gyakorolt, és sokszor elrontotta, mielőtt sikerült.",
+   "takeaways": [
+    "Az irigység természetes érzés.",
+    "Ismerd fel, és mondd ki magadnak.",
+    "Alakítsd át céllá vagy tanulássá."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r27_q1",
+     "question": "Mit tehetsz, ha irigy vagy a barátod rajzaira?",
+     "options": [
+      "összegyűröm a rajzát",
+      "kinevetem a rajzait",
+      "nem beszélek vele többet",
+      "megkérem, hogy mutassa meg, hogyan rajzol"
+     ],
+     "answer": 3,
+     "explanation": "Ha tanulsz a barátodtól, az irigységből fejlődés és barátság lesz."
+    },
+    {
+     "id": "art_r27_q2",
+     "question": "Mire érdemes gondolni, ha irigykedsz valakinek a sikerére?",
+     "options": [
+      "hogy biztosan csalt",
+      "hogy neki minden könnyen megy",
+      "hogy ő is sokat gyakorolhatott érte",
+      "hogy ő mindig szerencsés"
+     ],
+     "answer": 2,
+     "explanation": "A sikerek mögött gyakran sok munka és sok kudarc áll, amit kívülről nem látunk."
+    }
+   ]
+  },
+  {
+   "id": "art_r28",
+   "pack": 6,
+   "title": "Hogyan kérjünk bocsánatot?",
+   "summary": "Az igazi bocsánatkérés több, mint egy gyorsan elhadart bocsánat: megmondjuk, mit tettünk rosszul, és jóvá is tesszük.",
+   "everyday": "Véletlenül meglökted az osztálytársadat, és elesett. Odaszólsz neki futtában: Bocs! Vajon jobban érzi magát? Valószínűleg nem igazán. Egy valódi bocsánatkérés sokkal többet segít.",
+   "explanation": "Az igazi bocsánatkérés részei: 1. Mondd ki, mit tettél: Meglöktelek. 2. Mondd ki, hogy sajnálod: Sajnálom, hogy elestél miattam. 3. Ajánld fel a jóvátételt: Segíthetek felállni? Hozzak vizet? 4. Mondd el, mit teszel máskor: Legközelebb jobban figyelek. Nézz a másik szemébe, és mondd őszintén. A bocsánatkérés nem gyengeség, hanem bátorság.",
+   "example": "Gyakoroljuk! Elvetted a barátod radírját kérdezés nélkül, és eltűnt. Igazi bocsánatkérés: Elvettem a radírodat kérdezés nélkül, és elveszett. Nagyon sajnálom. Holnap hozok neked egy újat. Máskor mindig megkérdezlek.",
+   "didYouKnow": "A kutatások szerint egy őszinte bocsánatkérés után a sértett fél sokkal könnyebben megbocsát, és a barátság sokszor még erősebb is lesz.",
+   "takeaways": [
+    "Mondd ki, mit tettél, és hogy sajnálod.",
+    "Ajánlj fel jóvátételt.",
+    "Mondd el, mit teszel máskor."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r28_q1",
+     "question": "Melyik egy igazi bocsánatkérés?",
+     "options": [
+      "Sajnálom, hogy meglöktelek. Segíthetek felállni?",
+      "Bocs, de te álltál rossz helyen!",
+      "Nem az én hibám.",
+      "Jó, jó, bocs már!"
+     ],
+     "answer": 0,
+     "explanation": "Az igazi bocsánatkérésben kimondjuk, mit tettünk, sajnáljuk, és felajánljuk a segítséget."
+    },
+    {
+     "id": "art_r28_q2",
+     "question": "Mi tartozik még egy jó bocsánatkéréshez a sajnálom kimondása mellett?",
+     "options": [
+      "a jóvátétel felajánlása",
+      "a másik hibáztatása",
+      "a gyors elszaladás",
+      "a nevetés"
+     ],
+     "answer": 0,
+     "explanation": "A jóvátétel megmutatja, hogy komolyan gondoljuk a bocsánatkérést."
+    }
+   ]
+  },
+  {
+   "id": "art_r29",
+   "pack": 6,
+   "title": "A megbocsátás",
+   "summary": "A megbocsátás azt jelenti, hogy elengedjük a haragot, és ez nekünk is jót tesz.",
+   "everyday": "A barátod tegnap megbántott, ma pedig bocsánatot kér. Még érzed a sértettséget, mégis szeretnéd, ha újra együtt játszanátok. Mit teszel?",
+   "explanation": "Ha valaki megbántott, természetes, hogy szomorúak vagy mérgesek vagyunk. A megbocsátás azt jelenti, hogy elengedjük a haragot, és nem hordozzuk tovább. Ez nem jelenti azt, hogy ami történt, rendben volt, és azt sem, hogy azonnal el kell felejtenünk. A megbocsátáshoz idő is kellhet. Aki megbocsát, könnyebbnek érzi magát, mert a harag nehéz teher.",
+   "example": "Hogyan mondhatod ki? Elfogadom a bocsánatkérésedet. Rosszul esett, ami történt, de szeretnék újra a barátod lenni. Ha még nem állsz készen, azt is mondhatod: Köszönöm, hogy bocsánatot kértél. Kell egy kis idő, de holnap játszunk.",
+   "didYouKnow": "Egy mondás szerint a harag olyan, mintha egy forró követ szorongatnánk, hogy a másikra dobjuk: közben a saját kezünket égetjük meg vele.",
+   "takeaways": [
+    "Megbocsátani: elengedni a haragot.",
+    "Nem jelenti, hogy a bántás rendben volt.",
+    "A megbocsátáshoz idő is kellhet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r29_q1",
+     "question": "Mit jelent a megbocsátás?",
+     "options": [
+      "úgy teszünk, mintha semmi sem történt volna",
+      "visszaadjuk a bántást",
+      "soha többé nem szólunk a másikhoz",
+      "elengedjük a haragot, és nem hordozzuk tovább"
+     ],
+     "answer": 3,
+     "explanation": "A megbocsátás a harag elengedése, de nem jelenti, hogy a bántás rendben volt."
+    },
+    {
+     "id": "art_r29_q2",
+     "question": "Mit mondhatsz, ha még nem állsz készen a megbocsátásra?",
+     "options": [
+      "Köszönöm, hogy bocsánatot kértél. Kell egy kis idő.",
+      "Soha nem bocsátok meg!",
+      "Most te leszel a hibás mindenért.",
+      "Úgysem hiszek neked semmit!"
+     ],
+     "answer": 0,
+     "explanation": "Rendben van időt kérni; közben jelezhetjük, hogy értékeljük a bocsánatkérést."
+    }
+   ]
+  },
+  {
+   "id": "art_r30",
+   "pack": 6,
+   "title": "Az önbizalom",
+   "summary": "Az önbizalom azt jelenti, hogy hiszel abban, hogy képes vagy megtanulni és megcsinálni dolgokat; ez gyakorlással erősödik.",
+   "everyday": "Ha jelentkezel az órán, mert tudod a választ, vagy kipróbálsz egy új sportot, bár izgulsz, akkor az önbizalmad segít. Minden sikerrel egy kicsit nő.",
+   "explanation": "Az önbizalom nem azt jelenti, hogy mindenben a legjobb vagy, hanem azt, hogy bízol magadban, és mersz próbálkozni. Erősödik, ha emlékszel a korábbi sikereidre, ha gyakorolsz, és ha kedvesen beszélsz magadhoz. Mindenkinek vannak erősségei: van, aki jól rajzol, más jól figyel a barátaira, megint más gyorsan számol. A hibák nem csökkentik az értékedet.",
+   "example": "Készíts erősséglistát! Írj fel öt dolgot, amiben jó vagy, és öt dolgot, amit már megtanultál, bár nehéz volt. Például: jól tudok mesélni, segítőkész vagyok, megtanultam biciklizni. Ha bizonytalan vagy, olvasd el a listát.",
+   "didYouKnow": "A kutatások szerint aki kedvesen beszél magához, például azt mondja magában: Menni fog, gyakoroltam, nyugodtabb marad, és jobban teljesít egy feladatban.",
+   "takeaways": [
+    "Önbizalom: hiszel abban, hogy képes vagy tanulni és próbálkozni.",
+    "Mindenkinek vannak erősségei.",
+    "Beszélj kedvesen magadhoz!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r30_q1",
+     "question": "Mit jelent az önbizalom?",
+     "options": [
+      "bízol magadban, és mersz próbálkozni",
+      "mindenben te vagy a legjobb",
+      "soha nem hibázol",
+      "másokat kinevetsz"
+     ],
+     "answer": 0,
+     "explanation": "Az önbizalom a magunkba vetett hit, nem a tökéletesség."
+    },
+    {
+     "id": "art_r30_q2",
+     "question": "Mi erősíti az önbizalmat?",
+     "options": [
+      "a mások lebecsülése",
+      "ha soha nem próbálunk ki új dolgot",
+      "ha mindig csak a hibáinkra gondolunk",
+      "a gyakorlás és a korábbi sikerekre emlékezés"
+     ],
+     "answer": 3,
+     "explanation": "Minden gyakorlás és siker erősíti a hitet abban, hogy képesek vagyunk valamire."
+    }
+   ]
+  },
+  {
+   "id": "art_r31",
+   "pack": 7,
+   "title": "Nemet mondani",
+   "summary": "Nemet mondani is lehet udvariasan; nem kell mindent megtenni, amit mások kérnek, ha az nekünk rossz vagy veszélyes.",
+   "everyday": "Egy osztálytársad azt kéri, hogy add oda neki a házi feladatodat lemásolni. Nem szeretnéd, de félsz, hogy megharagszik. Mit mondasz?",
+   "explanation": "Mindenkinek joga van nemet mondani, ha valami kényelmetlen, igazságtalan vagy veszélyes számára. A nemet lehet udvariasan, de határozottan mondani: Ezt nem szeretném. Nem, köszönöm. Nem kell hosszan magyarázkodni. Ha valaki nem fogadja el a nemet, vagy olyat kér tőled, amitől rossz érzésed van, különösen ha titkot kér belőle, mindig szólj egy felnőttnek, akiben megbízol.",
+   "example": "Gyakoroljuk! Kérés: Add ide a házidat, lemásolom! Válasz: Nem adom oda, de szívesen elmagyarázom, hogyan oldottam meg. Kérés: Gyere, mássz fel velem a garázs tetejére! Válasz: Nem, az veszélyes. Inkább fociznék.",
+   "didYouKnow": "A határozott nemhez a testtartás is hozzátartozik: egyenesen állva, a másik szemébe nézve, nyugodt hangon mondd ki. Így a másik jobban érti, hogy komolyan gondolod.",
+   "takeaways": [
+    "Jogod van nemet mondani.",
+    "Mondd udvariasan, de határozottan.",
+    "Ha valaki nem fogadja el, szólj egy megbízható felnőttnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r31_q1",
+     "question": "Melyik egy udvarias, de határozott nem?",
+     "options": [
+      "Jó, odaadom, pedig nem akarom.",
+      "Hagyj békén, buta vagy!",
+      "Nem adom oda, de szívesen elmagyarázom.",
+      "Talán, nem tudom, majd meglátjuk…"
+     ],
+     "answer": 2,
+     "explanation": "A határozott nem világos, de udvarias, és akár más megoldást is felajánl."
+    },
+    {
+     "id": "art_r31_q2",
+     "question": "Mit tegyél, ha valaki olyat kér tőled, amitől rossz érzésed van, és titoktartást is kér?",
+     "options": [
+      "szólok egy felnőttnek, akiben megbízom",
+      "megteszem, és senkinek nem szólok",
+      "elfelejtem",
+      "titokban tartom örökre"
+     ],
+     "answer": 0,
+     "explanation": "Ha valami rossz érzést kelt, különösen ha titkot kérnek belőle, mindig szólj egy megbízható felnőttnek."
+    }
+   ]
+  },
+  {
+   "id": "art_r32",
+   "pack": 7,
+   "title": "Ha valakit csúfolnak",
+   "summary": "A csúfolás és a bántás fáj; segíteni lehet, ha nem nézzük tétlenül, és szólunk egy felnőttnek.",
+   "everyday": "Az udvaron néhány gyerek folyton kineveti az egyik osztálytársadat a ruhája miatt. Ő szomorúan áll egyedül. Te látod, és nem tudod, mit tehetnél.",
+   "explanation": "A csúfolás, kiközösítés és bántás nagyon fájdalmas, és senki sem érdemli meg. Ha téged bántanak: mondd határozottan, hogy hagyják abba, menj el onnan, és mindenképpen szólj egy felnőttnek. Ez nem árulkodás, hanem segítségkérés. Ha mást bántanak: ne nevess együtt a bántókkal, állj a bántott mellé, hívd játszani, és szólj egy felnőttnek. Ha mindenki csak nézi, a bántó azt hiszi, hogy a többiek egyetértenek vele.",
+   "example": "Mit tehetsz az udvaron? Odamész a bántott osztálytársadhoz, és azt mondod: Gyere, játssz velünk! Így már nincs egyedül, és a csúfolóknak sincs közönségük. Utána elmondod a tanító néninek, mi történt.",
+   "didYouKnow": "Magyarországon a gyerekek ingyen felhívhatják a Kék Vonal gyermekkrízis-vonalat a 116-111-es számon, ha bajban vannak, és nem tudják, kihez forduljanak.",
+   "takeaways": [
+    "Senki sem érdemli meg a bántást.",
+    "Szólj egy felnőttnek: ez segítségkérés, nem árulkodás.",
+    "Állj a bántott mellé!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r32_q1",
+     "question": "Mit tehetsz, ha látod, hogy valakit csúfolnak?",
+     "options": [
+      "én is nevetek, hogy ne engem csúfoljanak",
+      "úgy teszek, mintha nem látnám",
+      "odaállok mellé, és szólok egy felnőttnek",
+      "videót készítek róla"
+     ],
+     "answer": 2,
+     "explanation": "A bántott mellé állni és felnőttnek szólni a legjobb segítség."
+    },
+    {
+     "id": "art_r32_q2",
+     "question": "Árulkodás-e, ha egy felnőttnek elmondod, hogy bántanak valakit?",
+     "options": [
+      "nem, ez segítségkérés",
+      "igen, ezt soha nem szabad",
+      "csak akkor nem, ha pénzt kapsz érte",
+      "igen, és büntetést érdemelsz érte"
+     ],
+     "answer": 0,
+     "explanation": "Ha valakit bántanak, a felnőttnek szólni segítségkérés, nem árulkodás."
+    }
+   ]
+  },
+  {
+   "id": "art_r33",
+   "pack": 7,
+   "title": "A csapatmunka",
+   "summary": "A jó csapatban mindenki hozzáteszi a maga tudását, meghallgatják egymást, és együtt többre jutnak, mint egyedül.",
+   "everyday": "Egy osztálypályázatra plakátot készítetek. Valaki jól rajzol, más ügyesen ír, a harmadik jó ötleteket hoz. Ha összefogtok, a plakát sokkal jobb lesz, mintha bárki egyedül készítené.",
+   "explanation": "A jó csapatmunka feltételei: közös cél, a feladatok igazságos elosztása, egymás meghallgatása és tisztelete. Mindenkinek más az erőssége, és a csapat akkor erős, ha ezeket ki tudja használni. Vita a csapatban is lehet, de meg lehet beszélni. A sikerben mindenkinek része van, és a kudarcot is közösen viselik.",
+   "example": "Hogyan osszátok el a plakát készítését? Először közösen beszéljétek meg az ötletet. Aztán mindenki azt vállalja, amiben jó: a jó rajzoló a képet, a jó fogalmazó a szöveget, a precíz a betűket. A végén együtt nézzétek át, és javítsatok, ha kell.",
+   "didYouKnow": "A vándorló vadludak V alakban repülnek: így a hátul repülők kevesebb erővel tudnak haladni, és az első helyen felváltva repülnek. Ez a természet egyik legszebb csapatmunkája.",
+   "takeaways": [
+    "Közös cél, igazságos feladatelosztás.",
+    "Mindenki a saját erősségével járul hozzá.",
+    "A sikerben és a kudarcban is együtt vagyunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r33_q1",
+     "question": "Mi a jó csapatmunka egyik feltétele?",
+     "options": [
+      "egymás meghallgatása és tisztelete",
+      "hogy egy ember mindent egyedül csináljon",
+      "hogy mindenki mást akarjon",
+      "hogy senki ne beszéljen a többiekkel"
+     ],
+     "answer": 0,
+     "explanation": "A jó csapatban figyelnek egymásra, és tisztelik egymás ötleteit."
+    },
+    {
+     "id": "art_r33_q2",
+     "question": "Hogyan érdemes elosztani a feladatokat egy csapatban?",
+     "options": [
+      "mindenki azt vállalja, amiben jó, igazságosan elosztva",
+      "mindent a legcsendesebb gyerek csináljon",
+      "sorsoljuk ki, de senki ne segítsen a másiknak",
+      "a feladatot senkinek ne adjuk ki"
+     ],
+     "answer": 0,
+     "explanation": "Ha mindenki az erősségét használja, és igazságosan osztják el a munkát, a csapat jól teljesít."
+    }
+   ]
+  },
+  {
+   "id": "art_r34",
+   "pack": 7,
+   "title": "Izgulás a dolgozat előtt",
+   "summary": "Dolgozat előtt természetes egy kis izgalom; ha jól felkészülsz, és ismersz néhány nyugtató technikát, könnyebb lesz.",
+   "everyday": "Holnap matekdolgozat lesz. Este nem tudsz elaludni, és reggel remeg a gyomrod. Mintha egy pillangóraj repkedne benne.",
+   "explanation": "Egy kis izgalom hasznos: éberebbé tesz, és jobban figyelsz. Ha túl nagy, megzavarhatja a gondolkodást. Segít a jó felkészülés: ne az utolsó este tanulj mindent, hanem kis részletekben, több napon át. A dolgozat előtti este pihenj, aludj eleget. A dolgozat közben, ha elakadsz, vegyél néhány mély lélegzetet, és kezdd a könnyebb feladatokkal. Egy rossz jegy nem határozza meg, ki vagy.",
+   "example": "Kipróbálható légzőgyakorlat a dolgozat előtt: Lélegezz be az orrodon, és közben számolj négyig. Tartsd bent a levegőt, és számolj négyig. Fújd ki a szádon, és számolj négyig. Várj négyet. Ismételd meg négyszer. Ez a négyszögletes légzés.",
+   "didYouKnow": "Az alvás közben az agy rendezi és elraktározza, amit napközben tanultál. Ezért a kipihent agy a dolgozaton is jobban emlékszik.",
+   "takeaways": [
+    "Egy kis izgalom hasznos lehet.",
+    "Tanulj kis részletekben, több napon át, és aludj eleget.",
+    "Elakadáskor lélegezz mélyeket, és kezdd a könnyebb feladattal."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r34_q1",
+     "question": "Mi segít a legjobban a dolgozatra való felkészülésben?",
+     "options": [
+      "mindent az utolsó éjszaka megtanulni, alvás nélkül",
+      "egyáltalán nem tanulni",
+      "kis részletekben, több napon át tanulni",
+      "csak a dolgozat előtti szünetben átnézni"
+     ],
+     "answer": 2,
+     "explanation": "A kis részletekben, több napon át tartó tanulás és a jó alvás segít a legjobban."
+    },
+    {
+     "id": "art_r34_q2",
+     "question": "Mit érdemes tenni, ha a dolgozat közben elakadsz?",
+     "options": [
+      "sírva kimenni a teremből",
+      "a padtárs dolgozatába nézni",
+      "abbahagyni az egészet",
+      "venni néhány mély lélegzetet, és a könnyebb feladattal folytatni"
+     ],
+     "answer": 3,
+     "explanation": "A mély légzés megnyugtat, a könnyebb feladat pedig visszaadja a magabiztosságot."
+    }
+   ]
+  },
+  {
+   "id": "art_r35",
+   "pack": 7,
+   "title": "Ha változik körülötted a világ",
+   "summary": "A költözés, az új iskola vagy egy kistestvér érkezése nagy változás; természetes, hogy vegyes érzéseket kelt.",
+   "everyday": "Új városba költöztök. Izgalmas, mert új szobád lesz, de szomorú is, mert a régi barátaidtól el kell búcsúznod. Egyszerre örülsz és félsz.",
+   "explanation": "A változások egyszerre lehetnek izgalmasak és ijesztők. Természetes, ha vegyes érzéseid vannak. Segít, ha beszélsz róluk a szüleiddel. Ha új helyre kerülsz, adj időt magadnak: az új barátságok nem egyik napról a másikra születnek. Tarthatod a kapcsolatot a régi barátaiddal is, levélben, telefonon. Egy kistestvér érkezése is nagy változás: a szüleid szeretete nem lesz kevesebb, csak új tagja lesz a családnak.",
+   "example": "Hogyan könnyítheted meg az első napot egy új iskolában? Mosolyogj, mutatkozz be, és kérdezz: Mit szeretsz játszani? Keress valakit, aki egyedül áll. Este meséld el otthon, mi volt jó aznap, akár csak egy apró dolog is.",
+   "didYouKnow": "A kutatások szerint a gyerekek többsége néhány hét vagy hónap alatt megszokja az új környezetet, és sokan később úgy emlékeznek a változásra, mint egy izgalmas kalandra.",
+   "takeaways": [
+    "A változások vegyes érzéseket keltenek, ez természetes.",
+    "Beszélj róla, és adj időt magadnak.",
+    "A régi barátokkal tartható a kapcsolat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r35_q1",
+     "question": "Mi természetes egy költözés előtt?",
+     "options": [
+      "hogy semmit nem érzel",
+      "hogy csak örülsz",
+      "hogy soha többé nem leszel boldog",
+      "hogy egyszerre örülsz és szomorú vagy"
+     ],
+     "answer": 3,
+     "explanation": "A változások gyakran vegyes érzéseket keltenek, és ez teljesen természetes."
+    },
+    {
+     "id": "art_r35_q2",
+     "question": "Mit tehetsz az első napon egy új iskolában?",
+     "options": [
+      "bemutatkozom, és megkérdezem a többieket, mit szeretnek játszani",
+      "egész nap senkihez nem szólok",
+      "elmondom, hogy a régi iskolám sokkal jobb volt",
+      "hazaszaladok az első szünetben"
+     ],
+     "answer": 0,
+     "explanation": "A bemutatkozás és a kérdezés segít gyorsabban barátokat szerezni."
+    }
+   ]
+  },
+  {
+   "id": "art_r36",
+   "pack": 8,
+   "title": "Amikor el kell búcsúzni",
+   "summary": "Ha elveszítünk egy szeretett háziállatot, a szomorúság a szeretetünk jele; az emlékezés és a beszélgetés segít.",
+   "everyday": "A család öreg kutyája, akivel együtt nőttél fel, elpusztult. Üres a helye az előszobában, és nagyon hiányzik. Ilyenkor sokan nem tudják, mit mondjanak, vagy hogyan érezzenek.",
+   "explanation": "Amikor elveszítünk valakit, akit szerettünk, gyászolunk. A gyász sokféle érzéssel járhat: szomorúsággal, sírással, haraggal, néha bűntudattal is. Mindez természetes. Segít, ha beszélünk róla a családdal, ha felidézzük a szép emlékeket, ha rajzolunk vagy írunk róla. A fájdalom idővel enyhül, a szép emlékek pedig megmaradnak.",
+   "example": "Hogyan emlékezhetsz? Készíthetsz egy emlékdobozt a háziállat kedvenc játékával, egy fényképpel és egy rajzzal. Írhatsz neki levelet arról, mit szerettél benne a legjobban. A családdal együtt elmesélhetitek a legviccesebb történeteket róla.",
+   "didYouKnow": "Sok gyereknek segít, ha a gyászról mesekönyvet olvas a szüleivel. A mesék megmutatják, hogy nem vagy egyedül az érzéseiddel.",
+   "takeaways": [
+    "A gyász a szeretet jele, sokféle érzéssel jár.",
+    "Beszélj róla, idézd fel a szép emlékeket.",
+    "A fájdalom idővel enyhül."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r36_q1",
+     "question": "Mi segíthet, ha elveszítettél egy szeretett háziállatot?",
+     "options": [
+      "beszélni róla a családdal, és felidézni a szép emlékeket",
+      "úgy tenni, mintha sosem létezett volna",
+      "senkinek nem szólni róla",
+      "haragudni mindenkire"
+     ],
+     "answer": 0,
+     "explanation": "A beszélgetés és a szép emlékek felidézése segít feldolgozni a veszteséget."
+    },
+    {
+     "id": "art_r36_q2",
+     "question": "Mit jelez a gyász okozta szomorúság?",
+     "options": [
+      "hogy valamit rosszul csináltunk",
+      "hogy gyengék vagyunk",
+      "hogy nagyon szerettük azt, akit elveszítettünk",
+      "hogy soha többé nem leszünk vidámak"
+     ],
+     "answer": 2,
+     "explanation": "A gyász a szeretet jele: azért fáj, mert fontos volt nekünk."
+    }
+   ]
+  },
+  {
+   "id": "art_r37",
+   "pack": 8,
+   "title": "Képernyő, alvás, mozgás",
+   "summary": "A testünknek és az agyunknak egyensúlyra van szüksége: elég alvásra, mozgásra és képernyőmentes időre.",
+   "everyday": "Este még csak egy videót megnézel, aztán még egyet, és mire észbe kapsz, késő van. Reggel fáradtan ébredsz, és nehezen figyelsz az órán. Ismerős?",
+   "explanation": "Egy 10 év körüli gyereknek naponta körülbelül 9–12 óra alvásra van szüksége. A képernyő fénye lefekvés előtt megnehezítheti az elalvást, ezért érdemes lefekvés előtt egy órával letenni a telefont és a tabletet. Naponta legalább egy óra mozgás ajánlott: futkározás, biciklizés, labdázás. A képernyő előtt töltött időt érdemes beosztani, és szünetet tartani.",
+   "example": "Készíts esti rutint! Lefekvés előtt egy órával kapcsold ki a képernyőket. Fürödj meg, készítsd ki a táskádat, olvass egy könyvet, vagy beszélgess a családdal. Ha minden este hasonlóan zajlik, a tested megtanulja, hogy jön az alvás ideje.",
+   "didYouKnow": "Alvás közben nő a testünk, gyógyulnak a sebek, és az agy elraktározza, amit tanultunk. Ezért fontos, hogy elég ideig aludjunk.",
+   "takeaways": [
+    "Egy 10 éves gyereknek 9–12 óra alvás kell.",
+    "Lefekvés előtt egy órával tedd le a képernyőt.",
+    "Naponta legalább egy óra mozgás ajánlott."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r37_q1",
+     "question": "Körülbelül hány óra alvásra van szüksége egy 10 év körüli gyereknek?",
+     "options": [
+      "3–4 órára",
+      "5–6 órára",
+      "15–18 órára",
+      "9–12 órára"
+     ],
+     "answer": 3,
+     "explanation": "A szakemberek szerint ebben a korban 9–12 óra alvás ajánlott."
+    },
+    {
+     "id": "art_r37_q2",
+     "question": "Mikor érdemes letenni a telefont, tabletet lefekvés előtt?",
+     "options": [
+      "körülbelül egy órával előtte",
+      "egy perccel előtte",
+      "csak elalvás közben",
+      "egyáltalán nem kell letenni"
+     ],
+     "answer": 0,
+     "explanation": "A képernyő fénye megnehezíti az elalvást, ezért jó egy órával lefekvés előtt letenni."
+    }
+   ]
+  },
+  {
+   "id": "art_r38",
+   "pack": 8,
+   "title": "Amikor elfelejted az időt",
+   "summary": "Ha olyan tevékenységbe merülsz, amelyet szeretsz, és éppen jó kihívás neked, elfelejtheted az időt: ezt az állapotot elmélyülésnek, áramlatnak is hívják.",
+   "everyday": "Lego-t építesz, rajzolsz vagy olvasol, és egyszer csak szólnak, hogy kész a vacsora. Felnézel, és döbbenten látod, hogy két óra telt el, pedig úgy érezted, csak tíz perc.",
+   "explanation": "Az elmélyülés, más néven áramlat vagy flow az az állapot, amikor teljesen belefeledkezünk egy tevékenységbe. Akkor jön létre, ha a feladat nem túl könnyű, mert akkor unatkozunk, és nem túl nehéz, mert akkor szorongunk, hanem éppen jó kihívás. Ilyenkor a figyelmünk teljesen a feladaton van, elfelejtjük az időt, és utána elégedettek, boldogok vagyunk.",
+   "example": "Hogyan találhatod meg a saját áramlat-tevékenységedet? Figyeld meg, mikor felejted el az időt! Lehet ez rajzolás, építés, zenélés, sport vagy egy jó könyv. Ha megtaláltad, adj neki rendszeresen időt, és próbáld kicsit egyre nehezebb kihívásokkal.",
+   "didYouKnow": "Az áramlat elméletét egy magyar származású pszichológus, Csíkszentmihályi Mihály dolgozta ki. Kutatásai szerint az emberek gyakran éppen ezekben a pillanatokban a legboldogabbak.",
+   "takeaways": [
+    "Áramlat: teljes belefeledkezés egy tevékenységbe.",
+    "Akkor jön, ha a feladat éppen jó kihívás.",
+    "Csíkszentmihályi Mihály írta le."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r38_q1",
+     "question": "Mikor jön létre legkönnyebben az áramlat élménye?",
+     "options": [
+      "ha a feladat nagyon unalmas",
+      "ha a feladat lehetetlenül nehéz",
+      "ha közben folyamatosan zavarnak",
+      "ha a feladat nem túl könnyű és nem túl nehéz"
+     ],
+     "answer": 3,
+     "explanation": "Az áramlat akkor jön, ha a feladat éppen jó kihívás: nem untat, de nem is ijeszt meg."
+    },
+    {
+     "id": "art_r38_q2",
+     "question": "Ki dolgozta ki az áramlat, a flow elméletét?",
+     "options": [
+      "Csíkszentmihályi Mihály",
+      "Kodály Zoltán",
+      "Neumann János",
+      "Szent-Györgyi Albert"
+     ],
+     "answer": 0,
+     "explanation": "Az áramlat elméletét a magyar származású Csíkszentmihályi Mihály pszichológus dolgozta ki."
+    }
+   ]
+  },
+  {
+   "id": "art_r39",
+   "pack": 8,
+   "title": "Kihez fordulhatok segítségért?",
+   "summary": "Mindenki kerülhet olyan helyzetbe, amikor segítség kell; fontos tudni, kihez fordulhatunk.",
+   "everyday": "Elveszett a lakáskulcsod, rosszul érzed magad az iskolában, vagy valami olyasmi bánt, amiről nehéz beszélni. Ilyenkor jó tudni, hogy van, aki segít.",
+   "explanation": "A segítségkérés nem gyengeség, hanem okos döntés. Gondold végig, kik azok a felnőttek, akikben megbízol: szüleid, nagyszüleid, tanítód, iskolapszichológus, edződ, egy barátod szülei. Ha baj van, szólj nekik. Ha egy felnőtt nem segít, keress egy másikat. Vészhelyzetben az egységes segélyhívó szám a 112. A Kék Vonal gyermekkrízis-vonal a 116-111-es számon ingyen hívható.",
+   "example": "Készíts biztonsági listát! Írd fel egy kártyára öt felnőtt nevét, akikhez fordulhatsz, és a fontos telefonszámokat: szüleid száma, 112. Tedd a táskádba. Beszéld meg a szüleiddel, mit tegyél, ha például eltévedsz egy bevásárlóközpontban: keress egy eladót vagy biztonsági őrt.",
+   "didYouKnow": "A 112-es segélyhívó számot az Európai Unió minden országában ingyen lehet hívni, akkor is, ha nincs pénz a telefonon.",
+   "takeaways": [
+    "A segítségkérés okos döntés.",
+    "Ismerd azokat a felnőtteket, akikben megbízhatsz.",
+    "Vészhelyzetben: 112; Kék Vonal: 116-111."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r39_q1",
+     "question": "Melyik az egységes segélyhívó szám vészhelyzetben?",
+     "options": [
+      "911",
+      "123",
+      "999",
+      "112"
+     ],
+     "answer": 3,
+     "explanation": "Európában az egységes segélyhívó szám a 112."
+    },
+    {
+     "id": "art_r39_q2",
+     "question": "Mit tegyél, ha egy felnőtt nem segít, amikor bajban vagy?",
+     "options": [
+      "feladom, és senkinek nem szólok",
+      "egyedül próbálom megoldani mindenáron",
+      "titokban tartom",
+      "keresek egy másik felnőttet, akiben megbízom"
+     ],
+     "answer": 3,
+     "explanation": "Ha valaki nem segít, keress egy másik megbízható felnőttet."
+    }
+   ]
+  },
+  {
+   "id": "art_r40",
+   "pack": 8,
+   "title": "Önkéntesség és jótékonyság",
+   "summary": "Ha önként, ellenszolgáltatás nélkül segítünk másoknak, az nekik és nekünk is örömet szerez.",
+   "everyday": "Karácsony előtt az osztályotok tartós élelmiszert gyűjtött a rászoruló családoknak. Amikor átadtátok a dobozokat, a köszönő mosolyok mindannyiótokat boldoggá tettek.",
+   "explanation": "Az önkéntes munka azt jelenti, hogy fizetség nélkül, a saját szabad akaratunkból segítünk. Gyerekként is sokféleképpen lehet: játékgyűjtés a rászoruló gyerekeknek, szemétszedés a parkban, segítség egy idős szomszédnak, állatmenhely támogatása. A jótékonyság nem a pénz nagyságán múlik: egy kis segítség is számít. A segítés közben új barátokat szerzünk, és tanulunk is.",
+   "example": "Szervezz osztálytársaiddal egy kis jótékonysági akciót! Például gyűjtsetek régi, jó állapotú könyveket és játékokat egy gyerekotthonnak. Beszéljétek meg a tanítóval, készítsetek plakátot, gyűjtsetek egy hétig, és együtt adjátok át.",
+   "didYouKnow": "December 5. az önkéntesek nemzetközi napja. Ezen a napon világszerte megköszönik azoknak a munkáját, akik önzetlenül segítenek másoknak.",
+   "takeaways": [
+    "Az önkéntes munka fizetség nélküli, önzetlen segítség.",
+    "Gyerekként is sokféleképpen segíthetsz.",
+    "December 5.: az önkéntesek nemzetközi napja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "art_r40_q1",
+     "question": "Mit jelent az önkéntes munka?",
+     "options": [
+      "pénzért dolgozunk",
+      "kötelező házi feladat",
+      "egy versenysport",
+      "fizetség nélkül, saját akaratunkból segítünk"
+     ],
+     "answer": 3,
+     "explanation": "Az önkéntes munka önzetlen segítség, amelyért nem kérünk fizetséget."
+    },
+    {
+     "id": "art_r40_q2",
+     "question": "Melyik önkéntes tevékenység gyerekek számára is?",
+     "options": [
+      "autóvezetés",
+      "házépítés egyedül",
+      "szemétszedés a parkban felnőttekkel együtt",
+      "gyógyszerek kiadása"
+     ],
+     "answer": 2,
+     "explanation": "A közös szemétszedés biztonságos és hasznos önkéntes munka gyerekeknek is."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "piros + sárga",
+   "b": "narancs"
+  },
+  {
+   "a": "sárga + kék",
+   "b": "zöld"
+  },
+  {
+   "a": "kék + piros",
+   "b": "lila"
+  },
+  {
+   "a": "Van Gogh",
+   "b": "Csillagos éj"
+  },
+  {
+   "a": "Leonardo",
+   "b": "Mona Lisa"
+  },
+  {
+   "a": "Michelangelo",
+   "b": "Dávid"
+  },
+  {
+   "a": "Csontváry",
+   "b": "A magányos cédrus"
+  },
+  {
+   "a": "Kodály",
+   "b": "szolmizáció"
+  },
+  {
+   "a": "Bartók",
+   "b": "fonográf"
+  },
+  {
+   "a": "Mozart",
+   "b": "A varázsfuvola"
+  },
+  {
+   "a": "cselló",
+   "b": "vonós"
+  },
+  {
+   "a": "tuba",
+   "b": "rézfúvós"
+  },
+  {
+   "a": "matyó",
+   "b": "Mezőkövesd"
+  },
+  {
+   "a": "Lumière",
+   "b": "mozi"
+  },
+  {
+   "a": "piros lámpa",
+   "b": "állj meg"
+  },
+  {
+   "a": "arigató",
+   "b": "köszönöm"
+  },
+  {
+   "a": "Seurat",
+   "b": "pointillizmus"
+  },
+  {
+   "a": "Monet",
+   "b": "impresszionizmus"
+  },
+  {
+   "a": "Picasso",
+   "b": "kubizmus"
+  },
+  {
+   "a": "Munkácsy",
+   "b": "Honfoglalás"
+  },
+  {
+   "a": "Szinyei",
+   "b": "Majális"
+  },
+  {
+   "a": "Liszt Ferenc",
+   "b": "Zeneakadémia"
+  },
+  {
+   "a": "Erkel Ferenc",
+   "b": "Himnusz zenéje"
+  },
+  {
+   "a": "Beethoven",
+   "b": "Örömóda"
+  },
+  {
+   "a": "allegro",
+   "b": "gyors"
+  },
+  {
+   "a": "andante",
+   "b": "lassú"
+  },
+  {
+   "a": "basszus",
+   "b": "mély férfihang"
+  },
+  {
+   "a": "egész hang",
+   "b": "4 negyed"
+  }
+ ],
+ "words": [
+  {
+   "word": "SZÍNKÖR",
+   "hint": "Megmutatja a színek kapcsolatát",
+   "lang": "hu"
+  },
+  {
+   "word": "FESTMÉNY",
+   "hint": "Ecsettel készült kép",
+   "lang": "hu"
+  },
+  {
+   "word": "SZOBOR",
+   "hint": "Márványból vagy bronzból készül",
+   "lang": "hu"
+  },
+  {
+   "word": "NÉPDAL",
+   "hint": "Szájról szájra terjedt dal",
+   "lang": "hu"
+  },
+  {
+   "word": "KARMESTER",
+   "hint": "Ő irányítja a zenekart",
+   "lang": "hu"
+  },
+  {
+   "word": "HEGEDŰ",
+   "hint": "Vonós hangszer, a vállon tartják",
+   "lang": "hu"
+  },
+  {
+   "word": "ZENEKAR",
+   "hint": "Sok zenész együtt",
+   "lang": "hu"
+  },
+  {
+   "word": "BÁTORSÁG",
+   "hint": "Félünk, de mégis megtesszük",
+   "lang": "hu"
+  },
+  {
+   "word": "EMPÁTIA",
+   "hint": "Beleérzés a másik helyzetébe",
+   "lang": "hu"
+  },
+  {
+   "word": "HÁLA",
+   "hint": "Amikor észrevesszük a jót",
+   "lang": "hu"
+  },
+  {
+   "word": "BARÁTSÁG",
+   "hint": "Kölcsönös szeretet és segítség",
+   "lang": "hu"
+  },
+  {
+   "word": "KEDVESSÉG",
+   "hint": "Jótett, amiért nem várunk semmit",
+   "lang": "hu"
+  },
+  {
+   "word": "ÖRÖM",
+   "hint": "Vidám érzés",
+   "lang": "hu"
+  },
+  {
+   "word": "MOZI",
+   "hint": "Itt vetítik a filmeket",
+   "lang": "hu"
+  },
+  {
+   "word": "KUBIZMUS",
+   "hint": "Picasso stílusa, mértani formák",
+   "lang": "hu"
+  },
+  {
+   "word": "ÖNARCKÉP",
+   "hint": "A festő önmagát festi",
+   "lang": "hu"
+  },
+  {
+   "word": "OPERA",
+   "hint": "Énekelve előadott színpadi mű",
+   "lang": "hu"
+  },
+  {
+   "word": "BALETT",
+   "hint": "Tánccal mesélt színpadi mű",
+   "lang": "hu"
+  },
+  {
+   "word": "KÓRUS",
+   "hint": "Énekesek csoportja",
+   "lang": "hu"
+  },
+  {
+   "word": "TÜRELEM",
+   "hint": "Nyugodt várakozás",
+   "lang": "hu"
+  },
+  {
+   "word": "MEGBOCSÁTÁS",
+   "hint": "A harag elengedése",
+   "lang": "hu"
+  },
+  {
+   "word": "ÖNBIZALOM",
+   "hint": "Hit abban, hogy képes vagy rá",
+   "lang": "hu"
+  }
+ ]
+}

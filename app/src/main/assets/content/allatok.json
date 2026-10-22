@@ -1,0 +1,2807 @@
+{
+ "category": "ANIMALS",
+ "cards": [
+  {
+   "id": "ani_b01",
+   "pack": 0,
+   "title": "Gerincesek és gerinctelenek",
+   "summary": "Az állatokat két nagy csoportra oszthatjuk: a gerincesekre, amelyeknek gerincoszlopuk van, és a gerinctelenekre, amelyeknek nincs.",
+   "everyday": "Tapogasd végig a hátad közepét! Apró, egymás alatt sorakozó csontokat érzel: ez a gerincoszlopod. A kutyádnak, a macskádnak és a halaknak is van ilyen, a kerti csigának vagy a földigilisztának viszont nincs.",
+   "explanation": "A gerincesek testét belső csontváz tartja, amelynek tengelye a csigolyákból álló gerincoszlop. A gerinceseknek öt osztálya van: halak, kétéltűek, hüllők, madarak és emlősök. A gerinctelen állatoknak nincs gerincoszlopuk, ilyenek a rovarok, a pókok, a csigák, a kagylók, a férgek és a medúzák. Sok gerinctelent kemény külső páncél vagy héj véd, mások teste egészen puha. Bár a gerincesek nagyobbak és feltűnőbbek, az ismert állatfajok túlnyomó többsége gerinctelen: tízből több mint kilenc faj ebbe a csoportba tartozik.",
+   "example": "Osszuk csoportokba ezeket az állatokat: ponty, katicabogár, béka, csiga, sas, delfin! A pontynak, a békának, a sasnak és a delfinnek van gerince: a ponty hal, a béka kétéltű, a sas madár, a delfin emlős. A katicabogár és a csiga gerinctelen, a katica rovar, a csiga puhatestű.",
+   "didYouKnow": "Csak rovarból nagyjából egymillió fajt írtak már le a tudósok. Ez sokkal több, mint az összes gerinces faj együttvéve.",
+   "takeaways": [
+    "Gerincesek: halak, kétéltűek, hüllők, madarak, emlősök.",
+    "A gerinctelen állatoknak nincs gerincoszlopuk.",
+    "Az állatfajok túlnyomó többsége gerinctelen."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b01_q1",
+     "question": "Hány osztályba sorolják a gerinces állatokat?",
+     "options": [
+      "három",
+      "öt",
+      "hét",
+      "tíz"
+     ],
+     "answer": 1,
+     "explanation": "A gerincesek öt osztálya: halak, kétéltűek, hüllők, madarak és emlősök."
+    },
+    {
+     "id": "ani_b01_q2",
+     "question": "Egy tengerparti nyaraláson kagylót, medúzát, rákot és sirályt látsz. Melyik közülük gerinces?",
+     "options": [
+      "a sirály",
+      "a kagyló",
+      "a medúza",
+      "a rák"
+     ],
+     "answer": 0,
+     "explanation": "A sirály madár, tehát gerinces, a kagyló, a medúza és a rák viszont gerinctelen."
+    }
+   ]
+  },
+  {
+   "id": "ani_b02",
+   "pack": 0,
+   "title": "Az emlősök",
+   "summary": "Az emlősök általában szőrös testű, állandó testhőmérsékletű állatok, amelyek kicsinyeiket tejjel táplálják.",
+   "everyday": "Ha láttál már kiscicákat, amint az anyjukhoz bújva szopnak, akkor az emlősök legfontosabb jellemzőjét figyelted meg. Az ember is emlős: a kisbabák is anyatejet isznak.",
+   "explanation": "Az emlősök kicsinyeiket az anya emlőjéből származó tejjel táplálják, innen kapták a nevüket. Testüket általában szőr borítja, amely melegen tart, testhőmérsékletük pedig állandó, akkor is, ha kint hideg vagy meleg van. Tüdővel lélegeznek, még azok is, amelyek a vízben élnek. A legtöbb emlős elevenszülő: a kicsinyek az anya testében fejlődnek, és megszületnek, nem tojásból kelnek ki. Kivétel például az ausztráliai kacsacsőrű emlős, amely tojást rak, de kicsinyeit ő is tejjel táplálja. A bálna és a delfin a tengerben él, a denevér repül, mégis mindhárom emlős.",
+   "example": "Döntsük el, emlős-e a denevér! Van szőre? Igen. Elevenszülő, és tejjel táplálja a kicsinyét? Igen, kölyköt hoz világra, és megszoptatja. Bár repül, mint a madarak, nincs tolla, és nem rak tojást, tehát emlős.",
+   "didYouKnow": "A kacsacsőrű emlősnek nincs emlőbimbója: a tej a hasán, apró nyílásokon szivárog ki a bőréből, és a kicsinyek onnan nyalogatják fel.",
+   "takeaways": [
+    "Az emlősök kicsinyeiket tejjel táplálják.",
+    "Szőr borítja őket, testhőmérsékletük állandó.",
+    "A bálna és a denevér is emlős."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_b02_q1",
+     "question": "Miről kapták a nevüket az emlősök?",
+     "options": [
+      "arról, hogy tejjel táplálják a kicsinyeiket",
+      "arról, hogy pikkely borítja a testüket",
+      "arról, hogy mindig a szárazföldön élnek",
+      "arról, hogy tojásból kelnek ki a kicsinyeik"
+     ],
+     "answer": 0,
+     "explanation": "Az emlősök kicsinyei az anya emlőjéből szopják a tejet, innen ered a csoport neve."
+    },
+    {
+     "id": "ani_b02_q2",
+     "question": "A kacsacsőrű emlős tojást rak. Miért sorolják mégis az emlősök közé?",
+     "options": [
+      "mert a vízben él, és nagyon jól úszik",
+      "mert szőrös, és tejjel táplálja a kicsinyeit",
+      "mert a csőre a kacsáéhoz hasonlít",
+      "mert csak Ausztráliában, folyókban él"
+     ],
+     "answer": 1,
+     "explanation": "Bár tojást rak, szőrös a teste, és kicsinyeit tejjel táplálja, ezek pedig az emlősök jellemzői."
+    }
+   ]
+  },
+  {
+   "id": "ani_b03",
+   "pack": 0,
+   "title": "A madarak",
+   "summary": "A madarak tollas testű, csőrös, tojásrakó gerincesek, és testük a legtöbb fajnál a repüléshez alkalmazkodott.",
+   "everyday": "Télen, ha madáretetőt teszel ki az ablakba, cinegék, verebek és pintyek jönnek hozzá. Figyeld meg őket: mindegyiknek tolla, csőre és két lába van, a szárnyát pedig összecsukva a teste mellé simítja.",
+   "explanation": "A madarak testét toll borítja, amely melegen tart, és segít a repülésben. Fogaik nincsenek, helyettük szaruból álló csőrük van, amelynek alakja elárulja, mivel táplálkoznak. Mellső végtagjuk szárnnyá alakult, testhőmérsékletük állandó, akárcsak az emlősöké. Kemény héjú tojást raknak, és a legtöbb faj a testével melegítve kikölti a tojásait. Csontjaik nagy része üreges és könnyű, ez megkönnyíti a repülést. Nem minden madár repül: a strucc, a pingvin és a kivi nem tud repülni, de a strucc gyorsan fut, a pingvin pedig kitűnően úszik.",
+   "example": "Mit árul el a csőr? A meggyvágó vastag, erős csőrével még a cseresznye kemény magját is feltöri. A harkály vésőszerű csőrével a fában keresi a rovarlárvákat, a sas horgas csőrével húst tép. A gólya hosszú, hegyes csőrével a sekély vízben és a réten kapja el a békákat.",
+   "didYouKnow": "Az új-zélandi kivinek a csőre hegyén vannak az orrnyílásai. Így a talajba dugott csőrével szaglászva találja meg a gilisztákat.",
+   "takeaways": [
+    "Toll, csőr, szárny és tojás: a madarak jellemzői.",
+    "Üreges, könnyű csontjaik segítik a repülést.",
+    "A strucc, a pingvin és a kivi nem repül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b03_q1",
+     "question": "Mi borítja a madarak testét?",
+     "options": [
+      "szőr",
+      "pikkely",
+      "toll",
+      "csupasz bőr"
+     ],
+     "answer": 2,
+     "explanation": "Ma csak a madaraknak van tolla, és minden madárnak van: ez a legbiztosabb ismertetőjelük."
+    },
+    {
+     "id": "ani_b03_q2",
+     "question": "Egy állatkerti táblán ezt olvasod: tollas, tojást rak, nem tud repülni, kitűnően úszik. Melyik állatról lehet szó?",
+     "options": [
+      "a denevérről",
+      "a delfinről",
+      "a struccról",
+      "a pingvinről"
+     ],
+     "answer": 3,
+     "explanation": "A pingvin tollas, tojásrakó madár, amely nem tud repülni, de szárnyával kiválóan úszik, a strucc viszont futómadár."
+    }
+   ]
+  },
+  {
+   "id": "ani_b04",
+   "pack": 0,
+   "title": "A hüllők",
+   "summary": "A hüllők pikkelyes bőrű, változó testhőmérsékletű gerincesek, ilyenek a kígyók, a gyíkok, a teknősök és a krokodilok.",
+   "everyday": "Egy napsütéses nyári délelőttön egy kőfal tetején mozdulatlanul napozó gyíkot láthatsz. Ha közelebb mész, villámgyorsan eliszkol. Azért napozott, hogy a teste felmelegedjen.",
+   "explanation": "A hüllők bőrét száraz, szaruból álló pikkelyek vagy pajzsok borítják, amelyek védik a testet a kiszáradástól. Testhőmérsékletük a környezetükhöz igazodik, ezért változó testhőmérsékletűek. Reggel napozással melegítik fel magukat, a nagy hőségben pedig árnyékba húzódnak. Hidegben lelassulnak, a telet a hazai hüllők egy rejtett üregben, dermedten vészelik át. Tüdővel lélegeznek, és a legtöbb faj tojással szaporodik. Növekedés közben a kígyók és a gyíkok levedlik a kinőtt bőrüket, a kígyó egyben, mint egy harisnyát.",
+   "example": "Miért mozog lassan reggel a gyík? Éjszaka lehűlt a levegő, és vele együtt a gyík teste is. Amíg át nem melegszik, az izmai lassan működnek. Egy kis napozás után viszont már olyan fürge, hogy alig lehet utolérni.",
+   "didYouKnow": "A kígyóknak nincs mozgatható szemhéjuk: a szemüket átlátszó pikkely védi, ezért úgy tűnik, mintha sosem pislognának. Vedléskor ez a pikkely is leválik a bőrrel együtt.",
+   "takeaways": [
+    "A hüllők bőrét szarupikkelyek borítják.",
+    "Testhőmérsékletük változó, ezért napoznak.",
+    "Növekedés közben levedlik a bőrüket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_b04_q1",
+     "question": "Miért napoznak reggel a gyíkok?",
+     "options": [
+      "hogy lebarnuljon a bőrük",
+      "hogy könnyebben vedlhessenek",
+      "hogy elriasszák a ragadozókat",
+      "hogy a testük felmelegedjen"
+     ],
+     "answer": 3,
+     "explanation": "A hüllők testhőmérséklete változó, ezért a napon melegítik fel magukat, hogy fürgén mozoghassanak."
+    },
+    {
+     "id": "ani_b04_q2",
+     "question": "Egy erdei ösvényen átlátszó, kígyó alakú, üres bőrt találsz. Mi történhetett?",
+     "options": [
+      "egy kígyó itt rakta le a tojásait",
+      "egy kígyó itt bújt el a hideg elől",
+      "egy kígyó levedlette a kinőtt bőrét",
+      "egy kígyó itt kelt ki a tojásból"
+     ],
+     "answer": 2,
+     "explanation": "A kígyók növekedés közben egyben levedlik a kinőtt bőrüket, ezt a vedlett bőrt találtad meg."
+    }
+   ]
+  },
+  {
+   "id": "ani_b05",
+   "pack": 0,
+   "title": "Rovar vagy pók?",
+   "summary": "A rovarok és a pókok is ízeltlábúak, de a rovarnak hat lába és három testtája van, a póknak nyolc lába és két testtája.",
+   "everyday": "Ha a kertben egy pók szövi a hálóját, valaki biztosan rávágja: nézd, egy bogár! Pedig a pók se nem bogár, se nem rovar. Ha alaposan megnézed, kiderül, miért.",
+   "explanation": "A rovarok és a pókok az ízeltlábúak nagy csoportjába tartoznak: lábuk ízekből áll, testüket kemény külső váz borítja. A rovar teste három testtájból áll: fejből, torból és potrohból. A torán hat láb ered, sok rovarnak szárnya is van, a fején pedig egy pár csáp, amellyel tapint és szagol. A pók teste két testtájból áll: az összenőtt fejtorból és a potrohból. A póknak nyolc lába van, csápja és szárnya nincs, és sok pókfaj selyemfonalból hálót sző. A pókok közeli rokonai a skorpiók, a kullancsok és az atkák, velük együtt alkotják a pókszabásúakat.",
+   "example": "Vizsgáljunk meg egy katicát és egy keresztes pókot! A katicán fej, tor és potroh, hat láb és két rövid csáp látható: rovar. A keresztes póknak fejtorja és potroha, nyolc lába van, csápja nincs: pókszabású. Röviden: 6 láb és csáp, akkor rovar; 8 láb csáp nélkül, akkor pókszabású.",
+   "didYouKnow": "A legtöbb póknak nyolc szeme van. A hálószövő pókok mégis inkább a háló rezgéséből tudják meg, hogy zsákmány akadt beléjük.",
+   "takeaways": [
+    "Rovar: 3 testtáj, 6 láb, 1 pár csáp.",
+    "Pók: 2 testtáj, 8 láb, nincs csápja.",
+    "A pók nem rovar, de mindkettő ízeltlábú."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b05_q1",
+     "question": "Hány lába van egy póknak?",
+     "options": [
+      "hat",
+      "nyolc",
+      "négy",
+      "tíz"
+     ],
+     "answer": 1,
+     "explanation": "A póknak nyolc lába van, a rovaroknak hat."
+    },
+    {
+     "id": "ani_b05_q2",
+     "question": "Egy ismeretlen apró állatnak két testtája és nyolc lába van, csápja nincs. Melyik csoportba tartozik?",
+     "options": [
+      "a rovarok közé",
+      "a pókszabásúak közé",
+      "a csigák közé",
+      "a férgek közé"
+     ],
+     "answer": 1,
+     "explanation": "Két testtáj, nyolc láb és csáp hiánya: ezek a pókszabásúak jellemzői."
+    }
+   ]
+  },
+  {
+   "id": "ani_b06",
+   "pack": 0,
+   "title": "Az átalakulás csodája",
+   "summary": "Sok rovar kicsinye egészen másképp néz ki, mint a szülei, és csak átalakulással válik kifejlett rovarrá.",
+   "everyday": "Nyáron a káposztaleveleken falánk zöld hernyókat találhatsz. Nehéz elhinni, hogy néhány hét múlva ezekből fehér szárnyú káposztalepkék lesznek. A hernyó és a lepke ugyanaz az állat, csak élete két különböző szakaszában.",
+   "explanation": "A teljes átalakulás négy szakaszból áll: pete, lárva, báb és kifejlett rovar. A petéből kikelő lárva sokat eszik és gyorsan nő; a lepkék lárváját hernyónak hívjuk. Amikor kifejlődött, a lárva bebábozódik. A báb kívülről mozdulatlannak látszik, belül azonban teljesen átalakul a test, végül pedig kibújik belőle a kifejlett rovar. Teljes átalakulással fejlődik például a lepke, a katica, a méh és a légy. A szöcskének nincs bábállapota: a petéből a szüleihez hasonló, de szárnyatlan lárva kel ki, amely többször vedlik, és fokozatosan nő meg, ez a báb nélküli átalakulás.",
+   "example": "Kövessük egy katica életét! A nőstény sárga petéit egy levéltetvekkel teli levélre rakja. A petékből sötét, narancsfoltos lárvák kelnek ki, amelyek maguk is falják a levéltetveket. Néhány hét múlva bebábozódnak, és a bábból kibújik a piros, pettyes katica.",
+   "didYouKnow": "A bábban a hernyó testének nagy része szinte péppé bomlik, és ebből épül fel újra a lepke teste a szárnyakkal, a csápokkal és a hosszú szívókával.",
+   "takeaways": [
+    "Teljes átalakulás: pete → lárva → báb → kifejlett rovar.",
+    "A lepke lárvája a hernyó.",
+    "A szöcske báb nélkül, vedlésekkel fejlődik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b06_q1",
+     "question": "Melyik a teljes átalakulás helyes sorrendje?",
+     "options": [
+      "pete, báb, lárva, kifejlett rovar",
+      "lárva, pete, báb, kifejlett rovar",
+      "báb, pete, lárva, kifejlett rovar",
+      "pete, lárva, báb, kifejlett rovar"
+     ],
+     "answer": 3,
+     "explanation": "A petéből lárva kel ki, a lárva bebábozódik, és a bábból bújik elő a kifejlett rovar."
+    },
+    {
+     "id": "ani_b06_q2",
+     "question": "A réten egy kicsi, szárnyatlan szöcskét látsz, amely egészen hasonlít a felnőttekre. Mi lesz belőle?",
+     "options": [
+      "bebábozódik, és lepke bújik ki belőle",
+      "vedlésekkel nő, és kifejlett szöcske lesz",
+      "hernyó lesz belőle, majd bebábozódik",
+      "petét rak, és ettől kezdve nem nő tovább"
+     ],
+     "answer": 1,
+     "explanation": "A szöcskének nincs bábállapota: a lárva többször vedlik, közben nő, és kifejlett szöcske lesz belőle."
+    }
+   ]
+  },
+  {
+   "id": "ani_b07",
+   "pack": 0,
+   "title": "A madárvonulás",
+   "summary": "Sok madárfaj ősszel melegebb vidékre költözik, tavasszal pedig visszatér oda, ahol fészkel.",
+   "everyday": "Kora ősszel a villanydrótokon sorban ülő fecskéket láthatsz, mintha gyűlésre jöttek volna össze. Néhány nap múlva eltűnnek, és csak tavasszal térnek vissza. A gólyafészek is üres marad egész télen.",
+   "explanation": "A vonuló madarak azért költöznek el ősszel, mert télen nálunk nem találnának elég táplálékot: eltűnnek a rovarok, befagynak a vizek. A fehér gólya és a füsti fecske Afrikába repül, sokszor több ezer kilométert megtéve. Tavasszal visszatérnek, és gyakran ugyanabban a fészekben költenek. Útközben nappal a Nap állása, éjjel a csillagok szerint tájékozódnak, és érzékelik a Föld mágneses terét is, mintha beépített iránytűjük lenne. A folyók, a hegyláncok és a tengerpartok is segítenek nekik. Vannak állandó madaraink is, például a széncinege és a házi veréb, amelyek egész évben itt maradnak.",
+   "example": "Számoljunk! Egy Magyarországon fészkelő gólya Dél-Afrikáig akár 10 000 kilométert is repülhet. Ha naponta 200 kilométert tesz meg, akkor 10 000 : 200 = 50 napig tart az út, ez majdnem két hónap.",
+   "didYouKnow": "A sarki csér a vonulás bajnoka: az északi sarkvidéktől az Antarktiszig repül és vissza, így egy év alatt akár 70 000 kilométernél is többet tesz meg. Mindkét helyen a nyarat tölti, amikor ott szinte le sem megy a Nap.",
+   "takeaways": [
+    "A vonuló madarak ősszel délre költöznek, tavasszal visszatérnek.",
+    "A Nap, a csillagok és a Föld mágneses tere szerint tájékozódnak.",
+    "A sarki csér vonulási útja a leghosszabb ismert madárvonulás."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b07_q1",
+     "question": "Miért költözik el ősszel a füsti fecske?",
+     "options": [
+      "mert télen nem találna elég rovart",
+      "mert a tolla nem bírja a havat",
+      "mert Afrikában épít új fészket",
+      "mert ősszel vedlenie kell"
+     ],
+     "answer": 0,
+     "explanation": "A fecske repülő rovarokkal táplálkozik, ezek télen eltűnnek, ezért a madár délre vonul."
+    },
+    {
+     "id": "ani_b07_q2",
+     "question": "Egy borús éjszakán a felhők eltakarják a csillagokat. Mi segíthet ekkor is a vonuló madárnak, hogy jó irányba repüljön?",
+     "options": [
+      "a Föld mágneses tere",
+      "a Hold fénye",
+      "a többi madár éneke",
+      "a városok fényei"
+     ],
+     "answer": 0,
+     "explanation": "A madarak érzékelik a Föld mágneses terét, így felhős időben is tartani tudják az irányt."
+    }
+   ]
+  },
+  {
+   "id": "ani_b08",
+   "pack": 0,
+   "title": "Téli álom, téli pihenés",
+   "summary": "Egyes állatok téli álommal vagy téli pihenéssel vészelik át a hideg, táplálékszegény hónapokat.",
+   "everyday": "Ősszel a kert végében, egy halom avar alatt talán egy sün készíti a téli fészkét. Tavaszig alig mozdul majd, és ha tél közepén megzavarod, nagy bajba kerülhet.",
+   "explanation": "A téli álmot alvó állatok, például a sün, a denevér és a mormota, ősszel sok zsírt raktároznak el. Téli álom közben testhőmérsékletük nagyon lecsökken, szívük lassan ver, ritkán lélegeznek. Így nagyon kevés energiát használnak, és tavaszig a zsírtartalékukból élnek. A barna medve téli pihenést tart: a barlangjában alszik, de testhőmérséklete csak kissé csökken, ezért könnyebben felébred. A mókus nem alszik téli álmot: ősszel makkot és diót rejteget el, és télen a készleteiből él. Ha egy téli álmot alvó állatot felébresztünk, a felmelegedéshez sok energiát használ el, és ez hiányozhat neki a tél végén.",
+   "example": "Hasonlítsuk össze! Egy nyári éjszakán a sün testhőmérséklete körülbelül 35 fok, a szíve percenként körülbelül 190-et ver. Téli álomban a testhője néhány fokra, a szívverése percenként körülbelül 20-ra csökken. Mivel 190 : 20 = 9,5, a szíve majdnem tízszer lassabban ver.",
+   "didYouKnow": "A mókus télen nem talál meg minden elrejtett makkot és diót. Ezekből tavasszal új fák csírázhatnak ki, így a mókus akaratlanul is erdőt telepít.",
+   "takeaways": [
+    "Téli álmot alszik a sün, a denevér és a mormota.",
+    "A medve téli pihenést tart, könnyebben felébred.",
+    "A téli álmot alvó állatot nem szabad felébreszteni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b08_q1",
+     "question": "Melyik állat gyűjt téli készletet, ahelyett hogy téli álmot aludna?",
+     "options": [
+      "a sün",
+      "a denevér",
+      "a mókus",
+      "a mormota"
+     ],
+     "answer": 2,
+     "explanation": "A mókus ősszel makkot és diót rejteget el, és télen ebből él, nem alszik téli álmot."
+    },
+    {
+     "id": "ani_b08_q2",
+     "question": "Januárban a kerti farakás alatt egy összegömbölyödött, alvó sünt találsz. Mi a helyes teendő?",
+     "options": [
+      "beviszed a meleg szobába",
+      "felébreszted, és megeteted",
+      "visszatakarod, és nyugton hagyod",
+      "áttelepíted egy másik kertbe"
+     ],
+     "answer": 2,
+     "explanation": "A felébredés sok energiát emészt fel, ami a sünnek tavaszig hiányozhat, ezért hagyd békén."
+    }
+   ]
+  },
+  {
+   "id": "ani_b09",
+   "pack": 0,
+   "title": "Álcázás és rejtőzködés",
+   "summary": "Sok állat színével vagy alakjával beleolvad a környezetébe, mások éppen feltűnő színükkel figyelmeztetnek.",
+   "everyday": "Bújócskánál az nyer, akit a legnehezebb észrevenni. Ha zöld pólóban bújsz a bokrok közé, sokkal nehezebb megtalálni, mint piros kabátban. Az állatok egy része egész életében ilyen bújócskát játszik.",
+   "explanation": "A rejtőszín beleolvad a környezetbe, így az állatot nehezebb észrevenni. A hermelin bundája nyáron barna, a havas vidékeken télen hófehérre vált, csak a farka vége marad fekete. A botsáska száraz ágacskára, a levélrovar falevélre hasonlít. A kaméleonok és a polipok meg tudják változtatni a színüket. Más állatok éppen feltűnőek: a darázs sárga-fekete csíkjai azt üzenik, hogy ne bántsd, mert csíp, ez a figyelmeztető szín. Egyes ártalmatlan állatok, például a zengőlegyek, utánozzák a darazsak színét, így a madarak őket is elkerülik.",
+   "example": "Miért jó a hermelinnek a színváltás? Nyáron a barna bunda beleolvad a földbe és a száraz fűbe. Télen a havas tájon egy barna állat messziről látszana, a fehér viszont szinte láthatatlan. Így a hermelin a ragadozók elől is jobban elbújik, és a zsákmányát is észrevétlenül közelítheti meg.",
+   "didYouKnow": "A zengőlegyek sárga-fekete csíkosak, mint a darazsak, de nincs fullánkjuk, és nem csípnek. A virágok fölött egy helyben is meg tudnak állni a levegőben, mintha lebegnének.",
+   "takeaways": [
+    "A rejtőszín beleolvad a környezetbe.",
+    "A figyelmeztető szín azt üzeni: veszélyes vagyok.",
+    "Ártalmatlan állatok is utánozhatják a veszélyesek színét."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b09_q1",
+     "question": "Milyen színű télen a hermelin bundája a havas vidékeken?",
+     "options": [
+      "barna, csak a hasa fehér",
+      "fehér, csak a farka vége fekete",
+      "fekete, fehér foltokkal",
+      "vöröses, a farka vége fehér"
+     ],
+     "answer": 1,
+     "explanation": "A hermelin télen hófehérre vált, így beleolvad a hóba, csak a farka vége marad fekete."
+    },
+    {
+     "id": "ani_b09_q2",
+     "question": "Egy virág fölött sárga-fekete csíkos rovar lebeg egy helyben, és kiderül, hogy nincs fullánkja. Mi lehet ez?",
+     "options": [
+      "egy dühös, támadó darázs",
+      "egy darazsat utánzó zengőlégy",
+      "egy rejtőszínű botsáska",
+      "egy színét váltó kaméleon"
+     ],
+     "answer": 1,
+     "explanation": "A zengőlégy ártalmatlan, de darázsszerű színe miatt a madarak elkerülik; jellemző rá a lebegő repülés."
+    }
+   ]
+  },
+  {
+   "id": "ani_b10",
+   "pack": 0,
+   "title": "Hogyan beszélgetnek az állatok?",
+   "summary": "Az állatok hangokkal, mozdulatokkal, színekkel és illatokkal is üzennek egymásnak.",
+   "everyday": "Amikor hazaérsz, a kutyád csóválja a farkát, és körülötted ugrál. Nem mond egy szót sem, mégis pontosan érted: örül neked. Az állatok így is beszélgetnek.",
+   "explanation": "A háziméhek tánccal jelzik társaiknak, hol van táplálék. Ha a virágok közel vannak, körbe táncolnak; ha messze, riszáló táncot járnak, amelynek iránya a táplálék irányát, hossza a távolságot mutatja. A farkasok üvöltéssel tartják a kapcsolatot a falka tagjai között, és jelzik a többi falkának, hogy a terület foglalt. A púpos bálnák hímjei hosszú, ismétlődő énekeket adnak elő, amelyek a víz alatt nagyon messzire hallatszanak. Sok emlős illatjelekkel jelöli meg a területét. A kutya testbeszéde is sokat elárul: a lelapított fül és a behúzott farok félelmet jelez.",
+   "example": "Fejtsük meg egy kutya üzenetét! Lelapított fül, behúzott farok, elfordított tekintet: fél, és nyugalmat szeretne. Merev test, felborzolt szőr, kivillantott fogak: figyelmeztet, hogy ne menj közelebb. Laza test, csóváló farok, mellső lábait lerakja, a hátsó felét feltartja: játszani hív.",
+   "didYouKnow": "A méhek a riszáló tánc irányát a Nap helyzetéhez igazítják. Ha a tánc a függőleges lépen egyenesen felfelé mutat, az azt jelenti: a virágok a Nap irányában vannak.",
+   "takeaways": [
+    "A méhek tánccal mutatják meg a táplálék helyét.",
+    "A farkasok üvöltéssel tartják a kapcsolatot.",
+    "A testbeszéd is üzenet: fül, farok, testtartás."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b10_q1",
+     "question": "Mit jeleznek a méhek a riszáló tánccal?",
+     "options": [
+      "hogy hamarosan esni fog az eső",
+      "merre és milyen messze van a táplálék",
+      "hogy megérkezett az új királynő",
+      "hány méh él a kaptárban"
+     ],
+     "answer": 1,
+     "explanation": "A riszáló tánc iránya és hossza megmutatja a társaknak, merre és milyen messze vannak a virágok."
+    },
+    {
+     "id": "ani_b10_q2",
+     "question": "Az utcán egy idegen kutya lelapított füllel, behúzott farokkal hátrál előled. Mit tegyél?",
+     "options": [
+      "fuss oda, és simogasd meg",
+      "ne közeledj hozzá, hagyd békén",
+      "nézz mélyen a szemébe",
+      "kiabálj rá, hogy menjen el"
+     ],
+     "answer": 1,
+     "explanation": "A kutya fél; ha nem zavarod, megnyugszik, a közeledés viszont arra késztetheti, hogy védekezzen."
+    }
+   ]
+  },
+  {
+   "id": "ani_b11",
+   "pack": 0,
+   "title": "Ragadozók és növényevők",
+   "summary": "A ragadozók más állatokat ejtenek el, a növényevők növényekkel táplálkoznak, és ez a fogaikon és a szemük helyzetén is meglátszik.",
+   "everyday": "Ha a macskád ásít, megláthatod a hosszú, hegyes szemfogait. Egy nyúl vagy egy tehén szájában viszont széles, lapos fogak sorakoznak. A fogakból kiderül, mit eszik egy állat.",
+   "explanation": "A ragadozók, például a farkas és a macska, hosszú, hegyes szemfogakkal ragadják meg a zsákmányt, éles tépőfogaik pedig ollóként vágják a húst. A növényevők, például a ló, a tehén és a szarvas, széles, lapos őrlőfogakkal morzsolják szét a füvet és a leveleket. A ragadozók szeme általában előre néz: a két szem nagyjából ugyanazt látja, így pontosan meg tudják becsülni, milyen messze van a zsákmány. A növényevők szeme sokszor a fej két oldalán ül, így szinte körben látnak, és messziről észreveszik a közeledő ragadozót. A mindenevők, például a vaddisznó, a medve és az ember, növényi és állati táplálékot is esznek.",
+   "example": "Nézzünk meg két koponyát! Az egyikben hosszú szemfogak és éles, csipkés zápfogak vannak, a szemgödrök előre néznek: ez egy ragadozó, például róka koponyája. A másikban nincsenek hosszú szemfogak, a zápfogak lapos felszínűek, a szemgödrök oldalra néznek: ez egy növényevő, például őz koponyája.",
+   "didYouKnow": "A nyúl szeme annyira oldalt ül, hogy szinte a háta mögé is lát anélkül, hogy elfordítaná a fejét.",
+   "takeaways": [
+    "Ragadozó: hegyes szemfogak, tépőfogak, előre néző szem.",
+    "Növényevő: lapos őrlőfogak, oldalt álló szem.",
+    "Előre néző szem: jó távolságbecslés; oldalt álló: széles kilátás."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b11_q1",
+     "question": "Milyen fogakkal morzsolják szét a füvet a növényevők?",
+     "options": [
+      "hosszú, hegyes szemfogakkal",
+      "széles, lapos őrlőfogakkal",
+      "éles, csipkés tépőfogakkal",
+      "vékony, tűszerű fogakkal"
+     ],
+     "answer": 1,
+     "explanation": "A növényevők lapos őrlőfogai malomkőként őrlik szét a kemény növényi részeket."
+    },
+    {
+     "id": "ani_b11_q2",
+     "question": "Egy ismeretlen emlős két szeme előre néz, a szemfogai pedig hosszúak és hegyesek. Mivel táplálkozik valószínűleg?",
+     "options": [
+      "fűvel és levelekkel",
+      "fák kérgével",
+      "más állatok húsával",
+      "virágok nektárjával"
+     ],
+     "answer": 2,
+     "explanation": "Az előre néző szem és a hegyes szemfogak a ragadozókra jellemzők, akik zsákmányt ejtenek."
+    }
+   ]
+  },
+  {
+   "id": "ani_b12",
+   "pack": 0,
+   "title": "Állati rekordok",
+   "summary": "Az állatvilágban szédítő csúcstartók élnek: a leggyorsabb futó, a leggyorsabb repülő, a legnagyobb és a legmagasabb állat.",
+   "everyday": "Az iskolai futóversenyen az nyer, aki a leggyorsabb. Ha az állatok is versenyeznének, a szárazföldön a gepárd mindenkit lehagyna, a levegőben azonban egy madár még nála is sokkal gyorsabb lenne.",
+   "explanation": "A gepárd a leggyorsabb szárazföldi állat: rövid távon óránként körülbelül 100 kilométeres sebességre is képes, de csak néhány száz méteren át bírja. A vándorsólyom zuhanórepülésben óránként több mint 300 kilométeres sebességet is elérhet, ennél gyorsabb állatot nem ismerünk. A kék bálna a legnagyobb állat, amelyről tudunk, még a legnagyobb dinoszauruszoknál is nehezebb: körülbelül 30 méter hosszúra nőhet, tömege 150 tonnánál is több lehet. A zsiráf a legmagasabb állat, a hímek fejükkel 5 méternél is magasabbra érnek. A hosszú nyak segít neki elérni a fák magasan lévő leveleit.",
+   "example": "Számoljunk! A gepárd óránként körülbelül 100 kilométert fut, a zuhanó vándorsólyom óránként 300 kilométernél is többet tesz meg. Mivel 300 : 100 = 3, a zuhanó sólyom legalább háromszor olyan gyors, mint a vágtató gepárd. Egy autó az autópályán óránként 130 kilométerrel halad, a sólyom ennek is több mint kétszeresével száguld.",
+   "didYouKnow": "A zsiráfnak ugyanannyi, vagyis hét nyakcsigolyája van, mint az embernek, csak az övéi sokkal hosszabbak.",
+   "takeaways": [
+    "Leggyorsabb szárazföldi állat: a gepárd.",
+    "Zuhanórepülésben a vándorsólyom a leggyorsabb.",
+    "Legnagyobb a kék bálna, legmagasabb a zsiráf."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b12_q1",
+     "question": "Melyik a leggyorsabb szárazföldi állat?",
+     "options": [
+      "az oroszlán",
+      "a ló",
+      "a strucc",
+      "a gepárd"
+     ],
+     "answer": 3,
+     "explanation": "A gepárd rövid távon óránként körülbelül 100 kilométerrel fut, ez szárazföldi csúcs."
+    },
+    {
+     "id": "ani_b12_q2",
+     "question": "Egy természetfilmben egy madár behúzott szárnyakkal, villámgyorsan zuhan a magasból egy galambra. Melyik csúcstartót láthatod?",
+     "options": [
+      "a fehér gólyát",
+      "a házi verebet",
+      "a vándorsólymot",
+      "a széncinegét"
+     ],
+     "answer": 2,
+     "explanation": "A vándorsólyom zuhanórepülésben óránként több mint 300 kilométerrel csap le, ennél gyorsabb állatot nem ismerünk."
+    }
+   ]
+  },
+  {
+   "id": "ani_b13",
+   "pack": 0,
+   "title": "Bálnák és delfinek",
+   "summary": "A bálnák és a delfinek nem halak, hanem a tengerben élő emlősök.",
+   "everyday": "Ha láttál már delfint egy filmben, észrevehetted, hogy időnként a felszínre bukkan, és a feje tetején egy kis nyíláson át fújtat. Ilyenkor levegőt vesz, mert ugyanúgy tüdővel lélegzik, mint te.",
+   "explanation": "A bálnák és a delfinek emlősök: tüdővel lélegeznek, testhőmérsékletük állandó, kicsinyeiket megszülik és tejjel táplálják. Levegőért fel kell jönniük a felszínre, ahol a fejük tetején lévő légzőnyíláson át lélegeznek. Bőrük alatt vastag zsírréteg tartja őket melegen a hideg vízben. A delfinek visszhanggal tájékozódnak: kattogó hangokat adnak ki, amelyek visszaverődnek a halakról és a tárgyakról, így a zavaros vízben is pontosan tudják, mi van körülöttük. Csoportban élnek, együtt vadásznak, és nagyon okos, tanulékony állatok.",
+   "example": "Hogyan különböztetheted meg a delfint a cápától? Nézd meg a farkát! A cápa farokúszója függőlegesen áll, és oldalra csapkod, a delfiné vízszintes, és fel-le mozog. Ráadásul a cápa hal, kopoltyúval lélegzik, a delfinnek viszont fel kell jönnie levegőért.",
+   "didYouKnow": "A delfinek alvás közben sem merülnek teljesen álomba: agyuknak egyszerre csak az egyik fele pihen, a másik figyel, és gondoskodik a levegővételről.",
+   "takeaways": [
+    "A bálna és a delfin emlős, tüdővel lélegzik.",
+    "A légzőnyíláson át vesznek levegőt a felszínen.",
+    "A delfinek visszhanggal tájékozódnak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_b13_q1",
+     "question": "Hol vesznek levegőt a bálnák és a delfinek?",
+     "options": [
+      "a víz alatt, a kopoltyújukon át",
+      "a fejük tetején lévő légzőnyíláson át",
+      "a bőrükön keresztül, a víz alatt",
+      "a farokúszójuk tövénél lévő nyíláson"
+     ],
+     "answer": 1,
+     "explanation": "A bálnák és a delfinek tüdővel lélegeznek, és a felszínen a fejük tetején lévő légzőnyíláson át vesznek levegőt."
+    },
+    {
+     "id": "ani_b13_q2",
+     "question": "Egy búvár a zavaros vízben semmit sem lát, a delfin mégis pontosan megtalálja a halakat. Hogyan?",
+     "options": [
+      "a halak szagát érzi a levegőben",
+      "hangot ad ki, és figyeli a visszhangját",
+      "a halak világítanak a sötétben",
+      "a csillagok fényénél tájékozódik"
+     ],
+     "answer": 1,
+     "explanation": "A delfin kattogó hangjai visszaverődnek a halakról, és a visszhangból megtudja, hol vannak."
+    }
+   ]
+  },
+  {
+   "id": "ani_b14",
+   "pack": 0,
+   "title": "Élet a mélytengerben",
+   "summary": "A tenger mélyén örök sötétség, hideg és óriási nyomás uralkodik, mégis különös élőlények élnek ott.",
+   "everyday": "Amikor a medence aljára merülsz, érzed, ahogy a víz nyomja a füledet, pedig csak két-három méter mélyen vagy. Képzeld el, mekkora a nyomás több ezer méter mélyen!",
+   "explanation": "Körülbelül 200 méter mélység alatt már alig jut le napfény, 1000 méter alatt pedig teljes a sötétség. A mélyben a víz hideg, mindössze néhány fokos. A víz súlya hatalmas nyomással nehezedik az élőlényekre: minden 10 méter mélység körülbelül egy légkörnyi nyomással növeli. Mivel nincs fény, növények sem élnek odalent, az állatok egymásból vagy a felülről lehulló élőlénymaradványokból táplálkoznak. Sok mélytengeri állat maga állít elő fényt: világít, hogy zsákmányt csalogasson, párt találjon, vagy megzavarja a ragadozót. A mélytengeri horgászhal fején egy nyúlvány lóg, amelynek a vége világít, mint egy csali: a kis halak odaúsznak, a horgászhal pedig bekapja őket.",
+   "example": "Számoljuk ki a nyomást! A felszínen 1 légkörnyi nyomás van, és minden 10 méter mélység további 1 légkörnyit ad hozzá. 4000 méter mélyen ez 4000 : 10 = 400 légkörnyi többletet jelent. Odalent tehát körülbelül 400-szor akkora nyomás nehezedik minden testrészre, mint a felszínen.",
+   "didYouKnow": "A mélytenger a Föld legkevésbé ismert része: a Hold felszínéről részletesebb térképünk van, mint az óceánok aljzatának nagy részéről. A kutatók szinte minden mélytengeri expedíción új fajokat fedeznek fel.",
+   "takeaways": [
+    "A mélytengerben sötét, hideg és hatalmas nyomás van.",
+    "Sok mélytengeri állat maga világít.",
+    "A horgászhal világító csalival vadászik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b14_q1",
+     "question": "Mire használja a mélytengeri horgászhal a fején lévő világító nyúlványt?",
+     "options": [
+      "utat világít vele a sötétben",
+      "melegen tartja vele a testét",
+      "elriasztja vele a cápákat",
+      "zsákmányt csalogat vele"
+     ],
+     "answer": 3,
+     "explanation": "A világító csali odavonzza a kis halakat, a horgászhal pedig hirtelen bekapja őket."
+    },
+    {
+     "id": "ani_b14_q2",
+     "question": "Egy kutató tengeralattjáró 3000 méter mélyre merül. Miért nem lát odalent egyetlen növényt sem?",
+     "options": [
+      "mert túl sós ott a víz",
+      "mert a halak mind lelegelik",
+      "mert oda nem jut le napfény",
+      "mert túl meleg ott a víz"
+     ],
+     "answer": 2,
+     "explanation": "A növényeknek fényre van szükségük a táplálékuk előállításához, a mélybe pedig nem jut le a napfény."
+    }
+   ]
+  },
+  {
+   "id": "ani_b15",
+   "pack": 0,
+   "title": "Az esőerdő állatai",
+   "summary": "A trópusi esőerdő a Föld egyik legfajgazdagabb élőhelye, ahol az állatok az erdő különböző szintjein élnek.",
+   "everyday": "Képzeld el, hogy egy meleg, párás üvegházban állsz, ahol minden csupa zöld, és folyamatosan csöpög a víz a levelekről. Valahol fent majmok kiabálnak, madarak rikoltanak. Ilyen egy trópusi esőerdő.",
+   "explanation": "Az esőerdők az Egyenlítő környékén találhatók, ahol egész évben meleg van, és szinte naponta esik. Az erdőnek több szintje van: a félhomályos talajszint, fölötte a cserjék és fiatal fák, majd a sűrű lombkorona, ahol rengeteg állat él, és legfelül egy-egy kimagasló óriásfa. A lajhár a lombkoronában él, az ágakról lecsüngve, és nagyon lassan mozog, mert a levelekből kevés energiát nyer. A tukán hatalmas, színes csőre könnyű, mert belül szivacsos szerkezetű. A nyílméregbékák élénk színe figyelmeztet: a bőrük mérgező. A szárazföldi állat- és növényfajok nagy része esőerdőkben él, pedig ezek a szárazföldnek csak kis részét borítják.",
+   "example": "Mennyire lassú a lajhár? Tegyük fel, hogy percenként 4 métert halad. Egy 100 méteres futópályán így 100 : 4 = 25 percig tartana végigmennie. Te ugyanezt a távot futva körülbelül 20 másodperc alatt teszed meg.",
+   "didYouKnow": "A lajhár olyan keveset mozog, hogy a bundájában apró zöld algák nőnek. Ettől zöldes színű lesz, ami még jobban elrejti a lombok között.",
+   "takeaways": [
+    "Az esőerdőben egész évben meleg van, és sokat esik.",
+    "Sok állat a lombkoronaszintben él.",
+    "A nyílméregbéka élénk színe figyelmeztet: mérgező."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b15_q1",
+     "question": "Miért mozog olyan lassan a lajhár?",
+     "options": [
+      "mert nagyon nehéz és vizes a bundája",
+      "mert a lábai rövidek és gyengék",
+      "mert a levelekből kevés energiát nyer",
+      "mert fél a lombkorona magasától"
+     ],
+     "answer": 2,
+     "explanation": "A lajhár levelekkel táplálkozik, ezekből kevés energiát nyer, ezért takarékosan, lassan mozog."
+    },
+    {
+     "id": "ani_b15_q2",
+     "question": "Egy esőerdei túrán egy élénk kék, apró békát látsz egy levélen. Mit érdemes tenned?",
+     "options": [
+      "megfogod, mert a kis békák ártalmatlanok",
+      "nem nyúlsz hozzá, mert mérgező lehet",
+      "megsimogatod, mert barátságos a színe",
+      "hazaviszed, mert ritka állat"
+     ],
+     "answer": 1,
+     "explanation": "A nyílméregbékáknál az élénk szín azt jelzi, hogy a bőrük mérgező, ezért nem szabad megérinteni."
+    }
+   ]
+  },
+  {
+   "id": "ani_b16",
+   "pack": 0,
+   "title": "A szavanna nagyvadjai",
+   "summary": "Az afrikai szavanna füves, ritkás fákkal tarkított síkság, ahol oroszlánok, elefántok, zsiráfok és hatalmas gnúcsordák élnek.",
+   "everyday": "Ha láttál már természetfilmet Afrikáról, emlékezhetsz a végtelen, sárgás fűtengerre, egy-egy esernyő alakú akácfára és a vízlyuk körül gyülekező állatokra. Ez a szavanna.",
+   "explanation": "A szavannán két évszak váltja egymást: az esős évszakban kizöldül a fű, a száraz évszakban kiszárad a táj, és kevés a víz. A gnúk és a zebrák hatalmas csordákban vándorolnak az esők nyomában, mindig oda, ahol friss fű nő. Az oroszlán a többi nagymacskával ellentétben csoportban, falkában él, és a vadászatot főleg a nőstények végzik, együttműködve. Az afrikai elefánt a legnagyobb szárazföldi állat: ormányával szagol, iszik, eszik, és a társait is megérinti vele. A zsiráf a fák magas ágairól, hosszú nyelvével tépi le a leveleket.",
+   "example": "Kövessük a gnúk egy évét! Kelet-Afrikában több mint egymillió gnú vándorol egy hatalmas körben. Az esős évszakban a friss füvű déli síkságon születnek meg a borjak, a száraz évszakban a csordák északra húzódnak, ahol még van fű és víz. Útközben folyókon kell átkelniük, ahol krokodilok lesnek rájuk.",
+   "didYouKnow": "A gnúborjak néhány perccel a születésük után már lábra állnak, és hamarosan együtt futnak a csordával.",
+   "takeaways": [
+    "A szavannán esős és száraz évszak váltakozik.",
+    "Az oroszlánok falkában élnek, főleg a nőstények vadásznak.",
+    "A gnúk és a zebrák a friss fű nyomában vándorolnak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b16_q1",
+     "question": "Az oroszlánfalkában kik végzik főleg a vadászatot?",
+     "options": [
+      "a hímek",
+      "a kölykök",
+      "a nőstények",
+      "az idős állatok"
+     ],
+     "answer": 2,
+     "explanation": "Az oroszlánfalkában főleg a nőstények vadásznak, gyakran együttműködve."
+    },
+    {
+     "id": "ani_b16_q2",
+     "question": "A száraz évszak beköszöntével kiszárad a fű a szavanna egyik részén. Mit tesznek a gnúcsordák?",
+     "options": [
+      "téli álomba merülnek a fák árnyékában",
+      "elvándorolnak oda, ahol még van fű és víz",
+      "áttérnek a húsevésre, amíg nincs fű",
+      "beássák magukat a földbe, és alszanak"
+     ],
+     "answer": 1,
+     "explanation": "A gnúk a friss fű és a víz nyomában vándorolnak, ezért a szárazság elől elköltöznek."
+    }
+   ]
+  },
+  {
+   "id": "ani_b17",
+   "pack": 0,
+   "title": "A sarkvidékek állatai",
+   "summary": "A jegesmedve az Északi-sarkvidéken él, a pingvinek pedig a Föld déli felén, ezért a természetben sosem találkoznak.",
+   "everyday": "A téli képeslapokon gyakran együtt látod a jegesmedvét és a pingvint a havas tájon. Kedves kép, de a valóságban nem fordulhat elő: a Föld két ellentétes végén élnek.",
+   "explanation": "Az Északi-sarkvidék közepe befagyott tenger, itt él a jegesmedve, a rozmár és a sarki róka. A jegesmedvét vastag zsírréteg és sűrű bunda védi a hidegtől, kitűnően úszik, és főleg fókákra vadászik a jégen. Az Antarktiszon és környékén több pingvinfaj is él, ezeket vastag zsírréteg és sűrű, egymásra boruló tollazat óvja. A pingvinek nem repülnek, de a vízben szárnyukkal szinte repülnek, így fogják a halakat. A császárpingvin a legnagyobb pingvin, tojását a hím költi ki a lábán, egy meleg bőrredő alatt, a leghidegebb téli hónapokban. Nagy hidegben a pingvinek szorosan összebújnak, és felváltva állnak a csoport szélén, ahol a legerősebb a szél.",
+   "example": "Miért bújnak össze a pingvinek? Egy magányos pingvint minden oldalról éri a jeges szél. Ha sokan összebújnak, mindegyiknek csak egy kis része fordul kifelé, és a szomszédok teste is melegíti. A szélen állók időnként beljebb kerülnek, a bentiek kijjebb, így mindenki sorra kerül.",
+   "didYouKnow": "A jegesmedve bundája fehérnek látszik, pedig a szőrszálai átlátszók, a bőre pedig fekete. Fehérnek csak a szőrszálakról visszaverődő fény miatt látjuk.",
+   "takeaways": [
+    "Jegesmedve északon, pingvin délen: sosem találkoznak.",
+    "Zsírréteg, sűrű bunda és tollazat véd a hidegtől.",
+    "A császárpingvin hím a lábán költi ki a tojást."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b17_q1",
+     "question": "Hol él a jegesmedve?",
+     "options": [
+      "az Antarktiszon",
+      "a Szaharában",
+      "az Északi-sarkvidéken",
+      "az Alpokban"
+     ],
+     "answer": 2,
+     "explanation": "A jegesmedve az Északi-sarkvidéken él, a pingvinek pedig a Föld déli részén."
+    },
+    {
+     "id": "ani_b17_q2",
+     "question": "Egy rajzfilmben a jegesmedve egy pingvinnel barátkozik a jégen. Mi a hiba ebben a jelenetben?",
+     "options": [
+      "a jegesmedve nem tud a jégen járni",
+      "a két állat a Föld ellentétes végein él",
+      "a pingvinek nem bírják a hideg időt",
+      "a jegesmedve csak az erdőkben él"
+     ],
+     "answer": 1,
+     "explanation": "A jegesmedve az Északi-sarkvidéken, a pingvinek a Föld déli felén élnek, így a természetben sosem találkoznak."
+    }
+   ]
+  },
+  {
+   "id": "ani_b18",
+   "pack": 0,
+   "title": "A sivatag túlélői",
+   "summary": "A sivatagi állatok a hőséghez és a vízhiányhoz alkalmazkodtak: takarékosan bánnak a vízzel, és sokan csak éjjel mozognak.",
+   "everyday": "Egy kánikulai nyári napon te is árnyékba húzódsz, sokat iszol, és délben nincs kedved futkározni. A sivatagi állatok ugyanígy tesznek, csak sokkal ügyesebben, hiszen náluk napokig, hetekig sincs víz.",
+   "explanation": "A sivatagban nappal tűz a nap, éjjel viszont erősen lehűl a levegő, és nagyon kevés az eső. Sok sivatagi állat éjszakai életmódot folytat: nappal üregben, a homok alatt pihen, és csak a hűvös éjszakában indul táplálékot keresni. A teve sokáig kibírja víz nélkül, púpjában pedig zsírt raktároz, nem vizet, és ebből a tartalékból él, ha nincs mit ennie. A fennek, vagyis a sivatagi róka hatalmas füle segít leadni a test fölösleges melegét, és a homok alatt mozgó zsákmány neszét is meghallja vele. A sivatagi állatok nagyon takarékosan bánnak a vízzel: sokan alig izzadnak, és a vizet nagyrészt a táplálékukból nyerik.",
+   "example": "Miért jó a hatalmas fül a sivatagban? A fülben sok vékony ér fut, és a nagy felületen át a vér meleget ad le a levegőnek, mint egy hűtő. Hasonlítsd össze a sarki rókával: annak kicsi, kerek füle van, hogy minél kevesebb meleget veszítsen. A fül mérete tehát elárulja, hideg vagy meleg helyen él-e egy rókafaj.",
+   "didYouKnow": "Az észak-amerikai sivatagokban élő kengurupatkány akár egész életében sem iszik vizet. A szükséges vizet a megevett száraz magvakból nyeri.",
+   "takeaways": [
+    "Sok sivatagi állat éjjel tevékeny.",
+    "A teve púpja zsírt raktároz, nem vizet.",
+    "A fennek nagy füle hűti a testét."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b18_q1",
+     "question": "Mire jó a fennek, a sivatagi róka hatalmas füle?",
+     "options": [
+      "vizet gyűjt vele a reggeli harmatból",
+      "árnyékot tart vele a szemének",
+      "hőt ad le vele, és jól hall vele",
+      "a fülével ássa ki az üregét"
+     ],
+     "answer": 2,
+     "explanation": "A nagy fül hűti a fennek testét, és a homok alatti zsákmány neszét is meghallja vele."
+    },
+    {
+     "id": "ani_b18_q2",
+     "question": "Egy sivatagi kutató nappal alig lát állatot, reggelre viszont tele van nyomokkal a homok. Mi ennek az oka?",
+     "options": [
+      "éjjel a szél hordja oda a nyomokat",
+      "nappal minden állat elvándorol",
+      "sok állat csak a hűvös éjszakában jön elő",
+      "az állatok nappal a fák tetején ülnek"
+     ],
+     "answer": 2,
+     "explanation": "Sok sivatagi állat nappal üregben vészeli át a hőséget, és csak a hűvös éjszakában indul táplálékért."
+    }
+   ]
+  },
+  {
+   "id": "ani_b19",
+   "pack": 0,
+   "title": "A dinoszauruszok",
+   "summary": "A dinoszauruszok több mint 160 millió évig éltek a Földön, körülbelül 66 millió éve kihaltak, de leszármazottaik, a madarak ma is élnek.",
+   "everyday": "A múzeumban talán már láttál óriási dinoszauruszcsontvázat. Ezeket az állatokat ma már csak kővé vált csontjaikból, fogaikból, tojásaikból és lábnyomaikból ismerjük.",
+   "explanation": "Az első dinoszauruszok körülbelül 230 millió éve jelentek meg. Voltak köztük hatalmas, hosszú nyakú növényevők, mint a Diplodocus, és félelmetes ragadozók, mint a Tyrannosaurus rex. Körülbelül 66 millió éve egy hatalmas kisbolygó csapódott a Földbe, a felszálló por elsötétítette az eget, lehűlt az éghajlat, és a madarak őseit kivéve az összes dinoszaurusz kihalt. A madarak tehát a dinoszauruszok ma élő leszármazottai. A mai ember csak néhány százezer éve jelent meg, így az ember és a dinoszauruszok sosem éltek egy időben. Ismereteinket a kövületekből, vagyis a kővé vált maradványokból szerezzük.",
+   "example": "Számoljunk! A Stegosaurus körülbelül 150 millió éve élt, a Tyrannosaurus rex körülbelül 67 millió éve. Közöttük 150 − 67 = 83 millió év telt el. A Tyrannosaurus rex tőlünk körülbelül 67 millió évre van, tehát időben közelebb élt hozzánk, mint a Stegosaurushoz!",
+   "didYouKnow": "Magyarországon is találtak dinoszauruszokat. A Bakonyban, Iharkút közelében előkerült maradványok alapján írták le például a Hungarosaurust, egy páncélos növényevő dinoszauruszt.",
+   "takeaways": [
+    "Körülbelül 230 millió éve jelentek meg, 66 millió éve haltak ki.",
+    "A madarak a dinoszauruszok mai leszármazottai.",
+    "Ember és dinoszaurusz sosem élt egy időben."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b19_q1",
+     "question": "Melyik ma élő állatcsoport származik a dinoszauruszoktól?",
+     "options": [
+      "a halak",
+      "a rovarok",
+      "a madarak",
+      "a kétéltűek"
+     ],
+     "answer": 2,
+     "explanation": "A madarak a dinoszauruszok egyik csoportjából fejlődtek ki, ők a ma élő leszármazottaik."
+    },
+    {
+     "id": "ani_b19_q2",
+     "question": "Egy filmben ősemberek dárdával vadásznak egy Tyrannosaurusra. Miért nem történhetett ez meg a valóságban?",
+     "options": [
+      "mert a Tyrannosaurus növényevő volt",
+      "mert az ősemberek nem ismerték a dárdát",
+      "mert a Tyrannosaurus csak vízben élt",
+      "mert a dinoszauruszok jóval korábban kihaltak"
+     ],
+     "answer": 3,
+     "explanation": "A dinoszauruszok körülbelül 66 millió éve kihaltak, az emberek pedig sok millió évvel később jelentek meg."
+    }
+   ]
+  },
+  {
+   "id": "ani_b20",
+   "pack": 0,
+   "title": "Veszélyeztetett állatok",
+   "summary": "Sok állatfaj egyre fogy, de védett területekkel, tenyészprogramokkal és a mindennapi odafigyeléssel segíthetünk rajtuk.",
+   "everyday": "Az állatkertben sok kifutó mellett kis tábla jelzi, hogy az ott élő faj veszélyeztetett. Ilyen például az orangután vagy az afrikai elefánt. Ezekből az állatokból a vadonban egyre kevesebb van.",
+   "explanation": "Egy állatfaj akkor veszélyeztetett, ha olyan kevés példánya maradt, hogy a kihalás fenyegeti. A legnagyobb veszélyt az élőhelyek pusztulása jelenti: erdőket vágnak ki, mocsarakat csapolnak le, utakat és városokat építenek. Az orvvadászok tilosan ejtik el az állatokat, például az orrszarvúkat a szarvukért, az elefántokat az agyarukért. A szennyezés, például a tengerbe kerülő műanyag is sok állat életét veszélyezteti. A nemzeti parkokban és más védett területeken az állatok zavartalanul élhetnek. Az állatkertek tenyészprogramokban szaporítják a ritka fajokat, és néha vissza is telepítik őket a természetbe.",
+   "example": "Mit tehetsz te? Először: ne hagyj szemetet a természetben, és gyűjtsd külön a műanyagot, hogy ne kerüljön a vizekbe. Másodszor: nyaraláskor ne vásárolj védett állatból készült emléktárgyat, például korallt vagy teknőspáncélt. Harmadszor: ültess virágot a méheknek, tegyél ki madáritatót, és mesélj a barátaidnak is arról, amit az állatokról tanultál.",
+   "didYouKnow": "A Przewalski-ló a vadonból teljesen eltűnt, csak állatkertekben maradt fenn. Az onnan visszatelepített lovak ma ismét szabadon élnek Mongóliában, és a Hortobágyon is él belőlük egy több száz lóból álló ménes.",
+   "takeaways": [
+    "Fő veszélyek: élőhelypusztulás, orvvadászat, szennyezés.",
+    "Védett területek és tenyészprogramok segítenek.",
+    "Te is tehetsz: ne szemetelj, ültess virágot a méheknek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_b20_q1",
+     "question": "Mi jelenti a legnagyobb veszélyt sok állatfajra?",
+     "options": [
+      "a nyári zivatarok",
+      "a hosszú, hideg telek",
+      "az élőhelyük pusztulása",
+      "a természetes ellenségeik"
+     ],
+     "answer": 2,
+     "explanation": "Ha kivágják az erdőt vagy lecsapolják a mocsarat, az ott élő állatok elveszítik otthonukat és táplálékukat."
+    },
+    {
+     "id": "ani_b20_q2",
+     "question": "Egy tengerparti nyaraláson egy árus teknőspáncélból készült dobozt kínál. Mit érdemes tenned?",
+     "options": [
+      "megveszed, mert szép emlék lesz",
+      "megveszed, mert a teknős már úgysem él",
+      "nem veszed meg, így a teknősöket véded",
+      "kettőt veszel, hogy a barátodnak is jusson"
+     ],
+     "answer": 2,
+     "explanation": "Ha senki sem veszi meg az ilyen tárgyakat, az orvvadászoknak sem éri meg elejteni a védett állatokat."
+    }
+   ]
+  },
+  {
+   "id": "ani_r01",
+   "pack": 1,
+   "title": "A kutya, az ember legjobb barátja",
+   "summary": "A kutya a farkasból háziasított, első háziállatunk, és legfontosabb érzéke a kiváló szaglása.",
+   "everyday": "Ha sétáltatod a kutyádat, észreveheted, hogy minden fánál, kerítésnél megáll, és hosszan szimatol. Ő így olvassa el, kik jártak arra előtte: számára egy séta olyan, mint neked egy újság átlapozása.",
+   "explanation": "A kutyát legalább 15 000 évvel ezelőtt háziasították a farkasból, így ő az ember legrégebbi háziállata. A kutya orrában sokszor több szaglósejt van, mint az emberében, ezért olyan illatokat is megérez, amelyeket mi egyáltalán nem. A hallása is jobb a miénknél: a nagyon magas hangokat is meghallja, ezért működik a kutyasíp. A színeket viszont kevésbé látja, mint mi: főleg a kéket és a sárgát különbözteti meg. A kutyák csoportban élő, társas állatok, ezért fontos nekik a gazda közelsége és a közös játék.",
+   "example": "Hogyan dolgozik egy mentőkutya? Egy földrengés után a romok alatt rekedt ember nem látszik, és talán kiabálni sem tud. A kutya azonban megérzi a romok résein kiáramló illatát, és ugatással vagy kaparással jelzi a helyet. Így a mentők pontosan tudják, hol kell ásniuk.",
+   "didYouKnow": "Minden kutya orrának a mintázata egyedi, ugyanúgy, ahogy az embereknél az ujjlenyomat.",
+   "takeaways": [
+    "A kutyát a farkasból háziasították, ő a legrégebbi háziállat.",
+    "Legfontosabb érzéke a szaglás, a hallása is kiváló.",
+    "Társas állat, szüksége van a gazda közelségére."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r01_q1",
+     "question": "Melyik vadon élő állatból háziasították a kutyát?",
+     "options": [
+      "a rókából",
+      "a farkasból",
+      "a hiénából",
+      "a sakálból"
+     ],
+     "answer": 1,
+     "explanation": "A kutya a farkasból lett háziállat, legalább 15 000 évvel ezelőtt."
+    },
+    {
+     "id": "ani_r01_q2",
+     "question": "Egy mentőkutya a romok alatt rekedt embert keres. Melyik érzékére támaszkodik leginkább?",
+     "options": [
+      "a szaglására",
+      "a látására",
+      "az ízlelésére",
+      "a tapintására"
+     ],
+     "answer": 0,
+     "explanation": "A kutya szaglása sokkal jobb a miénknél, ezért a romok alatt rekedt ember illatát is megérzi."
+    }
+   ]
+  },
+  {
+   "id": "ani_r02",
+   "pack": 1,
+   "title": "A macska titkai",
+   "summary": "A macska ügyes, csendes vadász: bajusza tapogat, szeme a félhomályban is lát, és puhán, hangtalanul lopakodik.",
+   "everyday": "Esténként, amikor félhomály van a szobában, a macskád gond nélkül átsétál a bútorok között, te pedig belebotlasz a papucsodba. Ha zseblámpával rávilágítasz, a szeme zölden felragyog. Vajon miért?",
+   "explanation": "A macska szemének hátulsó részén egy fényvisszaverő réteg van, amely a beérkező fényt még egyszer átküldi a látósejteken. Ezért a macska a nagyon gyenge fényben is jól lát, és ezért világít a szeme a lámpa fényében. A bajusza érzékeny tapogatószőrökből áll: megérzi vele a légmozgást, és azt is, hogy átfér-e egy szűk résen. A karmait be tudja húzni, így a talpán lévő párnákon hangtalanul lopakodik. A macskát az ókori Egyiptomban is nagyon tisztelték, mert védte a gabonát az egerektől.",
+   "example": "Figyeld meg, hogyan közelít a macska egy játékegérhez! Előbb lelapul, és mozdulatlanul figyel, csak a farka vége rezdül. Aztán lassan, hangtalanul előrébb kúszik, végül egy pillanat alatt rávetődik. Ez ugyanaz a vadászmódszer, amellyel vadon élő rokonai, a vadmacskák is zsákmányt ejtenek.",
+   "didYouKnow": "A macska nem érzi az édes ízt, mert a nyelvén nincs olyan érzékelő, amely az édeset jelezné. Ezért nem is vágyik a süteményre úgy, mint a kutya.",
+   "takeaways": [
+    "A macska szeme a félhomályban is jól lát.",
+    "A bajusza tapogat, és a légmozgást is érzi.",
+    "A karmait behúzza, ezért hangtalanul lopakodik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r02_q1",
+     "question": "Mire használja a macska a bajuszát?",
+     "options": [
+      "a bajuszával hallja a magas hangokat",
+      "a bajuszával szagolja a zsákmányt",
+      "a bajuszával hűti a fejét melegben",
+      "tapogat vele, és megérzi a légmozgást"
+     ],
+     "answer": 3,
+     "explanation": "A macska bajusza érzékeny tapogatószőrökből áll, ezekkel érzi a légmozgást és a rések szélességét."
+    },
+    {
+     "id": "ani_r02_q2",
+     "question": "Este a zseblámpa fényében a macska szeme zölden felragyog. Mi ennek az oka?",
+     "options": [
+      "a macska szeme maga termeli a fényt",
+      "a szeme mögött fényvisszaverő réteg van",
+      "a macska ilyenkor nagyon dühös",
+      "a macska szeme villanyt tárol"
+     ],
+     "answer": 1,
+     "explanation": "A szem hátsó részén lévő fényvisszaverő réteg veri vissza a lámpa fényét, ettől ragyog a szeme."
+    }
+   ]
+  },
+  {
+   "id": "ani_r03",
+   "pack": 1,
+   "title": "A polip, a tenger okos kalandora",
+   "summary": "A polip nyolckarú, csontváz nélküli, rendkívül okos tengeri állat, amelynek három szíve és kék vére van.",
+   "everyday": "Egy akváriumban a polip egy befőttesüveg körül tekereg, amelyben egy rák van. Hosszan tapogatja, aztán egyszer csak lecsavarja a tetejét, és kiveszi a zsákmányt. Nem is gondolnád, hogy egy tengeri állat ilyen ügyes lehet!",
+   "explanation": "A polip a puhatestűek közé tartozik, nincs belső csontváza, ezért szinte bármilyen résen átpréseli magát, amelyen a kemény csőre átfér. Nyolc karja tele van tapadókorongokkal, amelyekkel tapint és ízlel is. Három szíve van, és a vére kék, mert más anyag szállítja benne az oxigént, mint a miénkben. Pillanatok alatt megváltoztatja a bőre színét és mintázatát, így beleolvad a környezetébe. Ha veszélyben van, sötét tintafelhőt fúj, és elillan mögötte. Közeli rokonának, a tintahalnak nyolc karja mellett két hosszú fogókarja is van.",
+   "example": "Hasonlítsuk össze! A polipnak 8 karja van. A tintahalnak 8 karja és 2 fogókarja, vagyis 8 + 2 = 10 végtagja. Ha egy akváriumban 3 polip és 2 tintahal úszik, összesen 3 · 8 + 2 · 10 = 24 + 20 = 44 kar és fogókar tekereg benne.",
+   "didYouKnow": "A polip karjaiban annyi idegsejt van, hogy a karok szinte maguktól is tudnak tapogatni és kapaszkodni, miközben a polip mást figyel.",
+   "takeaways": [
+    "A polipnak nyolc karja, három szíve és kék vére van.",
+    "Csontváz nélkül szűk réseken is átfér.",
+    "Színt vált, és tintafelhővel menekül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r03_q1",
+     "question": "Hány szíve van a polipnak?",
+     "options": [
+      "egy",
+      "kettő",
+      "nyolc",
+      "három"
+     ],
+     "answer": 3,
+     "explanation": "A polipnak három szíve van, és a vére kék színű."
+    },
+    {
+     "id": "ani_r03_q2",
+     "question": "Egy búvár elől a polip hirtelen sötét felhőt fúj a vízbe, és eltűnik. Mit csinált?",
+     "options": [
+      "mérget fújt, hogy megtámadja a búvárt",
+      "homokot kavart fel a farkával",
+      "tintát fújt, hogy elrejtőzzön mögötte",
+      "áramot bocsátott ki a vízbe"
+     ],
+     "answer": 2,
+     "explanation": "A polip veszély esetén tintafelhőt fúj, és amíg a támadó nem lát, elmenekül."
+    }
+   ]
+  },
+  {
+   "id": "ani_r04",
+   "pack": 1,
+   "title": "A cápák",
+   "summary": "A cápák porcos vázú halak, és bár sokan félnek tőlük, a legtöbb cápa az emberre nem veszélyes.",
+   "everyday": "A filmekben a cápa többnyire félelmetes szörnyetegként jelenik meg. A valóságban azonban az emberek sokkal nagyobb veszélyt jelentenek a cápákra, mint a cápák az emberekre.",
+   "explanation": "A cápák halak, de a vázuk nem csontból, hanem rugalmas porcból áll, ugyanabból az anyagból, amely a fülünket és az orrunk hegyét is tartja. Fogaik sorokban állnak, és ha egy kitörik, a mögötte lévő sor előrébb lép a helyére, így életük során több ezer foguk is lehet. Kiváló a szaglásuk, és a bőrükkel a víz rezgéseit is érzékelik. Több száz cápafaj él, és többségük kisebb az embernél. A legnagyobb hal, a bálnacápa több mint 12 méter hosszúra is megnőhet, mégis teljesen ártalmatlan: apró planktonnal táplálkozik, amelyet a vízből szűr ki. Az emberek évente sok millió cápát fognak ki, ezért több fajuk is veszélybe került.",
+   "example": "Döntsük el, mitől kell tartania egy búvárnak! Egy bálnacápa hatalmas, de planktonnal él, nem érdekli a búvár. Egy kis, partközeli macskacápa félénk, és inkább elúszik. A nagy ragadozó cápák ritkán támadnak emberre, és többnyire akkor, ha egy úszót a megszokott zsákmányukkal, például egy fókával tévesztenek össze.",
+   "didYouKnow": "A cápák bőre apró, fogszerű pikkelyekkel borított, ezért ha a farkától a feje felé simítanád, olyan érdes lenne, mint a smirglipapír.",
+   "takeaways": [
+    "A cápák váza porcból áll.",
+    "A kitört fogak helyére újak lépnek.",
+    "A legnagyobb hal, a bálnacápa planktonnal táplálkozik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r04_q1",
+     "question": "Miből áll a cápák váza?",
+     "options": [
+      "porcból",
+      "csontból",
+      "szaruból",
+      "mészből"
+     ],
+     "answer": 0,
+     "explanation": "A cápák váza rugalmas porcból áll, nem csontból."
+    },
+    {
+     "id": "ani_r04_q2",
+     "question": "Egy búvár egy 12 méteres bálnacápa mellett úszik. Kell-e félnie, hogy megtámadja?",
+     "options": [
+      "igen, mert a bálnacápa a legveszélyesebb cápa",
+      "igen, mert minden nagy cápa embert eszik",
+      "nem, mert a bálnacápa planktonnal táplálkozik",
+      "nem, mert a bálnacápa valójában bálna"
+     ],
+     "answer": 2,
+     "explanation": "A bálnacápa a legnagyobb hal, de apró planktont szűr ki a vízből, az emberre ártalmatlan."
+    }
+   ]
+  },
+  {
+   "id": "ani_r05",
+   "pack": 1,
+   "title": "A méhek birodalma",
+   "summary": "A háziméhek nagy családokban élnek, ahol a királynő, a dolgozók és a herék más-más feladatot látnak el.",
+   "everyday": "Ha egy méhészetben jársz, láthatod, ahogy a méhek szorgalmasan ki-be repülnek a kaptár nyílásán. Egy kaptárban nyáron több tízezer méh él, mégis tökéletes rendben dolgoznak együtt.",
+   "explanation": "A méhcsalád egyetlen anyja a királynő, ő rakja a petéket, nyáron naponta akár 2000-et is. A család túlnyomó többsége dolgozó, nőstény méh, amelyek életük során sorban többféle munkát végeznek: tisztítják a sejteket, etetik a lárvákat, viaszt termelnek, őrzik a bejáratot, végül nektárt és virágport gyűjtenek. A hím méhek, a herék nem gyűjtenek, és nincs fullánkjuk. A dolgozók a nektárból mézet készítenek, amelyet télire elraktároznak. Meleg napokon a bejáratnál legyezgető méhek a szárnyukkal szellőztetik és hűtik a kaptárt.",
+   "example": "Mennyi munka van egy üveg mézben? Egy dolgozó méh egész élete alatt csak körülbelül egy teáskanálnyi méz tizenketted részét gyűjti össze. Egy 12 teáskanálnyi kis üveg mézhez tehát 12 · 12 = 144 méh egész életének munkája kell!",
+   "didYouKnow": "A nyári dolgozó méhek csak körülbelül 5–6 hétig élnek, a királynő viszont több évig is.",
+   "takeaways": [
+    "A királynő rakja a petéket, a dolgozók minden más munkát végeznek.",
+    "A herék a hím méhek, nincs fullánkjuk.",
+    "A méhek a nektárból mézet készítenek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r05_q1",
+     "question": "Ki rakja a petéket a méhkaptárban?",
+     "options": [
+      "a herék",
+      "a dolgozók",
+      "az őrméhek",
+      "a királynő"
+     ],
+     "answer": 3,
+     "explanation": "A méhcsaládban egyedül a királynő rak petéket."
+    },
+    {
+     "id": "ani_r05_q2",
+     "question": "Kánikulában néhány méh a kaptár bejáratánál állva gyorsan legyezget a szárnyával. Mit csinál?",
+     "options": [
+      "támadásra készül a betolakodók ellen",
+      "táncol, hogy mutassa a virágok helyét",
+      "szárítja a nedves szárnyait",
+      "szellőzteti és hűti a kaptárt"
+     ],
+     "answer": 3,
+     "explanation": "A legyezgető méhek friss levegőt áramoltatnak a kaptárba, így hűtik a forróságban."
+    }
+   ]
+  },
+  {
+   "id": "ani_r06",
+   "pack": 2,
+   "title": "A baglyok, az éjszaka vadászai",
+   "summary": "A baglyok éjszakai ragadozó madarak, amelyek kiváló hallásukkal és hangtalan repülésükkel ejtik el zsákmányukat.",
+   "everyday": "Egy nyári éjszakán a kert felől huhogást hallasz, de hiába nézel ki, semmit sem látsz. Talán éppen egy bagoly suhan el a fák között, olyan csendben, hogy egy egér sem hallja meg.",
+   "explanation": "A baglyok főleg éjjel vadásznak egerekre, pockokra, rovarokra. Nagy, előre néző szemük a sötétben is jól lát, de a szemük nem tud forogni, ezért a fejüket fordítják: akár háromnegyed fordulatnyit is. Hallásuk különösen jó, egyes fajok teljes sötétben, csak a hang alapján is elkapják a zsákmányt. A tollaik szélén puha rojtok vannak, amelyek elnyelik a repülés zaját, ezért hangtalanul csapnak le. A zsákmányt gyakran egészben nyelik le, az emészthetetlen csontokat és szőrt pedig gombóc formájában kiöklendezik: ez a bagolyköpet. Hazánkban él például a gyöngybagoly, a macskabagoly, az erdei fülesbagoly és a legnagyobb, az uhu.",
+   "example": "Mit árul el egy bagolyköpet? Ha óvatosan, csipesszel szétszedjük, apró koponyákat, állkapcsokat és csontokat találunk benne. A koponyák számából megtudjuk, hány egeret vagy pockot evett meg a bagoly. A kutatók így vizsgálják, milyen kisemlősök élnek egy vidéken.",
+   "didYouKnow": "Az erdei fülesbagoly fülpamacsai valójában nem fülek, hanem tollak. A bagoly igazi fülnyílásai a feje oldalán, a tollak alatt rejtőznek.",
+   "takeaways": [
+    "A baglyok éjjel vadásznak, kiválóan hallanak.",
+    "Rojtos tollaik miatt hangtalanul repülnek.",
+    "A köpet a kiöklendezett csont és szőr."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r06_q1",
+     "question": "Mi segíti a baglyot abban, hogy hangtalanul repüljön?",
+     "options": [
+      "hogy nagyon lassan csapkod",
+      "hogy csak szélcsendben repül",
+      "hogy repülés közben behúzza a lábát",
+      "a tollai szélén lévő puha rojtok"
+     ],
+     "answer": 3,
+     "explanation": "A tollak puha, rojtos széle elnyeli a repülés zaját, így a bagoly hangtalanul csap le."
+    },
+    {
+     "id": "ani_r06_q2",
+     "question": "Egy régi pajta padlásán apró, szürke gombócot találsz, benne egérfogakkal és csontokkal. Mi lehet ez?",
+     "options": [
+      "egy egérfészek",
+      "egy bagolyköpet",
+      "egy darázsfészek",
+      "egy madártojás"
+     ],
+     "answer": 1,
+     "explanation": "A bagoly az emészthetetlen csontokat és szőrt gombóc formájában öklendezi ki: ez a köpet."
+    }
+   ]
+  },
+  {
+   "id": "ani_r07",
+   "pack": 2,
+   "title": "Az erszényesek Ausztráliában",
+   "summary": "Az erszényesek kicsinyei nagyon aprón születnek, és az anyjuk hasán lévő erszényben fejlődnek tovább.",
+   "everyday": "Ha egy állatkertben kengurut látsz, néha egy kis fej kandikál ki az anyja hasán lévő zsebből. Ez a zseb az erszény, és a kenguru-kölyök hónapokig ott nő, biztonságban.",
+   "explanation": "Az erszényesek a legtöbben Ausztráliában és a környező szigeteken élnek, ilyen a kenguru, a koala és a vombat. A kenguru kölyke születéskor alig nagyobb egy babszemnél, csupasz és vak. Egyedül felmászik az anyja szőrén az erszénybe, ott tejet szopik, és hónapokig fejlődik, mielőtt először kinézne. A koala szinte csak eukaliptuszleveleket eszik, amelyekből kevés energiát nyer, ezért napi 18–20 órát is alszik. A vombat zömök, ásó életmódú állat. Amerikában is él egy erszényes, az oposszum.",
+   "example": "Hasonlítsuk össze a méreteket! Egy felnőtt nőstény vörös óriáskenguru akár 1 méternél is magasabb, a kölyke születéskor viszont csak körülbelül 2 centiméteres. Egy méter 100 centiméter, és 100 : 2 = 50, vagyis az anya legalább ötvenszer akkora, mint az újszülött kölyke.",
+   "didYouKnow": "A vombat kocka alakú ürüléket hagy maga után. A kockák nem gurulnak el, így jól megjelölik a vombat területét.",
+   "takeaways": [
+    "Az erszényesek kicsinyei az anyjuk erszényében fejlődnek.",
+    "Erszényes a kenguru, a koala és a vombat.",
+    "A koala eukaliptuszt eszik, és sokat alszik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r07_q1",
+     "question": "Hol fejlődik tovább a kenguru apró kölyke a születése után?",
+     "options": [
+      "egy fészekben a fűben",
+      "egy föld alatti üregben",
+      "az anyja erszényében",
+      "egy tojásban a homokban"
+     ],
+     "answer": 2,
+     "explanation": "Az apró, csupasz kölyök felmászik az anyja erszényébe, és ott fejlődik tovább hónapokig."
+    },
+    {
+     "id": "ani_r07_q2",
+     "question": "Egy állatkerti táblán ezt olvasod: eukaliptuszleveleket eszik, és napi 18–20 órát alszik. Melyik állatról van szó?",
+     "options": [
+      "a kengururól",
+      "a koaláról",
+      "a vombatról",
+      "az oposszumról"
+     ],
+     "answer": 1,
+     "explanation": "A koala szinte csak eukaliptuszt eszik, ebből kevés energiát nyer, ezért sokat alszik."
+    }
+   ]
+  },
+  {
+   "id": "ani_r08",
+   "pack": 2,
+   "title": "A hód, az állatvilág mérnöke",
+   "summary": "A hód gátat épít a patakokon, és ezzel tavat, új élőhelyet teremt magának és sok más élőlénynek.",
+   "everyday": "Egy patak mentén túrázva meglepő látványra bukkansz: a parton ceruzahegyesre rágott fatönkök állnak, a vízen pedig ágakból és iszapból épült gát duzzasztja a vizet. Itt egy hód dolgozik.",
+   "explanation": "A hód Európa legnagyobb rágcsálója. Erős, narancssárga metszőfogai egész életében nőnek, ezért a sok farágás sem koptatja el őket. Fákat dönt ki, és ágakból, kövekből, iszapból gátat épít a patakokon. A gát mögött tó gyűlik össze, a hód ebben építi fel a várát, amelynek bejárata a víz alatt van, így a ragadozók nem jutnak be. Lapos, pikkelyes farkával kormányoz, és veszély esetén a vízre csapva figyelmezteti a társait. Magyarországon a hód a 19. században kipusztult, de az 1990-es évektől visszatelepítették, és ma ismét él folyóink mentén.",
+   "example": "Miért jó a hód gátja a környéknek? A gát mögött lassan folyó, sekély víz gyűlik össze. Ebben a tóban halak, békák, vízi rovarok telepednek meg, a madarak táplálékot találnak, és aszály idején is van víz. A hód tehát nemcsak magának épít otthont, hanem sok más élőlénynek is.",
+   "didYouKnow": "A hód metszőfogai azért narancssárgák, mert a zománcukban vas van, ettől erősebbek és keményebbek.",
+   "takeaways": [
+    "A hód Európa legnagyobb rágcsálója.",
+    "Gátat épít, a tóban víz alatti bejáratú várat emel.",
+    "Hazánkban visszatelepítették, ma ismét él nálunk."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r08_q1",
+     "question": "Miért nem kopnak el a hód fogai a sok farágás ellenére?",
+     "options": [
+      "mert minden évben kicseréli a fogait",
+      "mert csak puha fákat rág",
+      "mert egész életében folyamatosan nőnek",
+      "mert a fogai acélkeménységűek"
+     ],
+     "answer": 2,
+     "explanation": "A hód metszőfogai folyamatosan nőnek, így a rágás közben lekopott rész mindig pótlódik."
+    },
+    {
+     "id": "ani_r08_q2",
+     "question": "Egy patakon ágakból és iszapból épült gátat látsz, mögötte kis tó gyűlt össze. Ki építhette?",
+     "options": [
+      "egy vidra",
+      "egy hód",
+      "egy vaddisznó",
+      "egy gólya"
+     ],
+     "answer": 1,
+     "explanation": "A hód ágakból, kövekből és iszapból épít gátat, mögötte tó keletkezik."
+    }
+   ]
+  },
+  {
+   "id": "ani_r09",
+   "pack": 2,
+   "title": "Különleges állati szülők",
+   "summary": "Az állatvilágban sokféle szülő van: van, ahol az apa hordja ki a kicsinyeket, és van, amelyik más madárral neveltet fiókát.",
+   "everyday": "Az emberi családokban általában évekig gondoskodnak a gyerekekről a szülők. Az állatvilágban azonban egészen meglepő megoldások is vannak arra, hogyan nőnek fel a kicsinyek.",
+   "explanation": "A csikóhalaknál a hím hordja ki az utódokat: a nőstény a hím hasán lévő költőtáskába rakja a petéit, és a kicsik onnan bújnak elő. A krokodilanya őrzi a fészkét, a kikelő kicsinyeit pedig óvatosan a szájába veszi, és így viszi le őket a vízhez. Az orangután anya körülbelül hét évig neveli a kölykét, és mindent megtanít neki, amire a vadonban szüksége lesz. A kakukk viszont nem neveli a fiókáit: más madarak fészkébe csempészi a tojását, a kakukkfióka pedig kilöki a fészekből a többi tojást, és a nevelőszülők egyedül őt etetik.",
+   "example": "Képzeld el egy kis nádirigó helyzetét! A fészkében egy óriási fióka tátog, amely már nagyobb nála. A nádirigó mégis fáradhatatlanul eteti, mert a tátott, piros torok számára azt jelenti: éhes fiókám van. Így neveli fel a kakukk fiókáját, mintha a sajátja volna.",
+   "didYouKnow": "Egy csikóhalhím egyszerre akár több száz apró kicsinyt is világra hozhat, amelyek azonnal elúsznak, és maguk gondoskodnak magukról.",
+   "takeaways": [
+    "A csikóhalnál a hím hordja ki a kicsinyeket.",
+    "A krokodilanya a szájában viszi a vízhez a kicsinyeit.",
+    "A kakukk más madarakkal neveltetik a fiókáját."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r09_q1",
+     "question": "Melyik állatnál hordja ki a hím a kicsinyeket?",
+     "options": [
+      "a krokodilnál",
+      "a kakukknál",
+      "a csikóhalnál",
+      "az orangutánnál"
+     ],
+     "answer": 2,
+     "explanation": "A csikóhal hímjének költőtáskájában fejlődnek a kicsinyek, és onnan bújnak elő."
+    },
+    {
+     "id": "ani_r09_q2",
+     "question": "Egy nádirigó a saját fiókáinál jóval nagyobb fiókát etet a fészkében. Mi történhetett?",
+     "options": [
+      "a nádirigó fiókája hirtelen megnőtt",
+      "egy kakukk a fészkébe csempészte a tojását",
+      "egy sasfióka beleesett a fészekbe",
+      "a nádirigó örökbe fogadott egy galambot"
+     ],
+     "answer": 1,
+     "explanation": "A kakukk más madarak fészkébe tojik, és a nevelőszülők felnevelik a fiókáját."
+    }
+   ]
+  },
+  {
+   "id": "ani_r10",
+   "pack": 2,
+   "title": "Okos állatok és az eszközhasználat",
+   "summary": "Nem csak az ember használ eszközöket: varjak, vidrák, delfinek és majmok is ügyesen oldanak meg feladatokat.",
+   "everyday": "Ha egy fiók magasan van, felállsz egy székre, hogy elérd. Te is eszközt használsz ilyenkor. Az állatok között is akadnak, akik kitalálják, mivel érhetik el, amit akarnak.",
+   "explanation": "Az új-kaledóniai varjak ágakból és levelekből horgokat készítenek, és ezekkel piszkálják ki a rovarlárvákat a fa repedéseiből. Egy kísérletben egy varjú egy drótot kampóvá hajlított, hogy egy cső aljáról kihúzzon egy kosárkát. A tengeri vidra a hátán úszva a mellkasára tesz egy követ, és ahhoz ütögeti a kagylókat, amíg fel nem törnek. Egyes delfinek szivacsot húznak az orrukra, hogy a tengerfenéken kutatva ne sértsék meg magukat. A szarkák, a delfinek és az elefántok felismerik magukat a tükörben, ami szintén az okosság jele.",
+   "example": "Hogyan tesztelik a kutatók, hogy egy állat felismeri-e magát? Egy színes foltot festenek a testére, olyan helyre, amelyet csak a tükörben láthat. Ha az állat a tükörbe nézve a saját testén kezdi piszkálni a foltot, akkor tudja, hogy a tükörben önmagát látja.",
+   "didYouKnow": "A hollók és a varjak megjegyzik azoknak az embereknek az arcát, akik rosszul bántak velük, és évekkel később is felismerik őket.",
+   "takeaways": [
+    "A varjak horgot készítenek és drótot hajlítanak.",
+    "A tengeri vidra kővel töri fel a kagylót.",
+    "Egyes állatok felismerik magukat a tükörben."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r10_q1",
+     "question": "Mit használ a tengeri vidra a kagylók feltöréséhez?",
+     "options": [
+      "egy követ",
+      "a hátsó lábát",
+      "egy botot",
+      "a farkát"
+     ],
+     "answer": 0,
+     "explanation": "A tengeri vidra a hátán úszva a mellkasán tartott kőhöz ütögeti a kagylót."
+    },
+    {
+     "id": "ani_r10_q2",
+     "question": "Egy varjú egy szűk csőből nem éri el az élelmet, ezért egy drótdarabot kampóvá hajlít. Mit mutat ez?",
+     "options": [
+      "hogy véletlenül meghajlította a drótot",
+      "hogy képes eszközt készíteni",
+      "hogy a varjak szeretik a fényes tárgyakat",
+      "hogy a varjak drótból fészket építenek"
+     ],
+     "answer": 1,
+     "explanation": "A varjú kitalálta, hogy a kampóval elérheti az élelmet, és ehhez maga alakította át az eszközt."
+    }
+   ]
+  },
+  {
+   "id": "ani_r11",
+   "pack": 3,
+   "title": "Magyar őshonos háziállatok",
+   "summary": "Régi, magyar háziállatfajtáink, mint a szürke marha, a racka, a mangalica, a puli és a komondor, a magyar vidék élő kincsei.",
+   "everyday": "Ha egy tanyasi bemutatóhelyen vagy a Hortobágyon jársz, furcsa állatokat láthatsz: csavart szarvú juhot, göndör szőrű disznót, és olyan kutyát, amelynek bundája hosszú zsinórokban lóg. Ezek a régi magyar fajták.",
+   "explanation": "Az őshonos fajtákat a magyar parasztok és pásztorok évszázadok alatt tenyésztették ki, ezért jól bírják hazánk éghajlatát. A szürke marha hosszú, ívelt szarvú, erős állat; a középkorban nagy csordákban hajtották Nyugat-Európa vásáraira. A racka juh szarva hosszan, csavarodva nő. A mangalica sertést göndör, gyapjas szőr borítja, ezért gyapjas disznónak is hívják. A puli kis termetű, fürge terelőkutya, a komondor pedig nagy, erős nyájőrző kutya; mindkettő bundája zsinórokba csavarodik. Ezek a fajták a magyar kultúra részei, ezért ma védik és tenyésztik őket.",
+   "example": "Miért kellett két különböző kutya a nyájhoz? A puli kicsi és gyors: körbefut, és összeterelve tartja a juhokat, mert irányítani kell őket. A komondor nagy és bátor: éjjel a nyáj mellett marad, és megvédi a farkasoktól, tolvajoktól. Így a pásztor két feladatra két fajtát használt.",
+   "didYouKnow": "A komondor fehér, zsinóros bundájában a nyáj juhai között szinte el is vész, így a farkas csak akkor veszi észre, amikor már késő.",
+   "takeaways": [
+    "Őshonos fajták: szürke marha, racka, mangalica.",
+    "A puli terelőkutya, a komondor nyájőrző kutya.",
+    "Régi fajtáinkat ma védik és tenyésztik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r11_q1",
+     "question": "Melyik magyar sertésfajta híres göndör, gyapjas szőréről?",
+     "options": [
+      "a racka",
+      "a mangalica",
+      "a szürke marha",
+      "a komondor"
+     ],
+     "answer": 1,
+     "explanation": "A mangalicát göndör, gyapjas szőr borítja, ezért gyapjas disznónak is hívják."
+    },
+    {
+     "id": "ani_r11_q2",
+     "question": "Egy pásztor nyáját egy kis termetű, fürge, zsinóros szőrű kutya tartja egyben. Melyik fajta lehet?",
+     "options": [
+      "a komondor",
+      "a kuvasz",
+      "a vizsla",
+      "a puli"
+     ],
+     "answer": 3,
+     "explanation": "A puli kis termetű, fürge terelőkutya, bundája zsinórokba csavarodik."
+    }
+   ]
+  },
+  {
+   "id": "ani_r12",
+   "pack": 3,
+   "title": "A hangyák bolya",
+   "summary": "A hangyák nagy családokban, bolyokban élnek, és illatnyomokkal irányítják egymást.",
+   "everyday": "Ha egy morzsát leejtesz a kertben, néhány perc múlva egy hangya megtalálja, nem sokkal később pedig egy egész hangyasor menetel érte. Hogyan tudták meg a többiek, hová kell menniük?",
+   "explanation": "A hangyák bolyban élnek, amelynek közepén egy vagy több királynő rakja a petéket, a dolgozók pedig gondozzák a lárvákat, építik a bolyt, és élelmet gyűjtenek. Testtömegük többszörösét is képesek elcipelni. Amikor egy hangya élelmet talál, hazafelé illatanyagot hagy maga után a talajon. A többiek ezt az illatnyomot követik, és ahogy egyre többen járnak rajta, a nyom egyre erősebb lesz. A dél-amerikai levélvágó hangyák leveleket hordanak a bolyba, és ezen egy gombát termesztenek, amelyet megesznek. Hazánk erdeiben a vörös erdei hangyák nagy bolyai védettek, mert sok kártevő rovart elpusztítanak.",
+   "example": "Kísérletezz óvatosan! Ha egy hangyasor útjában egy vonalat húzol az ujjaddal a földön, a hangyák egy pillanatra megállnak, és tétovázni kezdenek. Letörölted az illatnyomot! Kis keresgélés után azonban újra megtalálják az utat, és pótolják a hiányzó szakaszt.",
+   "didYouKnow": "A hangyák az Antarktisz kivételével mindenütt élnek a Földön. A kutatók becslése szerint sokkal több hangya él bolygónkon, mint ahány csillag a Tejútrendszerben van.",
+   "takeaways": [
+    "A hangyák bolyban élnek, királynővel és dolgozókkal.",
+    "Illatnyomot hagynak, a társaik ezt követik.",
+    "A vörös erdei hangya bolyai védettek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r12_q1",
+     "question": "Hogyan találnak rá a hangyák egymás után ugyanarra az élelemre?",
+     "options": [
+      "a Nap állását figyelik",
+      "hangos zümmögéssel hívják egymást",
+      "emlékeznek az élelem színére",
+      "követik a társuk által hagyott illatnyomot"
+     ],
+     "answer": 3,
+     "explanation": "Az élelmet találó hangya illatnyomot hagy, és a többiek ezt követik."
+    },
+    {
+     "id": "ani_r12_q2",
+     "question": "Egy erdei kiránduláson hatalmas, tűlevelekből épült hangyabolyt látsz. Mi a helyes viselkedés?",
+     "options": [
+      "bottal megpiszkálod, hogy lásd a hangyákat",
+      "elviszel egy részét haza",
+      "vizet öntesz rá, hogy hűsítsd",
+      "nem bolygatod, mert a boly védett"
+     ],
+     "answer": 3,
+     "explanation": "A vörös erdei hangya bolyai védettek, ezért nem szabad megbolygatni őket."
+    }
+   ]
+  },
+  {
+   "id": "ani_r13",
+   "pack": 3,
+   "title": "A tengeri teknősök",
+   "summary": "A tengeri teknősök óceánokon át vándorolnak, és tojásaikat éjjel a homokos partokra rakják.",
+   "everyday": "Egy nyaraláson éjjel a tengerparton sétálva láthatod, ahogy egy nagy teknős lassan kimászik a vízből, gödröt ás a homokba, és tojásokat rak bele. Hetekkel később apró teknősök bújnak elő, és a tenger felé iramodnak.",
+   "explanation": "A tengeri teknősök életük nagy részét a vízben töltik, de a nőstények a partra jönnek tojást rakni, gyakran ugyanarra a partra, ahol egykor kikeltek. Éjjel gödröt ásnak, tojásaikat beleteszik, és betemetik homokkal. Hogy a tojásból hím vagy nőstény kel-e ki, azt a homok hőmérséklete dönti el: melegebb homokban több nőstény lesz. A kikelő kis teknősök a tenger felé indulnak, mert a víz fölött világosabb a horizont. A tengerbe került műanyag zacskók veszélyesek rájuk, mert összetévesztik őket a medúzával, amelyet szívesen esznek.",
+   "example": "Miért kell lekapcsolni a tengerparti lámpákat a kikelés idején? A kis teknősök a világosabb irány felé indulnak, ami természetes esetben a holdfényes tenger. Ha a szállodák és utcák fényei erősebbek, a teknősök a szárazföld felé másznak, és elpusztulhatnak. Ezért sok tengerparton éjszakára eltakarják vagy lekapcsolják a lámpákat.",
+   "didYouKnow": "A tengeri teknősök hosszú életűek, egyes fajok több évtized alatt érik el a felnőttkort, és sokáig élhetnek.",
+   "takeaways": [
+    "A nőstények a partra jönnek tojást rakni.",
+    "A homok hőmérséklete dönti el az utódok nemét.",
+    "A műanyag zacskó és a mesterséges fény veszélyes rájuk."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r13_q1",
+     "question": "Mi dönti el, hogy a teknőstojásból hím vagy nőstény kel ki?",
+     "options": [
+      "a tojás színe",
+      "a Hold állása",
+      "a tojás mérete",
+      "a homok hőmérséklete"
+     ],
+     "answer": 3,
+     "explanation": "A tengeri teknősöknél a homok hőmérséklete határozza meg az utód nemét."
+    },
+    {
+     "id": "ani_r13_q2",
+     "question": "Egy tengerparti szálloda mellett éjjel kikelt teknősök a víz helyett a lámpák felé indulnak. Mi segítene rajtuk?",
+     "options": [
+      "erősebb lámpákat felszerelni a strandon",
+      "zenét játszani nekik a tenger felől",
+      "eltakarni vagy lekapcsolni a part menti fényeket",
+      "vizet locsolni a homokra a szálloda előtt"
+     ],
+     "answer": 2,
+     "explanation": "A kis teknősök a fény felé indulnak, ezért a mesterséges fények eltakarása segít nekik a tengerhez találni."
+    }
+   ]
+  },
+  {
+   "id": "ani_r14",
+   "pack": 3,
+   "title": "Az elefántcsalád",
+   "summary": "Az elefántok szoros családokban élnek, amelyeket a legidősebb, legtapasztaltabb nőstény vezet.",
+   "everyday": "Egy természetfilmben egy elefántcsorda vonul a szavannán: elöl egy nagy, idős nőstény, mögötte a többiek, középen a kicsinyek. Ha veszély fenyeget, a felnőttek körbeállják a borjakat.",
+   "explanation": "Az elefántcsordát a legidősebb nőstény, a vezértehén irányítja. Ő emlékszik rá, hol van víz száraz időben is, merre vezet biztonságos út. A csordában a lányai, unokái és azok kicsinyei élnek, a fiatal hímek viszont kamaszkorban elhagyják a családot. Az elefánt vemhessége körülbelül 22 hónap, ez a leghosszabb a szárazföldi állatok között. Az elefántok nagyon mély hangokkal is beszélgetnek, amelyeket mi nem hallunk, de nagy távolságra is elérnek. Ormányukban rengeteg izom van, ezért egyszerre erős és nagyon ügyes.",
+   "example": "Mennyi idő 22 hónap? Egy év 12 hónap, tehát 22 hónap = 12 + 10 hónap, vagyis egy év és tíz hónap, majdnem két év. Ha egy elefántborjú fogantatása januárban történt, csak a következő év novembere körül születik meg.",
+   "didYouKnow": "Az afrikai elefánt hatalmas fülei nemcsak a hallásban segítenek: legyezgetéssel hűtik a testét, mert a fülekben futó sok ér leadja a meleget.",
+   "takeaways": [
+    "A csordát a legidősebb nőstény vezeti.",
+    "Az elefánt vemhessége körülbelül 22 hónap.",
+    "Az elefántok nagyon mély hangokkal is beszélgetnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r14_q1",
+     "question": "Ki vezeti az elefántcsordát?",
+     "options": [
+      "a legerősebb fiatal hím",
+      "a legkisebb borjú",
+      "mindig egy idegen elefánt",
+      "a legidősebb, tapasztalt nőstény"
+     ],
+     "answer": 3,
+     "explanation": "Az elefántcsordát a legidősebb nőstény, a vezértehén irányítja."
+    },
+    {
+     "id": "ani_r14_q2",
+     "question": "Az elefánt vemhessége körülbelül 22 hónap. Mennyi idő ez nagyjából?",
+     "options": [
+      "majdnem két év",
+      "körülbelül egy hónap",
+      "körülbelül fél év",
+      "pontosan három év"
+     ],
+     "answer": 0,
+     "explanation": "22 hónap = 1 év és 10 hónap, vagyis majdnem két év."
+    }
+   ]
+  },
+  {
+   "id": "ani_r15",
+   "pack": 3,
+   "title": "Érzékek, amelyekkel mi nem rendelkezünk",
+   "summary": "Egyes állatok olyasmit is érzékelnek, amit az ember nem: a meleget, az ultraibolya fényt vagy az elektromos jeleket.",
+   "everyday": "Képzeld el, hogy a sötétben is látod, ki áll melletted, mert érzed a teste melegét. Vagy hogy egy virágon olyan mintát látsz, amely a barátaid számára láthatatlan. Az állatok világában ez valóság.",
+   "explanation": "A csörgőkígyó feje két oldalán gödrök vannak, amelyekkel a hőt érzékeli, így teljes sötétben is megtalálja a meleg testű egeret. A méhek látják az ultraibolya fényt, és sok virágon olyan mintázatot látnak, amely a nektár felé vezeti őket, de a mi szemünk számára láthatatlan. A cápák orra körül apró érzékszervek vannak, amelyek az élőlények izmainak gyenge elektromos jeleit is felfogják, még akkor is, ha a zsákmány a homok alá bújt. A sáskarák szemében sokféle színérzékelő sejt van, sokkal több, mint a miénkben.",
+   "example": "Mi történik egy homokba bújt hallal? Mozdulatlanul fekszik, és a színe is beleolvad a tengerfenékbe, így egy búvár észre sem venné. A szíve azonban dobog, az izmai dolgoznak, és ez gyenge elektromos jelet kelt. A cápa ezt érzékeli, és pontosan a hal fölött kezd ásni.",
+   "didYouKnow": "Egyes madarak, például a vércsék, látják a rágcsálók vizeletnyomait, mert ezek az ultraibolya fényben csillognak. Így a magasból is kiszúrják, hol jár sok pocok.",
+   "takeaways": [
+    "A csörgőkígyó érzékeli a test melegét.",
+    "A méhek látják az ultraibolya fényt.",
+    "A cápák az élőlények elektromos jeleit is érzik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r15_q1",
+     "question": "Milyen fényt látnak a méhek, amelyet mi nem?",
+     "options": [
+      "ultraibolya fényt",
+      "vörös fényt",
+      "zöld fényt",
+      "sárga fényt"
+     ],
+     "answer": 0,
+     "explanation": "A méhek látják az ultraibolya fényt, ezért a virágokon számunkra láthatatlan mintákat látnak."
+    },
+    {
+     "id": "ani_r15_q2",
+     "question": "Egy csörgőkígyó teljes sötétségben is pontosan rácsap egy egérre. Mi segíti ebben?",
+     "options": [
+      "világít a szeme a sötétben",
+      "hallja az egér szívverését",
+      "az egér színe a sötétben is látszik",
+      "érzékeli az egér testének melegét"
+     ],
+     "answer": 3,
+     "explanation": "A csörgőkígyó feje két oldalán lévő gödrökkel a hőt érzékeli, így a sötétben is megtalálja a meleg testű egeret."
+    }
+   ]
+  },
+  {
+   "id": "ani_r16",
+   "pack": 4,
+   "title": "A ló",
+   "summary": "A ló gyors, erős növényevő, amely csapatban él, és szinte körben lát maga körül.",
+   "everyday": "Ha egy lovardában jársz, észreveheted, hogy a lovak szeme a fejük két oldalán ül. Az oktató biztosan figyelmeztet: soha ne állj közvetlenül egy ló háta mögé!",
+   "explanation": "A ló a vadonban zsákmányállat volt, ezért legfőbb védekezése a menekülés. Szeme a feje két oldalán helyezkedik el, így szinte körben lát, csak közvetlenül maga előtt és a háta mögött van egy kis vakfoltja. Ha ijedtében hátulról ér valami, rúghat. A ló minden lábán egyetlen ujjon, a paton jár. Lábában különleges kitámasztó szerkezet van, ezért állva is tud szundikálni, a mély alváshoz azonban le kell feküdnie. A csikó születése után nagyjából egy órán belül feláll, és hamarosan követi az anyját. A lovak csordában, csapatban érzik magukat biztonságban.",
+   "example": "Hogyan közelíts egy lóhoz? Oldalról, a válla felé menj, hogy lásson, és szólj hozzá nyugodt hangon. Ha hátulról közelítenél, nem látna, megijedhetne, és ösztönösen rúghatna. A lovat a nyakán, lassú mozdulattal érdemes megsimogatni.",
+   "didYouKnow": "A lovak nem tudnak hányni, ezért nagyon fontos, hogy csak megfelelő, jó minőségű takarmányt egyenek.",
+   "takeaways": [
+    "A ló szeme a feje oldalán ül, szinte körben lát.",
+    "Állva is tud szundikálni, a mély alváshoz lefekszik.",
+    "Hátulról ne közelíts lóhoz!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r16_q1",
+     "question": "Hogyan tud a ló állva szundikálni?",
+     "options": [
+      "a farkával támaszkodik a földre",
+      "a fejét a falnak dönti",
+      "egyáltalán nem tud állva pihenni",
+      "a lábában lévő kitámasztó szerkezet tartja"
+     ],
+     "answer": 3,
+     "explanation": "A ló lábában különleges kitámasztó szerkezet van, ezért állva is tud szundikálni."
+    },
+    {
+     "id": "ani_r16_q2",
+     "question": "Miért nem szabad közvetlenül egy ló háta mögé állni?",
+     "options": [
+      "mert onnan a ló könnyen megharap",
+      "mert a ló a farkával megüthet",
+      "mert ott nem lát, és ijedtében rúghat",
+      "mert ott a legerősebb a ló szaga"
+     ],
+     "answer": 2,
+     "explanation": "A ló háta mögött vakfolt van; ha ott váratlanul ér valami, ijedtében rúghat."
+    }
+   ]
+  },
+  {
+   "id": "ani_r17",
+   "pack": 4,
+   "title": "Hogyan vadásznak a pókok?",
+   "summary": "A pókok ügyes ragadozók: van, amelyik hálót sző, van, amelyik lesből támad, és van, amelyik ugrással ejti el a zsákmányt.",
+   "everyday": "Egy reggeli sétán a harmatos fűben csillogó pókhálókat láthatsz. De nem minden pók sző hálót: a fűben futkosó farkaspók vagy a falon ugráló kis ugrópók egészen másképp szerzi meg az ebédjét.",
+   "explanation": "A pókok rovarokkal és más apró állatokkal táplálkoznak, és sokféle vadászmódszert alkalmaznak. A hálószövő pókok ragacsos hálót feszítenek ki, és megvárják, hogy egy repülő rovar beleakadjon. A farkaspókok nem szőnek hálót, hanem futva üldözik a zsákmányt. Az ugrópókoknak nagyon jó a látásuk, és akár testhosszuk sokszorosát ugorva vetik rá magukat a prédára. A rákpókok virágokon lesnek a beporzó rovarokra, és színüket is a virághoz igazíthatják. A pókok a zsákmányt méregfogukkal bénítják meg. A hazai pókok többsége az emberre ártalmatlan, és sok kártevő rovart pusztít el.",
+   "example": "Számoljunk! Egy kertben élő pók naponta átlagosan, mondjuk, 2 rovart fog el. Egy hónap alatt ez 2 · 30 = 60 rovar, egy nyár három hónapja alatt pedig 60 · 3 = 180. Ha tíz pók él a kertben, az 1800 rovar egyetlen nyáron!",
+   "didYouKnow": "Az ugrópókok előre néző két nagy szemükkel a pókok között a legélesebben látnak, és nemcsak mozgást, hanem színeket is érzékelnek.",
+   "takeaways": [
+    "Van hálószövő, futó és ugró pók is.",
+    "A pókok méregfogukkal bénítják meg a zsákmányt.",
+    "A hazai pókok többsége ártalmatlan és hasznos."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r17_q1",
+     "question": "Hogyan ejti el a zsákmányát az ugrópók?",
+     "options": [
+      "ráugrik, ebben éles látása segíti",
+      "ragacsos hálót sző, és vár",
+      "a víz alatt lesben áll",
+      "a föld alatt ásott csapdát készít"
+     ],
+     "answer": 0,
+     "explanation": "Az ugrópók kiválóan lát, és ugrással veti rá magát a zsákmányra."
+    },
+    {
+     "id": "ani_r17_q2",
+     "question": "A szobád sarkában egy kis pók hálót szőtt. Mi a legjobb megoldás, ha nem szeretnéd ott látni?",
+     "options": [
+      "rácsapsz, mert minden pók veszélyes",
+      "szétszeded a hálót, és ott hagyod a pókot",
+      "óvatosan kiviszed a szabadba, mert hasznos",
+      "rovarirtót fújsz az egész szobába"
+     ],
+     "answer": 2,
+     "explanation": "A pók hasznos, mert rovarokat pusztít, ezért elég óvatosan kivinni a szabadba."
+    }
+   ]
+  },
+  {
+   "id": "ani_r18",
+   "pack": 4,
+   "title": "Krokodilok és aligátorok",
+   "summary": "A krokodilok és az aligátorok nagy, páncélos hüllők, amelyek évmilliók óta szinte változatlan formában élnek a vizek partján.",
+   "everyday": "Egy állatkerti terráriumban egy hatalmas hüllő mozdulatlanul fekszik a víz szélén, csak a szeme és az orra látszik ki a vízből. Krokodil vagy aligátor? A kettőt könnyű összekeverni, de van néhány árulkodó különbség.",
+   "explanation": "A krokodilok és az aligátorok rokonok, mindkettő páncélos bőrű, erős farkú ragadozó. A krokodil orra keskenyebb, V alakú, és csukott szájjal is kilátszik az alsó állkapcsában egy nagy foga. Az aligátor orra szélesebb, U alakú, és csukott szájjal az alsó fogai többnyire rejtve maradnak. Aligátorok csak Észak-Amerikában és Kínában élnek, krokodilok viszont sok trópusi vidéken. Mindkettő lesből vadászik: a víz alatt rejtőzködik, csak a szeme és az orrlyukai látszanak ki. Nem tudnak rágni, ezért a zsákmányt egészben vagy nagy darabokban nyelik le.",
+   "example": "Döntsd el a képek alapján! Az első állat orra széles és lekerekített, csukott szájjal alig látszik foga: aligátor. A második orra hegyes, és csukott szájjal is kivillan egy nagy foga az alsó állkapocs oldalán: krokodil. Ha ráadásul Floridában fotózták, az aligátor még valószínűbb.",
+   "didYouKnow": "A krokodilok és a madarak a dinoszauruszok legközelebbi ma élő rokonai.",
+   "takeaways": [
+    "Krokodil: V alakú orr, csukott szájjal is látszó fog.",
+    "Aligátor: U alakú, széles orr.",
+    "Lesből vadásznak, nem tudnak rágni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r18_q1",
+     "question": "Miről ismered fel a krokodilt az aligátortól?",
+     "options": [
+      "a sárga, csíkos páncéljáról",
+      "arról, hogy a krokodilnak nincs farka",
+      "arról, hogy a krokodil csak szárazföldön él",
+      "keskeny, V alakú orráról és kilátszó fogáról"
+     ],
+     "answer": 3,
+     "explanation": "A krokodil orra V alakú, és csukott szájjal is kilátszik egy nagy foga, az aligátoré széles, U alakú."
+    },
+    {
+     "id": "ani_r18_q2",
+     "question": "Egy floridai mocsárban széles, U alakú orrú hüllőt látsz, csukott szájjal alig látszik foga. Mi lehet?",
+     "options": [
+      "egy krokodil",
+      "egy varánusz",
+      "egy teknős",
+      "egy aligátor"
+     ],
+     "answer": 3,
+     "explanation": "A széles, U alakú orr és a rejtett alsó fogak az aligátorra jellemzők, amely Floridában is él."
+    }
+   ]
+  },
+  {
+   "id": "ani_r19",
+   "pack": 4,
+   "title": "A ragadozó madarak",
+   "summary": "A ragadozó madarak, például a sasok, a sólymok és az ölyvek, éles látással, erős karmokkal és horgas csőrrel vadásznak.",
+   "everyday": "Egy autós utazás közben gyakran látni a mezők szélén, egy oszlop tetején üldögélő nagy barna madarat. Ez többnyire egerészölyv, amely a magasból figyeli, hol mozdul egy egér a fűben.",
+   "explanation": "A ragadozó madarak látása sokkal élesebb a miénknél, a magasból is kiszúrják a zsákmány legapróbb mozdulatát. Erős, hegyes karmaikkal ragadják meg a prédát, horgas csőrükkel tépik szét. Az ölyvek gyakran körözve vitorláznak a meleg levegő felszálló áramlataiban. A sólymok gyors repülők, a kerecsensólyom például nagy sebességgel üldözi a madarakat és az ürgéket. Hazánk legnagyobb ragadozó madara a rétisas, szárnyainak fesztávolsága akár két méternél is nagyobb, és főleg halakkal, vízimadarakkal táplálkozik. A ragadozó madarak hazánkban mind védettek.",
+   "example": "Mit árul el a madár viselkedése? Ha egy madár a mező fölött egy helyben, sebesen szitálva lebeg, majd lecsap: vércse, amely egérre vadászik. Ha széles szárnyakkal, nagy körökben vitorlázik: ölyv vagy sas, amely a felszálló meleg levegőt használja. Ha a víz fölött csap le, és halat emel ki: rétisas.",
+   "didYouKnow": "A kerecsensólyom a régi magyar mondák turulmadarának egyik lehetséges mintaképe, ezért a magyarok számára különleges jelkép.",
+   "takeaways": [
+    "Éles látás, erős karmok, horgas csőr.",
+    "Hazánk legnagyobb ragadozó madara a rétisas.",
+    "A ragadozó madarak hazánkban védettek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r19_q1",
+     "question": "Mivel ragadja meg a zsákmányát a sas?",
+     "options": [
+      "az erős, hegyes karmaival",
+      "a hosszú, hegyes csőrével",
+      "a széles szárnyaival",
+      "a farktollaival"
+     ],
+     "answer": 0,
+     "explanation": "A ragadozó madarak karmaikkal ragadják meg, horgas csőrükkel tépik szét a zsákmányt."
+    },
+    {
+     "id": "ani_r19_q2",
+     "question": "A Duna fölött egy hatalmas madár csap le a vízre, és egy halat emel ki a karmaival. Melyik madár lehet?",
+     "options": [
+      "a fehér gólya",
+      "a gyöngybagoly",
+      "a rétisas",
+      "a széncinege"
+     ],
+     "answer": 2,
+     "explanation": "A rétisas hazánk legnagyobb ragadozó madara, és főleg halakkal táplálkozik."
+    }
+   ]
+  },
+  {
+   "id": "ani_r20",
+   "pack": 4,
+   "title": "Vándorló halak és lepkék",
+   "summary": "Nemcsak a madarak vándorolnak: a lazacok, az angolnák és egyes lepkék is hatalmas utakat tesznek meg.",
+   "everyday": "Egy természetfilmben a lazacok a folyó sebes vizével szemben ugrálnak fel a zuhatagokon, mintha egy láthatatlan erő hívná őket. Valóban hívja őket valami: haza akarnak jutni.",
+   "explanation": "A lazac egy folyó vagy patak kavicsos medrében kel ki, majd lesodródik a tengerbe, és ott nő fel. Néhány év múlva visszatér abba a folyóba, sőt abba a patakba, ahol született, hogy ott rakja le az ikráit. Ebben a víz illatának emléke segíti. Az európai angolna fordítva vándorol: a folyókban nő fel, és ívni az Atlanti-óceán távoli Sargasso-tengerébe úszik. Az amerikai pompás királylepke ősszel ezrével repül délre, Mexikó hegyi erdeibe, ahol hatalmas csoportokban telel. Hazánkba tavasszal gyakran érkeznek bogáncslepkék, amelyek Afrikából indult nemzedékek utódai.",
+   "example": "Mekkora utat tesz meg a pompás királylepke? Kanadából Mexikóig akár 4000 kilométert is. Ha naponta 100 kilométert repül, akkor 4000 : 100 = 40 napig tart az út, vagyis bő egy hónapig. Mindezt egy papírvékony szárnyú, néhány grammos lepke!",
+   "didYouKnow": "A pompás királylepkéknél a tavaszi visszaútot már nem ugyanazok a lepkék teszik meg: útközben új nemzedékek kelnek ki, és az unokák érnek vissza északra.",
+   "takeaways": [
+    "A lazac a születési patakjába tér vissza ívni.",
+    "Az európai angolna a Sargasso-tengerben ívik.",
+    "A pompás királylepke Mexikóban telel."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r20_q1",
+     "question": "Hová vándorolnak ívni az európai angolnák?",
+     "options": [
+      "a Balatonba",
+      "a Fekete-tengerbe",
+      "az Északi-sarkra",
+      "a Sargasso-tengerbe"
+     ],
+     "answer": 3,
+     "explanation": "Az európai angolnák a folyókból az Atlanti-óceán Sargasso-tengerébe úsznak ívni."
+    },
+    {
+     "id": "ani_r20_q2",
+     "question": "Egy lazac évek múlva visszatér abba a patakba, ahol kikelt. Mi segít neki megtalálni?",
+     "options": [
+      "követi a többi hal énekét",
+      "a csillagokat figyeli a víz alól",
+      "a horgászok mutatják neki az utat",
+      "emlékszik a patak vizének illatára"
+     ],
+     "answer": 3,
+     "explanation": "A lazac megjegyzi a születési patakja vizének illatát, és ez vezeti haza."
+    }
+   ]
+  },
+  {
+   "id": "ani_r21",
+   "pack": 5,
+   "title": "Kígyók Magyarországon",
+   "summary": "Hazánkban többnyire ártalmatlan siklók élnek, és csak két mérges kígyó, a keresztes vipera és a fokozottan védett rákosi vipera.",
+   "everyday": "Egy nyári túrán az ösvény szélén valami kígyózva eltűnik a fűben. Megijedsz, pedig a kígyó valószínűleg még jobban megijedt tőled. Jó tudni, kik élnek nálunk, és mit tegyünk, ha találkozunk velük.",
+   "explanation": "Magyarország leggyakoribb kígyója a vízisikló, amely a sárga foltjáról ismerhető fel a feje két oldalán; mérge nincs, békákra és halakra vadászik. Ártalmatlan az erdei sikló és a rézsikló is. Két mérges kígyónk van: a keresztes vipera, amelynek hátán sötét cikcakk-mintás sáv fut, és a rákosi vipera, amely nagyon ritka, ezért fokozottan védett. A kígyók hazánkban mind védettek. A kígyók kerülik az embert, és csak akkor marnak, ha sarokba szorítják vagy megfogják őket. Viperamarás esetén azonnal orvoshoz kell fordulni.",
+   "example": "Mit tegyél, ha kígyót látsz? Először is állj meg, és ne próbáld megfogni vagy megpiszkálni. Lassan hátrálj, és hagyj neki utat, hogy elmehessen. Túrán hosszú nadrágot és zárt cipőt viselj, és ne nyúlj be kövek alá vagy sűrű bokrok közé, ahol a kígyók pihenhetnek.",
+   "didYouKnow": "A kígyók a nyelvükkel szagolnak: a kiöltött villás nyelvükkel illatrészecskéket gyűjtenek a levegőből, és egy, a szájpadlásukon lévő érzékszervhez viszik.",
+   "takeaways": [
+    "Leggyakoribb kígyónk a vízisikló, mérge nincs.",
+    "Mérges kígyóink: keresztes vipera, rákosi vipera.",
+    "Kígyót ne fogj meg, hátrálj, és hagyd elmenni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r21_q1",
+     "question": "Melyik hazai kígyó fokozottan védett, mert nagyon ritka?",
+     "options": [
+      "a rákosi vipera",
+      "a vízisikló",
+      "az erdei sikló",
+      "a rézsikló"
+     ],
+     "answer": 0,
+     "explanation": "A rákosi vipera nagyon ritka, ezért fokozottan védett."
+    },
+    {
+     "id": "ani_r21_q2",
+     "question": "Túrán az ösvény közepén egy napozó kígyót látsz. Mit teszel?",
+     "options": [
+      "megállsz, lassan hátrálsz, és hagyod elmenni",
+      "bottal félrelököd az útból",
+      "gyorsan megfogod, hogy megnézd",
+      "kővel megdobod, hogy elszaladjon"
+     ],
+     "answer": 0,
+     "explanation": "A kígyók kerülik az embert; ha hagyod, elmegy, piszkálva viszont védekezésből marhat."
+    }
+   ]
+  },
+  {
+   "id": "ani_r22",
+   "pack": 5,
+   "title": "A békák tavaszi vándorlása",
+   "summary": "Tavasszal a békák és varangyok tömegesen vándorolnak a szaporodó vizeikhez, és ilyenkor sokuk az utakon veszélybe kerül.",
+   "everyday": "Egy esős márciusi estén autóval haladva a fényszórók fényében apró, ugráló alakokat láthatsz az úton. Békák! Éppen úton vannak a tóhoz, ahol ők maguk is kikeltek.",
+   "explanation": "A kétéltűek, például a barna varangy és a barna ásóbéka, a telet a szárazföldön, avar alatt, földbe ásva töltik. Tavasszal, enyhe, esős éjszakákon elindulnak a tavakhoz, ahol párt keresnek, és lerakják petéiket. Sokan mindig ugyanahhoz a vízhez térnek vissza, ahol születtek. Ha útjukat egy országút keresztezi, ezrével kelnek át rajta, és sok elpusztul. Ezért az önkéntes békamentők ideiglenes kerítést állítanak az út mentén, a kerítés mellé vödröket ásnak, és az ezekbe esett állatokat átviszik az út túloldalára. Egyes helyeken állandó békaalagutakat is építettek az utak alá.",
+   "example": "Mennyit érhet egy békamentő akció? Tegyük fel, hogy egy tó mellett egy tavasz alatt 3000 varangy kel át az úton, és kerítés nélkül közülük minden harmadik elpusztul. Ez 3000 : 3 = 1000 állat. Ha az önkéntesek kerítéssel és vödrökkel átviszik őket, ez az ezer varangy is eljut a tóhoz.",
+   "didYouKnow": "A kétéltűek bőrén keresztül víz és levegő is átjut, ezért nagyon érzékenyek a vegyszerekre. Ahol sok béka él, ott általában tiszta a környezet.",
+   "takeaways": [
+    "Tavasszal a békák a szaporodó vizeikhez vándorolnak.",
+    "Az utakon sokuk elpusztulna, ezért kerítéssel mentik őket.",
+    "A békaalagutak biztonságos átkelést adnak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r22_q1",
+     "question": "Miért kelnek át tavasszal tömegesen az utakon a békák?",
+     "options": [
+      "élelmet keresnek a forró aszfalton",
+      "a hideg elől menekülnek a városokba",
+      "a tavakhoz vándorolnak, ahol petéket raknak",
+      "az autók fénye vonzza őket"
+     ],
+     "answer": 2,
+     "explanation": "Tavasszal a kétéltűek a szaporodó vizeikhez vándorolnak, és útjuk sokszor utakat keresztez."
+    },
+    {
+     "id": "ani_r22_q2",
+     "question": "Egy esős tavaszi estén egy út mellett alacsony kerítést és földbe ásott vödröket látsz. Mire valók?",
+     "options": [
+      "a vakondokat fogják meg velük",
+      "az esővizet gyűjtik össze a kertekhez",
+      "a vándorló békákat gyűjtik össze, hogy átvigyék őket",
+      "a szemetet gyűjtik az út mentén"
+     ],
+     "answer": 2,
+     "explanation": "A kerítés megállítja a békákat, a vödrökbe esett állatokat pedig az önkéntesek átviszik az út túloldalára."
+    }
+   ]
+  },
+  {
+   "id": "ani_r23",
+   "pack": 5,
+   "title": "Madárfészkek mesterei",
+   "summary": "A madarak sokféle fészket építenek: sárból, ágakból, gyapjúból, sőt fába vájt odúba is.",
+   "everyday": "Tavasszal a házatok eresze alatt talán egy fecskepár hordja szorgalmasan a sárgolyókat a csőrében. Néhány nap múlva kész a fészek, és nemsokára a fiókák is megjelennek benne.",
+   "explanation": "A fecskék sárgolyókból, fűszálakkal megerősítve rakják fészküket az épületekre: a füsti fecske nyitott, csésze alakú fészket épít, a molnárfecske szinte teljesen zárt, kis bejáratú fészket. A harkályok erős csőrükkel odút vájnak a fák törzsébe; a régi harkályodúkba később más madarak, cinegék, seregélyek költöznek. A függőcinege gyapjas növényi szálakból zacskó alakú, lógó fészket sző a vízparti fák ágaira. A gólya ágakból hatalmas fészket rak, amelyet évről évre bővít, ezért egy régi gólyafészek nagyon nehéz lehet. A lakott madárfészkek védettek, nem szabad leverni őket.",
+   "example": "Mit tegyél, ha a fecskefészek alatt piszkos a fal? A fészket leverni tilos, és a fecskéknek otthont ad. Ehelyett néhány arasszal a fészek alá egy kis deszkát, úgynevezett ürülékfelfogót szerelhettek. Így a fal és a járda tiszta marad, a fecskék pedig zavartalanul nevelhetik a fiókáikat.",
+   "didYouKnow": "Egy fecskefészek felépítéséhez a madárpár több száz, sőt ezernél is több sárgolyót hord össze a csőrében.",
+   "takeaways": [
+    "A fecskék sárból rakják a fészküket.",
+    "A harkály odút váj, a függőcinege lógó fészket sző.",
+    "A lakott madárfészkek védettek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r23_q1",
+     "question": "Miből építi a fészkét a füsti fecske?",
+     "options": [
+      "sárgolyókból, fűszálakkal megerősítve",
+      "száraz levelekből és mohából",
+      "kizárólag vastag ágakból",
+      "tollakból és pókhálóból"
+     ],
+     "answer": 0,
+     "explanation": "A fecskék sárgolyókból építik fészküket, amelyeket fűszálakkal erősítenek meg."
+    },
+    {
+     "id": "ani_r23_q2",
+     "question": "A házatok eresze alatt fecskefészek van, és piszkos alatta a fal. Mi a helyes megoldás?",
+     "options": [
+      "leveritek a fészket, amíg nincs benne fióka",
+      "befestitek a fészket, hogy ne lássák",
+      "hálót feszítetek az eresz elé",
+      "egy kis deszkát szereltek a fészek alá"
+     ],
+     "answer": 3,
+     "explanation": "A fecskefészek védett; egy alá szerelt deszka felfogja a piszkot, és a fecskék is maradhatnak."
+    }
+   ]
+  },
+  {
+   "id": "ani_r24",
+   "pack": 5,
+   "title": "Miért énekelnek a madarak?",
+   "summary": "A madarak éneke üzenet: a hímek így vonzanak párt, és így jelzik, hogy egy terület már foglalt.",
+   "everyday": "Tavaszi hajnalokon, még napfelkelte előtt, egyszerre csak megszólal a kert: rigó, cinege, vörösbegy. Olyan, mintha egy egész kórus hangolna. Vajon miről szól ez a hajnali koncert?",
+   "explanation": "A madarak énekét főként a hímek adják elő, különösen tavasszal, a költési időszakban. Az ének egyszerre üzen két dolgot: a tojóknak azt, hogy itt egy egészséges, erős pár várja őket, a többi hímnek pedig azt, hogy ez a terület már foglalt. A legtöbb madár hajnalban énekel a leghangosabban, ezt hajnali kórusnak nevezik. Az énekesmadarak fiókái a felnőttektől tanulják meg a fajuk énekét, ahogy a gyerekek is a szüleiktől tanulnak beszélni. Az énekes hívogató hangok mellett a madaraknak riasztóhangjaik is vannak, amelyekkel a ragadozóra figyelmeztetik egymást.",
+   "example": "Különböztesd meg a hangokat! A feketerigó ráérős, fuvolázó, dallamos éneket ad elő a háztetőn. A széncinege két hangot ismétel, mintha azt mondaná: nyitni-kék, nyitni-kék. Ha viszont egy macska közeledik, éles, ismétlődő csettegés hallatszik a bokorból: ez riasztóhang.",
+   "didYouKnow": "A seregélyek ügyes hangutánzók: más madarak hangját, sőt néha egy telefon csörgését vagy egy autóriasztót is utánozzák.",
+   "takeaways": [
+    "Főleg a hímek énekelnek, párt vonzanak, területet jeleznek.",
+    "A fiókák a felnőttektől tanulják meg az éneket.",
+    "A riasztóhang a veszélyre figyelmeztet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r24_q1",
+     "question": "Miért énekelnek tavasszal a hím madarak?",
+     "options": [
+      "párt vonzanak, és jelzik a területüket",
+      "így melegítik fel a testüket",
+      "így hívják elő az esőt",
+      "így ijesztik el a rovarokat"
+     ],
+     "answer": 0,
+     "explanation": "A hímek éneke a tojóknak és a többi hímnek is szól: párt hívogat, és jelzi, hogy a terület foglalt."
+    },
+    {
+     "id": "ani_r24_q2",
+     "question": "Egy kézzel nevelt fiatal énekesmadár sosem hallotta a fajtársait énekelni. Mi várható?",
+     "options": [
+      "magától is pontosan a faja énekét fújja",
+      "egyáltalán semmilyen hangot nem ad ki",
+      "nem tanulja meg tökéletesen a faja énekét",
+      "más madarak énekét sem tudja megtanulni"
+     ],
+     "answer": 2,
+     "explanation": "Az énekesmadarak a felnőttektől tanulják az éneket, minta nélkül nem tanulják meg tökéletesen."
+    }
+   ]
+  },
+  {
+   "id": "ani_r25",
+   "pack": 5,
+   "title": "A medvék",
+   "summary": "A medvék nagy testű, többnyire mindenevő emlősök; különleges közöttük az óriáspanda, amely szinte csak bambuszt eszik.",
+   "everyday": "A mesékben a medve mézet nyalogat, és téli álmot alszik. A valóságban sokféle medve van, és mindegyik másképp él: van, amelyik halat fog, van, amelyik rovarokat kotor elő, és van, amelyik egész nap bambuszt rág.",
+   "explanation": "A barnamedve mindenevő: bogyót, gyökeret, rovarokat, halat és húst is eszik. Hazánkba a Kárpátokból néha átvándorol egy-egy barnamedve, főleg az északi hegyvidékre. A medvék kiváló szaglásúak, ezért messziről megérzik az élelem illatát. Az óriáspanda Kína hegyi bambuszerdeiben él, és táplálékának szinte egésze bambusz, amelyből naponta több tíz kilogrammot elfogyaszt. Mancsán egy különleges, ujjszerű csontnyúlvány segíti, hogy a bambuszszárat jól megfogja. A panda kölyke születéskor apró, rózsaszín és csupasz, sokkal kisebb, mint egy kiscica.",
+   "example": "Miért fontos a kirándulóhelyeken, hogy ne hagyjunk ott ételmaradékot, ha medvék is járnak arra? A medve kiváló szaglásával megérzi az ételt, és ha egyszer könnyű zsákmányt talál egy tábor körül, újra és újra visszajár. Így könnyen veszélyes helyzetbe kerülhet az ember és a medve is. Ezért a szemetet mindig zárt helyre kell tenni, vagy haza kell vinni.",
+   "didYouKnow": "Az óriáspanda kölyke születéskor körülbelül 100 gramm, nagyjából egy tábla csokoládé tömegű, az anyja viszont 100 kilogramm körüli is lehet.",
+   "takeaways": [
+    "A barnamedve mindenevő, kiváló a szaglása.",
+    "Az óriáspanda szinte csak bambuszt eszik.",
+    "Ahol medve jár, ne hagyj ott ételt!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r25_q1",
+     "question": "Mivel táplálkozik szinte kizárólag az óriáspanda?",
+     "options": [
+      "bambusszal",
+      "hallal",
+      "mézzel",
+      "eukaliptusszal"
+     ],
+     "answer": 0,
+     "explanation": "Az óriáspanda táplálékának szinte egésze bambusz, amelyből naponta sokat eszik."
+    },
+    {
+     "id": "ani_r25_q2",
+     "question": "Egy kirándulóhelyen kiírták: ne hagyj ételmaradékot, medvék járnak erre. Miért fontos ez?",
+     "options": [
+      "mert a medvék megbetegszenek a kenyértől",
+      "mert a szemét elriasztja a medvéket",
+      "mert az ételmaradék a medvék mérge",
+      "mert az étel szaga a táborhoz csalogatja a medvéket"
+     ],
+     "answer": 3,
+     "explanation": "A medve kiváló szaglással megérzi az ételt, és visszajár oda, ahol könnyen talál élelmet."
+    }
+   ]
+  },
+  {
+   "id": "ani_r26",
+   "pack": 6,
+   "title": "A farkasfalka",
+   "summary": "A farkasfalka többnyire egy család: egy szülőpár és a különböző korú kölykeik, akik együtt vadásznak és nevelik a kicsinyeket.",
+   "everyday": "A mesékben a farkas gyakran gonosz és magányos. A valóságban a farkasok nagyon is családcentrikus állatok, akik gondoskodnak egymásról, és összehangoltan dolgoznak együtt.",
+   "explanation": "A falkát rendszerint egy szülőpár vezeti, a többiek a kölykeik az elmúlt egy-két évből. A falka közösen vadászik, így nagyobb állatot, például szarvast is el tudnak ejteni, mint egyedül. A fiatalok segítenek a kicsinyek etetésében és őrzésében. A farkasok nagy területet járnak be, és szaggal jelölik meg a határait. Ha egy fiatal farkas felnő, gyakran elhagyja a falkát, hogy saját családot alapítson. Magyarországon a farkas a 20. században szinte eltűnt, ma azonban az északi hegyvidéken ismét élnek falkák, és a farkas hazánkban védett.",
+   "example": "Miért jobb csapatban vadászni? Egy farkas egyedül csak kisebb zsákmányt, például nyulat tud elkapni. Ha öten vannak, egymást váltva üldözhetik a szarvast, és körbe is vehetik. Egy elejtett szarvas pedig az egész falkának napokra elég táplálékot ad.",
+   "didYouKnow": "A régóta élő elképzelés, hogy a falkát egy kegyetlen alfa-hím uralja, főleg fogságban tartott, egymásnak idegen farkasok megfigyeléséből született. A vadonban a falka élén többnyire egyszerűen a szülők állnak.",
+   "takeaways": [
+    "A farkasfalka általában egy család.",
+    "Közösen vadásznak és nevelik a kölyköket.",
+    "Hazánkban ma ismét élnek farkasok, és védettek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r26_q1",
+     "question": "Kik alkotják általában a farkasfalkát?",
+     "options": [
+      "csak felnőtt hímek",
+      "egymásnak idegen farkasok",
+      "egy szülőpár és a kölykeik",
+      "csak a kölykök, felnőttek nélkül"
+     ],
+     "answer": 2,
+     "explanation": "A vadonban a falka rendszerint egy család: a szülők és a különböző korú kölykeik."
+    },
+    {
+     "id": "ani_r26_q2",
+     "question": "Miért vadásznak a farkasok csapatban?",
+     "options": [
+      "mert egyedül nem találnák meg a tápláléket",
+      "mert egyedül félnek a sötétben",
+      "mert együtt nagyobb zsákmányt is elejthetnek",
+      "mert csak így tudnak gyorsan futni"
+     ],
+     "answer": 2,
+     "explanation": "Csapatban egymást váltva, körbevéve nagyobb állatot is elejthetnek, mint egyedül."
+    }
+   ]
+  },
+  {
+   "id": "ani_r27",
+   "pack": 6,
+   "title": "Az emberszabású majmok",
+   "summary": "A csimpánz, a bonobó, a gorilla és az orangután az ember legközelebbi rokonai az állatvilágban.",
+   "everyday": "Ha az állatkertben egy csimpánzt figyelsz, meglepő, mennyire emberi a mozdulata: a kezével eszik, ölelkezik, vigasztal, sőt eszközt is használ. Nem véletlen: a csimpánz közeli rokonunk.",
+   "explanation": "Az emberszabású majmoknak nincs farkuk, nagy az agyuk, és nagyon okosak. A csimpánzok és bonobók Afrikában élnek, csoportokban. Jane Goodall angol kutató 1960-tól évtizedeken át figyelte a vadon élő csimpánzokat, és felfedezte, hogy fűszálakkal, ágacskákkal termeszeket horgásznak ki a bolyból, vagyis eszközt készítenek és használnak. A gorilla a legnagyobb főemlős, erős, de nyugodt növényevő, Afrika esőerdeiben él. Az orangután vöröses szőrű, Borneó és Szumátra szigetén él, élete nagy részét a fákon tölti. Az élőhelyük pusztulása miatt mind a négy faj veszélyeztetett.",
+   "example": "Hasonlítsuk össze őket! Afrikában él: csimpánz, bonobó, gorilla. Ázsiában, szigeteken él: orangután. Ha egy állat fekete, nagy testű, főleg a földön él és leveleket eszik: gorilla. Ha vöröses szőrű, hosszú karú, és a fák között lengedezik: orangután.",
+   "didYouKnow": "A csimpánz és az ember öröklött tulajdonságait meghatározó génállomány nagyon nagy részben megegyezik, ezért hasonlítunk ennyire egymásra.",
+   "takeaways": [
+    "Emberszabású majmok: csimpánz, bonobó, gorilla, orangután.",
+    "Jane Goodall felfedezte a csimpánzok eszközhasználatát.",
+    "Mind a négy faj veszélyeztetett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r27_q1",
+     "question": "Mit figyelt meg Jane Goodall a vadon élő csimpánzoknál?",
+     "options": [
+      "hogy csak éjszaka keresnek táplálékot",
+      "hogy a földbe ásva alszanak",
+      "fűszálakkal termeszeket horgásznak ki",
+      "hogy kizárólag húst esznek"
+     ],
+     "answer": 2,
+     "explanation": "Jane Goodall felfedezte, hogy a csimpánzok eszközt készítenek, és fűszálakkal termeszeket horgásznak."
+    },
+    {
+     "id": "ani_r27_q2",
+     "question": "Egy állatkerti tábla szerint ez a majom Borneón él, vöröses a szőre, és a fákon lakik. Melyik ez?",
+     "options": [
+      "a gorilla",
+      "az orangután",
+      "a csimpánz",
+      "a bonobó"
+     ],
+     "answer": 1,
+     "explanation": "Az orangután vöröses szőrű, Borneón és Szumátrán él, és élete nagy részét a fákon tölti."
+    }
+   ]
+  },
+  {
+   "id": "ani_r28",
+   "pack": 6,
+   "title": "Az orrszarvú és a víziló",
+   "summary": "Az orrszarvú és a víziló Afrika nagy testű növényevői, mindkettőt komolyan kell venni, mert erősek és veszélyesek lehetnek.",
+   "everyday": "Az állatkertben a víziló sokszor csak két szemével és orrlyukával kandikál ki a vízből, egész nap szinte mozdulatlanul. Az orrszarvú pedig mintha egy páncélos harckocsi lenne, hatalmas szarvval az orrán.",
+   "explanation": "Az orrszarvú szarva nem csontból, hanem keratinból áll, ugyanabból az anyagból, mint a körmünk és a hajunk. Az orvvadászok mégis a szarváért ölik meg, ezért több faja súlyosan veszélyeztetett. Az orrszarvú látása gyenge, de a szaglása és a hallása kiváló. A víziló a nap nagy részét a vízben tölti, mert ott hűsöl, és védekezik a perzselő nap ellen, éjszaka pedig kimegy a partra legelni. Bőre vöröses váladékot termel, amely a napsugaraktól is védi. Bár nehézkesnek látszik, a víziló gyors és ingerlékeny, Afrika egyik legveszélyesebb nagy állata.",
+   "example": "Miért értelmetlen az orrszarvú szarváért vadászni? A szarv keratin, ugyanaz az anyag, mint a körmünk. Akinek csodaszert ígérnek belőle, az valójában olyan anyagot kap, mint amit a körömvágáskor levágunk. Ezért a természetvédők azon dolgoznak, hogy senki ne vásároljon orrszarvúszarvat.",
+   "didYouKnow": "A víziló nem igazán úszik: a mély vízben inkább a fenéken lépked, és onnan rugaszkodik fel levegőért.",
+   "takeaways": [
+    "Az orrszarvú szarva keratinból áll.",
+    "A víziló nappal a vízben hűsöl, éjjel legel.",
+    "A víziló gyors és veszélyes lehet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r28_q1",
+     "question": "Miből áll az orrszarvú szarva?",
+     "options": [
+      "csontból, mint a koponyánk",
+      "elefántcsontból",
+      "mészkőből",
+      "keratinból, mint a körmünk"
+     ],
+     "answer": 3,
+     "explanation": "Az orrszarvú szarva keratin, ugyanaz az anyag, amelyből a körmünk és a hajunk is áll."
+    },
+    {
+     "id": "ani_r28_q2",
+     "question": "Miért tölti a víziló a nap nagy részét a vízben?",
+     "options": [
+      "mert csak víz alatt tud lélegezni",
+      "mert halakat fog a víz alatt",
+      "mert a szárazföldön nem tud járni",
+      "mert ott hűsöl, és védekezik a perzselő nap ellen"
+     ],
+     "answer": 3,
+     "explanation": "A víziló nappal a vízben hűsöl, és ott védekezik a nap ellen, éjjel pedig kimegy legelni."
+    }
+   ]
+  },
+  {
+   "id": "ani_r29",
+   "pack": 6,
+   "title": "Újranövő testrészek",
+   "summary": "Egyes állatok képesek újranöveszteni elveszített testrészeiket: a gyík a farkát, a tengeri csillag a karját.",
+   "everyday": "Ha megvágod az ujjad, a seb begyógyul, de egy elveszett ujjat már nem tudnánk újranöveszteni. Vannak azonban állatok, amelyeknek ez sikerül, és a tudósok nagyon szeretnék megérteni, hogyan.",
+   "explanation": "A fali gyík veszély esetén ledobja a farkát. A levált farok még egy ideig rángatózik, és elvonja a ragadozó figyelmét, a gyík pedig közben elmenekül. Később új farok nő a helyén, bár rendszerint rövidebb és kicsit másmilyen, mint az eredeti. A tengeri csillag elveszített karja is újranő, sőt egyes fajoknál egyetlen karból egy egész új állat fejlődhet. Az apró laposférgek darabjaiból akár több új féreg is kifejlődik. Az ember is képes némi újranövesztésre: a máj egy része például vissza tud nőni.",
+   "example": "Miért jó a gyíknak a farka ledobása? Ha egy macska a farkánál kapja el, a gyík elveszíti a farkát, de megmenti az életét. A farokban zsírt is tárol, ezért egy ideig nehezebb lesz neki, amíg az új farok kinő. Ezért soha ne fogd meg a gyíkot a farkánál!",
+   "didYouKnow": "Amíg a gyík új farka kinő, a régi farok helyén egy rugalmas porcrúd fejlődik, nem pedig csigolyák, ezért az új farok kicsit merevebb.",
+   "takeaways": [
+    "A gyík veszélyben ledobja a farkát, és újat növeszt.",
+    "A tengeri csillag elveszett karja újranő.",
+    "Az emberi máj egy része is visszanő."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r29_q1",
+     "question": "Mi történik a fali gyík farkával, ha egy ragadozó elkapja?",
+     "options": [
+      "a ragadozó elengedi, mert mérges",
+      "leválik, és később új nő a helyén",
+      "a farok megkeményedik, mint a kő",
+      "a gyík a farkával visszaharap"
+     ],
+     "answer": 1,
+     "explanation": "A gyík ledobja a farkát, amely elvonja a ragadozó figyelmét, és később új farok nő a helyén."
+    },
+    {
+     "id": "ani_r29_q2",
+     "question": "Egy tengeri csillagnak egy hullám letörte az egyik karját. Mi lesz vele?",
+     "options": [
+      "elpusztul, mert nem tud enni",
+      "a többi karja is leesik",
+      "örökre négy karral él tovább",
+      "idővel új kar nő a helyén"
+     ],
+     "answer": 3,
+     "explanation": "A tengeri csillag képes újranöveszteni elveszett karját."
+    }
+   ]
+  },
+  {
+   "id": "ani_r30",
+   "pack": 6,
+   "title": "Hogyan alszanak az állatok?",
+   "summary": "Az állatok nagyon különbözőképpen alszanak: van, amelyik fejjel lefelé lógva, van, amelyik repülés közben vagy fél aggyal.",
+   "everyday": "Te kényelmes ágyban, párnán alszol. A denevér viszont fejjel lefelé lógva, a kacsa egy lábon állva, a tengeri vidra pedig a víz tetején lebegve. Mindegyiknek megvan a maga trükkje.",
+   "explanation": "A denevérek fejjel lefelé, a lábukkal kapaszkodva alszanak, így veszély esetén csak elengedik a kapaszkodót, és már repülnek is. Egyes vízimadarak, például a kacsák, képesek úgy aludni, hogy agyuk egyik fele pihen, a másik ébren van, és az egyik szemük nyitva marad. A tengeri vidrák a vízen lebegve alszanak, és gyakran egymás mancsát fogják vagy hínárba csavarodnak, hogy ne sodródjanak el. A fregattmadarakról kimutatták, hogy hosszú tengeri útjaik során repülés közben is szunyókálnak, rövid időkre. Sok állat, akár az ember, éjjel alszik, de vannak éjszakai állatok, amelyek nappal pihennek.",
+   "example": "Gondold végig a kacsák trükkjét! A kacsasor szélén alvó kacsa a csapat széle felé eső szemét nyitva tartja, így figyeli, nem jön-e ragadozó. A sor közepén lévők nyugodtabban alhatnak mindkét szemüket lehunyva, mert a széleken állók őrködnek.",
+   "didYouKnow": "A zsiráfok nagyon keveset alszanak, és a mély alvásuk rövid szakaszokból áll; ilyenkor a nyakukat ívben hátrahajtva a testükre fektetik.",
+   "takeaways": [
+    "A denevér fejjel lefelé lógva alszik.",
+    "A kacsa képes fél aggyal, egyik szemét nyitva tartva aludni.",
+    "A tengeri vidrák kézen fogva lebegnek alvás közben."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r30_q1",
+     "question": "Hogyan alszanak a tengeri vidrák, hogy ne sodródjanak el?",
+     "options": [
+      "egymás mancsát fogják, vagy hínárba csavarodnak",
+      "a tengerfenékre süllyednek",
+      "a parton ásott üregben alszanak",
+      "egyáltalán nem alszanak"
+     ],
+     "answer": 0,
+     "explanation": "A tengeri vidrák a vízen lebegve alszanak, és egymásba kapaszkodva vagy hínárba csavarodva maradnak egy helyen."
+    },
+    {
+     "id": "ani_r30_q2",
+     "question": "Egy kacsasor szélén alvó kacsa egyik szeme nyitva van. Miért?",
+     "options": [
+      "mert a kacsák soha nem csukják be a szemüket",
+      "agya egyik fele ébren figyeli a ragadozókat",
+      "mert fáj a szeme a hideg víztől",
+      "mert a nyitott szemével álmodik"
+     ],
+     "answer": 1,
+     "explanation": "A kacsa képes úgy aludni, hogy agyának egyik fele ébren van, és a nyitott szemével figyel."
+    }
+   ]
+  },
+  {
+   "id": "ani_r31",
+   "pack": 7,
+   "title": "Meddig élnek az állatok?",
+   "summary": "Az állatok élettartama nagyon különböző: van, amelyik csak egy napig él, és van, amelyik több száz évig.",
+   "everyday": "Talán neked is volt már aranyhörcsögöd, amelyik csak két-három évig élt, miközben a nagyszüleid papagája évtizedek óta a család tagja. Miért él az egyik állat sokkal tovább, mint a másik?",
+   "explanation": "A kérész lárvája évekig a vízben él, a kifejlett kérész viszont csak néhány órát, legfeljebb egy-két napot: ennyi idő alatt párosodik és petét rak. Az egerek és a hörcsögök csak néhány évig élnek. A kutyák és a macskák általában 10–15 évig. Az elefántok és az ember évtizedekig élnek. A Galápagos-szigeteki és más óriásteknősök akár 150 évnél is tovább élhetnek. A grönlandi cápáról a kutatók azt becsülik, hogy több száz évig is élhet, így ez lehet a leghosszabb életű gerinces állat. Általában igaz, hogy a nagyobb, lassabb életű állatok tovább élnek, mint a kicsik és szaporák, de vannak kivételek.",
+   "example": "Számoljunk! Ha egy óriásteknős 1900-ban kelt ki, és ma is él, akkor 2026-ban 2026 − 1900 = 126 éves. Ez azt jelenti, hogy már akkor élt, amikor a dédszüleid gyerekek voltak, és még ma is járkál!",
+   "didYouKnow": "A kérészek tudományos neve egy görög szóból ered, amelynek jelentése: egynapos. A név a kifejlett kérész rövid életére utal.",
+   "takeaways": [
+    "A kifejlett kérész csak órákig, legfeljebb egy-két napig él.",
+    "Az óriásteknősök akár 150 évnél tovább is élhetnek.",
+    "A grönlandi cápa több száz évig is élhet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r31_q1",
+     "question": "Melyik állat kifejlett alakja él csak néhány órát vagy legfeljebb egy-két napot?",
+     "options": [
+      "a házi egér",
+      "a házi légy",
+      "a kérész",
+      "a csiga"
+     ],
+     "answer": 2,
+     "explanation": "A kifejlett kérész csak néhány órát, legfeljebb egy-két napot él, ezalatt párosodik és petét rak."
+    },
+    {
+     "id": "ani_r31_q2",
+     "question": "Egy óriásteknős 1900-ban kelt ki, és ma is él. Hány éves 2026-ban?",
+     "options": [
+      "116 éves",
+      "126 éves",
+      "136 éves",
+      "26 éves"
+     ],
+     "answer": 1,
+     "explanation": "2026 − 1900 = 126, tehát az óriásteknős 126 éves."
+    }
+   ]
+  },
+  {
+   "id": "ani_r32",
+   "pack": 7,
+   "title": "Csigák és kagylók",
+   "summary": "A csigák és a kagylók puhatestűek: testüket többnyire mészhéj vagy csigaház védi.",
+   "everyday": "Egy esős reggelen a kertben csiszolt fényű nyálkacsíkokat láthatsz a járdán. Egy csiga járt arra éjszaka. A tengerparton pedig talán kagylóhéjakat gyűjtöttél, amelyekben egykor élő állat lakott.",
+   "explanation": "A csigák és a kagylók a puhatestűek csoportjába tartoznak, akárcsak a polip. A csiga az izmos talpán siklik előre, és nyálkát választ ki, amely megkönnyíti a csúszást, és védi a sérülésektől. A szájában reszelőnyelv van, rajta több ezer apró foggal, ezzel kaparja le a leveleket. A csigaháza vele együtt nő, nem tud kibújni belőle, mint egy remeterák. A kagyló két héja között él, és a vizet szűrve táplálkozik, így tisztítja a vizet. Ha egy homokszem vagy más idegen test kerül a kagyló héja és teste közé, a kagyló fényes réteget von köré: így születik a gyöngy.",
+   "example": "Kövessük egy gyöngy születését! Egy apró szemcse bekerül a kagylóba, és irritálja a testét. A kagyló vékony, fényes anyagot választ ki, és rétegről rétegre bevonja vele a szemcsét. Évek alatt sok száz réteg rakódik egymásra, és kialakul a csillogó gyöngy.",
+   "didYouKnow": "A csigák nagyon lassúak: egy kerti csigának több mint egy órára is szüksége lehet, hogy megtegyen egy 10 méteres utat.",
+   "takeaways": [
+    "A csigák és a kagylók puhatestűek.",
+    "A csiga reszelőnyelvével kaparja le a táplálékot.",
+    "A kagyló a vízből szűri ki a táplálékát, és gyöngyöt is készíthet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r32_q1",
+     "question": "Mivel kaparja le a csiga a leveleket?",
+     "options": [
+      "apró fogakkal teli reszelőnyelvével",
+      "éles karmaival",
+      "erős csőrével",
+      "a csigaháza szélével"
+     ],
+     "answer": 0,
+     "explanation": "A csiga szájában reszelőnyelv van, rajta több ezer apró foggal."
+    },
+    {
+     "id": "ani_r32_q2",
+     "question": "Egy gyöngyhalász kagylót nyit ki, és csillogó gyöngyöt talál benne. Hogyan keletkezett?",
+     "options": [
+      "a kagyló a holdfényből gyűjtötte össze",
+      "egy hal rakta a kagylóba tojásként",
+      "a kagyló fényes réteget vont egy belé jutott szemcse köré",
+      "a tengeri só kristályosodott ki benne"
+     ],
+     "answer": 2,
+     "explanation": "A gyöngy úgy születik, hogy a kagyló rétegről rétegre fényes anyaggal vonja be a belé jutott szemcsét."
+    }
+   ]
+  },
+  {
+   "id": "ani_r33",
+   "pack": 7,
+   "title": "Hasznos és kártevő rovarok a kertben",
+   "summary": "A kertben vannak rovarok, amelyek kárt tesznek a növényekben, és vannak, amelyek segítenek a kertésznek.",
+   "everyday": "Nagymamád kertjében talán már láttad, hogy a krumplileveleket csíkos bogarak rágják, a rózsák bimbóin pedig apró zöld tetvek ülnek. Szerencsére a kertnek vannak segítői is, csak meg kell ismerni őket.",
+   "explanation": "Kártevő például a burgonyabogár, amely Amerikából került Európába, és a lárvájával együtt lerágja a burgonya leveleit. A levéltetvek a növények nedvét szívják, a káposztalepke hernyója pedig a káposztát rágja. A hasznos rovarok közé tartoznak a beporzók, a méhek és a poszméhek, amelyek nélkül sok gyümölcs nem teremne. A fátyolka lárvája falánkságáról kapta a levéltetűoroszlán nevet, a futóbogarak pedig csigákat és kártevő lárvákat esznek. Ha a kertész vegyszerrel irt minden rovart, a hasznosakat is elpusztítja, ezért jobb a hasznos rovaroknak otthont adni.",
+   "example": "Készíts rovarhotelt! Egy kis fadobozba tegyél nádszálakat, lyukacsos fadarabokat, fenyőtobozokat és szalmát, és tedd ki napos, szélvédett helyre a kertben. A lyukakba magányos méhek rakják le petéiket, a résekben katicák és fátyolkák telelnek. Tavasszal ők segítenek majd a kertben.",
+   "didYouKnow": "A poszméhek már hűvösebb időben is repülnek, amikor a háziméhek még a kaptárban maradnak, mert vastag szőrbundájuk és izmaik remegtetése melegen tartja őket.",
+   "takeaways": [
+    "Kártevők: burgonyabogár, levéltetű, káposztalepke hernyója.",
+    "Hasznosak: beporzók, fátyolka, futóbogarak.",
+    "A rovarhotel otthont ad a hasznos rovaroknak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r33_q1",
+     "question": "Melyik rovar lárváját nevezik levéltetűoroszlánnak?",
+     "options": [
+      "a burgonyabogárét",
+      "a káposztalepkéét",
+      "a házi légyét",
+      "a fátyolkáét"
+     ],
+     "answer": 3,
+     "explanation": "A fátyolka lárvája rengeteg levéltetvet eszik, ezért nevezik levéltetűoroszlánnak."
+    },
+    {
+     "id": "ani_r33_q2",
+     "question": "Mire jó egy rovarhotel a kert sarkában?",
+     "options": [
+      "búvóhelyet ad a hasznos rovaroknak",
+      "csapdába ejti az összes rovart",
+      "elriasztja a madarakat a gyümölcsfáktól",
+      "mérget tárol a kártevők ellen"
+     ],
+     "answer": 0,
+     "explanation": "A rovarhotel lyukaiban és réseiben a hasznos rovarok petéket raknak és telelnek."
+    }
+   ]
+  },
+  {
+   "id": "ani_r34",
+   "pack": 7,
+   "title": "Vadon élő állatok a városban",
+   "summary": "A városokban is sok vadon élő állat él: galambok, rókák, sünök, denevérek, sőt a budai hegyekben vaddisznók is.",
+   "everyday": "Egy esti sétán a lakótelepen egy róka oson át a parkolón, a ház falánál pedig egy sün szuszog a bokor alatt. Nem kell erdőbe menned, hogy vadállatokat láss!",
+   "explanation": "A városi galamb a vadon élő szirti galamb leszármazottja, amely eredetileg sziklafalakon fészkelt; számára a házak párkányai olyanok, mint a sziklák. A rókák és a sünök a kertekben, parkokban találnak élelmet és búvóhelyet. A denevérek a padlásokon, a panelházak réseiben pihennek, és éjjel rengeteg szúnyogot fognak. A sarlósfecskék a magas épületek réseiben fészkelnek. Budapest hegyes részein a vaddisznók is beköltöztek a kertekbe. A városi vadállatokat nem szabad etetni és megközelíteni: az etetés hozzászoktatja őket az emberhez, és ez nekik is, nekünk is veszélyes lehet.",
+   "example": "Mit tehetsz a városi sünökért? Hagyj a kerítés alján egy tenyérnyi rést, hogy átjárhassanak a kertek között. Tegyél ki egy tál vizet, de tejet soha, mert az megárt nekik. Ősszel hagyj egy kupac avart a kert sarkában, ahol téli fészket rakhatnak.",
+   "didYouKnow": "A sarlósfecskék szinte egész életüket a levegőben töltik: repülés közben esznek, isznak, sőt alszanak is, és csak fészkeléskor szállnak le.",
+   "takeaways": [
+    "A városi galamb a szirti galamb leszármazottja.",
+    "A városban róka, sün, denevér és sarlósfecske is él.",
+    "A vadállatokat ne etesd, és ne közelítsd meg!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r34_q1",
+     "question": "Melyik vadon élő madár leszármazottja a városi galamb?",
+     "options": [
+      "a vadgerléé",
+      "a fehér gólyáé",
+      "a szirti galambé",
+      "a házi verébé"
+     ],
+     "answer": 2,
+     "explanation": "A városi galamb a sziklafalakon fészkelő szirti galamb leszármazottja, ezért fészkel szívesen a párkányokon."
+    },
+    {
+     "id": "ani_r34_q2",
+     "question": "A lakótelepen éjjel egy rókát látsz a kukák között. Mit tegyél?",
+     "options": [
+      "hívd magadhoz, és adj neki enni",
+      "próbáld megfogni, hogy hazavidd",
+      "ne etesd és ne közelítsd meg, hagyd elmenni",
+      "kergesd meg, és dobálj utána"
+     ],
+     "answer": 2,
+     "explanation": "A vadállatokat nem szabad etetni és megközelíteni, mert ez nekik és nekünk is veszélyes lehet."
+    }
+   ]
+  },
+  {
+   "id": "ani_r35",
+   "pack": 7,
+   "title": "Madáretetés télen",
+   "summary": "Télen a madarak nehezen találnak élelmet, ezért segítség nekik, ha helyesen és kitartóan etetjük őket.",
+   "everyday": "Egy hideg januári reggelen a havas kertben cinegék ugrálnak a bokrokon, és keresgélnek. Ha kiteszel egy madáretetőt, hamarosan megérkeznek, és vidám csivitelés tölti be a kertet.",
+   "explanation": "A madáretetést akkor érdemes elkezdeni, amikor beköszöntenek a fagyok, és tavaszig folyamatosan kell csinálni, mert a madarak hozzászoknak. A legjobb eleség a fekete napraforgómag, a faggyú és a vágott alma. A kenyér, a sós, fűszeres maradék és a penészes étel nem való a madaraknak, mert megbetegíti őket. A faggyúgolyót háló nélkül tedd ki, mert a hálóba a madarak lába beleakadhat. Az etetőt rendszeresen tisztítsd, és tegyél ki friss vizet is, mert fagyban a madarak nehezen találnak inni.",
+   "example": "Tervezz egy madáretetőt! Tedd olyan helyre, ahol a madarak jól körülnéznek, de a macska nem tud közel lopakodni, például egy bokortól két-három méterre, magasra. Szórj bele fekete napraforgót, akassz mellé egy háló nélküli faggyúgolyót, és tegyél ki egy kis tál vizet. Figyeld meg, kik jönnek: széncinege, kék cinege, meggyvágó, zöldike.",
+   "didYouKnow": "A kis cinegéknek a hideg éjszakák átvészeléséhez télen naponta a testtömegük jelentős részének megfelelő eleséget kell elfogyasztaniuk.",
+   "takeaways": [
+    "Fagyok idején kezdd, és tavaszig folytasd!",
+    "Napraforgó, faggyú, alma; kenyér és sós étel nem!",
+    "A faggyúgolyót háló nélkül tedd ki."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r35_q1",
+     "question": "Melyik eleség NEM való a madaraknak?",
+     "options": [
+      "fekete napraforgómag",
+      "faggyú",
+      "vágott alma",
+      "sós, fűszeres ételmaradék"
+     ],
+     "answer": 3,
+     "explanation": "A sós, fűszeres maradék és a kenyér megbetegíti a madarakat, a napraforgó, a faggyú és az alma jó eleség."
+    },
+    {
+     "id": "ani_r35_q2",
+     "question": "Hálós faggyúgolyót vettél a madaraknak. Miért érdemes levenni róla a hálót?",
+     "options": [
+      "mert a háló miatt megromlik a faggyú",
+      "mert a madarak megeszik a hálót is",
+      "mert a háló túl nehéz az ágnak",
+      "mert a madarak lába beleakadhat"
+     ],
+     "answer": 3,
+     "explanation": "A hálóba a madarak karmai beleakadhatnak, és megsérülhetnek, ezért a faggyúgolyót háló nélkül tedd ki."
+    }
+   ]
+  },
+  {
+   "id": "ani_r36",
+   "pack": 8,
+   "title": "A legkülönösebb állatok",
+   "summary": "A Földön meglepő állatok is élnek: páncélos tatu, zsiráfrokon okapi, csillagorrú vakond és örökké lárva axolotl.",
+   "everyday": "Ha egy állatenciklopédiát lapozol, néha olyan állatokra bukkansz, amelyekről azt hinnéd, egy rajzfilmből léptek elő. Pedig mindegyik valódi, és mindegyik különleges tulajdonsága valamire jó.",
+   "explanation": "A tatu Amerikában él, testét csontos páncél borítja; a hármasöves tatu veszély esetén golyóvá gömbölyödik. Az okapi a közép-afrikai esőerdőkben él, lába zebraszerűen csíkos, mégis a zsiráf legközelebbi rokona; az európai tudósok csak a 20. század elején ismerték meg. A csillagorrú vakond orrán 22 rózsaszín, csápszerű nyúlvány van, ezekkel villámgyorsan tapogatja ki a táplálékot. Az axolotl egy mexikói szalamandra, amely egész életében megtartja a lárvakori külsejét, kopoltyúival a vízben marad, és elveszített végtagjait is újranöveszti.",
+   "example": "Mire jó az okapi csíkos lába? Az esőerdő félhomályában a fények és árnyékok csíkokban esnek a talajra. Az okapi csíkos lába beleolvad ebbe a mintába, és a ragadozók nehezebben veszik észre. A borjú pedig a csíkokat követve könnyebben a nyomában marad az anyjának.",
+   "didYouKnow": "A kilencöves tatu nősténye gyakran egyszerre négy, egymással teljesen egyforma kölyköt hoz világra.",
+   "takeaways": [
+    "A hármasöves tatu golyóvá gömbölyödik.",
+    "Az okapi a zsiráf rokona, csíkos lábú.",
+    "Az axolotl egész életében lárva külsejű marad."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r36_q1",
+     "question": "Melyik állat a legközelebbi rokona az okapinak?",
+     "options": [
+      "a zebra",
+      "a ló",
+      "az antilop",
+      "a zsiráf"
+     ],
+     "answer": 3,
+     "explanation": "Bár a lába csíkos, az okapi a zsiráf legközelebbi rokona."
+    },
+    {
+     "id": "ani_r36_q2",
+     "question": "Egy állat veszély esetén páncélos golyóvá gömbölyödik. Melyik lehet?",
+     "options": [
+      "a hármasöves tatu",
+      "a csillagorrú vakond",
+      "az axolotl",
+      "az okapi"
+     ],
+     "answer": 0,
+     "explanation": "A hármasöves tatu csontos páncélja golyóvá zárul, így védi magát."
+    }
+   ]
+  },
+  {
+   "id": "ani_r37",
+   "pack": 8,
+   "title": "Élő kövületek",
+   "summary": "Élő kövületnek nevezzük azokat az állatokat, amelyek teste évmilliók óta alig változott.",
+   "everyday": "Ha egy múzeumban egy több tízmillió éves kövületet nézel, és ugyanazt az állatot ma is láthatod egy akváriumban, akkor egy élő kövülettel találkoztál.",
+   "explanation": "A bojtosúszós halat sokáig csak kövületekből ismerték, és azt hitték, hogy a dinoszauruszokkal együtt halt ki. 1938-ban azonban Dél-Afrika partjainál egy halász élő példányt fogott ki, és ez nagy szenzáció lett. Uszonyai húsos, végtagszerűek. A tőrfarkú rák, amely valójában nem is rák, több száz millió éve szinte változatlan formában él, és kék a vére. A tengerben élő gyöngyházas nautilus spirális házával szintén ősi állatcsoport utolsó képviselője. Ezek az állatok olyan környezetben élnek, amely nagyon régóta keveset változott, ezért nem kellett nekik sem változniuk.",
+   "example": "Mit jelent, hogy egy faj sokáig változatlan maradt? Ha a tőrfarkú rák körülbelül 450 millió éve él a Földön, a dinoszauruszok pedig 230 millió éve jelentek meg, akkor 450 − 230 = 220 millió évvel korábban élt, mint az első dinoszauruszok, és még ma is itt van!",
+   "didYouKnow": "A tőrfarkú rák kék vérét az orvostudomány is használja: egy belőle készült anyaggal ellenőrzik, hogy az injekciók és a gyógyszerek nem szennyezettek-e baktériumokkal.",
+   "takeaways": [
+    "Az élő kövület teste évmilliók óta alig változott.",
+    "A bojtosúszós halat 1938-ban fogták ki élve.",
+    "A tőrfarkú rák vére kék."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r37_q1",
+     "question": "Melyik halat hitték kihaltnak, amíg 1938-ban élve ki nem fogták?",
+     "options": [
+      "a bálnacápát",
+      "az európai angolnát",
+      "a lazacot",
+      "a bojtosúszós halat"
+     ],
+     "answer": 3,
+     "explanation": "A bojtosúszós halat csak kövületekből ismerték, amíg 1938-ban Dél-Afrika partjainál ki nem fogtak egy élő példányt."
+    },
+    {
+     "id": "ani_r37_q2",
+     "question": "Mit jelent, ha egy állatot élő kövületnek neveznek?",
+     "options": [
+      "hogy kőből van a teste",
+      "hogy csak múzeumokban látható",
+      "hogy a teste évmilliók óta alig változott",
+      "hogy nagyon idős az adott példány"
+     ],
+     "answer": 2,
+     "explanation": "Az élő kövület olyan faj, amelynek teste nagyon hosszú idő óta szinte változatlan."
+    }
+   ]
+  },
+  {
+   "id": "ani_r38",
+   "pack": 8,
+   "title": "Az állatkertek feladata",
+   "summary": "A mai állatkertek nemcsak bemutatják az állatokat, hanem védik a ritka fajokat, tanítanak és kutatnak is.",
+   "everyday": "Egy állatkerti kiránduláson a kifutók mellett táblákat olvashatsz arról, honnan származik az állat, és mennyire veszélyeztetett. Talán azt is észreveszed, hogy az állatok sokféle játékot, rejtekhelyet kapnak.",
+   "explanation": "A budapesti Fővárosi Állat- és Növénykert 1866-ban nyílt meg, Európa régebbi állatkertjei közé tartozik. A modern állatkertek legfontosabb feladata a természetvédelem: tenyészprogramokban szaporítják a veszélyeztetett fajokat, és néha vissza is telepítik őket a vadonba. Fontos feladatuk a tanítás is: a látogatók megismerik az állatokat, és megértik, miért kell védeni őket. A gondozók arra is figyelnek, hogy az állatok ne unatkozzanak: elrejtik az élelmet, játékokat adnak nekik, ezt nevezik környezetgazdagításnak. Az állatkertben vannak szabályok is: az állatokat nem szabad etetni, és nem szabad zavarni őket.",
+   "example": "Mi a környezetgazdagítás? A vadonban egy medve órákig keresgél élelem után. Az állatkertben, ha egyszerűen elé teszik a tálat, unatkozik. Ezért a gondozók a gyümölcsöt elrejtik, jégtömbbe fagyasztják vagy egy lyukas labdába teszik, így a medve újra keresgélhet, és jobban érzi magát.",
+   "didYouKnow": "Az állatkertek világszerte együttműködnek: a tenyészprogramokban egy-egy állat egyik országból a másikba költözhet, hogy egészséges utódai legyenek.",
+   "takeaways": [
+    "A budapesti állatkert 1866-ban nyílt meg.",
+    "A modern állatkert véd, tanít és kutat.",
+    "Az állatokat nem szabad etetni és zavarni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ani_r38_q1",
+     "question": "Melyik évben nyílt meg a budapesti Fővárosi Állat- és Növénykert?",
+     "options": [
+      "1956-ban",
+      "1896-ban",
+      "1866-ban",
+      "1766-ban"
+     ],
+     "answer": 2,
+     "explanation": "A budapesti állatkert 1866-ban nyílt meg, Európa régebbi állatkertjei közé tartozik."
+    },
+    {
+     "id": "ani_r38_q2",
+     "question": "Az állatkertben valaki kopogtatja az üveget, hogy a gorilla felé forduljon. Mit mondasz neki?",
+     "options": [
+      "kopogjon erősebben, hogy biztosan hallja",
+      "adjon neki enni, és akkor odajön",
+      "kiabáljon, mert a gorillák azt szeretik",
+      "ne tegye, mert zavarja és nyugtalanítja az állatot"
+     ],
+     "answer": 3,
+     "explanation": "A kopogtatás zavarja és nyugtalanítja az állatokat, ezért tilos."
+    }
+   ]
+  },
+  {
+   "id": "ani_r39",
+   "pack": 8,
+   "title": "Felelős állattartás",
+   "summary": "Egy háziállat egész életére szóló felelősség: gondoskodást, időt és figyelmet kíván.",
+   "everyday": "A család kutyát szeretne. Mindenki izgatott, és már a nevén gondolkodtok. De mielőtt hazahoznátok, érdemes közösen végiggondolni, mivel jár egy állat a házban.",
+   "explanation": "Mielőtt állatot fogadunk be, meg kell ismerni az igényeit: mennyi helyre, mozgásra, milyen táplálékra és mennyi társaságra van szüksége. A kutyát naponta többször sétáltatni kell, a hörcsögnek ketrec és megfelelő eleség kell, a halaknak tiszta víz. Az állatot rendszeresen állatorvoshoz kell vinni, és be kell oltatni. Magyarországon minden kutyába kötelező mikrochipet ültetni, ebből azonosítható a gazdája, ha elkóborol. Érdemes menhelyről örökbe fogadni, mert ott sok állat vár szerető otthonra. Egy háziállatot soha nem szabad kitenni vagy elhagyni, és a nyaralás idejére is gondoskodni kell róla.",
+   "example": "Készítsetek közösen egy családi állattartási tervet! Ki eteti a kutyát reggel és este? Ki sétáltatja munkanapokon és hétvégén? Ki viszi az állatorvoshoz? Hová kerül, amikor nyaralni mentek? Ha minden kérdésre van válasz, készen álltok egy új családtagra.",
+   "didYouKnow": "Sok menhelyen önkénteseket is szívesen fogadnak, akik sétáltatják vagy kefélik az állatokat; gyerekek felnőtt kíséretében segíthetnek.",
+   "takeaways": [
+    "Ismerd meg az állat igényeit, mielőtt hazaviszed!",
+    "Állatorvos, oltás, kutyáknál kötelező mikrochip.",
+    "Állatot soha ne hagyj el!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r39_q1",
+     "question": "Mi kötelező Magyarországon minden kutya számára, hogy azonosítani lehessen a gazdáját?",
+     "options": [
+      "a piros nyakörv",
+      "a kutyaúszás",
+      "a mikrochip",
+      "a fényképes plakát"
+     ],
+     "answer": 2,
+     "explanation": "Magyarországon minden kutyába kötelező mikrochipet ültetni, amelyből azonosítható a gazdája."
+    },
+    {
+     "id": "ani_r39_q2",
+     "question": "A család kutyát szeretne, de hétköznap egész nap senki sincs otthon. Mit érdemes végiggondolni?",
+     "options": [
+      "milyen színű legyen a kutya pórázja",
+      "hány kutyát vegyenek egyszerre",
+      "ki sétáltatja és foglalkozik vele napközben",
+      "milyen nevet kapjon a kutya"
+     ],
+     "answer": 2,
+     "explanation": "A kutyának naponta többször sétára és társaságra van szüksége, ezt előre meg kell szervezni."
+    }
+   ]
+  },
+  {
+   "id": "ani_r40",
+   "pack": 8,
+   "title": "Az állatok tudományos neve",
+   "summary": "Minden élőlénynek van egy kétszavas latin tudományos neve, amelyet a világ minden kutatója ugyanígy használ.",
+   "everyday": "A magyar ember katicabogárnak hívja, az angol ladybirdnek, a német Marienkäfernek. Ha egy japán és egy magyar kutató beszélget, honnan tudják, hogy ugyanarról a rovarról van szó?",
+   "explanation": "A 18. században a svéd Carl von Linné rendet teremtett az élőlények elnevezésében: minden faj kétszavas latin nevet kapott. Az első szó a nemzetséget, a második magát a fajt jelöli. Az ember tudományos neve Homo sapiens, jelentése: bölcs ember. A farkasé Canis lupus, a házimacskáé Felis catus. A közeli rokon fajok ugyanazt az első nevet kapják: a farkas és az aranysakál is a Canis nemzetségbe tartozik. Így a tudományos névből a rokonság is kiderül, és a világ minden táján ugyanazt jelenti.",
+   "example": "Fejtsünk meg egy nevet! A Panthera leo az oroszlán, a Panthera tigris a tigris. Mindkettő Panthera, vagyis közeli rokonok, a nagymacskák egyik nemzetségébe tartoznak. A második szó különbözteti meg őket: leo, vagyis oroszlán, és tigris.",
+   "didYouKnow": "Az új fajok felfedezői a nevet is kiválaszthatják, ezért vannak fajok, amelyeket híres emberekről vagy helyekről neveztek el, például a magyar Hungarosaurus dinoszauruszt hazánkról.",
+   "takeaways": [
+    "Minden faj kétszavas latin nevet kap.",
+    "Linné dolgozta ki az elnevezés rendjét.",
+    "Az ember tudományos neve Homo sapiens."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ani_r40_q1",
+     "question": "Ki dolgozta ki az élőlények kétszavas tudományos elnevezését?",
+     "options": [
+      "Carl von Linné",
+      "Charles Darwin",
+      "Jane Goodall",
+      "Isaac Newton"
+     ],
+     "answer": 0,
+     "explanation": "A svéd Carl von Linné a 18. században dolgozta ki a kétszavas tudományos elnevezést."
+    },
+    {
+     "id": "ani_r40_q2",
+     "question": "Egy magyar és egy japán kutató ugyanarról a madárról beszél. Mi segít, hogy biztosan értsék egymást?",
+     "options": [
+      "a madár latin tudományos neve",
+      "a madár magyar beceneve",
+      "a madár hangjának utánzása",
+      "a madár tollának színe"
+     ],
+     "answer": 0,
+     "explanation": "A tudományos név a világ minden táján ugyanaz, ezért a kutatók biztosan tudják, melyik fajról van szó."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "gepárd",
+   "b": "leggyorsabb futó"
+  },
+  {
+   "a": "kék bálna",
+   "b": "legnagyobb állat"
+  },
+  {
+   "a": "zsiráf",
+   "b": "legmagasabb állat"
+  },
+  {
+   "a": "vándorsólyom",
+   "b": "zuhanórepülés"
+  },
+  {
+   "a": "jegesmedve",
+   "b": "Északi-sarkvidék"
+  },
+  {
+   "a": "császárpingvin",
+   "b": "Antarktisz"
+  },
+  {
+   "a": "fennek",
+   "b": "sivatagi róka"
+  },
+  {
+   "a": "lajhár",
+   "b": "esőerdő"
+  },
+  {
+   "a": "gnú",
+   "b": "szavanna"
+  },
+  {
+   "a": "horgászhal",
+   "b": "mélytenger"
+  },
+  {
+   "a": "sün",
+   "b": "téli álom"
+  },
+  {
+   "a": "mókus",
+   "b": "téli készlet"
+  },
+  {
+   "a": "delfin",
+   "b": "visszhang"
+  },
+  {
+   "a": "hermelin",
+   "b": "téli fehér bunda"
+  },
+  {
+   "a": "sarki csér",
+   "b": "vonulási rekord"
+  },
+  {
+   "a": "nyílméregbéka",
+   "b": "mérgező bőr"
+  },
+  {
+   "a": "polip",
+   "b": "három szív"
+  },
+  {
+   "a": "csikóhal",
+   "b": "a hím hordja ki"
+  },
+  {
+   "a": "hód",
+   "b": "gátépítő"
+  },
+  {
+   "a": "bagoly",
+   "b": "köpet"
+  },
+  {
+   "a": "koala",
+   "b": "eukaliptusz"
+  },
+  {
+   "a": "mangalica",
+   "b": "göndör szőr"
+  },
+  {
+   "a": "puli",
+   "b": "terelőkutya"
+  },
+  {
+   "a": "komondor",
+   "b": "nyájőrző"
+  },
+  {
+   "a": "óriáspanda",
+   "b": "bambusz"
+  },
+  {
+   "a": "kakukk",
+   "b": "idegen fészek"
+  },
+  {
+   "a": "angolna",
+   "b": "Sargasso-tenger"
+  },
+  {
+   "a": "bálnacápa",
+   "b": "legnagyobb hal"
+  },
+  {
+   "a": "kérész",
+   "b": "rövid élet"
+  },
+  {
+   "a": "okapi",
+   "b": "zsiráfrokon"
+  },
+  {
+   "a": "Linné",
+   "b": "kettős név"
+  },
+  {
+   "a": "rétisas",
+   "b": "halászó ragadozó"
+  }
+ ],
+ "words": [
+  {
+   "word": "EMLŐS",
+   "hint": "Kicsinyeit tejjel táplálja",
+   "lang": "hu"
+  },
+  {
+   "word": "HÜLLŐ",
+   "hint": "Pikkelyes bőrű, napozó gerinces",
+   "lang": "hu"
+  },
+  {
+   "word": "GERINC",
+   "hint": "Csigolyákból álló tartóoszlop a hátban",
+   "lang": "hu"
+  },
+  {
+   "word": "ROVAR",
+   "hint": "Hatlábú, három testtájú ízeltlábú",
+   "lang": "hu"
+  },
+  {
+   "word": "CSÁP",
+   "hint": "Ezzel tapint és szagol a katica",
+   "lang": "hu"
+  },
+  {
+   "word": "HERNYÓ",
+   "hint": "A lepke lárvája",
+   "lang": "hu"
+  },
+  {
+   "word": "BÁB",
+   "hint": "A lárva és a kifejlett lepke közti szakasz",
+   "lang": "hu"
+  },
+  {
+   "word": "VONULÁS",
+   "hint": "A gólyák őszi útja Afrikába",
+   "lang": "hu"
+  },
+  {
+   "word": "GEPÁRD",
+   "hint": "A leggyorsabb szárazföldi futó",
+   "lang": "hu"
+  },
+  {
+   "word": "ZSIRÁF",
+   "hint": "A legmagasabb állat",
+   "lang": "hu"
+  },
+  {
+   "word": "DELFIN",
+   "hint": "Visszhanggal tájékozódó tengeri emlős",
+   "lang": "hu"
+  },
+  {
+   "word": "PINGVIN",
+   "hint": "Úszni tudó, de röpképtelen madár",
+   "lang": "hu"
+  },
+  {
+   "word": "LAJHÁR",
+   "hint": "Lassú esőerdei lakó",
+   "lang": "hu"
+  },
+  {
+   "word": "FENNEK",
+   "hint": "Nagy fülű sivatagi róka",
+   "lang": "hu"
+  },
+  {
+   "word": "HERMELIN",
+   "hint": "Télen hófehér bundájú ragadozó",
+   "lang": "hu"
+  },
+  {
+   "word": "SZAVANNA",
+   "hint": "Afrikai füves, ritkás fás táj",
+   "lang": "hu"
+  },
+  {
+   "word": "KÖVÜLET",
+   "hint": "Kővé vált ősi maradvány",
+   "lang": "hu"
+  },
+  {
+   "word": "POLIP",
+   "hint": "Nyolckarú, háromszívű tengeri állat",
+   "lang": "hu"
+  },
+  {
+   "word": "BAGOLY",
+   "hint": "Hangtalanul repülő éjszakai vadász",
+   "lang": "hu"
+  },
+  {
+   "word": "KENGURU",
+   "hint": "Erszényben hordja a kölykét",
+   "lang": "hu"
+  },
+  {
+   "word": "KOALA",
+   "hint": "Eukaliptuszt eszik, sokat alszik",
+   "lang": "hu"
+  },
+  {
+   "word": "KAPTÁR",
+   "hint": "A méhcsalád otthona",
+   "lang": "hu"
+  },
+  {
+   "word": "KIRÁLYNŐ",
+   "hint": "Egyedül ő rak petét a méhcsaládban",
+   "lang": "hu"
+  },
+  {
+   "word": "HANGYABOLY",
+   "hint": "Sok ezer apró rovar közös otthona",
+   "lang": "hu"
+  },
+  {
+   "word": "VIPERA",
+   "hint": "Mérges kígyó, kettő él belőle nálunk",
+   "lang": "hu"
+  },
+  {
+   "word": "CSIKÓHAL",
+   "hint": "Nála a hím hordja ki a kicsinyeket",
+   "lang": "hu"
+  },
+  {
+   "word": "KAKUKK",
+   "hint": "Más madár fészkébe tojik",
+   "lang": "hu"
+  },
+  {
+   "word": "ELEFÁNT",
+   "hint": "A csordát a legidősebb nőstény vezeti",
+   "lang": "hu"
+  },
+  {
+   "word": "TEKNŐS",
+   "hint": "Páncélos, sokáig élő hüllő",
+   "lang": "hu"
+  },
+  {
+   "word": "OKAPI",
+   "hint": "Csíkos lábú, a zsiráf rokona",
+   "lang": "hu"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+# Tudástár v4.0 — Következő Generációs Oktatóalkalmazás Gyermekeknek
+
+A **Tudástár v4.0** egy didaktikailag optimalizált, kifejezetten a 4. osztályos iskolai tananyaghoz és tanmenethez igazított interaktív tudásbázis és játékos oktatóalkalmazás. Az applikáció **100% offline működésű**, nem igényel internetkapcsolatot, így maximális adatvédelmet és biztonságot nyújt a gyermekeknek.
+
+---
+
+## 🎒 4. Osztályos Hivatalos Tanmenet Bővítés (75 Új Kártya & 150 Új Kvízkérdés)
+
+A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04MA) alapján az aktív tantárgyanként 60 db kártyát **további 25-25 részletes tudáskártyával (összesen 85 kártya tantárgyanként)** bővítettük az idei félévre:
+
+### 1. 🌿 Környezetismeret (25 új kártya — `kor4_tm01` .. `kor4_tm25`)
+* **Hazánk, Magyarország:** Tájékozódás a domborzati térképen, méretarány, fõ- és mellékvilágtájak.
+* **Településtípusok:** Tanya, falu, város, 19 vármegye és vármegyeszékhelyek.
+* **Budapest, csodás fõvárosunk:** Pest, Buda és Óbuda egyesülése (1873), a Duna hídjai, Lánchíd, Országház, Várnegyed.
+* **Hazánk nagytájai:**
+  * **Alföld:** Mezőföld, Duna–Tisza köze, Tiszántúl, Hortobágyi Nemzeti Park, Széchenyi és Vásárhelyi Pál folyószabályozása, holtágak.
+  * **Kisalföld:** Szigetköz, Fertő tó, szélenergia és szélturbinák.
+  * **Alpokalja:** Soproni- és Kőszegi-hegység, a Dunántúl csúcsa: Írott-kő (882 m).
+  * **Dunántúli-dombvidék:** Somogyi-, Tolnai-, Baranyai-dombság, a mediterrán Mecsek (Zengő) és a Villányi-hegység.
+  * **Dunántúli-középhegység:** Bakony, Vértes, Pilis, a Balaton és Velencei-tó, Badacsony bazaltsapkás tanúhegye.
+  * **Északi-középhegység:** Hazánk csúcsa: Kékes-tető (1014 m) a Mátrában, Bükk, Baradla-cseppkőbarlang Aggteleken.
+* **Életközösségek lakóhelyünk környezetében:**
+  * **Az erdő emeletei:** Talaj-, avar-, gyep-, cserje- és lombkoronaszint.
+  * **Erdőtípusok & Élővilág:** Tölgyesek, bükkösök, gímszarvas, vaddisznó, fakopáncs mint az erdő doktora.
+  * **Tápláléklánc és egyensúly:** Termelők (zöld növények), fogyasztók (növényevők, ragadozók) és lebontók (giliszták, gombák).
+  * **Mező és rét:** Fűfélék, kamilla, mezei nyúl és védekezése, egerészölyv szitálása.
+  * **Szántóföld haszonnövényei:** Búza, kenyérgabona, napraforgó, cukorrépa, takarmányok.
+  * **Vizek és vízpartok:** Nádas partvédelme, tündérrózsa, fehér gólya vándorlása, tőkés réce úszóhártyája, védett vidra.
+  * **Kertek és környezetvédelem:** Csonthéjas és almatermésű gyümölcsök, hasznos katicabogarak, komposztálás arany szabályai, téli madáretetés (széncinegék etetése), 10 nemzeti parkunk, szelektív hulladékgyűjtés és a víz körforgása.
+
+### 2. 🔢 Matematika (25 új kártya — `mat4_tm01` .. `mat4_tm25`)
+* **Négyjegyű számok világa (1000 – 10 000):** Alaki érték, helyi érték (E, T, Sz, E) és valódi érték.
+* **Számszomszédok és kerekítés:** Kerekítés szabálya tízesre, százasra, ezresre (0-4 lefelé, 5-9 felfelé).
+* **Nullák szabálya:** Szorzás és osztás 10-zel, 100-zal, 1000-rel.
+* **Műveleti sorrend:** Zárójelek védőburka, szorzás/osztás elsősége, összeadás/kivonás.
+* **Írásbeli alapműveletek:**
+  * Írásbeli összeadás és kivonás tízes- és százasátlépéssel, beváltással és ellenőrzéssel.
+  * Írásbeli szorzás egyjegyű szorzóval, maradékok kezelése.
+  * Írásbeli osztás 5 ritmusos lépése (kijelölés, bennfoglalás, visszaszorzás, kivonás, lehozás), maradékos osztás.
+* **Római számok titka:** I (1), V (5), X (10), L (50), C (100), D (500), M (1000) és a kivonási szabály (IV, IX, XL).
+* **Mértékegységek és mértékváltás:**
+  * Hosszúság: mm, cm, dm, m, km ($1\text{ km} = 1000\text{ m}$).
+  * Tömeg: g, dkg, kg, t ($1\text{ t} = 1000\text{ kg}$).
+  * Űrtartalom: ml, cl, dl, l, hl ($1\text{ hl} = 100\text{ l}$).
+  * Időmérés: 60-as váltószámok, szökőév (366 nap, február 29.), évszázadok.
+* **Geometria és mérések:**
+  * Kerület: téglalap és négyzet kerülete ($K = 2 \cdot (a + b)$, $4 \cdot a$).
+  * Terület: négyzethálós felosztás, területegységek ($cm^2, m^2$), téglalap területe ($T = a \cdot b$).
+  * Síkidomok kontra térbeli geometriai testek (kocka 6 lapja, téglatest, henger, gömb).
+  * Vonalfajták és szögek (derékszög, hegyesszög, tompaszög).
+* **Gondolkodásfejlesztés:**
+  * Bevezetés a törtszámokba (számláló, nevező, törtvonal, fél, negyed).
+  * Negatív számok és a hőmérő (0 alatti fagy, ellentétes irányok).
+  * Szöveges feladatok 5 biztos lépése.
+  * Nyitott mondatok, kombinatorika (lehetőségek megszámlálása) és oszlopdiagramok leolvasása.
+
+### 3. 📚 Magyar nyelv és irodalom (25 új kártya — `mag4_tm01` .. `mag4_tm25`)
+* **Szöveg felépítése:** Bevezetés, tárgyalás, befejezés és bekezdések.
+* **Mondatfajták:** Kijelentő (.), kérdő (?), felkiáltó, óhajtó és felszólító (!) mondatok.
+* **Összetett szavak:** Egybeírás, kötőjelezés (6:3-as szabály) és elválasztás a szóhatáron.
+* **Az ige:** Cselekvés (rajzol) és történés (olvad), igeidők (múlt -t/-tt, jelen, jövő fog + -ni).
+* **Ige ragozása:** Szám és személy (E/1..T/3).
+* **Igék helyesírása:** Felszólító alakok (játssz, fuss, moss, hozz, nézz), igekötők 3 aranyszabálya (egybe, külön, közbeékelődés).
+* **A főnév:** Élőlény, tárgy, gondolati dolog (szeretet, bátorság).
+* **Toldalékos főnevek:**
+  * Tárgyrag (-t) és a szótővégi t betűk (boltot, pontot).
+  * Helyhatározóragok: **HOL? = -ban/-ben** (benn) kontra **HOVÁ? = -ba/-be** (be).
+  * A -val, -vel toldalék teljes hasonulása (vassal, késsel, tollal).
+* **Tulajdonnevek:**
+  * Személynevek és régies betűk (Széchenyi, Tóth).
+  * Állatnevek nagybetűje (Bodri, Kincsem, Vuk).
+  * Földrajzi nevek: egybeírt (Balaton) és kötőjeles (Margit-sziget, Kékes-tető).
+  * Intézménynevek minden szava nagybetű (Arany János Általános Iskola).
+  * Könyv- és mesecímek (A kis herceg).
+* **Melléknevek & Számnevek:**
+  * Melléknevek külső és belső tulajdonságai, fokozása (-bb, leg-...-bb).
+  * Tőszámnevek és sorszámnevek (a pont fontossága: 4 gyerek vs. 4. osztály).
+  * Rokon értelmű szavak (szinonimák) és ellentétpárok.
+* **Szövegértés és Irodalom:**
+  * Vázlatkészítés és lényegkiemelés 4 lépése.
+  * Párbeszéd helyesírása és a gondolatjel (–).
+  * Levél és e-mail udvarias formája (megszólítás után felkiáltójel!).
+  * Verstan: sorok, versszakok, rímek, hasonlatok és megszemélyesítések.
+  * Szólások és közmondások népi bölcsessége.
+
+---
+
+## 🎯 Új Kiemelt Funkció 1: Dolgozat Próbateszt ("Holnap dolgozatot írok!")
+
+* **Tantárgyi szűrés:** 🌿 Környezetismeret (4. o.), 🔢 Matematika (4. o.), 📚 Magyar nyelvtan (4. o.) vagy 🌟 Vegyes 4. osztályos nagyteszt.
+* **Kérdésszám:** 10 kérdéses gyors felmérő vagy 15 kérdéses témazáró dolgozat.
+* **Időmérés és fókuszált felület:** Pontosan mint egy iskolai dolgozatnál.
+* **Valós iskolai osztályzás (1-5 érdemjegy):**
+  * 85% felett: **Jeles (5)** 🏆
+  * 70-84%: **Jó (4)** 🌟
+  * 55-69%: **Közepes (3)** 👍
+  * 40-54%: **Elégséges (2)**
+  * 40% alatt: **Gyakorolj még (1)**
+* **Azonnali tudáshiány-javítás:** A dolgozat végén a rendszer listázza a hibázott kérdéseket, a helyes választ és a részletes magyarázatot, egyetlen gombnyomással megnyitva a kapcsolódó tudáskártyát az átolvasáshoz!
+* **Csillagjutalom:** Minden kitöltésért csillagokat kap a kislány, amit a kisállatára költhet!
+
+---
+
+## 🐾 Új Kiemelt Funkció 2: Virtuális Tanulópajtás & Gardrób Csillagbolt
+
+* **Kedves kabalafigurák:** Bölcs Bubi (bagoly), Kíváncsi Lili (róka) vagy Bátor Misi (maci).
+* **Élő interakciók:**
+  * **Simogatás 💕:** Növeli a boldogságát és doromboló, bátorító üzeneteket ad.
+  * **Finom falat 🍓:** Epres nasival jutalmazható a kis kedvenc.
+* **XP és Szintlépés:** Minden kártya elolvasása és próbateszt kitöltése után tapasztalati pontot kap a figura.
+* **Gardrób és Csillagbolt:**
+  * A tanulással szerzett csillagokból felöltöztethető a figura:
+    * 👑 Királyi korona, 🎀 Rózsaszín masni, 🧙‍♀️ Varázslósüveg, 🧑‍🚀 Űrhajós sisak.
+    * 👓 Bölcs olvasószemüveg, 😎 Vagány napszemüveg, 💖 Szívecskés szemüveg.
+    * ✨ Varázspálca, 📚 Aranylexikon, 🥇 Bajnoki érem.
+  * A figura valós időben felveszi a kiválasztott ruhákat a szobájában!
+
+---
+
+## 📂 Hol találod meg?
+
+Az új verzió és a bővített kód a [`Tudastar_v4/`](file:///d:/Pocsai%20Tomi/- Google Drive -/Projektek/Tudastar_v4) mappában található, azonnal megnyitható és futtatható Android Studio-ban!

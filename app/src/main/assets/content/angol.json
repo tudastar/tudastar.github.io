@@ -1,0 +1,2778 @@
+{
+ "category": "ENGLISH",
+ "cards": [
+  {
+   "id": "en_b01",
+   "pack": 0,
+   "title": "Hello! – Köszönés és bemutatkozás",
+   "summary": "Az angol köszönések és a bemutatkozás az első lépés ahhoz, hogy szóba elegyedj bárkivel a világon.",
+   "everyday": "Egy nyaraláson a strandon odajön hozzád egy angol kislány, és azt mondja: Hi! What's your name? Ha tudod, mit feleljen, máris lehet egy új barátod.",
+   "explanation": "Köszönések: Hello vagy Hi (szia), Good morning (jó reggelt, délelőtt), Good afternoon (jó napot, délután), Good evening (jó estét), Goodbye vagy Bye (viszlát). Bemutatkozás: What's your name? (Hogy hívnak?) – My name is Lili. vagy I'm Lili. (Lilinek hívnak.) Hogylétre kérdezés: How are you? (Hogy vagy?) – I'm fine, thank you. (Jól, köszönöm.)",
+   "example": "Egy rövid beszélgetés: – Hello! I'm Tom. What's your name? – Hi! My name is Lili. – Nice to meet you, Lili! – Nice to meet you too! A Nice to meet you jelentése: örülök, hogy megismerhetlek.",
+   "didYouKnow": "A Good night (jó éjszakát) nem köszönés, hanem elköszönés: lefekvés előtt mondjuk. Este érkezéskor Good evening a helyes.",
+   "takeaways": [
+    "Hello / Hi = szia; Goodbye / Bye = viszlát.",
+    "What's your name? – My name is…",
+    "How are you? – I'm fine, thank you."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b01_q1",
+     "question": "Mit jelent: What's your name?",
+     "options": [
+      "Hány éves vagy?",
+      "Hol laksz?",
+      "Hogy vagy?",
+      "Hogy hívnak?"
+     ],
+     "answer": 3,
+     "explanation": "A What's your name? jelentése: Hogy hívnak? A válasz: My name is… vagy I'm…"
+    },
+    {
+     "id": "en_b01_q2",
+     "question": "Este érkezel egy vendégségbe. Hogyan köszönsz?",
+     "options": [
+      "Good evening!",
+      "Good night!",
+      "Good morning!",
+      "Goodbye!"
+     ],
+     "answer": 0,
+     "explanation": "Este érkezéskor Good evening a köszönés. A Good night elköszönés lefekvés előtt."
+    }
+   ]
+  },
+  {
+   "id": "en_b02",
+   "pack": 0,
+   "title": "Colours – A színek",
+   "summary": "A színek angolul is gyakran előkerülnek: ruháknál, rajzolásnál, játékoknál.",
+   "everyday": "Egy angol nyelvű rajzfilmben a szereplő azt kérdezi: What colour is the balloon? És mutat egy piros lufit. Ha tudod a színeket, rögtön rávágod: It's red!",
+   "explanation": "A színek: red (piros), blue (kék), yellow (sárga), green (zöld), orange (narancssárga), purple (lila), pink (rózsaszín), black (fekete), white (fehér), brown (barna), grey (szürke). Kérdés: What colour is it? (Milyen színű?) Válasz: It's blue. (Kék.) Ha a szín egy tárgyat jellemez, a tárgy neve elé kerül: a red apple (egy piros alma), a yellow sun (egy sárga nap).",
+   "example": "Írjuk le angolul: egy zöld béka és egy fekete macska. A szín a főnév elé kerül: a green frog, a black cat. Ugyanúgy, mint magyarul: zöld béka, fekete macska.",
+   "didYouKnow": "Az orange szó két dolgot is jelent: narancssárga színt és narancsot, a gyümölcsöt. Valójában a szín kapta a nevét a gyümölcsről.",
+   "takeaways": [
+    "red, blue, yellow, green, orange, purple, pink.",
+    "What colour is it? – It's red.",
+    "A szín a tárgy neve elé kerül: a red apple."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b02_q1",
+     "question": "Mit jelent angolul a purple?",
+     "options": [
+      "rózsaszín",
+      "barna",
+      "lila",
+      "szürke"
+     ],
+     "answer": 2,
+     "explanation": "A purple jelentése lila. A rózsaszín pink, a barna brown, a szürke grey."
+    },
+    {
+     "id": "en_b02_q2",
+     "question": "Hogyan mondod angolul: egy sárga banán?",
+     "options": [
+      "a banana yellow",
+      "a green banana",
+      "a yellow banana",
+      "a yellow apple"
+     ],
+     "answer": 2,
+     "explanation": "Angolul is a szín áll elöl: a yellow banana."
+    }
+   ]
+  },
+  {
+   "id": "en_b03",
+   "pack": 0,
+   "title": "Numbers – Számok 1-től 20-ig",
+   "summary": "A számok angolul is gyakran kellenek: ha az életkorodról, a telefonszámról vagy a pontszámodról beszélsz.",
+   "everyday": "Egy online játékban azt írja ki a gép: You have twelve points! Vajon most sok pontod van vagy kevés? Ha tudod a számokat, rögtön érted: tizenkét pontod van.",
+   "explanation": "1–10: one, two, three, four, five, six, seven, eight, nine, ten. 11 és 12 különleges: eleven, twelve. 13-tól 19-ig a szám végére -teen kerül: thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen. A 20: twenty. Életkor kérdezése: How old are you? (Hány éves vagy?) – I'm ten. (Tízéves vagyok.)",
+   "example": "Figyeld meg a különbséget! A fourteen (14) és a forty (40) hasonlóan hangzik. A -teen végű számokban a hangsúly a végén van: four-TEEN, a kerek tízeseknél az elején: FOR-ty. Így megkülönböztetheted őket.",
+   "didYouKnow": "Az angolban a teen szóból lett a teenager (tinédzser) kifejezés is: azokat hívják így, akiknek az életkora -teen-re végződik, vagyis 13 és 19 év közöttieket.",
+   "takeaways": [
+    "11 = eleven, 12 = twelve.",
+    "13–19: -teen végződés (thirteen, fifteen).",
+    "How old are you? – I'm ten."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b03_q1",
+     "question": "Hogyan mondod angolul: 12?",
+     "options": [
+      "twelve",
+      "twenty",
+      "eleven",
+      "two"
+     ],
+     "answer": 0,
+     "explanation": "A 12 angolul twelve. A twenty 20, az eleven 11."
+    },
+    {
+     "id": "en_b03_q2",
+     "question": "Mit válaszolsz, ha tízéves vagy, és megkérdezik: How old are you?",
+     "options": [
+      "I'm ten.",
+      "I'm fine.",
+      "My name is ten.",
+      "I'm Lili."
+     ],
+     "answer": 0,
+     "explanation": "Az életkort így mondjuk: I'm ten. Az I'm fine azt jelenti: jól vagyok."
+    }
+   ]
+  },
+  {
+   "id": "en_b04",
+   "pack": 0,
+   "title": "Family – A család",
+   "summary": "A családtagok angol nevei segítenek bemutatni a családodat.",
+   "everyday": "Egy angol mesekönyvben egy kisfiú bemutatja a fényképeit: This is my mum. This is my little sister. Ha ismered a szavakat, te is könnyen elmeséled, kik vannak a te családi fotóidon.",
+   "explanation": "A családtagok: mother vagy mum (anya), father vagy dad (apa), sister (lánytestvér), brother (fiútestvér), grandmother vagy grandma (nagymama), grandfather vagy grandpa (nagypapa), aunt (nagynéni), uncle (nagybácsi), cousin (unokatestvér). A bemutatás: This is my brother. (Ő a bátyám / öcsém.) Az angolban nincs külön szó a bátyra és az öcsre: mindkettő brother, a nővér és a húg pedig sister.",
+   "example": "Ha azt akarod mondani, hogy ő a húgod, mondhatod: This is my little sister. (kis lánytestvér). Ha a nővéred: This is my big sister vagy my older sister. Így pontosan kiderül, ki az idősebb.",
+   "didYouKnow": "A cousin szó jelenthet fiú- és lányunokatestvért is. Az angolban sok családi szó nem különbözteti meg a fiút és a lányt.",
+   "takeaways": [
+    "mum, dad, sister, brother, grandma, grandpa.",
+    "This is my… – Ő a(z) én…",
+    "Báty és öcs: brother; nővér és húg: sister."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b04_q1",
+     "question": "Mit jelent angolul az aunt?",
+     "options": [
+      "nagymama",
+      "nagynéni",
+      "anya",
+      "unokatestvér"
+     ],
+     "answer": 1,
+     "explanation": "Az aunt nagynénit jelent. A nagymama grandma, az anya mum, az unokatestvér cousin."
+    },
+    {
+     "id": "en_b04_q2",
+     "question": "Hogyan mutatod be angolul az öcsédet?",
+     "options": [
+      "This is my big sister.",
+      "This is my grandpa.",
+      "This is my aunt.",
+      "This is my little brother."
+     ],
+     "answer": 3,
+     "explanation": "Az öcs fiatalabb fiútestvér: little brother."
+    }
+   ]
+  },
+  {
+   "id": "en_b05",
+   "pack": 0,
+   "title": "Days of the week – A hét napjai",
+   "summary": "A hét napjait angolul mindig nagy kezdőbetűvel írjuk.",
+   "everyday": "Az órarendedben ott áll: hétfő matek, kedd angol… Angol órán így írod: Monday – Maths, Tuesday – English. Figyeld meg: a napok és a tantárgyak nevét is nagy kezdőbetűvel írják!",
+   "explanation": "A hét napjai: Monday (hétfő), Tuesday (kedd), Wednesday (szerda), Thursday (csütörtök), Friday (péntek), Saturday (szombat), Sunday (vasárnap). Mindig nagy kezdőbetűvel írjuk. Előttük az on szót használjuk: on Monday (hétfőn), on Sunday (vasárnap). A hétvége: weekend.",
+   "example": "Mondd el angolul, mikor van úszásod! I have swimming on Wednesday. (Szerdán van úszásom.) Ha minden szerdán, akkor többes számba tesszük: on Wednesdays.",
+   "didYouKnow": "A Wednesday szót nehéz leírni, mert a d betűt nem ejtik ki benne. Sok angol gyerek úgy jegyzi meg, hogy magában Wed-nes-day-nek mondja ki.",
+   "takeaways": [
+    "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+    "Mindig nagy kezdőbetű!",
+    "on Monday = hétfőn."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b05_q1",
+     "question": "Melyik nap a Thursday?",
+     "options": [
+      "kedd",
+      "szerda",
+      "szombat",
+      "csütörtök"
+     ],
+     "answer": 3,
+     "explanation": "A Thursday csütörtök. A kedd Tuesday, a szerda Wednesday, a szombat Saturday."
+    },
+    {
+     "id": "en_b05_q2",
+     "question": "Melyik a helyes alak, ha azt akarod mondani: pénteken?",
+     "options": [
+      "in Friday",
+      "at friday",
+      "on Friday",
+      "on friday"
+     ],
+     "answer": 2,
+     "explanation": "A napok előtt on áll, és a napot nagy kezdőbetűvel írjuk: on Friday."
+    }
+   ]
+  },
+  {
+   "id": "en_b06",
+   "pack": 0,
+   "title": "Months and seasons – Hónapok és évszakok",
+   "summary": "A hónapok és évszakok angol nevével elmondhatod, mikor van a születésnapod, és melyik évszakot szereted.",
+   "everyday": "Egy angol levelezőtárs azt kérdezi: When is your birthday? Ha a szülinapod májusban van, büszkén írhatod: My birthday is in May!",
+   "explanation": "A hónapok: January, February, March, April, May, June, July, August, September, October, November, December. Ezeket is nagy kezdőbetűvel írjuk. Előttük in áll: in May (májusban). Az évszakok: spring (tavasz), summer (nyár), autumn (ősz), winter (tél). Ezeket kisbetűvel írjuk: in winter (télen).",
+   "example": "Melyik évszak és hónap? I go skiing in winter, in January. (Télen, januárban síelni megyek.) My birthday is in summer, in July. (A születésnapom nyáron, júliusban van.)",
+   "didYouKnow": "Az amerikai angolban az őszt fall-nak is hívják, mert ilyenkor hullanak a levelek. A fall angolul azt is jelenti: esik, leesik.",
+   "takeaways": [
+    "January … December: nagy kezdőbetűvel.",
+    "spring, summer, autumn, winter: kisbetűvel.",
+    "in May = májusban; in winter = télen."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b06_q1",
+     "question": "Mit jelent angolul a summer?",
+     "options": [
+      "nyár",
+      "tél",
+      "tavasz",
+      "ősz"
+     ],
+     "answer": 0,
+     "explanation": "A summer jelentése nyár. A tél winter, a tavasz spring, az ősz autumn."
+    },
+    {
+     "id": "en_b06_q2",
+     "question": "Hogyan mondod: A születésnapom áprilisban van.",
+     "options": [
+      "My birthday is on April.",
+      "My birthday is in autumn April.",
+      "My birthday April is.",
+      "My birthday is in April."
+     ],
+     "answer": 3,
+     "explanation": "A hónapok előtt in áll: in April."
+    }
+   ]
+  },
+  {
+   "id": "en_b07",
+   "pack": 0,
+   "title": "Food – Ételek",
+   "summary": "Az ételek angol nevével elmondhatod, mit szeretsz enni, és mit nem.",
+   "everyday": "Egy londoni kávézóban a pincér megkérdezi: What would you like? Ha ismered az ételek nevét, ügyesen rendelhetsz: An orange juice and a sandwich, please!",
+   "explanation": "Ételek és italok: apple (alma), banana (banán), bread (kenyér), cheese (sajt), egg (tojás), chicken (csirke), soup (leves), cake (sütemény, torta), milk (tej), water (víz), juice (gyümölcslé). Ha szeretsz valamit: I like apples. Ha nem szereted: I don't like cheese. Kérdés: Do you like chocolate? (Szereted a csokit?) Válasz: Yes, I do. vagy No, I don't.",
+   "example": "Mondd el, mit szeretsz! I like pancakes. I don't like fish. Figyeld meg: ha általában szeretsz valamit, ami megszámolható, többes számot használsz: I like apples, I like bananas.",
+   "didYouKnow": "Az angolok hagyományos reggelije a full English breakfast: tojás, szalonna, kolbász, sült paradicsom, gomba és sült bab paradicsomszószban.",
+   "takeaways": [
+    "I like… – szeretem; I don't like… – nem szeretem.",
+    "Do you like…? – Yes, I do. / No, I don't.",
+    "apple, bread, cheese, egg, milk, water."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b07_q1",
+     "question": "Mit jelent angolul a cheese?",
+     "options": [
+      "sajt",
+      "csirke",
+      "tojás",
+      "kenyér"
+     ],
+     "answer": 0,
+     "explanation": "A cheese sajtot jelent. A csirke chicken, a tojás egg, a kenyér bread."
+    },
+    {
+     "id": "en_b07_q2",
+     "question": "Hogyan mondod: Nem szeretem a halat.",
+     "options": [
+      "I like fish.",
+      "I don't fish like.",
+      "I not like fish.",
+      "I don't like fish."
+     ],
+     "answer": 3,
+     "explanation": "A tagadás: I don't like… A don't a do not rövidítése."
+    }
+   ]
+  },
+  {
+   "id": "en_b08",
+   "pack": 0,
+   "title": "School – Az iskolában",
+   "summary": "Az iskolai tárgyak és a tanórai utasítások angolul is hasznosak, főleg az angolórán.",
+   "everyday": "Az angoltanár azt mondja: Open your books at page ten, please! Ha érted, már nyitod is a könyvet a tizedik oldalon. Ha nem, csak pislogsz, és nézed, mit csinálnak a többiek.",
+   "explanation": "Iskolai tárgyak: book (könyv), pencil (ceruza), pen (toll), rubber (radír), ruler (vonalzó), schoolbag (iskolatáska), pencil case (tolltartó), desk (pad), board (tábla). Tanórai utasítások: Open your books! (Nyissátok ki a könyvet!) Close your books! (Csukjátok be!) Listen! (Figyeljetek!) Sit down! (Üljetek le!) Stand up! (Álljatok fel!)",
+   "example": "Kérj kölcsön valamit angolul! Can I borrow your rubber, please? (Kölcsönkérhetem a radírodat?) Válasz: Here you are! (Tessék!) És ne felejtsd el: Thank you!",
+   "didYouKnow": "A radírt a brit angolban rubber-nek, az amerikai angolban eraser-nek hívják. Mindkettő helyes, csak más országban használják.",
+   "takeaways": [
+    "pencil, pen, rubber, ruler, schoolbag.",
+    "Open your books! – Close your books!",
+    "Can I borrow…, please? – Kölcsönkérhetem…?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b08_q1",
+     "question": "Mit jelent angolul a ruler?",
+     "options": [
+      "radír",
+      "tolltartó",
+      "iskolatáska",
+      "vonalzó"
+     ],
+     "answer": 3,
+     "explanation": "Iskolai értelemben a ruler vonalzó. A radír rubber, a tolltartó pencil case, a táska schoolbag."
+    },
+    {
+     "id": "en_b08_q2",
+     "question": "A tanár azt mondja: Stand up! Mit csinálsz?",
+     "options": [
+      "leülök",
+      "kinyitom a könyvet",
+      "felállok",
+      "becsukom a könyvet"
+     ],
+     "answer": 2,
+     "explanation": "A Stand up! jelentése: Álljatok fel! A Sit down! azt jelenti: Üljetek le!"
+    }
+   ]
+  },
+  {
+   "id": "en_b09",
+   "pack": 0,
+   "title": "My body – A testrészek",
+   "summary": "A testrészek angol nevét játékosan, mozgással lehet a legkönnyebben megtanulni.",
+   "everyday": "Ismered a Head, shoulders, knees and toes kezdetű angol gyerekdalt? Éneklés közben mindig megérinted azt a testrészed, amelyikről a dal szól. Így a szavak szinte maguktól ragadnak meg.",
+   "explanation": "Testrészek: head (fej), hair (haj), eye (szem), ear (fül), nose (orr), mouth (száj), shoulder (váll), arm (kar), hand (kéz), finger (ujj), leg (láb), knee (térd), foot (lábfej), toe (lábujj). Többes szám: általában -s a végére kerül: eyes, ears, hands. Kivétel: a foot többes száma feet.",
+   "example": "Írd le, milyen egy szörny, amit kitaláltál! My monster has got three eyes, two big ears and six legs. (A szörnyemnek három szeme, két nagy füle és hat lába van.) Az angolban a szem, fül, láb többes számban áll, ha több van belőle.",
+   "didYouKnow": "Az angolban a leg a lábat a csípőtől a bokáig jelenti, a foot pedig csak a lábfejet. A magyar láb szónak tehát két angol megfelelője is van.",
+   "takeaways": [
+    "head, eye, ear, nose, mouth, hand, leg, foot.",
+    "Többes szám: -s (eyes), de foot → feet.",
+    "leg: a láb a bokáig; foot: lábfej."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b09_q1",
+     "question": "Mit jelent angolul a mouth?",
+     "options": [
+      "orr",
+      "fül",
+      "szem",
+      "száj"
+     ],
+     "answer": 3,
+     "explanation": "A mouth szájat jelent. Az orr nose, a fül ear, a szem eye."
+    },
+    {
+     "id": "en_b09_q2",
+     "question": "Mi a foot többes száma?",
+     "options": [
+      "foots",
+      "feet",
+      "footes",
+      "feets"
+     ],
+     "answer": 1,
+     "explanation": "A foot szabálytalan többes számú: one foot, two feet."
+    }
+   ]
+  },
+  {
+   "id": "en_b10",
+   "pack": 0,
+   "title": "Clothes – Ruhák",
+   "summary": "A ruhadarabok angol nevével elmondhatod, mit viselsz, és mit szeretnél felvenni.",
+   "everyday": "Iskolai jelmezes bulira készülsz, és angolul kell bemutatnod a jelmezedet: I'm wearing a blue dress and a big yellow hat. Ezzel máris angolul meséltél!",
+   "explanation": "Ruhák: T-shirt (póló), shirt (ing), jumper (pulóver), trousers (nadrág), jeans (farmer), skirt (szoknya), dress (ruha, női ruha), jacket (dzseki), coat (kabát), hat (kalap, sapka), shoes (cipő), socks (zokni). Amit éppen viselsz: I'm wearing… (Ez van rajtam…). A trousers, jeans, shoes, socks mindig többes számban áll, hiszen párban vannak, vagy két szárúak.",
+   "example": "Mondd el, mi van rajtad most! I'm wearing a red T-shirt, blue jeans and white socks. A szín itt is a ruhadarab elé kerül.",
+   "didYouKnow": "A brit angolban a nadrág trousers, az amerikaiban pants. Vigyázz, a brit angolban a pants alsónadrágot jelent!",
+   "takeaways": [
+    "T-shirt, jumper, trousers, skirt, dress, shoes, socks.",
+    "I'm wearing… – Ez van rajtam…",
+    "trousers, jeans, shoes: mindig többes szám."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b10_q1",
+     "question": "Mit jelent angolul a skirt?",
+     "options": [
+      "ing",
+      "zokni",
+      "szoknya",
+      "kabát"
+     ],
+     "answer": 2,
+     "explanation": "A skirt szoknyát jelent. Az ing shirt, a zokni socks, a kabát coat."
+    },
+    {
+     "id": "en_b10_q2",
+     "question": "Hogyan mondod: Kék farmer van rajtam.",
+     "options": [
+      "I'm wearing blue jeans.",
+      "I wearing jeans blue.",
+      "I'm wear a jeans blue.",
+      "I'm wearing blue jean."
+     ],
+     "answer": 0,
+     "explanation": "A helyes alak: I'm wearing blue jeans. A jeans mindig többes számú."
+    }
+   ]
+  },
+  {
+   "id": "en_b11",
+   "pack": 0,
+   "title": "My home – Az otthonom",
+   "summary": "A ház helyiségeinek és bútorainak angol nevével bemutathatod az otthonodat.",
+   "everyday": "Egy videóhívásban a külföldi barátod azt kérdezi: Where are you now? Ha éppen a szobádban vagy, válaszolhatod: I'm in my bedroom!",
+   "explanation": "Helyiségek: living room (nappali), kitchen (konyha), bedroom (hálószoba), bathroom (fürdőszoba), garden (kert). Bútorok és tárgyak: bed (ágy), table (asztal), chair (szék), sofa (kanapé), wardrobe (szekrény), lamp (lámpa), window (ablak), door (ajtó). Ha azt mondod, hogy van valami valahol: There is a bed in my bedroom. (Van egy ágy a hálószobámban.) Ha több van: There are two chairs in the kitchen.",
+   "example": "Mutasd be a szobádat! This is my bedroom. There is a bed, a desk and a big window. There are two posters on the wall. (Ez a hálószobám. Van benne egy ágy, egy íróasztal és egy nagy ablak. Két poszter van a falon.)",
+   "didYouKnow": "Az angolban a house önálló házat jelent, a flat pedig lakást egy nagyobb épületben. Az amerikaiak a lakást apartmentnek hívják.",
+   "takeaways": [
+    "kitchen, bedroom, bathroom, living room, garden.",
+    "There is… (egy) – There are… (több).",
+    "house: ház; flat: lakás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b11_q1",
+     "question": "Mit jelent angolul a kitchen?",
+     "options": [
+      "fürdőszoba",
+      "konyha",
+      "hálószoba",
+      "kert"
+     ],
+     "answer": 1,
+     "explanation": "A kitchen konyhát jelent. A fürdőszoba bathroom, a hálószoba bedroom, a kert garden."
+    },
+    {
+     "id": "en_b11_q2",
+     "question": "Melyik a helyes, ha három szék van a konyhában?",
+     "options": [
+      "There is three chairs in the kitchen.",
+      "There are three chair in the kitchen.",
+      "There are three chairs in the kitchen.",
+      "There is three chair in kitchen."
+     ],
+     "answer": 2,
+     "explanation": "Több dolognál There are áll, és a főnév többes számú: three chairs."
+    }
+   ]
+  },
+  {
+   "id": "en_b12",
+   "pack": 0,
+   "title": "Weather – Az időjárás",
+   "summary": "Az időjárásról az angolok nagyon szeretnek beszélgetni, ezért érdemes megtanulni a szavait.",
+   "everyday": "Londonban két ismeretlen a buszmegállóban gyakran így kezd beszélgetést: Lovely weather today, isn't it? (Szép idő van ma, ugye?) Az időjárás a legbiztonságosabb beszélgetési téma.",
+   "explanation": "Kérdés: What's the weather like? (Milyen az idő?) Válaszok: It's sunny. (Napos.) It's rainy. vagy It's raining. (Esik az eső.) It's cloudy. (Felhős.) It's windy. (Szeles.) It's snowy. vagy It's snowing. (Havazik.) It's hot. (Meleg, forróság van.) It's cold. (Hideg van.) Az időjárásnál mindig It's-szal kezdjük a mondatot.",
+   "example": "Írj időjárás-jelentést! Today it's sunny and hot in Budapest. In London it's cloudy and rainy. (Ma Budapesten napos és meleg idő van. Londonban felhős és esős.)",
+   "didYouKnow": "Az angolban van egy mondás: It's raining cats and dogs. Szó szerint: macskák és kutyák esnek. Jelentése: zuhog az eső, mint magyarul, amikor dézsából öntik.",
+   "takeaways": [
+    "What's the weather like? – It's sunny.",
+    "sunny, rainy, cloudy, windy, snowy, hot, cold.",
+    "It's raining cats and dogs = zuhog az eső."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b12_q1",
+     "question": "Mit jelent: It's windy?",
+     "options": [
+      "Havazik.",
+      "Napos az idő.",
+      "Szeles az idő.",
+      "Ködös az idő."
+     ],
+     "answer": 2,
+     "explanation": "A windy szeles időt jelent. A wind szó jelentése szél."
+    },
+    {
+     "id": "en_b12_q2",
+     "question": "Kint nagy pelyhekben esik a hó. Hogyan mondod angolul?",
+     "options": [
+      "It's snowing.",
+      "It's sunny.",
+      "It's hot.",
+      "It's raining cats and dogs."
+     ],
+     "answer": 0,
+     "explanation": "Ha havazik: It's snowing vagy It's snowy."
+    }
+   ]
+  },
+  {
+   "id": "en_b13",
+   "pack": 0,
+   "title": "Can or can't? – Mit tudsz?",
+   "summary": "A can segítségével elmondhatod, mit tudsz megcsinálni, a can't-tel pedig, mit nem.",
+   "everyday": "Egy angol nyelvű táborban a gyerekek bemutatkoznak: I can swim. I can play the guitar. I can't ride a horse. Így mindenki megtudja, ki miben ügyes, és kitől lehet tanulni.",
+   "explanation": "A can jelentése: tud, képes valamire. Minden személyben ugyanaz marad: I can, you can, he can, she can. Utána a cselekvés alapalakja áll: I can swim. (Tudok úszni.) Tagadás: can't (cannot rövidítése): I can't fly. (Nem tudok repülni.) Kérdés: a can a mondat elejére kerül: Can you dance? (Tudsz táncolni?) Rövid válasz: Yes, I can. vagy No, I can't.",
+   "example": "Kérdezd meg a barátodat! Can you ride a bike? – Yes, I can! Can you play chess? – No, I can't, but I want to learn. (Nem, de szeretnék megtanulni.)",
+   "didYouKnow": "A can kérést is kifejezhet: Can I go to the toilet, please? (Kimehetek a mosdóba?) Ezt az angolórán is gyakran hallani!",
+   "takeaways": [
+    "I can… = tudok…; I can't… = nem tudok…",
+    "Can you…? – Yes, I can. / No, I can't.",
+    "A can után a cselekvés alapalakja áll."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b13_q1",
+     "question": "Mit jelent: I can't swim?",
+     "options": [
+      "Nem tudok úszni.",
+      "Tudok úszni.",
+      "Szeretek úszni.",
+      "Úszni megyek."
+     ],
+     "answer": 0,
+     "explanation": "A can't tagadás: nem tudok. Az I can swim jelentése: tudok úszni."
+    },
+    {
+     "id": "en_b13_q2",
+     "question": "Melyik a helyes kérdés?",
+     "options": [
+      "You can dance?",
+      "Can you dancing?",
+      "Do you can dance?",
+      "Can you dance?"
+     ],
+     "answer": 3,
+     "explanation": "Kérdésnél a can a mondat elejére kerül, utána a cselekvés alapalakja áll: Can you dance?"
+    }
+   ]
+  },
+  {
+   "id": "en_b14",
+   "pack": 0,
+   "title": "What time is it? – Hány óra van?",
+   "summary": "Az idő megkérdezése és megmondása angolul egyszerűbb, mint gondolnád.",
+   "everyday": "Egy angol filmben valaki azt kiáltja: It's half past eight! We're late! Ha tudod, mit jelent, rögtön érted: fél kilenc van, és elkéstek!",
+   "explanation": "Kérdés: What time is it? (Hány óra van?) Egész órák: It's three o'clock. (Három óra van.) Fél óra: half past (fél): It's half past three. Szó szerint: fél múlt hárommal, vagyis fél négy! Negyed: quarter past (negyedórával múlt): It's quarter past three. (Negyed négy.) Háromnegyed: quarter to (negyedóra hiányzik): It's quarter to four. (Háromnegyed négy.)",
+   "example": "Vigyázz a fél órával! Magyarul a következő órához viszonyítunk: fél négy. Angolul az előzőhöz: half past three. Tehát ha 7:30 van, angolul: It's half past seven, magyarul: fél nyolc.",
+   "didYouKnow": "Az angol nyelvű országokban sokszor használják az a.m. és p.m. jelölést: a.m. az éjféltől délig tartó idő, p.m. a déltől éjfélig. A 3 p.m. tehát délután 3 óra.",
+   "takeaways": [
+    "What time is it? – It's … o'clock.",
+    "half past three = fél négy (!).",
+    "quarter past = negyed; quarter to = háromnegyed."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b14_q1",
+     "question": "Mit jelent: It's half past six?",
+     "options": [
+      "Fél hat van.",
+      "Fél hét van.",
+      "Hat óra van.",
+      "Negyed hét van."
+     ],
+     "answer": 1,
+     "explanation": "A half past six azt jelenti: fél órával múlt hat, vagyis magyarul fél hét."
+    },
+    {
+     "id": "en_b14_q2",
+     "question": "Hogyan mondod angolul: Négy óra van.",
+     "options": [
+      "It's half past four.",
+      "It's four o'clock.",
+      "It's quarter to four.",
+      "It's four past."
+     ],
+     "answer": 1,
+     "explanation": "Egész óránál o'clock-ot használunk: It's four o'clock."
+    }
+   ]
+  },
+  {
+   "id": "en_b15",
+   "pack": 0,
+   "title": "Hobbies – Szabadidő",
+   "summary": "A szabadidős tevékenységek angol nevével elmondhatod, mivel szeretsz foglalkozni.",
+   "everyday": "Egy osztálykiránduláson az angol vendéggyerekekkel beszélgettek. Valaki azt mondja: I love dancing! Te is elmondhatod a kedvenc hobbidat, és máris közös téma van.",
+   "explanation": "Hobbik: reading (olvasás), drawing (rajzolás), dancing (táncolás), singing (éneklés), swimming (úszás), cycling (kerékpározás). Sportoknál a play szót használjuk névelő nélkül: play football, play tennis. Hangszereknél a play után the áll: play the piano, play the guitar. Ha szeretsz valamit csinálni: I like reading. (Szeretek olvasni.) Az -ing végű alak itt a cselekvés neve.",
+   "example": "Mutasd be a hobbijaidat! I like drawing and dancing. I play the piano and I play basketball. (Szeretek rajzolni és táncolni. Zongorázom és kosárlabdázom.) Figyeld meg: piano előtt the van, basketball előtt nincs.",
+   "didYouKnow": "A football szó Nagy-Britanniában a focit jelenti, Amerikában viszont egy egészen más sportot, az amerikai futballt. Az amerikaiak a focit soccer-nek hívják.",
+   "takeaways": [
+    "I like reading. – Szeretek olvasni.",
+    "Sport: play football (névelő nélkül).",
+    "Hangszer: play the piano (the-vel)."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b15_q1",
+     "question": "Melyik mondat helyes a gitározásról?",
+     "options": [
+      "I play guitar the.",
+      "I play the guitar.",
+      "I the play guitar.",
+      "I playing the guitar."
+     ],
+     "answer": 1,
+     "explanation": "Hangszer előtt the áll: play the guitar."
+    },
+    {
+     "id": "en_b15_q2",
+     "question": "Mit jelent: I like swimming?",
+     "options": [
+      "Tudok úszni.",
+      "Most úszom.",
+      "Szeretek úszni.",
+      "Nem szeretek úszni."
+     ],
+     "answer": 2,
+     "explanation": "Az I like + -ing alak jelentése: szeretek valamit csinálni."
+    }
+   ]
+  },
+  {
+   "id": "en_b16",
+   "pack": 0,
+   "title": "Animals – Az állatok",
+   "summary": "Az állatok angol nevét könnyű megjegyezni, főleg ha a hangjukat is megtanulod hozzá.",
+   "everyday": "Egy angol mesében a kutya azt mondja: Woof! Woof! A macska: Meow! Az angol állatok kicsit másképp szólnak, mint a magyarok, de a nevük legalább olyan könnyen megjegyezhető.",
+   "explanation": "Háziállatok: dog (kutya), cat (macska), horse (ló), cow (tehén), pig (malac), sheep (juh, birka), hen (tyúk), duck (kacsa), rabbit (nyúl), mouse (egér). Vadállatok: lion (oroszlán), elephant (elefánt), monkey (majom), giraffe (zsiráf), bear (medve), fox (róka). Többes számnál vannak kivételek: one mouse, two mice; one sheep, two sheep.",
+   "example": "Írd le, mit látsz az állatkertben! I can see two elephants, three monkeys and a giraffe. (Két elefántot, három majmot és egy zsiráfot látok.) Az elephant előtt nem a, hanem an áll, mert magánhangzóval kezdődik: an elephant.",
+   "didYouKnow": "Az angol kutya woof-ot, a kakas cock-a-doodle-doo-t mond, a malac pedig oink-ot. Más nyelveken más az állathangok neve, pedig az állatok ugyanúgy szólnak!",
+   "takeaways": [
+    "dog, cat, horse, cow, pig, sheep, duck, mouse.",
+    "Magánhangzó előtt an: an elephant.",
+    "mouse → mice; sheep → sheep."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b16_q1",
+     "question": "Mit jelent angolul a fox?",
+     "options": [
+      "farkas",
+      "róka",
+      "medve",
+      "nyúl"
+     ],
+     "answer": 1,
+     "explanation": "A fox rókát jelent. A medve bear, a nyúl rabbit."
+    },
+    {
+     "id": "en_b16_q2",
+     "question": "Melyik a helyes névelős alak?",
+     "options": [
+      "an elephant",
+      "a elephant",
+      "an monkey",
+      "a elephants"
+     ],
+     "answer": 0,
+     "explanation": "Magánhangzóval kezdődő szó előtt an áll: an elephant."
+    }
+   ]
+  },
+  {
+   "id": "en_b17",
+   "pack": 0,
+   "title": "Magic words – Udvarias kifejezések",
+   "summary": "A please, a thank you és a sorry a legfontosabb angol szavak közé tartoznak, mert ezek nyitják meg az ajtókat.",
+   "everyday": "Ha egy angol boltban azt mondod: Give me an ice cream!, az eladó furcsán néz rád. Ha azt mondod: Can I have an ice cream, please?, mosolyogva szolgál ki. Ugyanazt kérted, mégis óriási a különbség.",
+   "explanation": "please (kérem, legyen szíves), thank you vagy thanks (köszönöm), you're welcome (szívesen), sorry (bocsánat, ha hibáztál), excuse me (elnézést, ha megszólítasz valakit vagy átmennél mellette). Kérésnél: Can I have…, please? (Kaphatok…?) Az angolok sokkal gyakrabban mondják a please és a thank you szót, mint mi a kérem és a köszönöm szót.",
+   "example": "Egy kis jelenet a boltban: – Excuse me, can I have a bottle of water, please? – Here you are. – Thank you! – You're welcome! Négy udvarias kifejezés egyetlen rövid beszélgetésben!",
+   "didYouKnow": "Az angolok annyit mondják, hogy sorry, hogy egy vicc szerint akkor is bocsánatot kérnek, ha valaki más lép az ő lábukra.",
+   "takeaways": [
+    "please = kérem; thank you = köszönöm.",
+    "sorry = bocsánat; excuse me = elnézést.",
+    "You're welcome = szívesen."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b17_q1",
+     "question": "Mit válaszolsz, ha valaki azt mondja neked: Thank you?",
+     "options": [
+      "Excuse me!",
+      "Goodbye!",
+      "You're welcome!",
+      "Sorry!"
+     ],
+     "answer": 2,
+     "explanation": "A köszönömre a You're welcome a válasz: szívesen."
+    },
+    {
+     "id": "en_b17_q2",
+     "question": "Meg akarsz szólítani egy ismeretlent az utcán, hogy útbaigazítást kérj. Mivel kezded?",
+     "options": [
+      "Sorry, sorry, sorry!",
+      "You're welcome…",
+      "Excuse me…",
+      "Goodbye…"
+     ],
+     "answer": 2,
+     "explanation": "Megszólításnál az Excuse me a helyes: elnézést. A sorry inkább bocsánatkérésre való."
+    }
+   ]
+  },
+  {
+   "id": "en_b18",
+   "pack": 0,
+   "title": "In, on, under – Hol van?",
+   "summary": "Az in, on, under és társaik megmutatják, hol helyezkedik el valami.",
+   "everyday": "Reggel nem találod a sapkádat. Anyukád angolul tanul, és gyakorlásképpen azt mondja: It's under the bed! Benézel az ágy alá, és tényleg ott van.",
+   "explanation": "in = benne, valaminek a belsejében: in the box (a dobozban). on = rajta, valaminek a tetején: on the table (az asztalon). under = alatta: under the chair (a szék alatt). next to = mellett: next to the door (az ajtó mellett). behind = mögött: behind the tree (a fa mögött). Kérdés: Where is the cat? (Hol van a macska?) Válasz: It's on the sofa. (A kanapén.)",
+   "example": "Írd le a képet! The cat is on the bed. The ball is under the table. The books are in the schoolbag. The lamp is next to the bed. (A macska az ágyon van, a labda az asztal alatt, a könyvek a táskában, a lámpa az ágy mellett.)",
+   "didYouKnow": "Az angolban ezek a kis szavak a főnév elé kerülnek: on the table. Magyarul ugyanezt a szó végére tett toldalékkal fejezzük ki: asztalon. Ezért kell az angolban mindig ezekre a kis szavakra figyelni.",
+   "takeaways": [
+    "in = benne; on = rajta; under = alatta.",
+    "next to = mellett; behind = mögött.",
+    "Where is…? – It's on/in/under the…"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "en_b18_q1",
+     "question": "Mit jelent: The dog is under the table?",
+     "options": [
+      "A kutya az asztalon van.",
+      "A kutya az asztal mögött van.",
+      "A kutya az asztal mellett van.",
+      "A kutya az asztal alatt van."
+     ],
+     "answer": 3,
+     "explanation": "Az under jelentése alatt: under the table, az asztal alatt."
+    },
+    {
+     "id": "en_b18_q2",
+     "question": "A könyvek a táskában vannak. Hogyan mondod angolul?",
+     "options": [
+      "The books are in the schoolbag.",
+      "The books are on the schoolbag.",
+      "The books are under the schoolbag.",
+      "The books are behind the schoolbag."
+     ],
+     "answer": 0,
+     "explanation": "Ha valami benne van valamiben, az in a helyes: in the schoolbag."
+    }
+   ]
+  },
+  {
+   "id": "en_b19",
+   "pack": 0,
+   "title": "Feelings – Érzések",
+   "summary": "Az érzések angol nevével elmondhatod, hogy érzed magad, és megkérdezheted a többieket is.",
+   "everyday": "Egy angol mesében a szereplő arca szomorú, és a narrátor azt mondja: Tom is sad today. A következő oldalon már mosolyog: Now Tom is happy! Az érzéseket a képek nélkül is megérted, ha ismered a szavakat.",
+   "explanation": "Érzések: happy (boldog, vidám), sad (szomorú), angry (dühös), tired (fáradt), scared (ijedt, fél), excited (izgatott), bored (unatkozik), hungry (éhes), thirsty (szomjas). Kérdés: How do you feel? vagy Are you OK? (Jól vagy?) Válasz: I'm happy. (Vidám vagyok.) I'm tired. (Fáradt vagyok.) Másról: She's sad. (Szomorú.) He's angry. (Dühös.)",
+   "example": "Mondd el, mikor hogyan érzed magad! I'm excited before my birthday. (Izgatott vagyok a születésnapom előtt.) I'm tired after the swimming lesson. (Fáradt vagyok az úszásóra után.)",
+   "didYouKnow": "Az angolok sokszor kérdezik: How are you? De ez gyakran csak köszönés, nem igazi kérdés. Ha viszont valaki szomorúnak tűnik, a kedves kérdés: Are you OK?",
+   "takeaways": [
+    "happy, sad, angry, tired, scared, excited.",
+    "How do you feel? – I'm happy.",
+    "Are you OK? – Jól vagy?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b19_q1",
+     "question": "Mit jelent angolul a tired?",
+     "options": [
+      "dühös",
+      "fáradt",
+      "éhes",
+      "szomorú"
+     ],
+     "answer": 1,
+     "explanation": "A tired fáradtat jelent. A dühös angry, az éhes hungry, a szomorú sad."
+    },
+    {
+     "id": "en_b19_q2",
+     "question": "Holnap kirándulni mész, és alig várod. Hogy érzed magad angolul?",
+     "options": [
+      "I'm excited.",
+      "I'm bored.",
+      "I'm sad.",
+      "I'm scared."
+     ],
+     "answer": 0,
+     "explanation": "Az excited jelentése izgatott, amikor nagyon vársz valamit."
+    }
+   ]
+  },
+  {
+   "id": "en_b20",
+   "pack": 0,
+   "title": "Jobs – Foglalkozások",
+   "summary": "A foglalkozások angol nevével elmondhatod, mivel foglalkoznak a szüleid, és mi szeretnél lenni.",
+   "everyday": "Egy angol nyelvű videóban gyerekek mesélik el, mi szeretnének lenni: I want to be a doctor. I want to be an astronaut! Neked mi a nagy álmod?",
+   "explanation": "Foglalkozások: teacher (tanár), doctor (orvos), nurse (ápoló), vet (állatorvos), firefighter (tűzoltó), police officer (rendőr), cook (szakács), farmer (gazda), pilot (pilóta), astronaut (űrhajós), artist (művész). Ha azt mondod, mi szeretnél lenni: I want to be a vet. (Állatorvos szeretnék lenni.) A foglalkozás előtt mindig áll a vagy an: She's a teacher. He's an artist.",
+   "example": "Mutasd be a családot foglalkozásokkal! My mum is a nurse. My dad is a cook. I want to be an astronaut. (Anyukám ápoló, apukám szakács. Én űrhajós szeretnék lenni.) Az astronaut magánhangzóval kezdődik, ezért an kerül elé.",
+   "didYouKnow": "Az angolban a cook szakácsot jelent, de főzni igét is: I cook dinner. (Vacsorát főzök.) A cooker viszont nem szakács, hanem tűzhely!",
+   "takeaways": [
+    "teacher, doctor, nurse, vet, firefighter, pilot.",
+    "I want to be a… – …szeretnék lenni.",
+    "Foglalkozás előtt a vagy an: an astronaut."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_b20_q1",
+     "question": "Mit jelent angolul a vet?",
+     "options": [
+      "tűzoltó",
+      "állatorvos",
+      "pilóta",
+      "szakács"
+     ],
+     "answer": 1,
+     "explanation": "A vet állatorvost jelent. A tűzoltó firefighter, a pilóta pilot, a szakács cook."
+    },
+    {
+     "id": "en_b20_q2",
+     "question": "Hogyan mondod: Űrhajós szeretnék lenni.",
+     "options": [
+      "I want to be a astronaut.",
+      "I want be astronaut.",
+      "I am astronaut want.",
+      "I want to be an astronaut."
+     ],
+     "answer": 3,
+     "explanation": "Az astronaut magánhangzóval kezdődik, ezért an áll előtte: I want to be an astronaut."
+    }
+   ]
+  },
+  {
+   "id": "en_r01",
+   "pack": 1,
+   "title": "The alphabet – Betűzés angolul",
+   "summary": "Az angol ábécé betűinek nevét azért érdemes tudni, mert a neveket, címeket gyakran betűzni kell.",
+   "everyday": "Egy angol nyelvű online játékban regisztrálsz, és a gépi hang azt kéri: Please spell your name! Ha tudod az angol betűk nevét, gond nélkül le tudod betűzni a neved.",
+   "explanation": "Az angol ábécének 26 betűje van. A betűk neve sokszor más, mint magyarul: A (éj), E (í), I (áj), G (dzsí), J (dzséj), H (éjcs), R (ár), Y (váj), W (dabljú), Z (zed, Amerikában zí). Ha nem tudod, hogyan kell leírni egy szót, megkérdezed: How do you spell it? (Hogyan betűzöd?) A válasz betűnként hangzik el.",
+   "example": "Betűzzük le a LILI nevet angolul: el, áj, el, áj. És a GABI nevet: dzsí, éj, bí, áj. Figyeld meg: az angol I neve áj, az E neve í, ezért könnyű összekeverni őket.",
+   "didYouKnow": "A The quick brown fox jumps over the lazy dog mondat az angol ábécé mind a 26 betűjét tartalmazza. Régen ezzel próbálták ki az írógépeket.",
+   "takeaways": [
+    "Az angol ábécé 26 betűből áll.",
+    "How do you spell it? – Hogyan betűzöd?",
+    "A = éj, E = í, I = áj."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r01_q1",
+     "question": "Melyik angol betű neve hangzik így: áj?",
+     "options": [
+      "A",
+      "I",
+      "E",
+      "Y"
+     ],
+     "answer": 1,
+     "explanation": "Az angol I betű neve áj. Az A neve éj, az E neve í, az Y neve váj."
+    },
+    {
+     "id": "en_r01_q2",
+     "question": "Mit kérdezel, ha nem tudod, hogyan kell leírni egy nevet?",
+     "options": [
+      "How old are you?",
+      "What colour is it?",
+      "How do you spell it?",
+      "Where are you from?"
+     ],
+     "answer": 2,
+     "explanation": "A How do you spell it? jelentése: Hogyan betűzöd?"
+    }
+   ]
+  },
+  {
+   "id": "en_r02",
+   "pack": 1,
+   "title": "Numbers – Számok 100-ig",
+   "summary": "A tízesek angolul -ty végződést kapnak, a többi kétjegyű számot pedig kötőjellel kapcsoljuk össze.",
+   "everyday": "Egy angol kosárlabdameccsen a kommentátor kiabálja: Forty-five to thirty-two! Ha ismered a nagyobb számokat, rögtön tudod, ki vezet.",
+   "explanation": "A tízesek: twenty (20), thirty (30), forty (40), fifty (50), sixty (60), seventy (70), eighty (80), ninety (90), one hundred (100). A többi számot kötőjellel írjuk: twenty-one (21), thirty-five (35), ninety-nine (99). Vigyázz: a tizenévek -teen végűek (fourteen = 14), a tízesek -ty végűek (forty = 40). Kiejtésben a -teen hangsúlyos, a -ty nem.",
+   "example": "Mondjuk ki angolul: 67. Először a tízes: sixty, aztán kötőjel és az egyes: seven. Tehát: sixty-seven. És a 83: eighty-three.",
+   "didYouKnow": "A four (4) és a fourteen (14) u betűvel íródik, a forty (40) viszont u nélkül! Ezt a szót még az angol gyerekek is gyakran elrontják.",
+   "takeaways": [
+    "twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety.",
+    "A többi kétjegyű szám kötőjellel: twenty-one.",
+    "forty u nélkül íródik!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r02_q1",
+     "question": "Hogyan írjuk helyesen angolul: 40?",
+     "options": [
+      "fourty",
+      "fourteen",
+      "four",
+      "forty"
+     ],
+     "answer": 3,
+     "explanation": "A 40 angolul forty, u nélkül. A fourteen 14-et jelent."
+    },
+    {
+     "id": "en_r02_q2",
+     "question": "Melyik szám a seventy-three?",
+     "options": [
+      "73",
+      "37",
+      "63",
+      "13"
+     ],
+     "answer": 0,
+     "explanation": "seventy = 70, three = 3, tehát a seventy-three 73."
+    }
+   ]
+  },
+  {
+   "id": "en_r03",
+   "pack": 1,
+   "title": "First, second, third – Sorszámok és dátumok",
+   "summary": "A sorszámnevekkel mondjuk meg, hányadik valami, és ezekkel mondjuk a dátumot is.",
+   "everyday": "Egy futóversenyen a célban a szpíker bemondja: Lili is first, Tom is second! Te harmadik lettél. Hogyan mondod el büszkén angolul, hányadik lettél?",
+   "explanation": "Az első három rendhagyó: first (első), second (második), third (harmadik). A többi többnyire -th végződést kap: fourth (negyedik), fifth (ötödik), sixth (hatodik), tenth (tizedik), twelfth (tizenkettedik), twentieth (huszadik). Röviden: 1st, 2nd, 3rd, 4th. A dátumnál on áll: My birthday is on the fifth of May. (A születésnapom május 5-én van.)",
+   "example": "Mondjuk ki angolul: március 21. A nap sorszámnévvel: the twenty-first, a hónap of után: of March. Tehát: the twenty-first of March. Röviden írva: 21st March.",
+   "didYouKnow": "Az amerikaiak a dátumot hónappal kezdik. Az 5/4 Amerikában május 4-ét jelenti, Nagy-Britanniában viszont április 5-ét!",
+   "takeaways": [
+    "first, second, third, fourth, fifth.",
+    "Röviden: 1st, 2nd, 3rd, 4th.",
+    "Dátum előtt on: on the fifth of May."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r03_q1",
+     "question": "Hogyan mondod angolul: harmadik?",
+     "options": [
+      "third",
+      "three",
+      "thirty",
+      "threeth"
+     ],
+     "answer": 0,
+     "explanation": "A harmadik third. A three a három, a thirty a harminc."
+    },
+    {
+     "id": "en_r03_q2",
+     "question": "Melyik a helyes: A születésnapom május 5-én van.",
+     "options": [
+      "My birthday is in the fifth of May.",
+      "My birthday is on the fifth of May.",
+      "My birthday is at fifth May.",
+      "My birthday is on the five of May."
+     ],
+     "answer": 1,
+     "explanation": "Dátum előtt on áll, és a napot sorszámnévvel mondjuk: on the fifth of May."
+    }
+   ]
+  },
+  {
+   "id": "en_r04",
+   "pack": 1,
+   "title": "In the classroom – Hasznos mondatok az órán",
+   "summary": "Néhány egyszerű mondattal angolórán is el tudod mondani, ha valamit nem értesz, vagy segítséget kérsz.",
+   "everyday": "Angolórán a tanár gyorsan mond valamit, és nem érted. Magyarul kérdeznél, de a tanár azt kéri, mindent angolul mondjatok. Szerencsére van néhány varázsmondat, amely ilyenkor segít.",
+   "explanation": "Hasznos mondatok: I don't understand. (Nem értem.) Can you repeat that, please? (Megismételné, kérem?) How do you say radír in English? (Hogy mondják angolul, hogy radír?) Can I go to the toilet, please? (Kimehetek a mosdóba?) Sorry, I'm late. (Elnézést a késésért.) I've finished. (Kész vagyok.)",
+   "example": "Egy kis jelenet: – Open your books at page twelve. – Sorry, I don't understand. Can you repeat that, please? – Open your books at page twelve. – Thank you! Udvariasan kérdeztél, és megértetted a feladatot.",
+   "didYouKnow": "A radír Nagy-Britanniában rubber, Amerikában eraser. A How do you say…? kérdéssel bármelyik szót megkérdezheted.",
+   "takeaways": [
+    "I don't understand. – Nem értem.",
+    "Can you repeat that, please? – Megismételné, kérem?",
+    "How do you say … in English?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r04_q1",
+     "question": "Nem értetted, amit a tanár mondott. Mit mondasz?",
+     "options": [
+      "Can you repeat that, please?",
+      "Can I go to the toilet, please?",
+      "I've finished.",
+      "Open your books."
+     ],
+     "answer": 0,
+     "explanation": "A Can you repeat that, please? jelentése: Megismételné, kérem?"
+    },
+    {
+     "id": "en_r04_q2",
+     "question": "Hogyan kérdezed meg, mi a radír angolul?",
+     "options": [
+      "Where is radír in English?",
+      "Who is radír in English?",
+      "How do you say radír in English?",
+      "When do you say radír?"
+     ],
+     "answer": 2,
+     "explanation": "A How do you say … in English? kérdéssel megtudhatod bármelyik szó angol nevét."
+    }
+   ]
+  },
+  {
+   "id": "en_r05",
+   "pack": 1,
+   "title": "Have got – Mi van neked?",
+   "summary": "A have got szerkezettel mondjuk el angolul, mi van nekünk, és harmadik személyben has got lesz belőle.",
+   "everyday": "Egy angol levelezőtársad azt írja: I have got a dog and two cats. Have you got a pet? Most rajtad a sor, hogy elmeséld, milyen állatod van.",
+   "explanation": "Birtoklás: I have got (nekem van), you have got (neked van), he has got (neki van, fiú), she has got (neki van, lány), we have got, they have got. Rövid alak: I've got, she's got. Tagadás: I haven't got, she hasn't got. Kérdés: Have you got a brother? Rövid válasz: Yes, I have. vagy No, I haven't.",
+   "example": "Írjuk le angolul: Annának van egy kutyája, de nincs macskája. Anna lány, ezért has got: Anna has got a dog, but she hasn't got a cat.",
+   "didYouKnow": "Az amerikaiak ritkábban mondják a have got szerkezetet. Ők inkább így kérdeznek: Do you have a pet? A válasz: Yes, I do. vagy No, I don't.",
+   "takeaways": [
+    "I have got – nekem van.",
+    "he / she has got – neki van.",
+    "Have you got…? – Yes, I have. / No, I haven't."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r05_q1",
+     "question": "Melyik a helyes: Annának van egy kutyája.",
+     "options": [
+      "Anna have got a dog.",
+      "Anna is got a dog.",
+      "Anna has got a dog.",
+      "Anna has a got dog."
+     ],
+     "answer": 2,
+     "explanation": "Harmadik személyben (he, she, Anna) has got a helyes alak."
+    },
+    {
+     "id": "en_r05_q2",
+     "question": "Nincs testvéred. Mit válaszolsz röviden erre: Have you got a brother?",
+     "options": [
+      "No, I haven't got.",
+      "No, I am not.",
+      "No, I hasn't.",
+      "No, I haven't."
+     ],
+     "answer": 3,
+     "explanation": "A Have you got…? kérdésre a rövid tagadó válasz: No, I haven't."
+    }
+   ]
+  },
+  {
+   "id": "en_r06",
+   "pack": 2,
+   "title": "I, you, he, she – Személyes névmások",
+   "summary": "A személyes névmásokkal helyettesítjük a neveket; angolul külön szó van a fiúra, a lányra és a tárgyra.",
+   "everyday": "Magyarul azt mondjuk: Ő a barátom. Nem derül ki, hogy fiú vagy lány. Angolul viszont azonnal kiderül: He is my friend vagy She is my friend.",
+   "explanation": "A személyes névmások: I (én), you (te), he (ő, fiú vagy férfi), she (ő, lány vagy nő), it (ő vagy az, tárgy vagy állat), we (mi), they (ők). A you jelentése te és ti is lehet. Ha egy nevet helyettesítünk: Tom → he, Lili → she, the book → it, Tom and Lili → they.",
+   "example": "Cseréljük névmásra a neveket! Tom is ten. → He is ten. Lili and Anna are sisters. → They are sisters. The ball is red. → It is red.",
+   "didYouKnow": "Az I (én) névmást angolul mindig nagybetűvel írjuk, még a mondat közepén is: Tom and I are friends.",
+   "takeaways": [
+    "he = fiú, she = lány, it = tárgy, állat.",
+    "we = mi, they = ők.",
+    "Az I-t mindig nagybetűvel írjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r06_q1",
+     "question": "Melyik névmással helyettesíted: Tom and Lili?",
+     "options": [
+      "he",
+      "she",
+      "we",
+      "they"
+     ],
+     "answer": 3,
+     "explanation": "Két emberről beszélünk, akik nem mi vagyunk, ezért they."
+    },
+    {
+     "id": "en_r06_q2",
+     "question": "Melyik névmás illik egy asztalra?",
+     "options": [
+      "he",
+      "she",
+      "they",
+      "it"
+     ],
+     "answer": 3,
+     "explanation": "Tárgyra az it névmást használjuk."
+    }
+   ]
+  },
+  {
+   "id": "en_r07",
+   "pack": 2,
+   "title": "To be – Lenni ige",
+   "summary": "A to be (lenni) ige a leggyakoribb angol ige; alakjai: am, is, are.",
+   "everyday": "Ha bemutatkozol, azt mondod: I am Lili. I am ten. I am happy. Mindhárom mondatban ott van a lenni ige, amit magyarul gyakran ki sem mondunk.",
+   "explanation": "Alakok: I am (I'm), you are (you're), he is (he's), she is (she's), it is (it's), we are (we're), they are (they're). Tagadás: I'm not, he isn't, they aren't. Kérdésnél az ige előre kerül: Are you tired? Is she ten? Rövid válasz: Yes, I am. No, she isn't.",
+   "example": "Magyarul: Tom tízéves. Angolul ki kell mondani a lenni igét: Tom is ten. Magyarul: Mi barátok vagyunk. Angolul: We are friends. A magyar mondatban nincs ige, az angolban mindig kell!",
+   "didYouKnow": "A to be a leggyakrabban használt angol ige. Szinte nincs olyan beszélgetés, amelyben ne fordulna elő.",
+   "takeaways": [
+    "I am, you are, he / she / it is.",
+    "we are, they are.",
+    "Kérdésnél előre kerül: Are you…?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r07_q1",
+     "question": "Melyik a helyes: Mi barátok vagyunk.",
+     "options": [
+      "We is friends.",
+      "We am friends.",
+      "We be friends.",
+      "We are friends."
+     ],
+     "answer": 3,
+     "explanation": "A we után are áll: We are friends."
+    },
+    {
+     "id": "en_r07_q2",
+     "question": "Hogyan kérdezed meg angolul: Fáradt vagy?",
+     "options": [
+      "Are you tired?",
+      "Is you tired?",
+      "Am you tired?",
+      "Do you tired?"
+     ],
+     "answer": 0,
+     "explanation": "Kérdésnél az ige kerül előre, és a you után are áll: Are you tired?"
+    }
+   ]
+  },
+  {
+   "id": "en_r08",
+   "pack": 2,
+   "title": "Plurals – Többes szám",
+   "summary": "Angolul a többes szám jele általában -s, de vannak szavak, amelyek -es-t kapnak, és vannak egészen rendhagyók is.",
+   "everyday": "Egy angol mesekönyvben azt olvasod: The children are playing with the babies. A child és a baby szót ismered, de miért lett belőlük children és babies?",
+   "explanation": "Általában -s: one cat, two cats. Az s, x, ch, sh végű szavak -es-t kapnak: bus → buses, box → boxes, watch → watches. Ha mássalhangzó után y áll, abból -ies lesz: baby → babies. Rendhagyó szavak: child → children (gyerekek), man → men (férfiak), woman → women (nők), tooth → teeth (fogak).",
+   "example": "Írjuk többes számba: one box, two… A box x-re végződik, ezért -es: two boxes. One baby, three… Az y előtt b mássalhangzó áll, ezért -ies: three babies.",
+   "didYouKnow": "A person (személy) többes száma people (emberek). Ezért mondjuk: one person, two people.",
+   "takeaways": [
+    "Általában -s: cats; s, x, ch, sh után -es: boxes.",
+    "Mássalhangzó + y → -ies: babies.",
+    "Rendhagyó: children, men, women, teeth."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r08_q1",
+     "question": "Mi a child többes száma?",
+     "options": [
+      "childs",
+      "children",
+      "childes",
+      "childrens"
+     ],
+     "answer": 1,
+     "explanation": "A child rendhagyó: többes száma children."
+    },
+    {
+     "id": "en_r08_q2",
+     "question": "Hogyan mondod: két busz?",
+     "options": [
+      "two bus",
+      "two buss",
+      "two buses",
+      "two busies"
+     ],
+     "answer": 2,
+     "explanation": "Az s-re végződő szavak -es-t kapnak: bus → buses."
+    }
+   ]
+  },
+  {
+   "id": "en_r09",
+   "pack": 2,
+   "title": "This, that, these, those – Ez, az, ezek, azok",
+   "summary": "A this és a these közeli, a that és a those távoli dolgokra mutat; egy vagy több dologra.",
+   "everyday": "Egy angol piacon a gyümölcsökre mutatsz. A kezedben lévő almára azt mondod: this apple, a pult túlsó végén lévőre: that apple. Az angol pontosan megkülönbözteti, mi van közel és mi van messze.",
+   "explanation": "Közeli dolog: this (ez, egy darab), these (ezek, több darab). Távoli dolog: that (az, egy darab), those (azok, több darab). A this és a that után is, a these és a those után are áll: This is my bag. These are my books. That is a bird. Those are birds.",
+   "example": "A kezedben két ceruza van: These are my pencils. Messze a fán egy madár ül: That is a bird. Közel van, és egy darab? This. Messze van, és több? Those.",
+   "didYouKnow": "Telefonon angolul így mutatkozunk be: Hello, this is Anna. Ezzel azt mondjuk: Szia, Anna vagyok.",
+   "takeaways": [
+    "this, these – közel; that, those – messze.",
+    "this, that – egy; these, those – több.",
+    "These are… / Those are…"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r09_q1",
+     "question": "A kezedben tartasz egy ceruzát. Hogyan mondod: Ez az én ceruzám.",
+     "options": [
+      "These is my pencil.",
+      "Those are my pencil.",
+      "This are my pencil.",
+      "This is my pencil."
+     ],
+     "answer": 3,
+     "explanation": "Egy közeli dologra this mutat, utána is áll: This is my pencil."
+    },
+    {
+     "id": "en_r09_q2",
+     "question": "Messze, a fán madarakat látsz. Melyik a helyes?",
+     "options": [
+      "Look at this birds!",
+      "Look at these bird!",
+      "Look at those birds!",
+      "Look at that birds!"
+     ],
+     "answer": 2,
+     "explanation": "Távoli, több dologra those mutat: those birds."
+    }
+   ]
+  },
+  {
+   "id": "en_r10",
+   "pack": 2,
+   "title": "My, your, his, her – Kié?",
+   "summary": "Angolul a birtokot külön szavakkal fejezzük ki: my (az én…), your (a te…), his (az ő…, fiú), her (az ő…, lány), és a név után 's-sel.",
+   "everyday": "Az osztályban két táska ugyanolyan. Az angoltanár megkérdezi: Whose bag is this? Te megmondod: It's Lili's bag. Ez nem az én táskám, hanem Lilié.",
+   "explanation": "Birtokos szavak: my (az én…), your (a te…), his (az ő…, ha fiúé), her (az ő…, ha lányé), its (annak a…), our (a mi…), their (az ő…, többeké). Név után 's: Tom's bike (Tom biciklije), my mum's car (anyukám autója). A kérdés: Whose…? (Kié?)",
+   "example": "Írjuk le angolul: Ez Tom. Ez az ő kutyája. Tom fiú, ezért his: This is Tom. This is his dog. Ugyanez Lilivel: This is Lili. This is her dog.",
+   "didYouKnow": "Az its (annak a…) és az it's (it is, az…) nagyon hasonlít, de mást jelent. Az aposztróf mindig hiányzó betűt jelez: it's = it is.",
+   "takeaways": [
+    "my, your, his, her, its, our, their.",
+    "Név után 's: Tom's bike.",
+    "Whose…? – Kié?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r10_q1",
+     "question": "Hogyan mondod angolul: Lili táskája?",
+     "options": [
+      "Lili bag's",
+      "Lilis bag",
+      "bag Lili's",
+      "Lili's bag"
+     ],
+     "answer": 3,
+     "explanation": "A birtokos a név után 's-sel áll, és a tárgy követi: Lili's bag."
+    },
+    {
+     "id": "en_r10_q2",
+     "question": "Melyik a helyes: Ez Tom. Ez az ő kutyája.",
+     "options": [
+      "This is Tom. This is his dog.",
+      "This is Tom. This is her dog.",
+      "This is Tom. This is he dog.",
+      "This is Tom. This is him dog."
+     ],
+     "answer": 0,
+     "explanation": "Fiú birtokára his áll, lányéra her."
+    }
+   ]
+  },
+  {
+   "id": "en_r11",
+   "pack": 3,
+   "title": "My day – A napirendem",
+   "summary": "A napirended angolul is el tudod mondani, ha ismered a mindennapi tevékenységek nevét.",
+   "everyday": "Egy angol levelezőtárs megkérdezi: What do you do every day? Elmeséled neki, mikor kelsz, mit reggelizel, és mikor fekszel le. Kiderül, hogy az ő napja egészen hasonló!",
+   "explanation": "Napi tevékenységek: get up (felkel), have breakfast (reggelizik), brush my teeth (fogat mos), go to school (iskolába megy), have lunch (ebédel), do my homework (megcsinálja a házit), have dinner (vacsorázik), go to bed (lefekszik). Időpont előtt at: at seven o'clock (hét órakor).",
+   "example": "Meséljük el egy reggelt: I get up at seven o'clock. I brush my teeth and I have breakfast. I go to school at half past seven. (Hétkor kelek. Fogat mosok és reggelizem. Fél nyolckor megyek iskolába.)",
+   "didYouKnow": "Angliában sok gyerek gabonapelyhet eszik reggelire. Az igazi angol reggeli viszont tojásból, szalonnából, kolbászból, babból, pirítósból és gombából áll.",
+   "takeaways": [
+    "get up, have breakfast, go to school, go to bed.",
+    "Időpont előtt at: at seven o'clock.",
+    "have breakfast / lunch / dinner."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r11_q1",
+     "question": "Mit jelent: I brush my teeth.",
+     "options": [
+      "Reggelizem.",
+      "Felkelek.",
+      "Fogat mosok.",
+      "Lefekszem."
+     ],
+     "answer": 2,
+     "explanation": "A brush my teeth jelentése: fogat mosok."
+    },
+    {
+     "id": "en_r11_q2",
+     "question": "Hogyan mondod: Hét órakor kelek fel.",
+     "options": [
+      "I get up in seven o'clock.",
+      "I get up at seven o'clock.",
+      "I get up on seven o'clock.",
+      "I go to bed at seven o'clock."
+     ],
+     "answer": 1,
+     "explanation": "Időpont előtt at áll. A go to bed lefekvést jelent."
+    }
+   ]
+  },
+  {
+   "id": "en_r12",
+   "pack": 3,
+   "title": "He plays – Az -s a harmadik személyben",
+   "summary": "Ha szokásos cselekvésről beszélünk, a he, she, it után az ige -s végződést kap.",
+   "everyday": "Leírod, mit csinál a családod: I play the piano. My sister plays tennis. Miért kapott a második mondatban a play -s-t? Mert a nővéred harmadik személy: she.",
+   "explanation": "Az egyszerű jelen idővel mondjuk el, mit szoktunk csinálni. I play, you play, we play, they play, de he plays, she plays, it plays. Az s, x, ch, sh, o végű igék -es-t kapnak: watch → watches, go → goes. A have rendhagyó: he has. Tagadás: I don't like, de he doesn't like.",
+   "example": "Mondjuk el Tomról: Tom minden nap focizik. Tom harmadik személy, ezért -s: Tom plays football every day. Tagadva: Tom doesn't play football. A doesn't után az ige már nem kap -s-t!",
+   "didYouKnow": "Ha a mondatban ott van a doesn't, az ige alapalakban marad: She doesn't play. Az -s csak egyszer jelenik meg a mondatban: vagy a doesn't-ben, vagy az igén.",
+   "takeaways": [
+    "he / she / it után -s: she plays.",
+    "watch → watches, go → goes, have → has.",
+    "Tagadás: he doesn't play."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r12_q1",
+     "question": "Melyik a helyes mondat Annáról, aki minden nap teniszezik?",
+     "options": [
+      "Anna play tennis every day.",
+      "Anna plays tennis every day.",
+      "Anna playing tennis every day.",
+      "Anna is play tennis every day."
+     ],
+     "answer": 1,
+     "explanation": "Anna harmadik személy, ezért az ige -s-t kap: plays."
+    },
+    {
+     "id": "en_r12_q2",
+     "question": "Hogyan mondod: Tom nem szereti a tejet.",
+     "options": [
+      "Tom don't like milk.",
+      "Tom doesn't likes milk.",
+      "Tom doesn't like milk.",
+      "Tom not like milk."
+     ],
+     "answer": 2,
+     "explanation": "Harmadik személyben doesn't, és utána az ige alapalakban marad: doesn't like."
+    }
+   ]
+  },
+  {
+   "id": "en_r13",
+   "pack": 3,
+   "title": "I'm reading – Mit csinálsz éppen?",
+   "summary": "Ha arról beszélünk, mi történik éppen most, a folyamatos jelen időt használjuk: am, is, are + -ing.",
+   "everyday": "Felhív a nagymamád, és megkérdezi: What are you doing? Éppen rajzolsz. Nem azt mondod, hogy mindig rajzolsz, hanem hogy most, ebben a pillanatban.",
+   "explanation": "Szerkezete: I am + -ing, he / she is + -ing, we / you / they are + -ing. Például: I'm reading. (Éppen olvasok.) She is singing. (Éppen énekel.) They are playing. (Éppen játszanak.) Kérdés: What are you doing? (Mit csinálsz éppen?) Az e-re végződő igék elveszítik az e-t: dance → dancing.",
+   "example": "Nézz ki az ablakon, és mondd el, mi történik! A dog is running. Two children are playing football. It is raining. (Egy kutya szalad. Két gyerek focizik. Esik az eső.)",
+   "didYouKnow": "Néhány igét általában nem használunk -ing-es alakban, például a like és a know igét. Ezért mondjuk: I like it, és nem I'm liking it.",
+   "takeaways": [
+    "am / is / are + -ing.",
+    "Most, éppen zajló cselekvés.",
+    "What are you doing? – I'm reading."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r13_q1",
+     "question": "Mit jelent: She is reading a book.",
+     "options": [
+      "Minden nap olvas egy könyvet.",
+      "Tegnap olvasott egy könyvet.",
+      "Holnap olvas egy könyvet.",
+      "Éppen egy könyvet olvas."
+     ],
+     "answer": 3,
+     "explanation": "Az is + -ing éppen most zajló cselekvést fejez ki."
+    },
+    {
+     "id": "en_r13_q2",
+     "question": "A nagymamád megkérdezi: What are you doing? Éppen rajzolsz. Mit felelsz?",
+     "options": [
+      "I draw every day.",
+      "I drawing.",
+      "I am draw.",
+      "I'm drawing."
+     ],
+     "answer": 3,
+     "explanation": "Az éppen zajló cselekvésnél am + -ing a helyes: I'm drawing."
+    }
+   ]
+  },
+  {
+   "id": "en_r14",
+   "pack": 3,
+   "title": "Question words – Kérdőszavak",
+   "summary": "A kérdőszavakkal pontosan megkérdezhetjük, amit tudni szeretnénk: ki, mi, hol, mikor, miért, hogyan.",
+   "everyday": "Egy angol kisfiú elmeséli, hogy elutazik. Te kíváncsi vagy: hová, mikor, kivel, miért? Ehhez kellenek a kérdőszavak.",
+   "explanation": "A kérdőszavak: What? (Mi? Mit?), Where? (Hol? Hová?), When? (Mikor?), Who? (Ki?), Why? (Miért?), How? (Hogyan?), How many? (Hány?). A kérdőszó a mondat elejére kerül: Where do you live? (Hol laksz?) Why are you sad? (Miért vagy szomorú?) A Why kérdésre a válasz gyakran Because… (Mert…).",
+   "example": "Tedd fel a kérdést! A válasz: I live in Szeged. A kérdés tehát a helyre vonatkozik: Where do you live? A válasz: Because I'm hungry. A kérdés az okra vonatkozik: Why…?",
+   "didYouKnow": "A kérdőszavak többsége wh-val kezdődik, ezért az angolok wh-kérdéseknek hívják őket. Egyedül a How kakukktojás.",
+   "takeaways": [
+    "What, Where, When, Who, Why, How.",
+    "A kérdőszó a mondat elejére kerül.",
+    "Why? – Because…"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r14_q1",
+     "question": "Melyik kérdőszóval kérdezed meg, hol lakik valaki?",
+     "options": [
+      "When",
+      "Where",
+      "Who",
+      "Why"
+     ],
+     "answer": 1,
+     "explanation": "A Where jelentése hol, hová: Where do you live?"
+    },
+    {
+     "id": "en_r14_q2",
+     "question": "Mit jelent: Why are you sad?",
+     "options": [
+      "Mikor vagy szomorú?",
+      "Ki szomorú?",
+      "Hol vagy szomorú?",
+      "Miért vagy szomorú?"
+     ],
+     "answer": 3,
+     "explanation": "A Why jelentése: miért."
+    }
+   ]
+  },
+  {
+   "id": "en_r15",
+   "pack": 3,
+   "title": "Opposites – Ellentétek",
+   "summary": "Sok angol melléknévnek van ellentétpárja; ha párban tanulod őket, könnyebb megjegyezni.",
+   "everyday": "Egy angol mesében a hatalmas óriás és a pici egér barátságot köt. Az egyik big, a másik small. Az ellentétek segítenek leírni, milyen a világ körülöttünk.",
+   "explanation": "Ellentétpárok: big – small (nagy – kicsi), tall – short (magas – alacsony), long – short (hosszú – rövid), fast – slow (gyors – lassú), hot – cold (forró – hideg), happy – sad (vidám – szomorú), easy – difficult (könnyű – nehéz), clean – dirty (tiszta – piszkos), old – young (idős – fiatal), old – new (régi – új).",
+   "example": "Írd le az ellentétét! The tortoise is slow, the rabbit is… fast. My grandpa is old, my baby brother is… young. My old bike was red, my new bike is blue.",
+   "didYouKnow": "A short szónak két ellentéte is van: emberre tall (magas), tárgyra long (hosszú). Egy alacsony ember és egy rövid vonalzó is short!",
+   "takeaways": [
+    "big – small, fast – slow, hot – cold.",
+    "easy – difficult, clean – dirty.",
+    "Emberre old – young, tárgyra old – new."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r15_q1",
+     "question": "Mi a fast ellentéte?",
+     "options": [
+      "quick",
+      "tall",
+      "slow",
+      "new"
+     ],
+     "answer": 2,
+     "explanation": "A fast (gyors) ellentéte slow (lassú). A quick is gyorsat jelent."
+    },
+    {
+     "id": "en_r15_q2",
+     "question": "Mi az old ellentéte, ha egy emberről beszélünk?",
+     "options": [
+      "new",
+      "small",
+      "short",
+      "young"
+     ],
+     "answer": 3,
+     "explanation": "Emberre az old ellentéte young (fiatal). Tárgyra new (új)."
+    }
+   ]
+  },
+  {
+   "id": "en_r16",
+   "pack": 4,
+   "title": "Bigger, the biggest – Összehasonlítás",
+   "summary": "Ha két dolgot összehasonlítunk, a melléknév -er végződést kap, és utána than áll; a legnagyobb pedig the + -est.",
+   "everyday": "Az állatkertben azon vitatkoztok, melyik állat nagyobb, gyorsabb, erősebb. Angolul is el tudod mondani: The elephant is bigger than the horse.",
+   "explanation": "Rövid melléknevek: tall – taller – the tallest, small – smaller – the smallest. Ha egy magánhangzó után egy mássalhangzó áll, az megduplázódik: big – bigger, hot – hotter. Az y-ból i lesz: happy – happier. Hosszú szavak: beautiful – more beautiful – the most beautiful. Rendhagyó: good – better – the best, bad – worse – the worst. Összehasonlításnál: than (mint).",
+   "example": "Hasonlítsuk össze! A zsiráf magasabb, mint a zebra: The giraffe is taller than the zebra. A gepárd a leggyorsabb szárazföldi állat: The cheetah is the fastest land animal.",
+   "didYouKnow": "A világ legmagasabb hegye, a Mount Everest angolul: the highest mountain in the world. A high (magas) felsőfoka: the highest.",
+   "takeaways": [
+    "tall – taller – the tallest.",
+    "big – bigger, happy – happier.",
+    "good – better – the best."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r16_q1",
+     "question": "Hogyan mondod: Az elefánt nagyobb, mint a ló.",
+     "options": [
+      "The elephant is bigger than the horse.",
+      "The elephant is more big than the horse.",
+      "The elephant is biger than the horse.",
+      "The elephant is bigger that the horse."
+     ],
+     "answer": 0,
+     "explanation": "big – bigger (a g megduplázódik), és utána than áll."
+    },
+    {
+     "id": "en_r16_q2",
+     "question": "Mi a good középfoka?",
+     "options": [
+      "gooder",
+      "more good",
+      "best",
+      "better"
+     ],
+     "answer": 3,
+     "explanation": "A good rendhagyó: good – better – the best."
+    }
+   ]
+  },
+  {
+   "id": "en_r17",
+   "pack": 4,
+   "title": "Toys – Játékok",
+   "summary": "A kedvenc játékaidat angolul is meg tudod nevezni, és el tudod mondani, mivel szeretsz játszani.",
+   "everyday": "Egy angol nyelvű játékboltban sétálsz: dolls, teddy bears, kites, puzzles. Ha tudod a játékok nevét, könnyen megtalálod, amit keresel.",
+   "explanation": "Játékok: doll (baba), teddy bear (plüssmaci), ball (labda), kite (papírsárkány), puzzle (kirakó), board game (társasjáték), building blocks (építőkocka), toy car (kisautó), skateboard (gördeszka), scooter (roller). Kérdés: What's your favourite toy? (Mi a kedvenc játékod?) Válasz: My favourite toy is my kite.",
+   "example": "Mutasd be a játékaidat! I have got a doll, a ball and a kite. My favourite toy is my teddy bear. (Van egy babám, egy labdám és egy papírsárkányom. A kedvenc játékom a plüssmacim.)",
+   "didYouKnow": "A teddy bear nevét egy amerikai elnökről, Theodore Teddy Rooseveltről kapta, aki egy vadászaton megkímélt egy medvebocsot.",
+   "takeaways": [
+    "doll, teddy bear, ball, kite, puzzle.",
+    "board game – társasjáték.",
+    "What's your favourite toy?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r17_q1",
+     "question": "Mit jelent angolul a kite?",
+     "options": [
+      "labda",
+      "papírsárkány",
+      "baba",
+      "kirakó"
+     ],
+     "answer": 1,
+     "explanation": "A kite jelentése papírsárkány. A labda ball, a baba doll."
+    },
+    {
+     "id": "en_r17_q2",
+     "question": "Mit jelent: My favourite toy is my teddy bear.",
+     "options": [
+      "A kedvenc játékom a plüssmacim.",
+      "A kedvenc állatom a medve.",
+      "Van egy medve az állatkertben.",
+      "A plüssmacim a táskámban van."
+     ],
+     "answer": 0,
+     "explanation": "A favourite toy jelentése kedvenc játék, a teddy bear plüssmaci."
+    }
+   ]
+  },
+  {
+   "id": "en_r18",
+   "pack": 4,
+   "title": "Fruit and vegetables – Gyümölcsök és zöldségek",
+   "summary": "A gyümölcsök és zöldségek angol nevét a piacon, a boltban és a konyhában is hasznát veszed.",
+   "everyday": "Egy londoni piacon színes standok között sétálsz: strawberries, cherries, carrots, tomatoes. Ha ismered a nevüket, te is tudsz vásárolni.",
+   "explanation": "Gyümölcsök: banana (banán), orange (narancs), pear (körte), plum (szilva), cherry (cseresznye), strawberry (eper), grapes (szőlő), watermelon (görögdinnye). Zöldségek: carrot (sárgarépa), potato (krumpli), tomato (paradicsom), cucumber (uborka), onion (hagyma), pepper (paprika). A tomato és a potato többes száma -es végű: tomatoes, potatoes.",
+   "example": "Írjunk bevásárlólistát angolul: three bananas, a kilo of potatoes, two cucumbers, some strawberries. Figyeld meg: potato → potatoes, strawberry → strawberries.",
+   "didYouKnow": "A paradicsom a növénytan szerint valójában gyümölcs, mert magokat rejt, és a virágból fejlődik. A konyhában mégis zöldségként használjuk.",
+   "takeaways": [
+    "banana, pear, plum, cherry, strawberry, grapes.",
+    "carrot, potato, tomato, cucumber, onion.",
+    "tomato → tomatoes, potato → potatoes."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r18_q1",
+     "question": "Mit jelent angolul a strawberry?",
+     "options": [
+      "cseresznye",
+      "szilva",
+      "körte",
+      "eper"
+     ],
+     "answer": 3,
+     "explanation": "A strawberry epret jelent. A cseresznye cherry, a szilva plum, a körte pear."
+    },
+    {
+     "id": "en_r18_q2",
+     "question": "Hogyan mondod: Két paradicsomot kérek.",
+     "options": [
+      "Two tomato, please.",
+      "Two tomatoes, please.",
+      "Two tomatos, please.",
+      "Two tomatoeses, please."
+     ],
+     "answer": 1,
+     "explanation": "A tomato többes száma -es végű: tomatoes."
+    }
+   ]
+  },
+  {
+   "id": "en_r19",
+   "pack": 4,
+   "title": "Meals – Étkezések",
+   "summary": "Az étkezések és az evőeszközök angol nevével el tudod mondani, mit eszel, és mivel.",
+   "everyday": "Egy angol családnál vendégeskedsz. Megkérdezik: What do you have for breakfast? Asztalt terítesz, és kérik, hogy tegyél ki villát és kést. Tudod, mit kell kitenni?",
+   "explanation": "Étkezések: breakfast (reggeli), lunch (ebéd), dinner (vacsora), snack (uzsonna, nassolnivaló). Evőeszközök: knife (kés), fork (villa), spoon (kanál), plate (tányér), bowl (tál), glass (pohár), cup (bögre, csésze). Kifejezések: I have cereal for breakfast. (Gabonapelyhet eszem reggelire.) Can you pass the salt, please? (Ideadnád a sót?)",
+   "example": "Terítsünk meg angolul! For each person: a plate, a knife, a fork and a spoon. A glass for water. A levest spoonnal, a húst knife és fork segítségével esszük.",
+   "didYouKnow": "Nagy-Britannia egyes részein a vacsorát tea néven emlegetik. Ha azt hallod: Come for tea!, lehet, hogy egy egész vacsorára hívnak, nem csak egy csésze teára.",
+   "takeaways": [
+    "breakfast, lunch, dinner, snack.",
+    "knife, fork, spoon, plate, glass.",
+    "I have … for breakfast."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r19_q1",
+     "question": "Mit jelent angolul a lunch?",
+     "options": [
+      "reggeli",
+      "ebéd",
+      "vacsora",
+      "uzsonna"
+     ],
+     "answer": 1,
+     "explanation": "A lunch ebédet jelent. A reggeli breakfast, a vacsora dinner."
+    },
+    {
+     "id": "en_r19_q2",
+     "question": "Melyik evőeszközzel eszed a levest?",
+     "options": [
+      "spoon",
+      "knife",
+      "fork",
+      "plate"
+     ],
+     "answer": 0,
+     "explanation": "A levest kanállal, angolul spoonnal esszük."
+    }
+   ]
+  },
+  {
+   "id": "en_r20",
+   "pack": 4,
+   "title": "Shopping – Vásárlás",
+   "summary": "Néhány egyszerű kérdéssel angol nyelvű boltban is meg tudod kérdezni az árat, és ki tudod fizetni, amit szeretnél.",
+   "everyday": "Egy angliai ajándékboltban meglátsz egy kis piros emeletes buszt. Szeretnéd megvenni, de nincs rajta árcédula. Mit kérdezel az eladótól?",
+   "explanation": "Hasznos mondatok: How much is it? (Mennyibe kerül?) How much are they? (Mennyibe kerülnek?) It's two pounds. (Két font.) Can I have this, please? (Megkaphatnám ezt?) Nagy-Britanniában a pénz a font (pound), egy font 100 penny (pence). Amerikában a dollár (dollar), egy dollár 100 cent.",
+   "example": "Számoljunk! A képeslap 1 pound, a kulcstartó 3 pounds. Összesen: four pounds. Ha egy 5 fontos bankjeggyel fizetsz, a visszajáró: one pound.",
+   "didYouKnow": "1971 előtt Nagy-Britanniában egy font 240 pennyből állt, ezért nagyon nehéz volt fejben számolni. Azóta egy font 100 penny.",
+   "takeaways": [
+    "How much is it? – Mennyibe kerül?",
+    "1 pound = 100 pence.",
+    "Can I have this, please?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r20_q1",
+     "question": "Mit kérdezel a boltban, ha tudni akarod, mennyibe kerül valami?",
+     "options": [
+      "How many is it?",
+      "How old is it?",
+      "What colour is it?",
+      "How much is it?"
+     ],
+     "answer": 3,
+     "explanation": "Az árat a How much is it? kérdéssel kérdezzük."
+    },
+    {
+     "id": "en_r20_q2",
+     "question": "Hány pennyből áll ma egy angol font?",
+     "options": [
+      "10",
+      "12",
+      "100",
+      "1000"
+     ],
+     "answer": 2,
+     "explanation": "Egy font (pound) ma 100 pennyből (pence) áll."
+    }
+   ]
+  },
+  {
+   "id": "en_r21",
+   "pack": 5,
+   "title": "In town – A városban",
+   "summary": "A város fontos helyeinek angol nevét ismerve el tudod mondani, hová mész, és mi van a környékeden.",
+   "everyday": "Egy angol városban sétálsz a családoddal. Táblákat látsz: Library, Post office, Bakery, Swimming pool. Ha érted őket, könnyen eligazodsz.",
+   "explanation": "Helyek a városban: library (könyvtár), post office (posta), bakery (pékség), supermarket (szupermarket), hospital (kórház), cinema (mozi), museum (múzeum), swimming pool (uszoda), playground (játszótér), park (park), railway station (vasútállomás), police station (rendőrség). Kérdés: Is there a library near here? (Van itt a közelben könyvtár?)",
+   "example": "Hová mész, ha…? Ha könyvet akarsz kölcsönözni: to the library. Ha friss kenyeret akarsz: to the bakery. Ha filmet akarsz nézni: to the cinema. Ha úszni akarsz: to the swimming pool.",
+   "didYouKnow": "A londoni British Library a világ egyik legnagyobb könyvtára: több mint százmillió könyvet, térképet, kéziratot és más dokumentumot őriz.",
+   "takeaways": [
+    "library, post office, bakery, hospital.",
+    "cinema, museum, swimming pool, playground.",
+    "Is there a … near here?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r21_q1",
+     "question": "Hová mész, ha könyvet akarsz kölcsönözni?",
+     "options": [
+      "to the bakery",
+      "to the cinema",
+      "to the library",
+      "to the post office"
+     ],
+     "answer": 2,
+     "explanation": "Könyvet a könyvtárban, angolul library-ben kölcsönzünk."
+    },
+    {
+     "id": "en_r21_q2",
+     "question": "Mit jelent angolul a bakery?",
+     "options": [
+      "bank",
+      "könyvtár",
+      "uszoda",
+      "pékség"
+     ],
+     "answer": 3,
+     "explanation": "A bakery pékséget jelent. A könyvtár library, az uszoda swimming pool."
+    }
+   ]
+  },
+  {
+   "id": "en_r22",
+   "pack": 5,
+   "title": "Directions – Útbaigazítás",
+   "summary": "Néhány egyszerű kifejezéssel angolul is meg tudod kérdezni és el tudod magyarázni, merre kell menni.",
+   "everyday": "Egy turista megállít az utcán, és azt kérdezi: Excuse me, where is the museum? Tudod, hogy a második sarkon balra kell fordulni. Hogyan mondod el neki angolul?",
+   "explanation": "Útbaigazítás: Go straight on. (Menj egyenesen előre.) Turn left. (Fordulj balra.) Turn right. (Fordulj jobbra.) Cross the road. (Menj át az úton.) It's on the left. (A bal oldalon van.) It's on the right. (A jobb oldalon van.) Take the second street on the left. (A második utcán fordulj balra.)",
+   "example": "Magyarázd el! A múzeum a második utcában van, jobbra. Go straight on. Take the second street on the right. The museum is on the left. (Menj egyenesen. A második utcán fordulj jobbra. A múzeum a bal oldalon van.)",
+   "didYouKnow": "Nagy-Britanniában az autók az út bal oldalán közlekednek. Ezért ott átkeléskor először jobbra kell nézni! Sok zebránál a földre is ráírják: Look right.",
+   "takeaways": [
+    "Go straight on. – Menj egyenesen.",
+    "Turn left / right. – Fordulj balra / jobbra.",
+    "It's on the left / right."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r22_q1",
+     "question": "Mit jelent: Turn left.",
+     "options": [
+      "Fordulj balra.",
+      "Fordulj jobbra.",
+      "Menj egyenesen.",
+      "Állj meg."
+     ],
+     "answer": 0,
+     "explanation": "A Turn left jelentése: fordulj balra. A jobbra right."
+    },
+    {
+     "id": "en_r22_q2",
+     "question": "Hogyan mondod: Menj egyenesen előre.",
+     "options": [
+      "Turn right.",
+      "Go straight on.",
+      "Go back.",
+      "Stop here."
+     ],
+     "answer": 1,
+     "explanation": "A Go straight on jelentése: menj egyenesen előre."
+    }
+   ]
+  },
+  {
+   "id": "en_r23",
+   "pack": 5,
+   "title": "Transport – Közlekedés",
+   "summary": "A járművek angol nevével és a by szóval el tudod mondani, mivel közlekedsz.",
+   "everyday": "Reggel az osztálytársaid elmondják, hogyan jöttek iskolába: busszal, autóval, biciklivel, gyalog. Angolul is el tudod mondani a magadét?",
+   "explanation": "Járművek: car (autó), bus (busz), train (vonat), tram (villamos), plane (repülőgép), ship (hajó), bike (bicikli), taxi (taxi), underground (metró, Amerikában subway). A közlekedési eszköz előtt by áll, névelő nélkül: by bus, by car, by train. Kivétel a gyaloglás: on foot (gyalog).",
+   "example": "Mondjuk el angolul: Villamossal megyek iskolába. I go to school by tram. Apa autóval megy dolgozni: Dad goes to work by car. Lili gyalog megy: Lili goes on foot.",
+   "didYouKnow": "A londoni metró, a Tube a világ legrégebbi földalatti vasútja, 1863-ban indult. A budapesti kisföldalatti 1896-ban nyílt meg, ez az európai kontinens legrégebbi metróvonala.",
+   "takeaways": [
+    "car, bus, train, tram, plane, ship, bike.",
+    "Mivel? by bus, by car (névelő nélkül).",
+    "Gyalog: on foot."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r23_q1",
+     "question": "Hogyan mondod: Busszal megyek iskolába.",
+     "options": [
+      "I go to school with bus.",
+      "I go to school on bus.",
+      "I go to school in bus.",
+      "I go to school by bus."
+     ],
+     "answer": 3,
+     "explanation": "A közlekedési eszköz előtt by áll: by bus."
+    },
+    {
+     "id": "en_r23_q2",
+     "question": "Hogyan mondod: Gyalog megyek.",
+     "options": [
+      "I go on foot.",
+      "I go with foot.",
+      "I go in foot.",
+      "I go at foot."
+     ],
+     "answer": 0,
+     "explanation": "A gyaloglás kivétel: on foot."
+    }
+   ]
+  },
+  {
+   "id": "en_r24",
+   "pack": 5,
+   "title": "Sports – Sportok",
+   "summary": "A sportok angol nevével el tudod mondani, mit sportolsz; az ige a sporttól függően play, go vagy do.",
+   "everyday": "Egy angol sporttáborban mindenki elmondja, mit szeret: I play football. I go swimming. I do karate. Három különböző ige! Melyik mikor kell?",
+   "explanation": "Labdajátékoknál play: play football, play basketball, play tennis. Az -ing végű sportoknál go: go swimming (úszni megy), go skiing (síelni megy), go running (futni megy). Egyéni, küzdő- és tornasportoknál do: do karate, do gymnastics (tornázik), do judo. Kérdés: What sports do you do?",
+   "example": "Melyik ige kell? Kosárlabda: labdajáték, tehát I play basketball. Síelés: -ing végű, tehát I go skiing. Torna: do gymnastics.",
+   "didYouKnow": "Wimbledon a világ legrégebbi teniszversenye: 1877 óta rendezik Londonban. A játékosoknak szinte teljesen fehér ruhában kell pályára lépniük.",
+   "takeaways": [
+    "Labdajáték: play football.",
+    "-ing végű sport: go swimming.",
+    "Küzdő- és tornasport: do karate."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r24_q1",
+     "question": "Melyik ige illik ide: I … football every Saturday.",
+     "options": [
+      "go",
+      "do",
+      "play",
+      "make"
+     ],
+     "answer": 2,
+     "explanation": "Labdajátékoknál play áll: I play football."
+    },
+    {
+     "id": "en_r24_q2",
+     "question": "Melyik a helyes: Télen síelni megyek.",
+     "options": [
+      "In winter I play skiing.",
+      "In winter I do skiing.",
+      "In winter I go ski.",
+      "In winter I go skiing."
+     ],
+     "answer": 3,
+     "explanation": "Az -ing végű sportoknál go áll: go skiing."
+    }
+   ]
+  },
+  {
+   "id": "en_r25",
+   "pack": 5,
+   "title": "Instruments – Hangszerek",
+   "summary": "A hangszerek angol nevét ismerve el tudod mondani, min játszol, vagy min szeretnél megtanulni játszani.",
+   "everyday": "Az iskolai koncerten az angol vendégek megkérdezik: Do you play an instrument? Te furulyázol, a barátnőd hegedül, az öcsöd dobol. Hogyan mondjátok ezt angolul?",
+   "explanation": "Hangszerek: piano (zongora), guitar (gitár), violin (hegedű), drums (dob), flute (fuvola), recorder (furulya), trumpet (trombita), cello (cselló), harp (hárfa). A hangszer előtt the áll: I play the violin. Kérdés: Do you play an instrument? (Játszol valamilyen hangszeren?) Szeretnék megtanulni: I want to learn the guitar.",
+   "example": "Csoportosítsuk őket! Húros hangszerek: guitar, violin, cello, harp. Fúvós hangszerek: flute, recorder, trumpet. Ütős hangszer: drums. Billentyűs hangszer: piano.",
+   "didYouKnow": "Az iskolában használt furulya angol neve recorder. Ez ugyanaz a szó, mint a hangrögzítő eszközé, de a hangszer jóval régebbi: már több száz évvel ezelőtt is játszottak rajta.",
+   "takeaways": [
+    "piano, guitar, violin, drums, flute, recorder.",
+    "Hangszer előtt the: I play the violin.",
+    "Do you play an instrument?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r25_q1",
+     "question": "Mit jelent angolul a violin?",
+     "options": [
+      "gitár",
+      "dob",
+      "zongora",
+      "hegedű"
+     ],
+     "answer": 3,
+     "explanation": "A violin hegedűt jelent. A gitár guitar, a dob drums, a zongora piano."
+    },
+    {
+     "id": "en_r25_q2",
+     "question": "Melyik hangszert szólaltatják meg ütéssel?",
+     "options": [
+      "flute",
+      "violin",
+      "trumpet",
+      "drums"
+     ],
+     "answer": 3,
+     "explanation": "A drums (dob) ütős hangszer. A flute és a trumpet fúvós, a violin húros."
+    }
+   ]
+  },
+  {
+   "id": "en_r26",
+   "pack": 6,
+   "title": "Nature – A természet",
+   "summary": "A természet angol szavaival le tudod írni, mit látsz egy kiránduláson.",
+   "everyday": "Egy angol nyelvű kirándulófüzetben azt olvasod: Walk through the forest to the lake, then climb the hill. Ha érted a szavakat, tudod, merre kell menni.",
+   "explanation": "Szavak: forest (erdő), tree (fa), leaf (levél, a fáé), flower (virág), grass (fű), river (folyó), lake (tó), sea (tenger), beach (tengerpart), mountain (hegy), hill (domb), field (mező), island (sziget), sky (égbolt). Az f-re végződő szavak közül sok -ves többes számot kap: leaf → leaves, wolf → wolves.",
+   "example": "Írd le, mit látsz! There is a big lake. There are tall trees around it. The sky is blue and there are flowers in the grass. (Van egy nagy tó. Körülötte magas fák vannak. Az ég kék, és virágok vannak a fűben.)",
+   "didYouKnow": "Nagy-Britannia leghosszabb folyója a Severn. A Temze, amely Londonon is átfolyik, csak a második leghosszabb.",
+   "takeaways": [
+    "forest, tree, flower, river, lake, mountain.",
+    "leaf → leaves.",
+    "hill = domb, field = mező, island = sziget."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r26_q1",
+     "question": "Mit jelent angolul a forest?",
+     "options": [
+      "folyó",
+      "erdő",
+      "tó",
+      "hegy"
+     ],
+     "answer": 1,
+     "explanation": "A forest erdőt jelent. A folyó river, a tó lake, a hegy mountain."
+    },
+    {
+     "id": "en_r26_q2",
+     "question": "Mi a leaf többes száma?",
+     "options": [
+      "leafs",
+      "leafes",
+      "leaves",
+      "leaf"
+     ],
+     "answer": 2,
+     "explanation": "A leaf f-re végződik, többes száma leaves."
+    }
+   ]
+  },
+  {
+   "id": "en_r27",
+   "pack": 6,
+   "title": "Wild animals – Vadon élő állatok és élőhelyeik",
+   "summary": "A vadon élő állatok angol nevével és élőhelyével el tudod mondani, melyik állat hol él.",
+   "everyday": "Egy angol természetfilmben a narrátor azt mondja: Camels live in the desert. Polar bears live in the Arctic. Ha ismered a szavakat, követni tudod a filmet.",
+   "explanation": "Élőhelyek: desert (sivatag), jungle vagy rainforest (dzsungel, esőerdő), savannah (szavanna), ocean (óceán), the Arctic (az Északi-sark vidéke), forest (erdő). Állatok: camel (teve), lion (oroszlán), zebra (zebra), monkey (majom), parrot (papagáj), polar bear (jegesmedve), penguin (pingvin), dolphin (delfin), shark (cápa), owl (bagoly), deer (szarvas, őz). Így mondjuk: Lions live on the savannah.",
+   "example": "Párosítsuk! A teve a sivatagban él: Camels live in the desert. A majom az esőerdőben: Monkeys live in the rainforest. A delfin az óceánban: Dolphins live in the ocean.",
+   "didYouKnow": "A jegesmedve és a pingvin a természetben soha nem találkozik: a jegesmedvék az északi féltekén, a pingvinek szinte mind a déli féltekén élnek.",
+   "takeaways": [
+    "desert, jungle, savannah, ocean.",
+    "camel, lion, monkey, polar bear, penguin.",
+    "Camels live in the desert."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r27_q1",
+     "question": "Melyik állat él a sivatagban, angolul desertben?",
+     "options": [
+      "penguin",
+      "dolphin",
+      "polar bear",
+      "camel"
+     ],
+     "answer": 3,
+     "explanation": "A teve (camel) a sivatag lakója."
+    },
+    {
+     "id": "en_r27_q2",
+     "question": "Mit jelent: Monkeys can climb trees.",
+     "options": [
+      "A majmok nem tudnak fára mászni.",
+      "A majmok fákat ültetnek.",
+      "A majmok szeretik a fákat.",
+      "A majmok tudnak fára mászni."
+     ],
+     "answer": 3,
+     "explanation": "A can jelentése: tud, a climb mászik, a trees fák."
+    }
+   ]
+  },
+  {
+   "id": "en_r28",
+   "pack": 6,
+   "title": "Pets – Háziállatok gondozása",
+   "summary": "A háziállatok angol nevével és a gondozás kifejezéseivel el tudod mondani, hogyan törődsz az állatoddal.",
+   "everyday": "Egy angol barátod megkérdezi: Have you got a pet? What do you do for it? Elmondhatod, hogy minden nap megeteted, és sétálni viszed a kutyádat.",
+   "explanation": "Háziállatok: hamster (hörcsög), guinea pig (tengerimalac), parrot (papagáj), goldfish (aranyhal), tortoise (teknős), budgie (hullámos papagáj). Gondozás: feed (etet), give water (vizet ad), walk the dog (sétáltatja a kutyát), clean the cage (kitakarítja a ketrecet), brush (kefél). Például: I feed my hamster every morning.",
+   "example": "Írd le, mit csinálsz a kutyáddal! I feed my dog twice a day. I walk my dog in the park. I brush it on Sundays. (Naponta kétszer etetem a kutyámat. Sétáltatom a parkban. Vasárnaponként kefélem.)",
+   "didYouKnow": "Angolul a háziállatra gyakran nem it-et, hanem he vagy she névmást mondanak, mert a gazdája családtagként szereti: My dog is great. She loves the park.",
+   "takeaways": [
+    "hamster, guinea pig, parrot, goldfish, tortoise.",
+    "feed, walk the dog, clean the cage.",
+    "I feed my hamster every morning."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r28_q1",
+     "question": "Mit jelent: I walk my dog every day.",
+     "options": [
+      "Minden nap megetetem a kutyámat.",
+      "Minden nap megfürdetem a kutyámat.",
+      "Minden nap játszom a kutyámmal.",
+      "Minden nap sétáltatom a kutyámat."
+     ],
+     "answer": 3,
+     "explanation": "A walk the dog jelentése: sétáltatja a kutyát."
+    },
+    {
+     "id": "en_r28_q2",
+     "question": "Mit jelent angolul a guinea pig?",
+     "options": [
+      "tengerimalac",
+      "aranyhal",
+      "teknős",
+      "hörcsög"
+     ],
+     "answer": 0,
+     "explanation": "A guinea pig tengerimalacot jelent, bár a pig szó malacot jelent."
+    }
+   ]
+  },
+  {
+   "id": "en_r29",
+   "pack": 6,
+   "title": "Holidays – Ünnepek angol nyelvterületen",
+   "summary": "Az angol nyelvű országokban is ünneplik a karácsonyt és a húsvétot, de a szokásaik kicsit mások, és van néhány saját ünnepük is.",
+   "everyday": "Egy angol barátod azt írja: On Christmas morning we open our presents! Te csodálkozol, mert nálatok szenteste jön a Jézuska. Milyen érdekes, hogy máshol máskor van az ajándékozás!",
+   "explanation": "Christmas (karácsony): Nagy-Britanniában december 25-én reggel bontják ki az ajándékokat, amelyeket Father Christmas hoz, és a kandallóra akasztott zokniba (stocking) is tesz meglepetést. Easter (húsvét): a gyerekek csokitojásokat keresnek a kertben (Easter egg hunt). Halloween (október 31.): a gyerekek jelmezbe öltöznek, házról házra járnak, és azt mondják: Trick or treat! (Csokit vagy csínyt!)",
+   "example": "Kívánjunk boldog ünnepet angolul! Karácsonykor: Merry Christmas! Húsvétkor: Happy Easter! Újévkor: Happy New Year! A születésnapon: Happy Birthday!",
+   "didYouKnow": "A Halloween töklámpásait jack-o'-lanternnek hívják. Régen Írországban nem tökből, hanem tarlórépából faragták őket.",
+   "takeaways": [
+    "Christmas: december 25-én reggel ajándékoznak.",
+    "Easter egg hunt – tojáskeresés.",
+    "Halloween: Trick or treat!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r29_q1",
+     "question": "Mikor bontják ki az ajándékokat Nagy-Britanniában karácsonykor?",
+     "options": [
+      "december 25-én reggel",
+      "december 24-én este",
+      "január 6-án",
+      "december 6-án"
+     ],
+     "answer": 0,
+     "explanation": "Nagy-Britanniában karácsony reggelén, december 25-én bontják ki az ajándékokat."
+    },
+    {
+     "id": "en_r29_q2",
+     "question": "Mit mondanak a gyerekek Halloweenkor, amikor bekopognak?",
+     "options": [
+      "Happy Easter!",
+      "Trick or treat!",
+      "Merry Christmas!",
+      "Good night!"
+     ],
+     "answer": 1,
+     "explanation": "Halloweenkor a gyerekek azt mondják: Trick or treat! (Csokit vagy csínyt!)"
+    }
+   ]
+  },
+  {
+   "id": "en_r30",
+   "pack": 6,
+   "title": "Birthday party – Születésnapi zsúr",
+   "summary": "A születésnapi zsúr angol kifejezéseivel meg tudsz hívni valakit, felköszönteni, és megköszönni az ajándékot.",
+   "everyday": "Az angol barátnőd születésnapi zsúrra hív. Felköszöntöd, átadod az ajándékot, és együtt fújjátok el a gyertyákat. Milyen mondatok kellenek ehhez?",
+   "explanation": "Kifejezések: Happy birthday! (Boldog születésnapot!) Would you like to come to my party? (Eljössz a zsúromra?) This is for you. (Ez a tiéd.) Thank you, it's lovely! (Köszönöm, gyönyörű!) How old are you today? (Hány éves lettél ma?) Make a wish! (Kívánj valamit!) Szavak: cake (torta), candles (gyertyák), balloons (lufik), presents (ajándékok), invitation (meghívó).",
+   "example": "Írjunk meghívót angolul! Dear Tom, Would you like to come to my birthday party on Saturday at three o'clock? Love, Lili. (Kedves Tom! Eljössz a születésnapi zsúromra szombaton háromkor? Szeretettel: Lili.)",
+   "didYouKnow": "Az angol nyelvű országokban a gyertyák elfújása előtt mindenki elénekli a Happy Birthday to You című dalt. Ez az egyik legismertebb angol nyelvű dal a világon.",
+   "takeaways": [
+    "Happy birthday! – Boldog születésnapot!",
+    "This is for you. – Ez a tiéd.",
+    "Make a wish! – Kívánj valamit!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r30_q1",
+     "question": "Mit mondasz, amikor átadod az ajándékot?",
+     "options": [
+      "This is for me.",
+      "Thank you for me.",
+      "Here I am.",
+      "This is for you."
+     ],
+     "answer": 3,
+     "explanation": "Ajándék átadásakor: This is for you. (Ez a tiéd.)"
+    },
+    {
+     "id": "en_r30_q2",
+     "question": "Mit jelent: Make a wish!",
+     "options": [
+      "Fújd el a gyertyát!",
+      "Kívánj valamit!",
+      "Bontsd ki!",
+      "Vágd fel a tortát!"
+     ],
+     "answer": 1,
+     "explanation": "A Make a wish! jelentése: Kívánj valamit!"
+    }
+   ]
+  },
+  {
+   "id": "en_r31",
+   "pack": 7,
+   "title": "At the doctor's – Ha beteg vagy",
+   "summary": "Ha angol nyelvterületen megbetegszel, néhány kifejezéssel el tudod mondani, mi a bajod.",
+   "everyday": "Egy angliai nyaraláson a tengerparton rosszul leszel: fáj a fejed, és meleged van. Az orvos azt kérdezi: What's the matter? Mit felelsz?",
+   "explanation": "Kérdés: What's the matter? (Mi a baj?) Válaszok: I've got a headache. (Fáj a fejem.) I've got a stomach ache. (Fáj a hasam.) I've got a sore throat. (Fáj a torkom.) I've got a cold. (Megfáztam.) I've got a temperature. (Lázas vagyok.) Tanácsok: You should stay in bed. (Feküdj ágyba.) Drink lots of water. (Igyál sok vizet.)",
+   "example": "Egy jelenet az orvosnál: – What's the matter? – I've got a sore throat and a temperature. – You should stay in bed and drink lots of tea. – Thank you, doctor.",
+   "didYouKnow": "Ha valaki tüsszent, az angolok azt mondják neki: Bless you! Ez a magyar egészségedre megfelelője.",
+   "takeaways": [
+    "What's the matter? – Mi a baj?",
+    "headache, stomach ache, sore throat, cold.",
+    "I've got a … – Fáj a … / … vagyok."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r31_q1",
+     "question": "Mit jelent: I've got a headache.",
+     "options": [
+      "Fáj a hasam.",
+      "Megfáztam.",
+      "Fáj a torkom.",
+      "Fáj a fejem."
+     ],
+     "answer": 3,
+     "explanation": "A headache fejfájást jelent: head (fej) + ache (fájás)."
+    },
+    {
+     "id": "en_r31_q2",
+     "question": "Hogyan kérdezed meg angolul: Mi a baj?",
+     "options": [
+      "What's your name?",
+      "What's the matter?",
+      "What time is it?",
+      "What's this?"
+     ],
+     "answer": 1,
+     "explanation": "A What's the matter? jelentése: Mi a baj?"
+    }
+   ]
+  },
+  {
+   "id": "en_r32",
+   "pack": 7,
+   "title": "Shapes – Formák",
+   "summary": "A síkidomok angol nevével matekórán és rajzórán is el tudod mondani, milyen alakú valami.",
+   "everyday": "Egy angol matekfeladatban azt olvasod: Draw a circle, a square and a triangle. Ha tudod a formák nevét, máris rajzolhatsz.",
+   "explanation": "Formák: circle (kör), square (négyzet), rectangle (téglalap), triangle (háromszög), oval (ovális), star (csillag), heart (szív), diamond (rombusz). Oldalak: side (oldal). Kérdés: What shape is it? (Milyen alakú?) Válasz: It's a circle. A pizza is a circle. A window is a rectangle.",
+   "example": "Számoljuk meg az oldalakat! A triangle has three sides. A square has four sides. A rectangle has four sides too, but two are long and two are short.",
+   "didYouKnow": "A square szó nemcsak négyzetet jelent, hanem teret is. London egyik leghíresebb tere a Trafalgar Square.",
+   "takeaways": [
+    "circle, square, rectangle, triangle.",
+    "What shape is it? – It's a circle.",
+    "side = oldal."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r32_q1",
+     "question": "Mit jelent angolul a triangle?",
+     "options": [
+      "háromszög",
+      "négyzet",
+      "kör",
+      "téglalap"
+     ],
+     "answer": 0,
+     "explanation": "A triangle háromszöget jelent: tri = három. A négyzet square, a kör circle."
+    },
+    {
+     "id": "en_r32_q2",
+     "question": "Hány oldala van egy square-nek?",
+     "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "explanation": "A square négyzetet jelent, amelynek négy egyforma oldala van."
+    }
+   ]
+  },
+  {
+   "id": "en_r33",
+   "pack": 7,
+   "title": "Next to, between, opposite – Hol van?",
+   "summary": "A helyhatározó elöljárószavakkal pontosan el tudod mondani, hol van valami.",
+   "everyday": "Egy angol barátodnak elmagyarázod, hol laksz: a házunk a pékség és a posta között van, a parkkal szemben. Hogyan mondod ezt angolul?",
+   "explanation": "Helyhatározók: next to (mellett), behind (mögött), in front of (előtt), between (között), opposite (szemben), above (fölött), near (közel). Például: The bakery is next to the bank. (A pékség a bank mellett van.) The cat is between the boxes. (A macska a dobozok között van.) The shop is opposite the park. (A bolt a parkkal szemben van.)",
+   "example": "Írd le a szobádat! My bed is next to the window. My desk is opposite the bed. The lamp is above the desk. My bag is behind the door.",
+   "didYouKnow": "A between két dolog között jelent. Ha sok dolog közé kerül valami, angolul az among szót használják: among the trees (a fák között).",
+   "takeaways": [
+    "next to, behind, in front of.",
+    "between = között, opposite = szemben.",
+    "above = fölött."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r33_q1",
+     "question": "Mit jelent: The cat is between the two boxes.",
+     "options": [
+      "A macska a doboz mögött van.",
+      "A macska a két doboz között van.",
+      "A macska a doboz előtt van.",
+      "A macska a doboz mellett van."
+     ],
+     "answer": 1,
+     "explanation": "A between jelentése: között."
+    },
+    {
+     "id": "en_r33_q2",
+     "question": "Hogyan mondod: A bolt a parkkal szemben van.",
+     "options": [
+      "The shop is behind the park.",
+      "The shop is next to the park.",
+      "The shop is opposite the park.",
+      "The shop is between the park."
+     ],
+     "answer": 2,
+     "explanation": "Az opposite jelentése: szemben."
+    }
+   ]
+  },
+  {
+   "id": "en_r34",
+   "pack": 7,
+   "title": "Always, sometimes, never – Milyen gyakran?",
+   "summary": "A gyakoriságot kifejező szavakkal el tudod mondani, milyen gyakran csinálsz valamit, mindig vagy soha.",
+   "everyday": "Egy kérdőívben azt kérdezik angolul: How often do you eat vegetables? A lehetséges válaszok: always, often, sometimes, never. Melyiket választod?",
+   "explanation": "Gyakoriság: always (mindig), usually (általában), often (gyakran), sometimes (néha), never (soha). A helyük: a főige előtt áll, például I always brush my teeth. (Mindig fogat mosok.) A to be után viszont: I am never late. (Soha nem késem.) Kérdés: How often…? (Milyen gyakran…?)",
+   "example": "Mondd el a szokásaidat! I always have breakfast. I usually go to school by bus. I sometimes play chess. I never eat snails. (Mindig reggelizem. Általában busszal megyek iskolába. Néha sakkozom. Soha nem eszem csigát.)",
+   "didYouKnow": "Egy angol mondás így szól: Never say never! Azt jelenti: soha ne mondd, hogy soha, mert sosem tudhatod, mit hoz a jövő.",
+   "takeaways": [
+    "always, usually, often, sometimes, never.",
+    "A főige előtt áll: I always brush my teeth.",
+    "A to be után áll: I am never late."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r34_q1",
+     "question": "Mit jelent a never?",
+     "options": [
+      "mindig",
+      "néha",
+      "soha",
+      "gyakran"
+     ],
+     "answer": 2,
+     "explanation": "A never jelentése soha. A mindig always, a néha sometimes, a gyakran often."
+    },
+    {
+     "id": "en_r34_q2",
+     "question": "Melyik a helyes szórend?",
+     "options": [
+      "I always brush my teeth.",
+      "I brush always my teeth.",
+      "I brush my always teeth.",
+      "Always brush I my teeth."
+     ],
+     "answer": 0,
+     "explanation": "A gyakoriságot kifejező szó a főige elé kerül: I always brush my teeth."
+    }
+   ]
+  },
+  {
+   "id": "en_r35",
+   "pack": 7,
+   "title": "Some and any – Van-e?",
+   "summary": "A some és az any jelentése valamennyi, néhány; a some állító, az any tagadó mondatokba és kérdésekbe kerül.",
+   "everyday": "Palacsintát akarsz sütni egy angol családnál. Megnézed a hűtőt: van egy kis tej, de nincs tojás. Hogyan mondod el angolul, mi van, és mi nincs?",
+   "explanation": "Állító mondatban some: There is some milk. (Van egy kis tej.) There are some apples. (Van néhány alma.) Tagadó mondatban any: There aren't any eggs. (Nincs tojás.) Kérdésben is any: Are there any eggs? (Van tojás?) A there is egy dologra, a there are több dologra mondjuk.",
+   "example": "Nézzük meg a hűtőt! There is some cheese. There are some tomatoes. There isn't any butter. Are there any eggs? No, there aren't. (Van egy kis sajt és néhány paradicsom. Nincs vaj. Van tojás? Nincs.)",
+   "didYouKnow": "Ha kínálsz valamit, a kérdésben is some áll: Would you like some tea? (Kérsz egy kis teát?) Így udvariasabb, mert azt várod, hogy igent mondanak.",
+   "takeaways": [
+    "Állító: some; tagadó és kérdő: any.",
+    "There is some milk. There aren't any eggs.",
+    "Kínáláskor: Would you like some…?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r35_q1",
+     "question": "Melyik szó illik ide: There aren't … apples.",
+     "options": [
+      "some",
+      "a",
+      "an",
+      "any"
+     ],
+     "answer": 3,
+     "explanation": "Tagadó mondatban any áll: There aren't any apples."
+    },
+    {
+     "id": "en_r35_q2",
+     "question": "Melyik a helyes: Van egy kis tej a hűtőben.",
+     "options": [
+      "There is any milk in the fridge.",
+      "There are a milk in the fridge.",
+      "There is a milks in the fridge.",
+      "There is some milk in the fridge."
+     ],
+     "answer": 3,
+     "explanation": "Állító mondatban some áll: There is some milk."
+    }
+   ]
+  },
+  {
+   "id": "en_r36",
+   "pack": 8,
+   "title": "Was and were – Hol voltál?",
+   "summary": "A to be (lenni) ige múlt ideje was és were; ezzel mondjuk el, hol voltunk, és milyen volt valami.",
+   "everyday": "Hétfőn az angoltanár megkérdezi: Where were you on Sunday? Te a nagymamádnál voltál. Hogyan mondod el angolul?",
+   "explanation": "Múlt idő: I was (voltam), you were (voltál), he / she / it was (volt), we were (voltunk), they were (voltak). Tagadás: I wasn't, they weren't. Kérdés: Were you at home? (Otthon voltál?) Rövid válasz: Yes, I was. vagy No, I wasn't. Múlt idejű kifejezések: yesterday (tegnap), last week (múlt héten), two days ago (két nappal ezelőtt).",
+   "example": "Meséld el a hétvégédet! On Saturday I was at the zoo. It was sunny. The animals were funny. On Sunday we were at my grandma's. (Szombaton az állatkertben voltam. Napos idő volt. Az állatok viccesek voltak. Vasárnap a nagymamámnál voltunk.)",
+   "didYouKnow": "Az ago szó jelentése: ezelőtt. Mindig az időtartam után áll: two days ago (két nappal ezelőtt), a year ago (egy évvel ezelőtt).",
+   "takeaways": [
+    "I / he / she / it was.",
+    "you / we / they were.",
+    "yesterday, last week, two days ago."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r36_q1",
+     "question": "Melyik a helyes: Tegnap otthon voltam.",
+     "options": [
+      "I were at home yesterday.",
+      "I was at home yesterday.",
+      "I am at home yesterday.",
+      "I was in home yesterday."
+     ],
+     "answer": 1,
+     "explanation": "Az I után múlt időben was áll, és otthon angolul at home."
+    },
+    {
+     "id": "en_r36_q2",
+     "question": "Melyik szó illik ide: We … at the zoo last Sunday.",
+     "options": [
+      "was",
+      "are",
+      "is",
+      "were"
+     ],
+     "answer": 3,
+     "explanation": "A we után múlt időben were áll."
+    }
+   ]
+  },
+  {
+   "id": "en_r37",
+   "pack": 8,
+   "title": "Went, saw, ate – Rendhagyó múlt idő",
+   "summary": "Az angol igék többsége -ed végződéssel kerül múlt időbe, de a leggyakoribb igék közül sok rendhagyó.",
+   "everyday": "Elmeséled egy angol barátodnak a nyaralásodat: Balatonra mentél, úsztál, és fagyit ettél. Ehhez a menni, úszni, enni ige múlt idejét kell tudni, és mind a három rendhagyó!",
+   "explanation": "Szabályos igék: -ed végződés: play → played, watch → watched, visit → visited. Rendhagyó igék: go → went (ment), see → saw (látott), eat → ate (evett), have → had (volt neki), come → came (jött), swim → swam (úszott), buy → bought (vett), make → made (készített). A múlt idő minden személyben ugyanolyan: I went, she went, they went.",
+   "example": "Meséljünk a nyaralásról! Last summer we went to Lake Balaton. I swam every day. I ate ice cream and I saw a big fish. (Tavaly nyáron a Balatonra mentünk. Minden nap úsztam. Fagyit ettem, és láttam egy nagy halat.)",
+   "didYouKnow": "Az angolban nagyjából kétszáz rendhagyó ige van, de a mindennapi beszédhez elég néhány tucatot ismerni. A leggyakoribbakat érdemes párban tanulni: go – went, see – saw.",
+   "takeaways": [
+    "Szabályos: -ed: played, watched.",
+    "go → went, see → saw, eat → ate.",
+    "A múlt idő minden személyben egyforma."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r37_q1",
+     "question": "Mi a go múlt ideje?",
+     "options": [
+      "goed",
+      "went",
+      "gone",
+      "goes"
+     ],
+     "answer": 1,
+     "explanation": "A go rendhagyó ige, múlt ideje went."
+    },
+    {
+     "id": "en_r37_q2",
+     "question": "Mit jelent: I saw a big fish.",
+     "options": [
+      "Látok egy nagy halat.",
+      "Fogtam egy nagy halat.",
+      "Láttam egy nagy halat.",
+      "Ettem egy nagy halat."
+     ],
+     "answer": 2,
+     "explanation": "A saw a see (lát) múlt ideje: láttam."
+    }
+   ]
+  },
+  {
+   "id": "en_r38",
+   "pack": 8,
+   "title": "Going to – Mit tervezel?",
+   "summary": "A going to szerkezettel mondjuk el, mit tervezünk a jövőben.",
+   "everyday": "Péntek délután egy angol barátod megkérdezi: What are you going to do at the weekend? Te tervezed, hogy meglátogatod a nagymamádat és biciklizni mész. Hogyan mondod el?",
+   "explanation": "Szerkezete: am / is / are + going to + az ige alapalakja. I'm going to visit my grandma. (Meg fogom látogatni a nagymamámat.) She is going to play tennis. (Teniszezni fog.) Kérdés: What are you going to do? (Mit fogsz csinálni?) Tagadás: I'm not going to watch TV. Gyakori időhatározók: tomorrow (holnap), next week (jövő héten), at the weekend (hétvégén).",
+   "example": "Mondd el a nyári terveidet! This summer I'm going to learn to swim. We are going to visit London. My brother is going to go to a football camp.",
+   "didYouKnow": "Élőbeszédben a going to-t gyakran gonna-nak ejtik, például dalokban és filmekben. Írásban azonban mindig a teljes alakot használjuk.",
+   "takeaways": [
+    "am / is / are + going to + ige.",
+    "Jövőbeli tervet fejez ki.",
+    "What are you going to do?"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r38_q1",
+     "question": "Mit fejez ki a going to szerkezet?",
+     "options": [
+      "jövőbeli tervet",
+      "múltbeli eseményt",
+      "egy szokást",
+      "egy helyet"
+     ],
+     "answer": 0,
+     "explanation": "A going to azt mondja el, mit tervezünk a jövőben."
+    },
+    {
+     "id": "en_r38_q2",
+     "question": "Hogyan mondod: Holnap meg fogom látogatni a nagymamámat.",
+     "options": [
+      "I going to visit my grandma tomorrow.",
+      "I'm go to visit my grandma tomorrow.",
+      "I'm going visit my grandma tomorrow.",
+      "I'm going to visit my grandma tomorrow."
+     ],
+     "answer": 3,
+     "explanation": "Szerkezete: I'm + going to + ige: I'm going to visit."
+    }
+   ]
+  },
+  {
+   "id": "en_r39",
+   "pack": 8,
+   "title": "British and American – Brit és amerikai angol",
+   "summary": "A brit és az amerikai angol néhány szóban és a helyesírásban különbözik, de a két ország lakói jól megértik egymást.",
+   "everyday": "Egy angol mesekönyvben a gyerekek biscuitot esznek, egy amerikai filmben cookie-t. Ugyanarról a kekszről van szó! A két ország néha más szót használ ugyanarra.",
+   "explanation": "Különbségek (brit – amerikai): autumn – fall (ősz), biscuit – cookie (keksz), flat – apartment (lakás), holiday – vacation (szünidő), lift – elevator (lift), rubber – eraser (radír), mum – mom (anya), crisps – chips (chips), chips – French fries (sült krumpli). Helyesírás: colour – color, favourite – favorite.",
+   "example": "Fordítsuk le amerikai angolra! I'm on holiday in a flat. Amerikában: I'm on vacation in an apartment. Ugyanazt jelenti mindkettő: Szünidőn vagyok egy lakásban.",
+   "didYouKnow": "Az amerikai helyesírást nagyrészt egy Noah Webster nevű szótáríró egyszerűsítette le az 1800-as években. Ő hagyta el például az u betűt a colour szóból.",
+   "takeaways": [
+    "autumn – fall, biscuit – cookie.",
+    "flat – apartment, lift – elevator.",
+    "colour – color."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r39_q1",
+     "question": "Mit jelent az amerikai angol fall szó, ha évszakról van szó?",
+     "options": [
+      "tél",
+      "tavasz",
+      "nyár",
+      "ősz"
+     ],
+     "answer": 3,
+     "explanation": "A fall Amerikában őszt jelent, a britek autumn-nak mondják."
+    },
+    {
+     "id": "en_r39_q2",
+     "question": "Mi a brit angol lift amerikai megfelelője?",
+     "options": [
+      "escalator",
+      "stairs",
+      "elevator",
+      "apartment"
+     ],
+     "answer": 2,
+     "explanation": "A lift Amerikában elevator. Az escalator mozgólépcső, a stairs lépcső."
+    }
+   ]
+  },
+  {
+   "id": "en_r40",
+   "pack": 8,
+   "title": "English-speaking countries – Angol nyelvű országok",
+   "summary": "Az angol számos ország hivatalos nyelve, és a világon a legtöbben második nyelvként tanulják.",
+   "everyday": "Ha angolul tudsz, nemcsak Londonban, hanem New Yorkban, Sydneyben, Dublinban vagy Torontóban is szót értesz az emberekkel. Az angol szinte az egész világon segít.",
+   "explanation": "Angol nyelvű országok és fővárosaik: az Egyesült Királyság (United Kingdom), fővárosa London, négy része Anglia, Skócia, Wales és Észak-Írország; Írország (Dublin); az Egyesült Államok (USA, Washington); Kanada (Ottawa); Ausztrália (Canberra); Új-Zéland (Wellington). Az angol sok más országban is hivatalos nyelv, például Indiában is.",
+   "example": "Gondold végig! Sydney Ausztrália legnagyobb városa, mégsem főváros. A főváros Canberra, amelyet kifejezetten fővárosnak építettek. Ugyanígy: Kanada legnagyobb városa Toronto, de a főváros Ottawa.",
+   "didYouKnow": "Sokkal többen beszélnek angolul második nyelvként, mint anyanyelvként. Te is ehhez a hatalmas csapathoz tartozol!",
+   "takeaways": [
+    "UK: London; Írország: Dublin; USA: Washington.",
+    "Kanada: Ottawa; Ausztrália: Canberra; Új-Zéland: Wellington.",
+    "Az Egyesült Királyság négy része: Anglia, Skócia, Wales, Észak-Írország."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "en_r40_q1",
+     "question": "Mi Ausztrália fővárosa?",
+     "options": [
+      "Sydney",
+      "Melbourne",
+      "Wellington",
+      "Canberra"
+     ],
+     "answer": 3,
+     "explanation": "Ausztrália fővárosa Canberra, legnagyobb városa Sydney. Wellington Új-Zéland fővárosa."
+    },
+    {
+     "id": "en_r40_q2",
+     "question": "Melyik négy részből áll az Egyesült Királyság?",
+     "options": [
+      "Anglia, Írország, Kanada, Skócia",
+      "London, Skócia, Wales, Dublin",
+      "Anglia, Skócia, Wales, Észak-Írország",
+      "Anglia, Ausztrália, Wales, Skócia"
+     ],
+     "answer": 2,
+     "explanation": "Az Egyesült Királyság négy része Anglia, Skócia, Wales és Észak-Írország."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "red",
+   "b": "piros"
+  },
+  {
+   "a": "yellow",
+   "b": "sárga"
+  },
+  {
+   "a": "twelve",
+   "b": "tizenkettő"
+  },
+  {
+   "a": "sister",
+   "b": "lánytestvér"
+  },
+  {
+   "a": "Monday",
+   "b": "hétfő"
+  },
+  {
+   "a": "summer",
+   "b": "nyár"
+  },
+  {
+   "a": "cheese",
+   "b": "sajt"
+  },
+  {
+   "a": "ruler",
+   "b": "vonalzó"
+  },
+  {
+   "a": "mouth",
+   "b": "száj"
+  },
+  {
+   "a": "skirt",
+   "b": "szoknya"
+  },
+  {
+   "a": "kitchen",
+   "b": "konyha"
+  },
+  {
+   "a": "windy",
+   "b": "szeles"
+  },
+  {
+   "a": "fox",
+   "b": "róka"
+  },
+  {
+   "a": "tired",
+   "b": "fáradt"
+  },
+  {
+   "a": "vet",
+   "b": "állatorvos"
+  },
+  {
+   "a": "please",
+   "b": "kérem"
+  },
+  {
+   "a": "under",
+   "b": "alatt"
+  },
+  {
+   "a": "children",
+   "b": "gyerekek"
+  },
+  {
+   "a": "breakfast",
+   "b": "reggeli"
+  },
+  {
+   "a": "library",
+   "b": "könyvtár"
+  },
+  {
+   "a": "train",
+   "b": "vonat"
+  },
+  {
+   "a": "forest",
+   "b": "erdő"
+  },
+  {
+   "a": "birthday",
+   "b": "születésnap"
+  },
+  {
+   "a": "headache",
+   "b": "fejfájás"
+  },
+  {
+   "a": "circle",
+   "b": "kör"
+  },
+  {
+   "a": "between",
+   "b": "között"
+  },
+  {
+   "a": "always",
+   "b": "mindig"
+  },
+  {
+   "a": "strawberry",
+   "b": "eper"
+  },
+  {
+   "a": "violin",
+   "b": "hegedű"
+  },
+  {
+   "a": "went",
+   "b": "ment"
+  },
+  {
+   "a": "guinea pig",
+   "b": "tengerimalac"
+  }
+ ],
+ "words": [
+  {
+   "word": "APPLE",
+   "hint": "alma",
+   "lang": "en"
+  },
+  {
+   "word": "MONDAY",
+   "hint": "hétfő",
+   "lang": "en"
+  },
+  {
+   "word": "PENCIL",
+   "hint": "ceruza",
+   "lang": "en"
+  },
+  {
+   "word": "FAMILY",
+   "hint": "család",
+   "lang": "en"
+  },
+  {
+   "word": "YELLOW",
+   "hint": "sárga",
+   "lang": "en"
+  },
+  {
+   "word": "SUMMER",
+   "hint": "nyár",
+   "lang": "en"
+  },
+  {
+   "word": "TEACHER",
+   "hint": "tanár",
+   "lang": "en"
+  },
+  {
+   "word": "KITCHEN",
+   "hint": "konyha",
+   "lang": "en"
+  },
+  {
+   "word": "HAPPY",
+   "hint": "boldog",
+   "lang": "en"
+  },
+  {
+   "word": "PLEASE",
+   "hint": "kérem",
+   "lang": "en"
+  },
+  {
+   "word": "ELEPHANT",
+   "hint": "elefánt",
+   "lang": "en"
+  },
+  {
+   "word": "SISTER",
+   "hint": "lánytestvér",
+   "lang": "en"
+  },
+  {
+   "word": "WEATHER",
+   "hint": "időjárás",
+   "lang": "en"
+  },
+  {
+   "word": "DOCTOR",
+   "hint": "orvos",
+   "lang": "en"
+  },
+  {
+   "word": "RABBIT",
+   "hint": "nyúl",
+   "lang": "en"
+  },
+  {
+   "word": "CHILDREN",
+   "hint": "gyerekek",
+   "lang": "en"
+  },
+  {
+   "word": "BREAKFAST",
+   "hint": "reggeli",
+   "lang": "en"
+  },
+  {
+   "word": "BIRTHDAY",
+   "hint": "születésnap",
+   "lang": "en"
+  },
+  {
+   "word": "GUITAR",
+   "hint": "gitár",
+   "lang": "en"
+  },
+  {
+   "word": "FOREST",
+   "hint": "erdő",
+   "lang": "en"
+  },
+  {
+   "word": "LIBRARY",
+   "hint": "könyvtár",
+   "lang": "en"
+  },
+  {
+   "word": "STRAWBERRY",
+   "hint": "eper",
+   "lang": "en"
+  },
+  {
+   "word": "TRIANGLE",
+   "hint": "háromszög",
+   "lang": "en"
+  },
+  {
+   "word": "CHRISTMAS",
+   "hint": "karácsony",
+   "lang": "en"
+  },
+  {
+   "word": "BICYCLE",
+   "hint": "kerékpár",
+   "lang": "en"
+  }
+ ]
+}

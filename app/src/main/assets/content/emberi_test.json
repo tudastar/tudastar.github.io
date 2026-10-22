@@ -1,0 +1,2834 @@
+{
+ "category": "HUMAN_BODY",
+ "cards": [
+  {
+   "id": "bod_b01",
+   "pack": 0,
+   "title": "A sejtek, a test építőkövei",
+   "summary": "Minden élőlény sejtekből épül fel, és a mi testünk is rengeteg parányi sejtből áll.",
+   "everyday": "Egy házat sok-sok téglából raknak össze. A testünk is ilyen apró építőkövekből, sejtekből áll, csak ezek olyan kicsik, hogy szabad szemmel nem látszanak, csak mikroszkóp alatt.",
+   "explanation": "A sejt a legkisebb élő egység: táplálkozik, energiát termel, és a legtöbb sejt osztódni is képes. Vannak egyetlen sejtből álló élőlények, például a baktériumok; a növények, az állatok és az ember teste viszont rengeteg sejtből épül fel. Egy felnőtt ember teste a becslések szerint körülbelül 30 ezer milliárd sejtből áll. A sejtek nem egyformák, minden fajtának megvan a maga feladata: az idegsejtek hosszú nyúlványaikkal jeleket továbbítanak, az izomsejtek össze tudnak húzódni, a vörösvértestek oxigént szállítanak. A sejtek osztódással szaporodnak, ilyenkor egy sejtből kettő lesz. Így nő a testünk, és így pótlódnak a sérült vagy elöregedett sejtek is, például amikor begyógyul egy seb.",
+   "example": "Számoljunk! Ha egy sejt kettéosztódik, majd az új sejtek is mind kettéosztódnak, a sejtek száma minden lépésben megduplázódik: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024. Tíz osztódási kör után tehát egyetlen sejtből már több mint ezer sejt lesz. Ilyen gyors szaporodással tudja a test néhány nap alatt új bőrsejtekkel kitölteni egy horzsolás helyét.",
+   "didYouKnow": "Testünk leghosszabb sejtjei az idegsejtek: némelyik a gerincvelőtől egészen a lábfejig nyújtja a nyúlványát, ami egy felnőttnél akár egy méter is lehet.",
+   "takeaways": [
+    "Minden élőlény sejtekből áll.",
+    "Minden sejtfajtának saját feladata van.",
+    "Osztódással nőünk, és így gyógyulnak be a sebek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b01_q1",
+     "question": "Mi történik egy sejttel, amikor osztódik?",
+     "options": [
+      "két sejtből egy lesz",
+      "a sejt kétszer akkorára nő",
+      "a sejt csonttá alakul",
+      "egy sejtből kettő lesz"
+     ],
+     "answer": 3,
+     "explanation": "Osztódáskor egy sejtből két új sejt lesz, így szaporodnak a sejtek."
+    },
+    {
+     "id": "bod_b01_q2",
+     "question": "Lehorzsoltad a térded, két hét múlva pedig már nyoma sincs a sebnek. Mi pótolta a sérült bőrt?",
+     "options": [
+      "a vérből kivált apró sókristályok",
+      "a tapasz ragasztóanyaga",
+      "a sebre kent krém anyaga",
+      "az osztódással keletkezett új bőrsejtek"
+     ],
+     "answer": 3,
+     "explanation": "A seb környékén a bőrsejtek osztódnak, és az új sejtek kitöltik a sérült részt."
+    }
+   ]
+  },
+  {
+   "id": "bod_b02",
+   "pack": 0,
+   "title": "A csontváz",
+   "summary": "A csontváz tartja és védi a testünket, egy felnőttnek 206 csontja van.",
+   "everyday": "Ha megtapogatod a térded, a könyököd vagy a bordáidat, a bőröd alatt kemény csontokat érzel. Képzeld el, milyen lennél nélkülük: összecsuklanál, mint egy sátor a tartórúdjai nélkül.",
+   "explanation": "Egy felnőtt embernek 206 csontja van. Az újszülöttnek ennél több, körülbelül 300, mert egyes csontjai még több darabból állnak, és ezek később összenőnek, például a medencében és a gerinc alsó részén. A csontváz tartja a testet, és védi a belső szerveket: a koponya az agyat, a bordák a szívet és a tüdőt. A gerincoszlop egymásra épülő csigolyákból áll, tart minket, és védi a benne futó gerincvelőt. A legkisebb csontunk a kengyel a fülünkben, a leghosszabb a combcsont. A csontokat ízületek kapcsolják össze, ezek teszik lehetővé, hogy behajlítsuk a térdünket vagy a könyökünket. A csontok élő anyagból vannak: nőnek, és ha eltörnek, össze tudnak forrni.",
+   "example": "Számoljunk! A combcsont hossza nagyjából a testmagasság negyede. Egy 160 centiméter magas felnőttnél ez 160 : 4 = 40 centiméter, vagyis hosszabb egy 30 centiméteres vonalzónál. A kengyel ezzel szemben csak körülbelül 3 milliméteres, kisebb egy rizsszemnél.",
+   "didYouKnow": "A két kezünkben és a két lábfejünkben együtt több mint 100 csont van, vagyis az összes csontunk több mint fele.",
+   "takeaways": [
+    "Egy felnőttnek 206 csontja van.",
+    "A koponya az agyat, a bordák a szívet és a tüdőt védik.",
+    "Legkisebb csontunk a kengyel, leghosszabb a combcsont."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b02_q1",
+     "question": "Melyik a legkisebb csontunk?",
+     "options": [
+      "a combcsont a lábban",
+      "a kengyel a fülben",
+      "a szegycsont a mellkasban",
+      "a kulcscsont a vállban"
+     ],
+     "answer": 1,
+     "explanation": "A kengyel a fülünkben található, és csak körülbelül 3 milliméteres."
+    },
+    {
+     "id": "bod_b02_q2",
+     "question": "Ha megszámolhatnánk egy kisbaba és az édesanyja csontjait, mit tapasztalnánk?",
+     "options": [
+      "A babának kevesebb van, mert a csontjai még csak nőnek.",
+      "Ugyanannyi csontjuk van, mindenkinek pontosan 206.",
+      "A babának több van, mert egyes csontjai később összenőnek.",
+      "Az anyának több van, mert nagyobb testhez több csont kell."
+     ],
+     "answer": 2,
+     "explanation": "Az újszülöttnek körülbelül 300 csontja van, ezek egy része, például a medencében, később összenő."
+    }
+   ]
+  },
+  {
+   "id": "bod_b03",
+   "pack": 0,
+   "title": "Az izmok",
+   "summary": "Több mint 600 izmunk van, ezek mozgatják a csontjainkat, és izom dolgozik a szívünkben is.",
+   "everyday": "Hajlítsd be a karod, és tapintsd meg a felkarod elejét: érzed, ahogy megkeményedik és kidomborodik? Ez a kétfejű karizmod munka közben. Ha kinyújtod a karod, a felkarod hátsó része feszül meg.",
+   "explanation": "Testünkben több mint 600 izom van. Az izmokat erős inak rögzítik a csontokhoz. Munka közben az izom összehúzódik, megrövidül, és így húzza a csontot; tolni viszont nem tud. Ezért az izmok párban dolgoznak: az egyik behajlítja, a másik kinyújtja az ízületet, ahogy a felkar elején lévő kétfejű és a hátulján lévő háromfejű karizom. A legtöbb izmunkat akaratlagosan irányítjuk, például amikor írunk vagy rúgunk egy labdát. A szívizom viszont magától, akaratunktól függetlenül dolgozik egész életünkben, két dobbanás között csak egy pillanatra pihen.",
+   "example": "Kövessük végig, mi történik a karodban! Amikor egy pohár vizet a szádhoz emelsz, a kétfejű karizom összehúzódik, és behajlítja a könyöködet, a háromfejű karizom közben elernyed. Amikor egy ajtót kitolsz, fordítva történik: a háromfejű karizom húzódik össze, és kinyújtja a karodat, a kétfejű pedig elernyed. Egyik izom sem tud tolni, csak húzni, de ketten együtt hajlítani és nyújtani is tudják a karodat.",
+   "didYouKnow": "Testünk legkisebb izma a fülünkben van, és a legkisebb csonthoz, a kengyelhez kapcsolódik. Nagyon hangos zajnál összehúzódik, és csillapítja a kengyel rezgését, hogy védje a fülünket.",
+   "takeaways": [
+    "Az izom csak húzni tud, tolni nem.",
+    "Az izmok párban dolgoznak, mint a kétfejű és a háromfejű karizom.",
+    "A szívizom akaratunktól függetlenül dolgozik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b03_q1",
+     "question": "Mit csinál egy izom, amikor dolgozik?",
+     "options": [
+      "összehúzódik, és húzza a csontot",
+      "megnyúlik, és tolja a csontot",
+      "elernyed, és lökdösi a csontot",
+      "felfúvódik, és feszíti a csontot"
+     ],
+     "answer": 0,
+     "explanation": "Az izom munka közben összehúzódik és megrövidül, így húzza a csontot; tolni nem tud."
+    },
+    {
+     "id": "bod_b03_q2",
+     "question": "Kosárlabdázás közben ellököd magadtól a labdát, és kinyújtod a karod. Melyik izom húzódik össze ekkor a felkarodban?",
+     "options": [
+      "a kétfejű karizom, a felkar elején",
+      "a rekeszizom, a mellkas alján",
+      "a szívizom, a mellkas közepén",
+      "a háromfejű karizom, a felkar hátulján"
+     ],
+     "answer": 3,
+     "explanation": "A kar kinyújtásakor a háromfejű karizom húzódik össze, a kétfejű pedig elernyed."
+    }
+   ]
+  },
+  {
+   "id": "bod_b04",
+   "pack": 0,
+   "title": "A szív és a vérkeringés",
+   "summary": "A szív egy ökölnyi pumpa, amely egész életünkben keringeti a vért az ereinkben.",
+   "everyday": "Egy futóverseny után a tornaórán érzed, hogy a szíved hevesen dobog, szinte a füledben hallod. Ha a tenyeredet a mellkasodra teszed, nyugalomban is érzed az egyenletes dobbanásokat.",
+   "explanation": "A szív nagyjából ökölnyi méretű, izmos szerv a mellkasunk közepén, kissé balra. Úgy működik, mint egy pumpa: összehúzódik, és kipréseli magából a vért, majd elernyed, és újra megtelik. A szívből a verőerek viszik el a vért a test minden részébe, a gyűjtőerek pedig visszaszállítják a szívbe. A kettő között a hajszálerek vannak, olyan vékonyak, hogy a vérsejtek csak egyesével férnek át rajtuk; itt adja át a vér az oxigént és a tápanyagokat a sejteknek. Nyugalomban egy gyerek szíve percenként nagyjából 70–100-at ver, futás után ennél jóval többet. Minden dobbanáskor lökéshullám fut végig a verőereken, ezt érezzük pulzusként.",
+   "example": "Mérd meg a pulzusodat! Tedd a mutató- és a középső ujjadat a csuklód belső oldalára, a hüvelykujjad felőli részre, és 15 másodpercig számold a lüktetéseket. Ha 21-et számoltál, a pulzusod 21 · 4 = 84 percenként, mert egy percben négyszer 15 másodperc van. Ha a szíved egész nap ennyit verne, az 84 · 60 · 24 = 120 960 dobbanás lenne egyetlen nap alatt.",
+   "didYouKnow": "A szívben billentyűk vannak, amelyek kis kapukként csak egy irányba engedik a vért. A szívdobogás hangját főleg ezeknek a billentyűknek a becsukódása adja.",
+   "takeaways": [
+    "A szív pumpa: a verőerek elviszik, a gyűjtőerek visszahozzák a vért.",
+    "A hajszálerekben adja le a vér az oxigént.",
+    "A pulzust a csuklón két ujjal tapinthatod ki."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b04_q1",
+     "question": "Mi viszi a vért a szívből a test minden része felé?",
+     "options": [
+      "a gyűjtőerek",
+      "a verőerek",
+      "a hajszálerek",
+      "az idegek"
+     ],
+     "answer": 1,
+     "explanation": "A verőerek viszik a vért a szívtől a test felé, a gyűjtőerek hozzák vissza."
+    },
+    {
+     "id": "bod_b04_q2",
+     "question": "Tornaóra után 15 másodperc alatt 30 lüktetést számolsz a csuklódon. Mennyi a pulzusod percenként?",
+     "options": [
+      "30",
+      "120",
+      "45",
+      "60"
+     ],
+     "answer": 1,
+     "explanation": "Egy percben négyszer 15 másodperc van, így a pulzusod 30 · 4 = 120 percenként."
+    }
+   ]
+  },
+  {
+   "id": "bod_b05",
+   "pack": 0,
+   "title": "A vér",
+   "summary": "A vérben vörösvértestek, fehérvérsejtek és vérlemezkék úsznak, és mindegyiknek más a feladata.",
+   "everyday": "Ha megvágod az ujjad, piros vér serken ki belőle, de a vérzés hamarosan eláll, később pedig var képződik a helyén. Ez nem véletlen: a véredben sokféle apró segítő dolgozik.",
+   "explanation": "A vér folyékony része a vérplazma, amely nagyrészt víz, ebben úsznak a vérsejtek. A vörösvértestekben vastartalmú festékanyag, hemoglobin van: ez köti meg az oxigént, és ettől piros a vér. A fehérvérsejtek a test védői, megtámadják és elpusztítják a bejutott kórokozókat. A vérlemezkék sérüléskor a sebnél összetapadnak, és a vér megalvad; a megszáradt alvadékból lesz a var. A vérsejtek a csontok belsejében, a vörös csontvelőben készülnek. Egy felnőttben körülbelül 5 liter vér kering, egy gyerekben ennél kevesebb.",
+   "example": "Egészséges felnőttek adhatnak vért, egy alkalommal körülbelül 4,5 decilitert. Számoljunk: 5 liter az 50 deciliter, és ennek a 4,5 deciliter nagyjából a tizede. A test ezt pótolni tudja: a folyadékrészt egy-két nap, a vörösvértesteket néhány hét alatt. Ezért lehet egy évben többször is vért adni, és ezzel beteg emberek életét menteni.",
+   "didYouKnow": "A vörösvértestek körülbelül 120 napig élnek, ezért a csontvelő folyamatosan pótolja őket: másodpercenként több millió új vörösvértest készül.",
+   "takeaways": [
+    "Vörösvértest: oxigén, fehérvérsejt: védekezés, vérlemezke: alvadás.",
+    "Egy felnőttben körülbelül 5 liter vér van.",
+    "A vérsejtek a vörös csontvelőben készülnek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b05_q1",
+     "question": "Mi a vörösvértestek feladata?",
+     "options": [
+      "kórokozókat pusztítanak",
+      "elállítják a vérzést",
+      "oxigént szállítanak",
+      "megemésztik az ételt"
+     ],
+     "answer": 2,
+     "explanation": "A vörösvértestek a tüdőből oxigént szállítanak a test sejtjeihez."
+    },
+    {
+     "id": "bod_b05_q2",
+     "question": "Egy papírlap megvágta az ujjad, de pár perc múlva eláll a vérzés. Kik dolgoztak ezen a legtöbbet?",
+     "options": [
+      "a vörösvértestek",
+      "a vérlemezkék",
+      "a fehérvérsejtek",
+      "az idegsejtek"
+     ],
+     "answer": 1,
+     "explanation": "A vérlemezkék összetapadnak a sebnél, a vér megalvad, és a vérzés eláll."
+    }
+   ]
+  },
+  {
+   "id": "bod_b06",
+   "pack": 0,
+   "title": "A légzés és a tüdő",
+   "summary": "Belégzéskor oxigén jut a tüdőnkbe, kilégzéskor szén-dioxid távozik belőle.",
+   "everyday": "Fújtál már fel lufit, vagy fújtál szappanbuborékot? Ehhez előbb mély levegőt kell venned, aztán kifújnod. Ezt egész nap csinálod, még alvás közben is, csak észre sem veszed.",
+   "explanation": "Belégzéskor a levegő az orrunkon át a légcsőbe, onnan a hörgőkön keresztül a tüdőbe jut. A hörgők egyre kisebb ágakra oszlanak, mint egy fa ágai, és apró zsákocskákban, a léghólyagocskákban végződnek. A léghólyagocskák vékony falán át jut az oxigén a vérbe, a vérből pedig a szén-dioxid a léghólyagocskákba, ezt lélegezzük ki. A légzést a rekeszizom segíti, ez a kupola alakú izom választja el a mellkast a hastól. Amikor összehúzódik és lelapul, a mellkas kitágul, és beáramlik a levegő. Jobb orron át lélegezni, mert az orrban a szőrszálak és a nyálka megszűrik a port, a levegő pedig felmelegszik és megnedvesedik, mire a tüdőbe ér.",
+   "example": "Próbáld ki! Tedd a kezed a hasad felső részére, és vegyél mély levegőt: érzed, hogy a hasad kidomborodik? Ilyenkor a rekeszizom összehúzódik, lelapul, és lejjebb nyomja a hasi szerveket, a tüdőd pedig kitágul és megtelik levegővel. Kilégzéskor a rekeszizom elernyed és visszadomborodik, a hasad behúzódik, a levegő pedig kiáramlik.",
+   "didYouKnow": "A csuklás a rekeszizom hirtelen, akaratlan összerándulása. A jellegzetes hangot az adja, hogy közben a hangszalagok közötti rés hirtelen bezárul.",
+   "takeaways": [
+    "Belégzéskor oxigén jut be, kilégzéskor szén-dioxid távozik.",
+    "A gázcsere a léghólyagocskákban történik.",
+    "Az orrban a levegő megtisztul és felmelegszik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b06_q1",
+     "question": "Melyik izom a légzés legfontosabb segítője?",
+     "options": [
+      "a kétfejű karizom",
+      "a szívizom",
+      "a nagy farizom",
+      "a rekeszizom"
+     ],
+     "answer": 3,
+     "explanation": "A rekeszizom összehúzódáskor lelapul, ettől tágul a mellkas, és beáramlik a levegő."
+    },
+    {
+     "id": "bod_b06_q2",
+     "question": "Hideg téli napon a szabadban játszol. Miért jobb ilyenkor orron át lélegezni?",
+     "options": [
+      "mert az orr megszűri és felmelegíti a levegőt",
+      "mert az orron át több szén-dioxid jut be",
+      "mert szájon át nem jut levegő a tüdőbe",
+      "mert az orron át hidegebb levegő jut be"
+     ],
+     "answer": 0,
+     "explanation": "Az orrban a levegő megtisztul, felmelegszik és megnedvesedik, mire a tüdőbe ér."
+    }
+   ]
+  },
+  {
+   "id": "bod_b07",
+   "pack": 0,
+   "title": "Az emésztés útja",
+   "summary": "Az étel a szájtól a vastagbélig hosszú utat jár be, közben a test apró tápanyagokra bontja.",
+   "everyday": "Reggel megeszed a vajas kenyeredet, délben a menzán a levest és a főzeléket. De mi történik az étellel, miután lenyelted? Hosszú utat jár be benned, mire a tápanyagai a sejtjeidhez érnek.",
+   "explanation": "Az emésztés során a test az ételt olyan apró részekre bontja, hogy azok bejuthassanak a vérbe. A szájban a fogak felaprítják a falatot, a nyál megnedvesíti, és már bontani is kezdi. A nyelőcső izmos cső, amely a lenyelt falatot a gyomorba juttatja. A gyomorban a gyomorsav és az emésztőnedvek tovább bontják az ételt, a sav pedig sok kórokozót is elpusztít. A vékonybél több méter hosszú, belső fala tele van apró bolyhokkal, itt szívódnak fel a tápanyagok a vérbe. A vastagbél visszaszívja a maradék víz nagy részét, a fel nem használt anyagok pedig végül távoznak a testből.",
+   "example": "Kövessünk végig egy falat kenyeret! Ha sokáig rágod, egy idő után édeskés lesz, mert a nyál a kenyér keményítőjét cukorrá kezdi bontani. Lenyelés után a nyelőcső a gyomorba juttatja, ahol néhány óra alatt sűrű péppé keveredik. Ezután a vékonybélben a tápanyagai a vérbe kerülnek, a vastagbélben pedig a víz is visszaszívódik.",
+   "didYouKnow": "A nyelőcső izmai hullámszerű mozgással tolják lefelé a falatot, ezért az étel akkor is eljutna a gyomorba, ha fejjel lefelé állnál. Ezért tudnak az űrhajósok is enni és inni a súlytalanságban.",
+   "takeaways": [
+    "Az út: száj, nyelőcső, gyomor, vékonybél, vastagbél.",
+    "A tápanyagok a vékonybélben szívódnak fel.",
+    "A vastagbél visszaszívja a vizet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b07_q1",
+     "question": "Az emésztőrendszer melyik részében szívódik fel a legtöbb tápanyag a vérbe?",
+     "options": [
+      "a nyelőcsőben",
+      "a vékonybélben",
+      "a vastagbélben",
+      "a szájüregben"
+     ],
+     "answer": 1,
+     "explanation": "A vékonybél bolyhos falán keresztül jutnak a tápanyagok a vérbe."
+    },
+    {
+     "id": "bod_b07_q2",
+     "question": "Egy falat almát megrágsz és lenyelsz. Milyen sorrendben halad végig benned?",
+     "options": [
+      "száj, gyomor, nyelőcső, vastagbél, vékonybél",
+      "száj, légcső, gyomor, vékonybél, vastagbél",
+      "száj, nyelőcső, vastagbél, gyomor, vékonybél",
+      "száj, nyelőcső, gyomor, vékonybél, vastagbél"
+     ],
+     "answer": 3,
+     "explanation": "A falat a szájból a nyelőcsövön át a gyomorba, majd a vékonybélbe és végül a vastagbélbe jut."
+    }
+   ]
+  },
+  {
+   "id": "bod_b08",
+   "pack": 0,
+   "title": "Tápanyagok a tányéron",
+   "summary": "A testünknek sokféle tápanyagra van szüksége, ezért a változatos étrend a lényeg.",
+   "everyday": "Az ételek olyanok, mint egy focicsapat: van kapus, védő és csatár, mindenkinek más a feladata, és együtt nyernek. A menzai ebéd levese, főétele és gyümölcse is mást-mást ad a testednek.",
+   "explanation": "Az ételekben lévő tápanyagokra a testnek más-más célra van szüksége. A szénhidrátok, például a kenyérben, a tésztában, a rizsben, a burgonyában és a gyümölcsökben, energiát adnak a mozgáshoz és a gondolkodáshoz. A fehérjék az építőanyagok: belőlük épülnek az izmok, a bőr és a haj; sok van belőlük a tejben, a tojásban, a húsban, a halban, a babban és a lencsében. A zsírok tartós energiát adnak, és segítik egyes vitaminok felszívódását; ilyen az olaj, a vaj és a dió. A vitaminok és az ásványi anyagok, például a csontokat erősítő kalcium vagy a vérhez szükséges vas, kis mennyiségben is nagyon fontosak. A zöldségekben, a gyümölcsökben és a teljes kiőrlésű gabonákban lévő rost segíti az emésztést, a víz pedig minden sejtünknek kell. Egyetlen étel sem tartalmaz mindent, ezért jó, ha minél változatosabban eszünk.",
+   "example": "Nézzünk meg egy uzsonnát! A teljes kiőrlésű kenyér szénhidrátot és rostot ad, a sajt fehérjét és kalciumot, a paprika pedig vitaminokat, köztük sok C-vitamint. Ha egy pohár vizet is iszol mellé, szinte minden tápanyagcsoport ott van egyetlen uzsonnában.",
+   "didYouKnow": "A sárgarépában lévő narancssárga festékanyagból a test A-vitamint készít, de ez zsír nélkül rosszul szívódik fel. Ezért jó, ha a répasalátára egy kevés olaj is kerül.",
+   "takeaways": [
+    "A szénhidrát energiát ad, a fehérje építőanyag.",
+    "Vitaminok, ásványi anyagok, rost és víz is kell.",
+    "A változatos, színes étrend a lényeg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b08_q1",
+     "question": "Melyik tápanyag az izmok fő építőanyaga?",
+     "options": [
+      "a rost",
+      "a fehérje",
+      "a szénhidrát",
+      "a C-vitamin"
+     ],
+     "answer": 1,
+     "explanation": "A fehérjék az izmok, a bőr és a haj építőanyagai; sok van a tejben, a tojásban és a babban."
+    },
+    {
+     "id": "bod_b08_q2",
+     "question": "Vacsorára tojásos kenyeret eszel. Mit tehetsz mellé, hogy vitamin és rost is legyen a tányérodon?",
+     "options": [
+      "még egy főtt tojást",
+      "egy pohár szódavizet",
+      "egy paradicsomot vagy egy almát",
+      "egy szelet vajas kenyeret"
+     ],
+     "answer": 2,
+     "explanation": "A zöldségek és a gyümölcsök sok vitamint és rostot adnak, így teljesebb a vacsora."
+    }
+   ]
+  },
+  {
+   "id": "bod_b09",
+   "pack": 0,
+   "title": "Az agy",
+   "summary": "Az agy a test irányítóközpontja: vele gondolkodunk, emlékezünk, és ő irányítja a mozgásunkat is.",
+   "everyday": "Most, amíg ezt olvasod, az agyad egyszerre sok mindent csinál: felismeri a betűket, megérti a szavakat, és közben a légzésedet is irányítja. Mindezt úgy, hogy a nagy részére nem is kell gondolnod.",
+   "explanation": "Az agy a koponyában, jól védett helyen van, és innen irányítja az egész testet. Egy felnőtt agya körülbelül 1,3 kilogramm, és nagyon egyszerűen három fő részre osztható. A nagyagy a legnagyobb rész, két féltekéből áll: itt gondolkodunk, tanulunk, emlékezünk, és itt dolgozzuk fel, amit látunk és hallunk. A kisagy a nagyagy alatt, a tarkó fölött helyezkedik el; az egyensúlyért és a mozdulatok összehangolásáért felel. Az agytörzs köti össze az agyat a gerincvelővel, és olyan működéseket szabályoz, amelyekre nem is kell gondolnunk, például a légzést és a szívverést. Mivel az agy ilyen fontos, a koponya mellett biciklizéskor, rollerezéskor és görkorcsolyázáskor a bukósisak is védi.",
+   "example": "Gondoljuk végig, mi történik az agyadban, amikor biciklizel! A nagyagy figyeli az utat, és dönt: itt be kell fordulni. A kisagy gondoskodik róla, hogy közben ne billenj fel, és a lábad egyenletesen tekerjen. Az agytörzs eközben szaporábbá teszi a légzésedet és a szívverésedet, mert az izmaidnak több oxigén kell.",
+   "didYouKnow": "A nagyagy jobb fele főleg a test bal oldalát, a bal fele a test jobb oldalát irányítja. Amikor a jobb kezeddel írsz, a mozdulatokat főleg a bal agyféltekéd irányítja.",
+   "takeaways": [
+    "Nagyagy: gondolkodás, tanulás, emlékezés.",
+    "Kisagy: egyensúly; agytörzs: légzés és szívverés.",
+    "Az agyat a koponya és a bukósisak védi."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b09_q1",
+     "question": "Az agy melyik része felel elsősorban az egyensúlyért?",
+     "options": [
+      "az agytörzs",
+      "a gerincvelő",
+      "a kisagy",
+      "a nagyagy"
+     ],
+     "answer": 2,
+     "explanation": "A kisagy hangolja össze a mozdulatokat, és ő segít megtartani az egyensúlyt."
+    },
+    {
+     "id": "bod_b09_q2",
+     "question": "Rollerrel indulsz az iskolába. Miért fontos, hogy bukósisakot viselj?",
+     "options": [
+      "mert esésnél védi a fejet és az agyat",
+      "mert a sisak gyorsabbá teszi a rollert",
+      "mert a sisakban élesebben látsz",
+      "mert a sisak hűti a fejet a melegben"
+     ],
+     "answer": 0,
+     "explanation": "Esésnél a sisak felfogja az ütést, így védi a koponyát és az agyat."
+    }
+   ]
+  },
+  {
+   "id": "bod_b10",
+   "pack": 0,
+   "title": "Idegek és reflexek",
+   "summary": "Az idegek a test vezetékei, a reflexek pedig villámgyors, önkéntelen válaszok.",
+   "everyday": "Ha valaki hirtelen tapsol az arcod előtt, pislogsz, pedig nem akartál. Ha véletlenül egy forró bögréhez érsz, a kezed már el is rántottad, mielőtt átgondolhattad volna.",
+   "explanation": "Az idegek a test vezetékei: behálózzák az egész testet, és jeleket szállítanak. Az érzőidegek a bőrből, a szemből, a fülből viszik a híreket a gerincvelőbe és az agyba, a mozgatóidegek pedig az izmokhoz viszik a parancsokat. A legtöbb döntés az agyban születik, de vannak villámgyors, önkéntelen válaszok is, ezek a reflexek. Ha forró tárgyhoz érsz, a jel a gerincvelőig fut, és onnan azonnal jön a parancs a kar izmainak: el a kezet! Mire tudatosul benned, hogy ez forró volt és fájt, a kezedet már el is rántottad. Reflex a pislogás is, amikor valami a szemed felé repül, és a köhögés is, amikor félrenyelsz.",
+   "example": "Nézzük meg a térdreflexet az orvosnál! Leülsz a vizsgálóasztal szélére úgy, hogy a lábad szabadon lógjon, az orvos pedig egy kis gumikalapáccsal finoman megkocogtatja a térdkalácsod alatti részt. Ettől egy pillanatra megnyúlik a combod elülső izma, a jel a gerincvelőbe fut, onnan rögtön visszajön, az izom összehúzódik, és a lábad előrelendül. Az orvos ebből látja, hogy rendben működnek az idegpályáid.",
+   "didYouKnow": "A leggyorsabb idegekben a jel másodpercenként akár 100 métert is megtesz. Ez óránként 360 kilométer, gyorsabb az autópályán haladó autóknál.",
+   "takeaways": [
+    "Az idegek jeleket szállítanak, mint a vezetékek.",
+    "A reflex villámgyors, önkéntelen válasz.",
+    "A kezünk elrándul, mielőtt a fájdalom tudatosulna."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b10_q1",
+     "question": "Mi a reflex?",
+     "options": [
+      "hosszú gondolkodás egy döntés előtt",
+      "szándékosan begyakorolt mozdulatsor",
+      "az izmok lassú elfáradása edzéskor",
+      "villámgyors, önkéntelen válasz egy ingerre"
+     ],
+     "answer": 3,
+     "explanation": "A reflex akaratunktól független, villámgyors válasz, mint a pislogás vagy a kéz elrántása."
+    },
+    {
+     "id": "bod_b10_q2",
+     "question": "Segítesz a konyhában, és véletlenül a forró lábashoz érsz. Miért rántod el a kezed ilyen gyorsan?",
+     "options": [
+      "mert a gerincvelő rögtön parancsot ad az izmoknak",
+      "mert a kéz izmai idegek nélkül, maguktól mozognak",
+      "mert előre eldöntötted, hogy elrántod",
+      "mert a forró lábas eltaszítja a kezedet"
+     ],
+     "answer": 0,
+     "explanation": "A reflexnél a jel a gerincvelőből rögtön visszafordul az izmokhoz, nem kell megvárni az agy döntését."
+    }
+   ]
+  },
+  {
+   "id": "bod_b11",
+   "pack": 0,
+   "title": "A látás",
+   "summary": "A szemünk a beérkező fényből képet alkot, amelyet az agyunk értelmez.",
+   "everyday": "Este, amikor lekapcsolod a villanyt, először szinte semmit sem látsz, de pár perc múlva már kirajzolódnak a bútorok körvonalai. A szemed közben alkalmazkodott a sötétséghez.",
+   "explanation": "A fény a szem átlátszó elülső részén, a szaruhártyán át jut be. A szivárványhártya a szem színes része, ettől lehet valakinek kék, zöld vagy barna szeme. Közepén egy kerek nyílás, a pupilla van, amely fekete pöttynek látszik. Sötétben a pupilla kitágul, hogy több fény jusson be, erős fényben összeszűkül. A szaruhártya és a pupilla mögötti szemlencse úgy töri meg a fénysugarakat, hogy éles kép keletkezzen a szem hátsó falán, az ideghártyán, más néven recehártyán, ahol fényérzékelő sejtek vannak. A kép itt fordítva, fejjel lefelé jelenik meg, de a látóideg az agyba továbbítja, és az agy megfordítja.",
+   "example": "Próbáld ki egy tükör előtt, világos helyen! Takard el az egyik szemed a tenyereddel körülbelül 15 másodpercig, a másikkal közben nézd a tükröt. Amikor elveszed a kezed, figyeld a letakart szemedet: az első pillanatban nagy a pupillája, mert a sötétben kitágult, aztán gyorsan összeszűkül, ahogy a fény eléri.",
+   "didYouKnow": "Mindkét szemünkben van egy vakfolt, ahol a látóideg kilép a szemből, és ott nincs fényérzékelő sejt. Mégsem látunk lyukat a képen, mert a két szem kiegészíti egymást, és az agy kitölti a hiányt.",
+   "takeaways": [
+    "A pupilla sötétben kitágul, világosban összeszűkül.",
+    "A szemlencse éles képet vetít az ideghártyára.",
+    "A kép fordítva keletkezik, az agy fordítja meg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b11_q1",
+     "question": "Mi adja a szem színét?",
+     "options": [
+      "a pupilla",
+      "a szemlencse",
+      "a szivárványhártya",
+      "az ideghártya"
+     ],
+     "answer": 2,
+     "explanation": "A szivárványhártya a szem színes része, a közepén van a pupilla."
+    },
+    {
+     "id": "bod_b11_q2",
+     "question": "Sötét szobából hirtelen kilépsz a napsütésbe. Mi történik ekkor a pupilláddal?",
+     "options": [
+      "kitágul, hogy több fény jusson be",
+      "kitágul, hogy jobban lásd a színeket",
+      "nem változik, csak a szemhéjad csukódik le",
+      "összeszűkül, hogy kevesebb fény jusson be"
+     ],
+     "answer": 3,
+     "explanation": "Erős fényben a pupilla összeszűkül, így védi a szemet a túl sok fénytől."
+    }
+   ]
+  },
+  {
+   "id": "bod_b12",
+   "pack": 0,
+   "title": "A hallás és az egyensúly",
+   "summary": "A fülünkkel nemcsak hallunk: a belső fülünk az egyensúlyunkat is érzékeli.",
+   "everyday": "Ha a játszótéren sokáig pörögsz a forgón, majd leszállsz, az egész világ forogni látszik körülötted, és alig tudsz egyenesen állni. Ebben ugyanaz a szerved érintett, amellyel hallasz: a füled.",
+   "explanation": "A hang a levegő rezgése, hanghullám. A fülkagyló összegyűjti, és a hallójáraton át a dobhártyához vezeti, amely a hang ütemére rezegni kezd. A dobhártya mögött három parányi csont, a hallócsontocskák, vagyis a kalapács, az üllő és a kengyel, felerősítve továbbadják a rezgést a belső fülbe. Itt van a csiga, egy csigaház alakú, folyadékkal teli üreg, benne apró szőrsejtekkel; ezek a rezgést idegi jellé alakítják, a hallóideg pedig az agyba viszi. A belső fülben vannak a félkörös ívjáratok is, ezek a fej mozgását érzékelik, így segítenek megtartani az egyensúlyt. A nagyon hangos zene, különösen fülhallgatóval, maradandóan károsíthatja a csiga érzékeny szőrsejtjeit.",
+   "example": "Miért szédülsz, ha sokáig pörögsz? Forgás közben az ívjáratokban lévő folyadék is körbe mozog. Amikor hirtelen megállsz, a folyadék még egy kicsit tovább forog, ezért az ívjáratok azt jelzik az agynak, hogy még mindig pörögsz, a szemed viszont azt látja, hogy állsz. Az ellentmondó jelektől szédülsz, amíg a folyadék meg nem nyugszik.",
+   "didYouKnow": "A hallócsontocskák testünk legkisebb csontjai, és már születéskor majdnem akkorák, mint felnőttkorban.",
+   "takeaways": [
+    "Hanghullám, dobhártya, hallócsontocskák, csiga, hallóideg, agy.",
+    "A belső fülben érzékeljük az egyensúlyt.",
+    "A túl hangos zene maradandóan károsíthatja a hallást."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b12_q1",
+     "question": "Mi rezdül meg elsőként a fülben, amikor hanghullám éri?",
+     "options": [
+      "a dobhártya",
+      "a csiga",
+      "a kengyel",
+      "a hallóideg"
+     ],
+     "answer": 0,
+     "explanation": "A hallójáraton beérkező hanghullám először a dobhártyát rezegteti meg."
+    },
+    {
+     "id": "bod_b12_q2",
+     "question": "Fülhallgatóval hallgatsz zenét a buszon, és a zaj miatt egyre hangosabbra állítanád. Mit érdemes inkább tenni?",
+     "options": [
+      "teljes hangerőre állítani, hogy elnyomja a zajt",
+      "a fülhallgatót mélyebbre nyomni a fülbe",
+      "halkabban hallgatni, és időnként szünetet tartani",
+      "egyszerre két fülhallgatót használni"
+     ],
+     "answer": 2,
+     "explanation": "A túl hangos zene károsíthatja a csiga szőrsejtjeit, és ezek nem nőnek vissza."
+    }
+   ]
+  },
+  {
+   "id": "bod_b13",
+   "pack": 0,
+   "title": "Szaglás, ízlelés, tapintás",
+   "summary": "A nyelvünkkel ízlelünk, az orrunkkal szagolunk, a bőrünkkel tapintunk, és ezek az érzékek gyakran együtt dolgoznak.",
+   "everyday": "Egy szelet citrom savanyú, egy kocka csokoládé édes, egy csipet só sós: a nyelved pillanatok alatt felismeri az ízeket. Az orrod pedig már akkor jelez, amikor a konyhából friss kalács illata száll.",
+   "explanation": "Az ízeket a nyelvünkön lévő ízlelőbimbók érzékelik. Öt alapízt különböztetünk meg: édes, sós, savanyú, keserű és umami. Az umami japán szó, a húsleves, a sajt vagy az érett paradicsom kellemes, testes ízét jelenti. A szaglósejtek az orrüreg felső részében vannak, és rengetegféle illatot meg tudnak különböztetni. Amit egy étel ízének érzünk, annak nagy része valójában a szaglásból jön, ezért náthásan, eldugult orral minden étel laposabbnak tűnik. A tapintást a bőrben lévő érzékelők végzik; az ujjbegyeinkben különösen sok van belőlük, ezért az ujjunk hegyével a legapróbb egyenetlenséget is megérezzük.",
+   "example": "Próbáld ki! Csukd be a szemed, fogd be az orrod, és tegyél a szádba egy gyümölcsízű gumicukrot. Érzed, hogy édes, de hogy eper vagy citrom, azt alig. Most engedd el az orrod: az íz hirtelen kitárul, mert a szádból az illat felszáll az orrüregbe, és a szaglósejtek is munkába állnak.",
+   "didYouKnow": "Régi könyvekben még az állt, hogy a nyelv különböző részei más-más ízt éreznek. Ez tévedés: a nyelv minden részén mind az öt alapízt érezzük.",
+   "takeaways": [
+    "Öt alapíz: édes, sós, savanyú, keserű, umami.",
+    "Az ételek ízéhez a szaglás is hozzájárul.",
+    "Az ujjbegyekben különösen sok tapintó érzékelő van."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b13_q1",
+     "question": "Melyik NEM tartozik az öt alapíz közé?",
+     "options": [
+      "umami",
+      "keserű",
+      "savanyú",
+      "csípős"
+     ],
+     "answer": 3,
+     "explanation": "Az öt alapíz az édes, a sós, a savanyú, a keserű és az umami; a csípősséget a hő- és fájdalomérzékelők jelzik."
+    },
+    {
+     "id": "bod_b13_q2",
+     "question": "Náthás vagy, és a kedvenc levesedet is ízetlennek érzed. Mi ennek az oka?",
+     "options": [
+      "a nátha miatt kihullanak az ízlelőbimbók",
+      "betegen a leves tényleg ízetlenebb lesz",
+      "eldugult orral alig érezzük az illatokat",
+      "a láz megváltoztatja a só ízét"
+     ],
+     "answer": 2,
+     "explanation": "Az ételek ízének nagy része a szaglásból jön, ezért eldugult orral minden laposabbnak tűnik."
+    }
+   ]
+  },
+  {
+   "id": "bod_b14",
+   "pack": 0,
+   "title": "A bőr",
+   "summary": "A bőr a legnagyobb szervünk: véd, hőt szabályoz és érzékel.",
+   "everyday": "Télen a hidegben libabőrös leszel, nyáron futás után izzadsz. Ha elesel, a térded lehorzsolódik, de pár nap alatt begyógyul. Mindez a bőröd munkája.",
+   "explanation": "A bőr a legnagyobb szervünk: egy felnőtt bőre kiterítve nagyjából akkora, mint egy ajtó. Védőpajzsként nem engedi be a kórokozókat, és megakadályozza, hogy a test kiszáradjon. Hőt is szabályoz: melegben verejtékezünk, és a bőrről elpárolgó veríték hűti a testet. Hidegben libabőrösek leszünk, mert a szőrszálak tövében lévő parányi izmok összehúzódnak, és felállítják a szőrt. A bőrben sokféle érzékelő van, ezekkel érezzük az érintést, a nyomást, a meleget, a hideget és a fájdalmat. A bőr festékanyaga, a melanin, véd valamennyire a nap káros sugaraitól, de ez nem elég, ezért kell a naptej, a kalap és az árnyék.",
+   "example": "Hogyan hűt a verejték? Futás közben az izmaid hőt termelnek, és felmelegszel, ezért a bőröd verejtéket választ ki. A veríték elpárolog, a párolgáshoz pedig hő kell, ezt a bőrödből veszi el, így lehűt. Ugyanezért fázol, ha vizesen kijössz a medencéből, és fúj a szél, még nyáron is.",
+   "didYouKnow": "Az ujjlenyomatunk mindenkinél egyedi, még az egypetéjű ikreké is különbözik. Az ujjbegyek mintázata már születés előtt kialakul, és egész életünkben megmarad.",
+   "takeaways": [
+    "A bőr a legnagyobb szervünk: véd, hőt szabályoz, érzékel.",
+    "A verejték párolgása hűti a testet.",
+    "Napon naptej, kalap és árnyék kell."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b14_q1",
+     "question": "Mi történik hidegben, amikor libabőrösek leszünk?",
+     "options": [
+      "a bőr megvastagszik, hogy melegebb legyen",
+      "a verejtékmirigyek hideg vizet választanak ki",
+      "a szőrszálak tövében apró izmok húzódnak össze",
+      "a bőr alatt a csontok kidudorodnak"
+     ],
+     "answer": 2,
+     "explanation": "Hidegben a szőrszálak tövében lévő apró izmok összehúzódnak, és felállítják a szőrt."
+    },
+    {
+     "id": "bod_b14_q2",
+     "question": "Nyári délben kirándultok, és erősen tűz a nap. Mi védi legjobban a bőrödet?",
+     "options": [
+      "naptej, kalap és pihenő az árnyékban",
+      "rövid ujjú póló és sok hideg fagylalt",
+      "hosszú napozás, hogy a bőr hozzászokjon",
+      "gyakori arcmosás hideg vízzel"
+     ],
+     "answer": 0,
+     "explanation": "A naptej, a kalap és az árnyék együtt védik a bőrt a leégéstől és a nap káros sugaraitól."
+    }
+   ]
+  },
+  {
+   "id": "bod_b15",
+   "pack": 0,
+   "title": "A fogaink",
+   "summary": "Először 20 tejfogunk nő, később 32 maradó fogunk lehet, és ezekre egész életünkben vigyáznunk kell.",
+   "everyday": "Talán neked is kiesett már néhány tejfogad, és a helyükön nagyobb, új fogak bújtak elő. Lehet, hogy egy kisebb testvérednek vagy unokatestvérednek éppen most nőnek az első fogai.",
+   "explanation": "Az első fogaink, a tejfogak, 20-an vannak; körülbelül hatéves kortól kezdenek kiesni, és helyükre nőnek a maradó fogak. A teljes maradó fogsor 32 fogból áll, ebbe beletartoznak a bölcsességfogak is, amelyek csak a kamaszkor végén vagy felnőttkorban bújnak elő, és van, akinek ki sem nőnek. A fogak alakja a feladatukhoz illik: a metszőfogak harapnak, a szemfogak tépnek, az őrlőfogak megőrlik az ételt. A fog külső rétege, a fogzománc a test legkeményebb anyaga. A szájban élő baktériumok azonban a cukorból savat termelnek, a sav pedig lassan kioldja a zománcot: így alakul ki a fogszuvasodás, a lyukas fog. Ezért kell naponta kétszer, két percig fogat mosni fluoridos fogkrémmel.",
+   "example": "Számoljuk meg! A fogsor négy negyedre osztható: jobb és bal oldalon egy-egy felső és alsó negyedre. A tejfogsor egy negyedében 2 metszőfog, 1 szemfog és 2 őrlőfog van, ez 5, tehát összesen 5 · 4 = 20 tejfog. A maradó fogsor egy negyedében 2 metszőfog, 1 szemfog, 2 kisőrlő és 3 nagyőrlő van, ez 8, így összesen 8 · 4 = 32 fog.",
+   "didYouKnow": "A hatéves kor körül előbújó első nagy őrlőfog már maradó fog, és nem esik ki. A tejfogak mögött nő ki, ezért sokan tejfognak hiszik, pedig egész életen át ki kell tartania.",
+   "takeaways": [
+    "20 tejfog, 32 maradó fog.",
+    "A fogzománc a test legkeményebb anyaga.",
+    "Naponta kétszer, két percig moss fogat."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b15_q1",
+     "question": "Hány tejfoga van egy gyereknek?",
+     "options": [
+      "20",
+      "12",
+      "28",
+      "32"
+     ],
+     "answer": 0,
+     "explanation": "A tejfogsor 20 fogból áll, a teljes maradó fogsor 32-ből."
+    },
+    {
+     "id": "bod_b15_q2",
+     "question": "Délután ragacsos cukorkát ettél, este pedig fáradt vagy a fogmosáshoz. Miért ne hagyd ki?",
+     "options": [
+      "mert a cukor éjszaka kővé keményedik",
+      "mert fogkrém nélkül kiesnek a tejfogak",
+      "mert a cukorka elszínezi a fogzománcot",
+      "mert a baktériumok a cukorból savat termelnek"
+     ],
+     "answer": 3,
+     "explanation": "A baktériumok a fogon maradt cukorból savat készítenek, és ez idővel kilyukasztja a zománcot."
+    }
+   ]
+  },
+  {
+   "id": "bod_b16",
+   "pack": 0,
+   "title": "Az immunrendszer",
+   "summary": "Az immunrendszer védi a testet a betegséget okozó kórokozóktól.",
+   "everyday": "Télen, amikor sokan náthásak az osztályban, gyakran hallod: moss kezet, és a könyöködbe tüsszents! Ezek az apró szokások segítenek, hogy a kórokozók ne terjedjenek egyik emberről a másikra.",
+   "explanation": "A kórokozók parányi élőlények vagy részecskék, amelyek betegséget okozhatnak; két fő fajtájuk a baktérium és a vírus. A baktériumok egysejtű élőlények, de sok közülük hasznos, például a bélben élők. A vírusok még sokkal kisebbek, és csak egy élő sejt belsejében tudnak szaporodni. A test első védvonala a bőr és a nyálkahártya: az orrban és a torokban lévő nyálka megfogja a kórokozókat. Ha valami mégis bejut, a fehérvérsejtek megtámadják, a test pedig megjegyzi a kórokozót, hogy legközelebb gyorsabban védekezzen; erre épül a védőoltás is. A láz a védekezés része: a test maga emeli meg a hőmérsékletét, mert ez segíti a harcot a kórokozók ellen. Az antibiotikum a baktériumok ellen hat, a vírusok okozta nátha vagy influenza ellen nem.",
+   "example": "Számoljunk! Kedvező körülmények között egyes baktériumok akár 20 percenként kettéosztódnak, így egy óra alatt 1-ből 8 lesz, két óra alatt 64, három óra alatt már 512. Ezért fontos étkezés előtt és vécéhasználat után szappannal, körülbelül 20 másodpercig kezet mosni. A szappan leoldja a kórokozókat a bőrről, a víz pedig elmossa őket.",
+   "didYouKnow": "A testünkben és a bőrünkön nagyjából annyi baktérium él, ahány saját sejtünk van, és a legtöbbjük ártalmatlan vagy kifejezetten hasznos.",
+   "takeaways": [
+    "Kórokozók: baktériumok és vírusok.",
+    "Bőr, nyálkahártya és fehérvérsejtek védenek.",
+    "Az antibiotikum a vírusok ellen nem hat."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b16_q1",
+     "question": "Mi igaz az antibiotikumra?",
+     "options": [
+      "A vírusok ellen hat, a baktériumok ellen nem.",
+      "A baktériumok ellen hat, a vírusok ellen nem.",
+      "Bármilyen betegség ellen egyformán jól hat.",
+      "Csak a láz csillapítására használják."
+     ],
+     "answer": 1,
+     "explanation": "Az antibiotikum a baktériumokat pusztítja el, a vírusok okozta nátha ellen nem segít."
+    },
+    {
+     "id": "bod_b16_q2",
+     "question": "Hazaérsz a játszótérről, és rögtön uzsonnázni szeretnél. Mi a legjobb első lépés?",
+     "options": [
+      "gyors öblítés hideg vízzel, szappan nélkül",
+      "a kezed megtörlése egy száraz törölközőbe",
+      "alapos kézmosás szappannal, körülbelül 20 másodpercig",
+      "egy pohár víz, hogy kimossa a kórokozókat"
+     ],
+     "answer": 2,
+     "explanation": "A szappanos, alapos kézmosás leoldja és lemossa a kezünkről a kórokozókat."
+    }
+   ]
+  },
+  {
+   "id": "bod_b17",
+   "pack": 0,
+   "title": "Víz a testünkben",
+   "summary": "Testünk nagyobb része víz, ezért fontos, hogy rendszeresen igyunk.",
+   "everyday": "Egy meleg nyári napon, a kirándulás közepén egyszer csak nagyon megszomjazol, és jólesik minden korty víz a kulacsodból. A tested ilyenkor jelez: vízre van szüksége.",
+   "explanation": "Testünk nagyobb része víz: egy felnőttnél körülbelül 60 százalék, egy kisbabánál még több. Víz van a vérben, a sejtekben, a nyálban és a könnyben is. A víz szállítja a tápanyagokat, segít hűteni a testet, és kell az emésztéshez is. A két bab alakú vese a hát alsó részén helyezkedik el, és folyamatosan szűri a vért: kiválogatja belőle a fölösleges anyagokat és a fölös vizet, ebből lesz a vizelet. Naponta vizet veszítünk a vizelettel, a verejtékkel és a kilélegzett levegővel is, ezt pótolni kell. A szomjúság a test jelzése, hogy innunk kell; melegben és mozgás közben több folyadékra van szükségünk, és a legjobb szomjoltó a víz.",
+   "example": "Számoljunk! Ha egy felnőtt testtömege 70 kilogramm, és ennek körülbelül 60 százaléka víz, akkor 70 · 0,6 = 42 kilogramm, vagyis körülbelül 42 liter víz van benne. Ez annyi, mint 28 darab másfél literes palack, hiszen 42 : 1,5 = 28.",
+   "didYouKnow": "A vesék naponta nagyjából 180 liter folyadékot szűrnek ki a vérből, de ennek szinte teljes részét visszaszívják. Így végül csak körülbelül másfél liter vizelet lesz belőle.",
+   "takeaways": [
+    "Testünk nagyobb része víz.",
+    "A vese megszűri a vért, ebből lesz a vizelet.",
+    "Melegben és mozgáskor több folyadék kell."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b17_q1",
+     "question": "Melyik szervünk szűri meg a vért?",
+     "options": [
+      "a tüdő",
+      "a gyomor",
+      "a vese",
+      "a szív"
+     ],
+     "answer": 2,
+     "explanation": "A két vese folyamatosan szűri a vért, a fölösleges anyagokból és vízből vizelet lesz."
+    },
+    {
+     "id": "bod_b17_q2",
+     "question": "Kánikulában egész délután fociztatok, és nagyon szomjas vagy. Mit jelez ezzel a tested?",
+     "options": [
+      "hogy elfáradtál, és aludnod kell",
+      "hogy a veséd túl sok vizet tárol",
+      "hogy sok vizet veszítettél, és pótolni kell",
+      "hogy a futástól megfájdult a torkod"
+     ],
+     "answer": 2,
+     "explanation": "Melegben és mozgás közben sok vizet veszítünk a verejtékkel, a szomjúság jelzi, hogy pótolni kell."
+    }
+   ]
+  },
+  {
+   "id": "bod_b18",
+   "pack": 0,
+   "title": "Öröklődés: miért hasonlítunk a szüleinkre?",
+   "summary": "Tulajdonságaink egy részét a génjeinkkel örököljük a szüleinktől.",
+   "everyday": "A rokonok gyakran mondják egy gyerekre: olyan a mosolya, mint az anyjáé, a szeme pedig, mint az apjáé. Talán rád is mondtak már ilyet.",
+   "explanation": "Szinte minden sejtünk magjában ott van egy hosszú, csavart fonal alakú molekula, a DNS. Ez olyan, mint egy hatalmas receptkönyv: leírja, hogyan épüljön fel és működjön a test. A DNS egy-egy szakaszát génnek nevezzük; a gének befolyásolják például a szemünk és a hajunk színét. Génjeink felét az édesanyánktól, felét az édesapánktól kapjuk, ezért hasonlíthatunk mindkettőjükre, de egyikükre sem teljesen. Az egypetéjű ikrek egyetlen megtermékenyített petesejtből fejlődnek, ezért a génjeik szinte teljesen megegyeznek, és nagyon hasonlítanak egymásra. Ám nem minden a génekben dől el: hogy milyen nyelven beszélünk, mit tudunk és mit szeretünk, azt a környezetünk, a tanulás és a gyakorlás is formálja.",
+   "example": "Számoljunk visszafelé! Minden embernek 2 szülője, 4 nagyszülője, 8 dédszülője és 16 ükszülője van, a szám nemzedékenként duplázódik. Mivel a génjeid fele az anyukádtól, fele az apukádtól van, és ők is a saját szüleiktől kapták a génjeik felét, egy-egy nagyszülődtől átlagosan a génjeid negyede származik. Ezért lehet, hogy a nagymamád göndör haját vagy a nagypapád orrát örökölted.",
+   "didYouKnow": "Ha egyetlen sejtünk DNS-ét kinyújtanánk, körülbelül 2 méter hosszú fonalat kapnánk, mégis elfér egy parányi sejtmagban.",
+   "takeaways": [
+    "A gén a DNS egy szakasza, a test receptkönyvének része.",
+    "Génjeink fele anyától, fele apától származik.",
+    "A környezet és a tanulás is formál minket."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b18_q1",
+     "question": "Mit nevezünk génnek?",
+     "options": [
+      "a vér egyik sejtfajtáját",
+      "a csontok egyik fajtáját",
+      "az agy egyik részét",
+      "a DNS egy-egy szakaszát"
+     ],
+     "answer": 3,
+     "explanation": "A gén a DNS egy szakasza, amely egy-egy tulajdonság kialakulásában szerepet játszik."
+    },
+    {
+     "id": "bod_b18_q2",
+     "question": "Egy egypetéjű ikerpár génjei szinte azonosak, mégis az egyikük zongorázik, a másik focizik. Mi ennek az oka?",
+     "options": [
+      "mert a tudás tanulással, gyakorlással alakul ki",
+      "mert az ikrek génjei teljesen különbözők",
+      "mert a zongorázás génje csak az egyiküknek jutott",
+      "mert az ikrek közül mindig csak egy tanulhat"
+     ],
+     "answer": 0,
+     "explanation": "Az egypetéjű ikrek génjei szinte azonosak, de amit tudunk, azt tanulással és gyakorlással szerezzük meg."
+    }
+   ]
+  },
+  {
+   "id": "bod_b19",
+   "pack": 0,
+   "title": "Elsősegély kezdőknek",
+   "summary": "Kisebb sérüléseknél néhány egyszerű lépéssel sokat segíthetsz, de mindig szólj egy felnőttnek.",
+   "everyday": "Egy kis baleset bárkivel megtörténhet: elesel a bicikliddel, megégeted az ujjad a sütőnél, vagy váratlanul eleredhet az orrod vére. Jó, ha tudod, mit kell ilyenkor tenni, amíg segítség érkezik.",
+   "explanation": "Az elsősegély az a segítség, amelyet még az orvos vagy a mentő érkezése előtt nyújtunk. Baj esetén a legfontosabb, hogy szólj egy felnőttnek, ha pedig nincs a közelben, hívj segítséget: az egységes segélyhívó szám a 112, a mentőké a 104. Égési sérülésnél a sérült bőrt azonnal hűtsd hűvös folyóvízzel körülbelül 10–20 percig, jeget, vajat vagy olajat ne tegyél rá. Orrvérzésnél hajtsd előre a fejed, és szorítsd össze az orrod puha részét körülbelül 10 percig; hátrahajtott fejjel a vér a torkodba folyna. Egy kis horzsolást tiszta vízzel moss ki, majd tegyél rá tapaszt. Ha egy seb nagy vagy mély, vagy nem áll el a vérzés, azonnal szólj egy felnőttnek.",
+   "example": "Hogyan hívd a 112-t? Maradj nyugodt, és tárcsázd a számot, a hívás ingyenes. Mondd el, mi történt, és hol vagytok; ha nem tudod a pontos címet, mondd el, mi látszik körülötted. Válaszolj a kérdésekre, és csak akkor tedd le a telefont, ha a hívásfogadó azt mondja, hogy leteheted.",
+   "didYouKnow": "A 112 az Európai Unió minden országában ugyanaz a segélyhívó szám, így egy külföldi nyaraláson is ezt hívhatod.",
+   "takeaways": [
+    "Segélyhívó: 112, mentők: 104.",
+    "Égést hűvös folyóvízzel hűts 10–20 percig.",
+    "Orrvérzésnél hajtsd előre a fejed, és szorítsd az orrod.",
+    "Bármi történik, mindig szólj egy felnőttnek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b19_q1",
+     "question": "Melyik az egységes segélyhívó szám, amely az egész Európai Unióban működik?",
+     "options": [
+      "112",
+      "104",
+      "107",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "A 112 az egységes segélyhívó szám, az Európai Unió minden országában hívható."
+    },
+    {
+     "id": "bod_b19_q2",
+     "question": "Teát készítesz, és forró víz fröccsen a kézfejedre. Mi a helyes első teendő?",
+     "options": [
+      "jégkockát szorítani rá fél óráig",
+      "vajjal vagy olajjal bekenni",
+      "szorosan bekötni, és nem szólni senkinek",
+      "hűvös folyóvízzel hűteni 10–20 percig"
+     ],
+     "answer": 3,
+     "explanation": "Az égést azonnal hűvös folyóvízzel kell hűteni 10–20 percig, közben szólj egy felnőttnek."
+    }
+   ]
+  },
+  {
+   "id": "bod_b20",
+   "pack": 0,
+   "title": "A hangunk",
+   "summary": "A hangunk a gégében születik, amikor a kilélegzett levegő megrezegteti a hangszalagokat.",
+   "everyday": "Ha suttogsz, kiabálsz vagy énekelsz, a hangod egészen másképp szól. Talán azt is észrevetted, hogy egy nagyobb fiú hangja egyszer csak mélyebb lett, és néha váratlanul elcsuklik.",
+   "explanation": "A hangunk a gégében születik, amely a nyakunkban, a légcső felső végén található. A gégében két rugalmas redő, a hangszalagok feszülnek. Amikor beszélünk vagy énekelünk, a hangszalagok közel kerülnek egymáshoz, és a tüdőből kiáramló levegő megrezegteti őket. Minél feszesebbek a hangszalagok, annál gyorsabban rezegnek, és annál magasabb a hang. Kamaszkorban főleg a fiúk gégéje nő meg, a hangszalagjuk hosszabb és vastagabb lesz, ezért mélyül a hangjuk; ezt nevezzük mutálásnak. A hangszalagokat kímélni kell: a sok kiabálás rekedtséghez vezethet, ilyenkor a hangot pihentetni kell, és sokat kell inni.",
+   "example": "Próbáld ki! Feszíts ki egy befőttesgumit két ujjad közé, és pendítsd meg: mély, tompa hangot ad. Ha jobban megfeszíted, és újra megpendíted, magasabb lesz a hangja. A hangszalagjaid is így működnek, és ezt érezheted is: tedd az ujjaidat a nyakad elejére, dúdolj, és a bőrödön át is érzed a rezgést.",
+   "didYouKnow": "Beszéd közben egy gyerek hangszalagjai másodpercenként több mint kétszázszor rezegnek. Egy felnőtt férfiéi lassabban, ezért mélyebb a hangja.",
+   "takeaways": [
+    "A hang a gégében, a hangszalagok rezgésével születik.",
+    "A feszesebb hangszalag magasabb hangot ad.",
+    "Kamaszkorban a fiúk hangja mélyül: ez a mutálás."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_b20_q1",
+     "question": "Hol vannak a hangszalagok?",
+     "options": [
+      "a nyelőcsőben",
+      "a tüdőben",
+      "a gégében",
+      "a szájpadláson"
+     ],
+     "answer": 2,
+     "explanation": "A hangszalagok a gégében, a légcső felső végén feszülnek."
+    },
+    {
+     "id": "bod_b20_q2",
+     "question": "Egy énekes egyre magasabb hangot énekel. Mi történik közben a hangszalagjaival?",
+     "options": [
+      "egyre jobban megfeszülnek",
+      "egyre jobban elernyednek",
+      "egyre messzebb kerülnek egymástól",
+      "teljesen abbahagyják a rezgést"
+     ],
+     "answer": 0,
+     "explanation": "Magas hangoknál az izmok jobban megfeszítik a hangszalagokat, ezért gyorsabban rezegnek."
+    }
+   ]
+  },
+  {
+   "id": "bod_r01",
+   "pack": 1,
+   "title": "Milyen gyors vagy? A reakcióidő",
+   "summary": "A reakcióidő az az idő, amely egy inger észlelése és a válaszmozdulat között eltelik; egy vonalzóval te is megmérheted.",
+   "everyday": "A futóversenyen a startpisztoly eldördül, de senki sem indul el abban a pillanatban: kell egy kis idő, amíg a hang eljut az agyhoz, az agy dönt, és a lábak megindulnak. Ez a reakcióidő.",
+   "explanation": "Amikor látsz vagy hallasz valamit, az érzékszerveid jelet küldenek az agyadnak, az agy feldolgozza, majd az idegeken át parancsot küld az izmoknak. Ez az út gyors, de nem azonnali: egy egészséges gyereknél vagy felnőttnél a látott jelre adott válasz körülbelül két tized másodperc. A reakcióidő gyakorlással javul, és fáradtan, álmosan lassabb. Ha közben más is leköti a figyelmedet, például a telefonod, a reakcióid sokkal lassabbak lesznek. Ezért nem szabad telefont nyomkodni, amikor átkelsz az úton.",
+   "example": "Mérd meg a vonalzós kísérlettel! Egy társad tartson függőlegesen egy 30 centiméteres vonalzót, a nulla legyen alul, éppen a hüvelykujjad és a mutatóujjad között. Szó nélkül elengedi, te pedig minél hamarabb elkapod. Ha körülbelül 20 centiméternél fogtad meg, a reakcióidőd nagyjából két tized másodperc volt; ha 10 centiméternél, akkor gyorsabb.",
+   "didYouKnow": "Hangra általában valamivel gyorsabban reagálunk, mint fényre, ezért a futóversenyeken a rajtot hangjellel adják.",
+   "takeaways": [
+    "A reakcióidő az inger és a válasz közötti idő.",
+    "Gyakorlással javul, fáradtan és figyelemelterelés mellett romlik.",
+    "Úton átkelve ne nyomkodd a telefont!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r01_q1",
+     "question": "Mit nevezünk reakcióidőnek?",
+     "options": [
+      "az inger észlelése és a válaszmozdulat közötti időt",
+      "azt, ameddig egy izom megfeszítve tud maradni",
+      "az alvás és az ébredés közötti időt",
+      "egy futóverseny teljes idejét"
+     ],
+     "answer": 0,
+     "explanation": "A reakcióidő az az idő, amíg az inger észlelésétől eljutunk a válaszmozdulatig."
+    },
+    {
+     "id": "bod_r01_q2",
+     "question": "A vonalzós kísérletben először 18, majd egy fárasztó nap estéjén 25 centiméternél kapod el a vonalzót. Mit mutat ez?",
+     "options": [
+      "este gyorsabb lett a reakcióidőd",
+      "a vonalzó este gyorsabban esett",
+      "a reakcióidő mindig pontosan ugyanannyi",
+      "fáradtan lassabb lett a reakcióidőd"
+     ],
+     "answer": 3,
+     "explanation": "Minél később kapod el a vonalzót, annál tovább esett, vagyis annál lassabb volt a reakciód; fáradtan lassabbak vagyunk."
+    }
+   ]
+  },
+  {
+   "id": "bod_r02",
+   "pack": 1,
+   "title": "Optikai csalódások: amikor az agy téved",
+   "summary": "Optikai csalódásról akkor beszélünk, amikor az agyunk mást lát, mint ami valójában a képen van.",
+   "everyday": "Talán láttál már olyan rajzot, amelyen két egyforma hosszú vonal közül az egyik mégis hosszabbnak tűnik. Vagy olyan képet, amely mozogni látszik, pedig egy egyszerű nyomtatott papír. Az ilyen képek megtréfálják a szemedet, pontosabban az agyadat.",
+   "explanation": "A látás nem csak a szem munkája: a szem képet vetít, de az agy értelmezi, mit látunk. Az agy gyorsan dolgozik, és tapasztalatai alapján kiegészíti, kitalálja a hiányzó részeket. Ez általában hasznos, de néha félrevezet. Ha egy vonal két végére befelé mutató nyílhegyeket rajzolunk, rövidebbnek látjuk, mint egy ugyanolyan hosszú vonalat kifelé mutató nyílhegyekkel. Ha sokáig nézünk egy színes képet, majd fehér falra pillantunk, egy rövid ideig az ellentétes színű utóképet látjuk. Az optikai csalódások segítenek a kutatóknak megérteni, hogyan dolgozik az agy.",
+   "example": "Próbáld ki az utóképet! Rajzolj egy élénkpiros kört egy fehér lapra, és nézd a közepét mozdulatlanul körülbelül 30 másodpercig. Aztán nézz gyorsan egy üres fehér lapra: egy halvány zöldeskék kört fogsz látni. A piros színt érzékelő sejtjeid elfáradtak, és rövid időre az ellentétes színt látod.",
+   "didYouKnow": "Egy híres rajzon egyszerre egy kacsa és egy nyúl is látható, attól függően, hogyan nézzük. Az agy egyszerre csak az egyiket tudja látni, a kettő között ugrál.",
+   "takeaways": [
+    "A látásban a szem és az agy együtt dolgozik.",
+    "Az agy kiegészíti a hiányzó részeket, ezért néha téved.",
+    "Sokáig nézett szín után ellentétes színű utóképet látunk."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r02_q1",
+     "question": "Mi okozza az optikai csalódásokat?",
+     "options": [
+      "a szemünk rossz, és szemüveg kell",
+      "a képek valóban mozognak",
+      "az agy tévesen értelmezi a látottakat",
+      "a papír minősége rossz"
+     ],
+     "answer": 2,
+     "explanation": "A szem képet vetít, de az agy értelmezi, és a tapasztalatai alapján néha félreérti a látottakat."
+    },
+    {
+     "id": "bod_r02_q2",
+     "question": "Fél percig egy piros kört nézel, aztán egy fehér falra. Mit fogsz rövid ideig látni?",
+     "options": [
+      "egy még pirosabb kört",
+      "egy fekete négyzetet",
+      "egy halvány zöldeskék kört",
+      "semmit, csak fehér falat"
+     ],
+     "answer": 2,
+     "explanation": "A piros színt érzékelő sejtek elfáradnak, ezért rövid ideig az ellentétes, zöldeskék színű utóképet látjuk."
+    }
+   ]
+  },
+  {
+   "id": "bod_r03",
+   "pack": 1,
+   "title": "Az alvás szakaszai és az álmok",
+   "summary": "Alvás közben több szakasz váltja egymást: van mély alvás, és van az álmodás szakasza, amikor a szemünk gyorsan mozog.",
+   "everyday": "Talán láttál már egy alvó kutyát, amelyiknek rángatózik a lába, és halkan vakkant. Úgy tűnik, mintha álmodna. Az emberek is minden éjjel álmodnak, még ha reggelre gyakran el is felejtik.",
+   "explanation": "Az alvás nem egyforma végig: körülbelül másfél órás ciklusokból áll, és egy éjszaka alatt több ilyen ciklus követi egymást. Elalvás után egyre mélyebbre süllyedünk; a mély alvásban a test pihen, javítja magát, és ilyenkor termelődik a legtöbb növekedési hormon is. Ezután jön az álmodás szakasza, amikor az agy nagyon aktív, a szemek a lehunyt szemhéj alatt gyorsan mozognak, a test izmai viszont elernyednek, hogy ne mozogjunk álmunkban. Az éjszaka vége felé egyre hosszabbak az álmodós szakaszok. Az alvás közben az agy rendezi a nap emlékeit.",
+   "example": "Számoljunk! Ha egy ciklus körülbelül 90 perc, vagyis másfél óra, és valaki 9 órát alszik, akkor 9 : 1,5 = 6 ciklus fér bele az éjszakájába. Ha valakit egy mély alvás közepén ébresztenek fel, kábának érzi magát; egy ciklus végén könnyebb felkelni.",
+   "didYouKnow": "Mindenki álmodik minden éjjel, de csak azokra az álmokra emlékszünk, amelyekből éppen felébredünk, vagy amelyeket ébredés után gyorsan felidézünk.",
+   "takeaways": [
+    "Az alvás kb. másfél órás ciklusokból áll.",
+    "Mély alvásban a test pihen és javítja magát.",
+    "Az álmodás szakaszában a szemek gyorsan mozognak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r03_q1",
+     "question": "Mi jellemző az álmodás szakaszára?",
+     "options": [
+      "a szív teljesen megáll",
+      "a szemek a szemhéj alatt gyorsan mozognak",
+      "a test ide-oda forog az ágyban",
+      "az agy teljesen kikapcsol"
+     ],
+     "answer": 1,
+     "explanation": "Az álmodás szakaszában az agy nagyon aktív, és a szemek a lehunyt szemhéj alatt gyorsan mozognak."
+    },
+    {
+     "id": "bod_r03_q2",
+     "question": "Egy alvási ciklus körülbelül 90 perc. Hány ciklus fér bele egy 7 és fél órás alvásba?",
+     "options": [
+      "3",
+      "7",
+      "9",
+      "5"
+     ],
+     "answer": 3,
+     "explanation": "7 és fél óra = 450 perc, és 450 : 90 = 5 ciklus."
+    }
+   ]
+  },
+  {
+   "id": "bod_r04",
+   "pack": 1,
+   "title": "Hogyan működik az emlékezet?",
+   "summary": "Az emlékezet rövid és hosszú távú részből áll; az ismétlés, a szünetekkel tanulás és az alvás segít, hogy az új tudás megmaradjon.",
+   "everyday": "Egy telefonszámot el tudsz ismételni, amíg beütöd, de pár perc múlva már nem emlékszel rá. A szorzótáblát viszont évek múlva is tudni fogod. Miért marad meg az egyik, és tűnik el a másik?",
+   "explanation": "A rövid távú emlékezet olyan, mint egy kis jegyzettömb: egyszerre csak néhány dolgot, körülbelül hét elemet tud megtartani, és azokat is csak rövid ideig. Ami fontos, vagy amit sokszor ismétlünk, az átkerül a hosszú távú emlékezetbe, amely olyan, mint egy hatalmas könyvtár. Az új tudás jobban megmarad, ha több napra elosztva, kis részletekben tanulunk, mintha egyszerre zsúfolnánk be. Segít, ha a tanultakat összekapcsoljuk azzal, amit már tudunk, ha elmondjuk valakinek, és ha képet, történetet kapcsolunk hozzá. Alvás közben az agy megerősíti a napközben tanultakat.",
+   "example": "Hogyan jegyezz meg egy hosszú számot? Próbáld meg a 7 0 6 2 5 1 9 4 számsort! Nyolc számjegyet nehéz egyben megtartani. Ha viszont csoportokra bontod: 70 62 51 94, máris csak négy elemet kell megjegyezned. Ezért írják a telefonszámokat is csoportokra bontva.",
+   "didYouKnow": "Arra, ami érzelmet kelt bennünk, sokkal jobban emlékszünk. Ezért marad meg évekig egy vidám születésnap vagy egy izgalmas kirándulás emléke.",
+   "takeaways": [
+    "A rövid távú emlékezet csak néhány dolgot tart meg, rövid ideig.",
+    "Ismétlés, több napra elosztott tanulás és alvás segít.",
+    "A csoportokra bontás megkönnyíti a megjegyzést."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r04_q1",
+     "question": "Körülbelül hány elemet tud egyszerre megtartani a rövid távú emlékezet?",
+     "options": [
+      "körülbelül hetet",
+      "körülbelül egyet",
+      "körülbelül százat",
+      "korlátlanul sokat"
+     ],
+     "answer": 0,
+     "explanation": "A rövid távú emlékezet egyszerre körülbelül hét elemet tud megtartani."
+    },
+    {
+     "id": "bod_r04_q2",
+     "question": "Jövő pénteken dolgozatot írsz. Melyik tanulási terv segít a legjobban, hogy megmaradjon a tudás?",
+     "options": [
+      "csütörtök éjjel mindent egyszerre, alvás nélkül",
+      "semmit, mert úgyis eszedbe jut",
+      "minden nap egy kicsit, és előtte jól kialudni magad",
+      "csak péntek reggel a buszon átfutni"
+     ],
+     "answer": 2,
+     "explanation": "A több napra elosztott, kis részletekben való tanulás és az alvás erősíti meg leginkább az emlékeket."
+    }
+   ]
+  },
+  {
+   "id": "bod_r05",
+   "pack": 1,
+   "title": "Jobbkezes vagy balkezes?",
+   "summary": "Az emberek többsége jobbkezes, körülbelül minden tizedik ember balkezes, és a kezesség mellett van ügyesebb lábunk és szemünk is.",
+   "everyday": "Az osztályban biztosan van valaki, aki bal kézzel ír, és ügyelni kell, hogy ne üljön jobbkezes padtárs mellett, mert összeütközik a könyökük. A balkezesség nem hiba, csak egy természetes különbség.",
+   "explanation": "Az emberek nagyjából kilenctizede jobbkezes, körülbelül egytizede balkezes, és kevesen vannak, akik mindkét kezüket egyformán ügyesen használják. Hogy valaki jobb- vagy balkezes lesz, abban szerepet játszanak a gének, de más tényezők is. Régen a balkezes gyerekeket sokszor átszoktatták a jobb kezükre, ma már tudjuk, hogy ez felesleges és káros lehet. A legtöbb embernek van ügyesebb lába is, amellyel rúgja a labdát, és erősebb szeme, amellyel például a távcsőbe néz. Augusztus 13. a balkezesek világnapja.",
+   "example": "Derítsd ki, melyik a domináns szemed! Formálj a két kezeddel egy kis ablakot, és nézz rajta át két szemmel egy távoli tárgyra, például egy kilincsre. Most csukd be a bal szemed: ha a kilincs a helyén maradt, a jobb szemed a domináns. Ha elugrott, csukd be inkább a jobbat, és nézd meg, a bal szemeddel a helyén marad-e.",
+   "didYouKnow": "Sok ollót, kávéscsészét és számítógépes egeret jobbkezeseknek terveztek, ezért ma már külön balkezes eszközöket is gyártanak.",
+   "takeaways": [
+    "Körülbelül minden tizedik ember balkezes.",
+    "Van ügyesebb lábunk és domináns szemünk is.",
+    "A balkezességet nem kell és nem szabad átszoktatni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r05_q1",
+     "question": "Körülbelül az emberek mekkora része balkezes?",
+     "options": [
+      "körülbelül a fele",
+      "körülbelül a negyede",
+      "körülbelül a század része",
+      "körülbelül a tizede"
+     ],
+     "answer": 3,
+     "explanation": "Az emberek nagyjából egytizede balkezes, kilenctizede jobbkezes."
+    },
+    {
+     "id": "bod_r05_q2",
+     "question": "Egy elsős kisfiú bal kézzel kezd írni. Mi a helyes hozzáállás?",
+     "options": [
+      "hagyni, hogy bal kézzel írjon, és jó helyre ültetni",
+      "rávenni, hogy mindenképp jobb kézzel írjon",
+      "megtiltani neki az írást, amíg át nem szokik",
+      "mindkét kezét felváltva használtatni vele"
+     ],
+     "answer": 0,
+     "explanation": "A balkezesség természetes; nem kell átszoktatni, csak segíteni, például bal oldali ülőhellyel."
+    }
+   ]
+  },
+  {
+   "id": "bod_r06",
+   "pack": 2,
+   "title": "Az ízületek, a test csuklópántjai",
+   "summary": "Az ízületek kapcsolják össze a csontokat, és az alakjuk határozza meg, merre tudunk mozogni.",
+   "everyday": "Próbáld ki: a könyöködet csak egy irányba tudod behajlítani, a válladdal viszont körbe is tudod forgatni a karodat. Miért mozog az egyik csak előre-hátra, a másik pedig szinte minden irányba?",
+   "explanation": "Ahol két csont mozgathatóan találkozik, ott ízület van. A csontvégeket sima, rugalmas porc borítja, és az ízületet egy tok zárja körbe, benne kevés síkosító folyadékkal, így a csontok súrlódás nélkül csúsznak egymáson. A gömbízületben a csont gömb alakú vége egy mélyedésben forog, ezért szinte minden irányba mozoghat: ilyen a váll és a csípő. A csuklóízület úgy működik, mint egy ajtó zsanérja, csak egy síkban hajlik: ilyen a könyök, a térd és az ujjak ízületei. A forgóízület elfordulást enged: ennek köszönhető, hogy a fejedet jobbra-balra tudod fordítani.",
+   "example": "Vizsgáld meg a saját ízületeidet! Forgasd körbe a karodat a vállból: teljes kört írsz le, ez a gömbízület. Hajlítsd be a mutatóujjad: csak egy irányba megy, ez a csuklóízület. Most fordítsd a fejed jobbra-balra, mintha nemet mondanál: ez a forgóízület munkája.",
+   "didYouKnow": "Ha ropogtatod az ujjaidat, a hangot az ízületi folyadékban hirtelen keletkező apró gázbuborék okozza, nem a csontok összeütődése.",
+   "takeaways": [
+    "Az ízületek mozgathatóan kapcsolják össze a csontokat.",
+    "Gömbízület: váll, csípő; csuklóízület: könyök, térd.",
+    "A porc és az ízületi folyadék teszi simává a mozgást."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r06_q1",
+     "question": "Melyik ízületünk gömbízület?",
+     "options": [
+      "a könyök",
+      "a váll",
+      "a térd",
+      "az ujjak ízületei"
+     ],
+     "answer": 1,
+     "explanation": "A vállban a felkarcsont gömb alakú vége egy mélyedésben forog, ezért szinte minden irányba mozoghat."
+    },
+    {
+     "id": "bod_r06_q2",
+     "question": "Egy robotkart építesz, amely csak egy síkban, ajtózsanérhoz hasonlóan hajlik. Melyik ízületünket utánozza?",
+     "options": [
+      "a vállat",
+      "a könyököt",
+      "a csípőt",
+      "a nyakcsigolyák forgóízületét"
+     ],
+     "answer": 1,
+     "explanation": "A könyök csuklóízület, amely egy ajtó zsanérjához hasonlóan csak egy síkban hajlik."
+    }
+   ]
+  },
+  {
+   "id": "bod_r07",
+   "pack": 2,
+   "title": "A gerinc és a helyes testtartás",
+   "summary": "A gerincoszlop tart, véd és mozgat; vigyázni kell rá helyes testtartással és jól beállított iskolatáskával.",
+   "everyday": "Ha egész nap görnyedve ülsz a pad fölött, este fájhat a hátad. Ha a nehéz táskát mindig csak az egyik válladon cipeled, egyik oldalra billensz. A gerincednek fontos, hogyan ülsz, és hogyan viszed a terheket.",
+   "explanation": "A gerincoszlop körülbelül 33 csigolyából áll, közöttük rugalmas porckorongok vannak, amelyek tompítják az ütéseket. Oldalról nézve a gerinc enyhén S alakú, kettős ívben hajlik, így rugóként működik, amikor járunk, futunk, ugrunk. A gerinc védi a benne futó gerincvelőt is. A helyes ülésnél a talpad a földön van, a hátad egyenes, és a képernyő vagy a könyv nem túl alacsonyan van. Az iskolatáskát mindkét pántján, a hátadra simulva hordd, és ne pakolj bele felesleges dolgokat. A hátizmok erősítése, a sok mozgás és az úszás jót tesz a gerincnek.",
+   "example": "Ellenőrizd az iskolatáskádat! Ha a táskát mindig csak egy vállon viszed, a tested egyik oldala folyamatosan erőlködik, és a gerinced elhajlik. Állítsd be a pántokat úgy, hogy a táska a hátadra simuljon, és az alja ne lógjon a derekad alá. A nehezebb könyveket tedd a hátadhoz legközelebb.",
+   "didYouKnow": "Reggel egy kicsit magasabbak vagyunk, mint este, mert napközben a porckorongok kicsit összenyomódnak, éjszaka, fekve pedig visszanyerik a formájukat.",
+   "takeaways": [
+    "A gerinc kb. 33 csigolyából áll, S alakú.",
+    "A porckorongok tompítják az ütéseket.",
+    "A táskát mindkét pántján, a hátadra simulva hordd!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r07_q1",
+     "question": "Miért enyhén S alakú oldalról nézve a gerincünk?",
+     "options": [
+      "mert a csigolyák rosszul nőttek össze",
+      "mert a sok üléstől meghajlik",
+      "mert így könnyebb lehajolni a földre",
+      "mert így rugóként tompítja a járás és ugrás ütéseit"
+     ],
+     "answer": 3,
+     "explanation": "Az S alakú kettős ív rugóként működik, és tompítja a mozgás közben érő ütéseket."
+    },
+    {
+     "id": "bod_r07_q2",
+     "question": "Egy diák a nehéz iskolatáskáját mindig csak a jobb vállán viszi. Mi lehet ennek a következménye?",
+     "options": [
+      "a jobb karja gyorsabban nő",
+      "erősebb lesz a gerince, mint a többieké",
+      "a gerince oldalra hajlik, és fájhat a háta",
+      "semmi, mert a gerinc nem érzi a terhet"
+     ],
+     "answer": 2,
+     "explanation": "Az egyoldalú teher miatt a test egyik oldala folyamatosan erőlködik, és a gerinc elhajlik."
+    }
+   ]
+  },
+  {
+   "id": "bod_r08",
+   "pack": 2,
+   "title": "Csonttörés és gyógyulás",
+   "summary": "A csont élő szövet, és ha eltörik, néhány hét alatt újra össze tud forrni, ha nyugalomban tartják.",
+   "everyday": "Talán az osztályodban is volt már valaki, aki gipszben jött iskolába, és a társai aláírták a gipszét. Néhány hét múlva levették, és a karja ugyanolyan erős lett, mint előtte. Hogyan forr össze egy eltört csont?",
+   "explanation": "A csontban erek és sejtek vannak, ezért élő szövet, amely képes gyógyulni. Törés után a törés helyén vérömleny keletkezik, majd a csontképző sejtek először puha, később egyre keményebb új csontszövetet, úgynevezett csontheget építenek, amely összeköti a darabokat. Ahhoz, hogy a csont jó helyzetben forrjon össze, a törött végeket mozdulatlanul kell tartani: erre való a gipsz vagy a sín. A törést az orvos röntgenfelvétellel vizsgálja meg. A gyerekek csontja hajlékonyabb és gyorsabban gyógyul, mint a felnőtteké, egy egyszerű törés általában néhány hét alatt összeforr.",
+   "example": "Miért nem szabad mozgatni a törött csontot? Képzeld el, hogy két deszkát ragasztóval szeretnél összeilleszteni. Ha a ragasztó száradása közben folyamatosan mozgatod őket, nem fognak összeragadni, vagy ferdén száradnak meg. A csont is így van: a gipsz biztosítja, hogy a darabok a helyükön forrjanak össze.",
+   "didYouKnow": "A gyerekeknél gyakori a zöldgallytörés: a hajlékony csont csak az egyik oldalán reped meg, mint amikor egy friss, zöld ágat próbálsz eltörni.",
+   "takeaways": [
+    "A csont élő szövet, képes összeforrni.",
+    "A gipsz mozdulatlanul tartja a törött csontot.",
+    "A gyerekek csontja gyorsabban gyógyul."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r08_q1",
+     "question": "Miért teszik gipszbe a törött kart?",
+     "options": [
+      "hogy melegen tartsa a sérült kart",
+      "hogy mozdulatlanul tartsa a csontot, amíg összeforr",
+      "hogy a csont gyorsabban nőjön hosszúságban",
+      "hogy a fájdalmat teljesen megszüntesse"
+     ],
+     "answer": 1,
+     "explanation": "A gipsz mozdulatlanul tartja a törött végeket, így azok jó helyzetben forrnak össze."
+    },
+    {
+     "id": "bod_r08_q2",
+     "question": "Egy kisfiú elesett, és a karja nagyon fáj, megdagadt, nem tudja mozgatni. Mi a helyes teendő?",
+     "options": [
+      "erősen megmasszírozni, hogy elmúljon a fájdalom",
+      "nem mozgatni a kart, és orvoshoz vinni röntgenre",
+      "megmozgatni, hogy kiderüljön, eltört-e",
+      "várni pár hetet, hátha magától rendbe jön"
+     ],
+     "answer": 1,
+     "explanation": "Csonttörés gyanújánál a sérült testrészt nem szabad mozgatni, és orvosnak kell megvizsgálnia, röntgennel."
+    }
+   ]
+  },
+  {
+   "id": "bod_r09",
+   "pack": 2,
+   "title": "Erős csontok egy életre",
+   "summary": "Az erős csontokhoz kalcium, D-vitamin és sok mozgás kell, és gyerekkorban rakjuk le az alapjait.",
+   "everyday": "A csontjaid most, gyerekkorban gyűjtik a legtöbb ásványi anyagot, mint egy takarékpersely. Amit most megtakarítasz, az egész életedben veled marad.",
+   "explanation": "A csontok keménységét főleg a kalcium adja. Sok kalcium van a tejben, a joghurtban, a sajtban, a mákban, a szezámmagban és egyes zöld zöldségekben. A D-vitamin segíti, hogy a kalcium felszívódjon; ennek nagy része a bőrünkben készül napfény hatására. A csontok a mozgástól is erősödnek: futás, ugrálás, labdázás közben a csontokat érő terhelés jelzi nekik, hogy erősödniük kell. A csontok egészen a fiatal felnőttkorig gyűjtik az ásványi anyagokat, ezért gyerekkorban a legfontosabb vigyázni rájuk.",
+   "example": "Nézzünk meg egy csontbarát napot! Reggelire joghurt müzlivel, uzsonnára sajtos szendvics, ebédre mákos tészta. Délután egy óra szabadtéri játék a napsütésben, ugróiskolával, kötélugrással. Így kalcium, D-vitamin és mozgás is jut a csontjaidnak.",
+   "didYouKnow": "Az űrhajósok csontjai a súlytalanságban gyengülnek, mert nem kell tartaniuk a testet. Ezért edzenek naponta az űrállomáson is.",
+   "takeaways": [
+    "A csontok keménységét a kalcium adja.",
+    "A D-vitamin napfény hatására a bőrben készül.",
+    "A futás és az ugrálás erősíti a csontokat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "bod_r09_q1",
+     "question": "Melyik vitamin segíti a kalcium felszívódását, és a bőrben napfény hatására készül?",
+     "options": [
+      "a C-vitamin",
+      "az A-vitamin",
+      "a D-vitamin",
+      "a B-vitamin"
+     ],
+     "answer": 2,
+     "explanation": "A D-vitamin segíti a kalcium felszívódását, nagy része napfény hatására a bőrünkben keletkezik."
+    },
+    {
+     "id": "bod_r09_q2",
+     "question": "Melyik délutáni program erősíti leginkább a csontokat?",
+     "options": [
+      "tévénézés a kanapén",
+      "számítógépes játék a szobában",
+      "kötélugrás és labdázás a szabadban",
+      "délutáni alvás a sötétben"
+     ],
+     "answer": 2,
+     "explanation": "Az ugrálás és a labdázás terheli a csontokat, ettől erősödnek, a napfény pedig D-vitamint ad."
+    }
+   ]
+  },
+  {
+   "id": "bod_r10",
+   "pack": 2,
+   "title": "Az izomláz",
+   "summary": "Az izomláz a szokatlan vagy erős mozgás utáni izomfájdalom, amely néhány nap alatt magától elmúlik.",
+   "everyday": "Egy hosszú kirándulás vagy egy új sport első edzése után másnap reggel alig tudsz lemenni a lépcsőn, mert sajog a combod. Ez az izomláz, és nem ok az aggodalomra.",
+   "explanation": "Ha az izmok szokatlanul erős vagy új fajta munkát végeznek, például sokat mennek lefelé a lejtőn, az izomrostokban apró sérülések keletkeznek. A test ezeket kijavítja, és ez a javítás okozza a fájdalmat és a merevséget, amely általában a mozgás után fél-két nappal a legerősebb. A gyógyulás során az izom erősebb lesz, és legközelebb ugyanaz a mozgás már nem okoz izomlázat. Régen azt hitték, hogy az izomlázat az izmokban felgyűlt sav okozza, de a kutatások szerint nem ez az oka. Segít a könnyű mozgás, például séta vagy úszás, és a pihenés.",
+   "example": "Hogyan előzheted meg? Ha új sportba kezdesz, ne az első nap akarj a legtöbbet: az első héten csak rövid edzéseket csinálj, a következő héten egy kicsit hosszabbakat. Így az izmaid fokozatosan szoknak hozzá a terheléshez. Ha mégis izomlázad lesz, egy könnyű séta jobban segít, mint egész nap mozdulatlanul feküdni.",
+   "didYouKnow": "A lefelé gyaloglás több izomlázat okoz, mint a felfelé menet, mert lejtőn az izmok megnyúlva fékeznek, és ez jobban megterheli őket.",
+   "takeaways": [
+    "Az izomláz szokatlan, erős mozgás után jelentkezik.",
+    "Az izomrostok apró sérüléseinek javítása okozza.",
+    "Fokozatos edzés és könnyű mozgás segít."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r10_q1",
+     "question": "Mi okozza az izomlázat a kutatások szerint?",
+     "options": [
+      "az izmokba került víz",
+      "a csontok elmozdulása",
+      "az izomrostok apró sérüléseinek javítása",
+      "egy fertőzés az izmokban"
+     ],
+     "answer": 2,
+     "explanation": "A szokatlan terheléstől az izomrostokban apró sérülések keletkeznek, ezek javítása okozza a fájdalmat."
+    },
+    {
+     "id": "bod_r10_q2",
+     "question": "Egy hosszú hegyi túra után másnap sajog a combod. Mi segít a leginkább?",
+     "options": [
+      "könnyű séta vagy úszás, és pihenés",
+      "még hosszabb, nehéz túra azonnal",
+      "egész nap mozdulatlanul fekvés",
+      "a combod erős ütögetése"
+     ],
+     "answer": 0,
+     "explanation": "A könnyű mozgás és a pihenés segíti a gyógyulást, a túlerőltetés vagy a teljes mozdulatlanság nem."
+    }
+   ]
+  },
+  {
+   "id": "bod_r11",
+   "pack": 3,
+   "title": "A máj, a test vegyi gyára",
+   "summary": "A máj a legnagyobb belső szervünk, amely több száz feladatot lát el: méregtelenít, tápanyagot raktároz, és epét termel.",
+   "everyday": "A tested egész nap dolgozik azon, hogy a megevett ételből hasznos anyagokat készítsen, és megszabaduljon a feleslegtől. Ennek a munkának a központja egy nagy, vörösesbarna szerv a hasad jobb felső részén: a máj.",
+   "explanation": "A máj a hasüreg jobb felső részén, a bordák alatt helyezkedik el; egy felnőttben körülbelül másfél kilogramm. A vékonybélből felszívódott tápanyagok a vérrel először a májba jutnak. A máj átalakítja és raktározza őket: cukrot tárol, amelyből szükség esetén energiát ad, és vitaminokat is elraktároz. Méregtelenít, vagyis a vérbe került káros anyagokat ártalmatlanná teszi. Epét is termel, amely a zsírok emésztését segíti; az epe az epehólyagban gyűlik össze. A máj különleges képessége, hogy ha egy része megsérül vagy eltávolítják, a maradék vissza tud nőni.",
+   "example": "Kövessük egy uzsonna útját! A kenyérből és gyümölcsből cukor szívódik fel a bélből, és a vérrel a májba jut. Ami most nem kell, azt a máj elraktározza. Délután, amikor focizol, és az izmaidnak energia kell, a máj a raktárából cukrot enged a vérbe. Így nem fogy el az erőd, még ha órák óta nem is ettél.",
+   "didYouKnow": "A máj több száz különféle feladatot lát el, ezért a test legsokoldalúbb szervének is nevezik.",
+   "takeaways": [
+    "A máj a legnagyobb belső szervünk.",
+    "Raktároz, méregtelenít, és epét termel.",
+    "Egy része képes visszanőni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r11_q1",
+     "question": "Mi a máj egyik fontos feladata?",
+     "options": [
+      "a hangok érzékelése",
+      "a vér pumpálása az erekben",
+      "a káros anyagok ártalmatlanná tétele",
+      "a levegő beszívása"
+     ],
+     "answer": 2,
+     "explanation": "A máj méregtelenít, raktároz és epét termel, a vért a szív pumpálja."
+    },
+    {
+     "id": "bod_r11_q2",
+     "question": "Délután focizol, pedig már órák óta nem ettél, mégsem fogy el az energiád. Melyik szerv segít ebben?",
+     "options": [
+      "a tüdő, amely cukrot lélegez be",
+      "a vese, amely energiát gyárt a vízből",
+      "a gyomor, amely órákig emészti az ebédet",
+      "a máj, amely cukrot enged a raktárából"
+     ],
+     "answer": 3,
+     "explanation": "A máj elraktározza a cukrot, és amikor az izmoknak energia kell, a vérbe engedi."
+    }
+   ]
+  },
+  {
+   "id": "bod_r12",
+   "pack": 3,
+   "title": "A vércsoportok és a véradás",
+   "summary": "Az emberek vére négy fő vércsoportba sorolható, és vérátömlesztéskor fontos, hogy a vércsoportok összeillenek.",
+   "everyday": "Egy kórházi sorozatban az orvos sürgősen vért kér egy sérültnek, és megkérdezi: milyen vércsoportú? Mert nem mindegy, kinek a vére kerül a beteg ereibe.",
+   "explanation": "A vörösvértestek felszínén különféle jelölők vannak, ezek határozzák meg a vércsoportot. A négy fő vércsoport az A, a B, az AB és a 0, emellett mindenki vagy Rh-pozitív, vagy Rh-negatív. A vércsoportokat Landsteiner Károly osztrák orvos fedezte fel 1901-ben, ezért később Nobel-díjat kapott. Ha valaki nem illő vércsoportú vért kapna, a szervezete megtámadná az idegen vörösvértesteket, ami veszélyes. A 0 Rh-negatív vér szinte mindenkinek adható, ezért vészhelyzetben gyakran ezt használják. Magyarországon a 18. életévüket betöltött egészséges felnőttek adhatnak vért, és ezzel életeket mentenek.",
+   "example": "Hogyan illenek össze a vércsoportok? Egy A vércsoportú beteg kaphat A és 0 vércsoportú vért, mert ezekben nincs olyan jelölő, amely idegen lenne neki. B vércsoportú vért viszont nem kaphat, mert a teste a B jelölőt idegennek ismerné fel. Az AB vércsoportú beteg mindegyik csoportból kaphat, ezért a legszerencsésebb befogadó.",
+   "didYouKnow": "Az egyik leggyakoribb vércsoport Magyarországon az A Rh-pozitív, a legritkábbak közé az AB Rh-negatív tartozik.",
+   "takeaways": [
+    "Négy fő vércsoport: A, B, AB, 0.",
+    "Landsteiner Károly fedezte fel 1901-ben.",
+    "A véradók életeket mentenek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r12_q1",
+     "question": "Ki fedezte fel a vércsoportokat?",
+     "options": [
+      "Semmelweis Ignác",
+      "Szent-Györgyi Albert",
+      "Louis Pasteur",
+      "Landsteiner Károly"
+     ],
+     "answer": 3,
+     "explanation": "A vércsoportokat Landsteiner Károly fedezte fel 1901-ben, ezért Nobel-díjat kapott."
+    },
+    {
+     "id": "bod_r12_q2",
+     "question": "Egy B vércsoportú betegnek vér kell. Melyik vércsoportú vért adhatják neki biztonsággal?",
+     "options": [
+      "csak A vércsoportút",
+      "csak AB vércsoportút",
+      "B vagy 0 vércsoportút",
+      "bármelyiket, mindegy"
+     ],
+     "answer": 2,
+     "explanation": "A B vércsoportú beteg B és 0 vércsoportú vért kaphat, mert ezekben nincs számára idegen jelölő."
+    }
+   ]
+  },
+  {
+   "id": "bod_r13",
+   "pack": 3,
+   "title": "Hogyan gyógyul be egy seb?",
+   "summary": "Egy seb gyógyulásakor először a vér megalvad, aztán a test megtisztítja a sebet, végül új szövet nő a helyén.",
+   "everyday": "Egy horzsolás a térdeden néhány nap alatt pörkös lesz, aztán egyszer csak leesik a var, és alatta rózsaszín, új bőr van. Közben a tested egy egész javítóbrigádot vetett be.",
+   "explanation": "A sebgyógyulásnak több szakasza van. Először a vérlemezkék és az alvadás elállítják a vérzést, és var képződik, amely védőtetőként takarja a sebet. Utána a seb környéke kicsit megpirosodik, megduzzad és meleg lesz: ilyenkor a fehérvérsejtek eltakarítják a kórokozókat és a sérült sejteket. Ezután a seb alján új szövet és új erek nőnek, a széleiről pedig az új bőrsejtek lassan befedik a sebet. Végül a var magától leválik. A nagyobb sebek helyén heg maradhat. A sebet tisztán kell tartani, és a vart nem szabad lepiszkálni, mert így a seb újra megnyílik, és bekerülhetnek a kórokozók.",
+   "example": "Mi történik, ha lepiszkálod a vart? A var alatt az új bőr még vékony és sérülékeny. Ha a vart idő előtt letéped, a seb újra vérezni kezd, a javítás elölről kezdődik, és nagyobb eséllyel marad heg. Ezért jobb türelmesen kivárni, amíg a var magától leesik.",
+   "didYouKnow": "A száj belsejében a sebek általában sokkal gyorsabban gyógyulnak, mint a bőrön, például egy véletlen harapás a nyelven pár nap alatt rendbe jön.",
+   "takeaways": [
+    "Először alvadás és var, majd tisztítás, végül új szövet.",
+    "A pirosság és a duzzanat a védekezés része.",
+    "A vart ne piszkáld le!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r13_q1",
+     "question": "Mi a var feladata egy sebben?",
+     "options": [
+      "ő maga lesz az új bőr",
+      "elszívja a vért a sebből",
+      "hűti a sérült bőrt",
+      "védőtetőként takarja a gyógyuló sebet"
+     ],
+     "answer": 3,
+     "explanation": "A var a megalvadt vérből képződik, és védi a sebet, amíg alatta új bőr nő."
+    },
+    {
+     "id": "bod_r13_q2",
+     "question": "A térdeden lévő horzsolásra var került, és viszket. Mi a legjobb, amit tehetsz?",
+     "options": [
+      "lepiszkálni, hogy gyorsabban gyógyuljon",
+      "sóval bedörzsölni, hogy ne viszkessen",
+      "hagyni, hogy a var magától leváljon",
+      "erősen megvakarni, hogy ne fájjon"
+     ],
+     "answer": 2,
+     "explanation": "A var alatt még vékony az új bőr; ha lepiszkálod, a seb újra megnyílik."
+    }
+   ]
+  },
+  {
+   "id": "bod_r14",
+   "pack": 3,
+   "title": "A hormonok, a test hírvivői",
+   "summary": "A hormonok a vérrel szállított vegyi hírvivők, amelyeket mirigyek termelnek, és amelyek a növekedést, az alvást és sok más folyamatot irányítanak.",
+   "everyday": "Este, amikor besötétedik, egyre álmosabb leszel. Ha megijedsz, hevesen ver a szíved. Ha sokat alszol és jól eszel, lassan nősz. Mindezek mögött apró vegyi üzenetek, hormonok állnak.",
+   "explanation": "A hormonokat a test különböző mirigyei termelik, és a vérbe bocsátják, amely elszállítja őket oda, ahol hatniuk kell. Az agyalapi mirigy, egy borsónyi mirigy az agy alján, többek között a növekedési hormont termeli. A hasnyálmirigy inzulint termel, amely segít a sejteknek felvenni a vérből a cukrot. A mellékvese ijedtség vagy izgalom esetén adrenalint bocsát ki, amely felkészíti a testet a gyors cselekvésre. A tobozmirigy sötétben melatonint termel, ez jelzi a testnek, hogy ideje aludni. A hormonok lassabban, de tartósabban hatnak, mint az idegek villámgyors jelei.",
+   "example": "Miért nehezebb elaludni, ha lefekvés előtt erős fényű képernyőt nézel? A melatonin akkor termelődik, amikor sötét van. Ha a szemedet este sok fény éri, a tested azt hiszi, még nappal van, kevesebb melatonin készül, és később leszel álmos.",
+   "didYouKnow": "Az inzulin felfedezése után, az 1920-as években, a cukorbetegek, akiknek a teste nem termel elég inzulint, injekcióban kaphatták meg, és ez sok millió ember életét mentette meg.",
+   "takeaways": [
+    "A hormonok a vérrel szállított vegyi hírvivők.",
+    "Növekedési hormon, inzulin, adrenalin, melatonin.",
+    "Sötétben melatonin készül, ez álmosít el."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r14_q1",
+     "question": "Melyik hormon termelődik sötétben, és jelzi a testnek, hogy ideje aludni?",
+     "options": [
+      "a melatonin",
+      "az adrenalin",
+      "az inzulin",
+      "a növekedési hormon"
+     ],
+     "answer": 0,
+     "explanation": "A melatonint a tobozmirigy sötétben termeli, és ez álmosít el."
+    },
+    {
+     "id": "bod_r14_q2",
+     "question": "Egy hirtelen ijedtségnél hevesen kezd verni a szíved, és szaporán veszed a levegőt. Melyik hormon hatása ez?",
+     "options": [
+      "a melatoniné",
+      "az adrenaliné",
+      "az inzuliné",
+      "a növekedési hormoné"
+     ],
+     "answer": 1,
+     "explanation": "Ijedtségkor a mellékvese adrenalint bocsát ki, amely felkészíti a testet a gyors cselekvésre."
+    }
+   ]
+  },
+  {
+   "id": "bod_r15",
+   "pack": 3,
+   "title": "Izgulás és a test",
+   "summary": "Izgalom vagy félelem esetén a test készenlétbe kapcsol: gyorsabban ver a szív, szaporább a légzés, és pillangókat érzünk a gyomrunkban.",
+   "everyday": "Egy fellépés előtt a színpad mögött állsz: izzad a tenyered, remeg a lábad, a szíved a torkodban dobog, és a gyomrodban mintha pillangók repkednének. Miért csinálja ezt a tested, ha nem is fut el semmi elől?",
+   "explanation": "Régen az ember őseinek veszély esetén egy pillanat alatt kellett dönteniük: harcolnak vagy elmenekülnek. A test erre egy gyors készenléti válasszal készült fel, és ez ma is működik. Ijedtség vagy izgalom esetén adrenalin kerül a vérbe: a szív gyorsabban ver, hogy több vér jusson az izmokba, a légzés szaporább lesz, a pupillák kitágulnak, a tenyér izzad. Az emésztés ilyenkor háttérbe szorul, ezért érzünk furcsa szorítást vagy pillangókat a gyomrunkban. Ez a válasz egy dolgozat vagy egy fellépés előtt is beindul, pedig ott nem kell elfutni. Ha tudjuk, mi történik, könnyebb megnyugodni: a lassú, mély kilégzés segít visszakapcsolni a testet nyugalmi állapotba.",
+   "example": "Mit tehetsz egy fellépés előtt? Emlékeztesd magad: a dobogó szív és a remegés csak azt jelenti, hogy a tested készenlétben van, hogy jól teljesíts. Lélegezz be lassan az orrodon, és fújd ki még lassabban a szádon, mintha egy gyertyát fújnál el nagyon óvatosan. Néhány ilyen lélegzet után a szíved is lelassul.",
+   "didYouKnow": "Egy kis izgalom a teljesítménynek is jót tesz: éberebbé tesz, és jobban figyelsz. Csak a túl nagy izgalom zavarja a gondolkodást.",
+   "takeaways": [
+    "Izgalomkor adrenalin kerül a vérbe.",
+    "Gyorsabb szívverés, szapora légzés, izzadó tenyér.",
+    "A lassú kilégzés segít megnyugodni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r15_q1",
+     "question": "Miért érzünk izgalomkor pillangókat a gyomrunkban?",
+     "options": [
+      "mert túl sokat ettünk előtte",
+      "mert az emésztés ilyenkor háttérbe szorul",
+      "mert a gyomorban valódi pillangók vannak",
+      "mert a gyomor ilyenkor hidegebb lesz"
+     ],
+     "answer": 1,
+     "explanation": "Izgalomkor a test a gyors cselekvésre készül, az emésztés háttérbe szorul, ezért érzünk furcsa szorítást."
+    },
+    {
+     "id": "bod_r15_q2",
+     "question": "Egy versmondó verseny előtt hevesen ver a szíved. Mi segíthet a legjobban megnyugodni?",
+     "options": [
+      "néhány lassú, mély lélegzet, hosszú kilégzéssel",
+      "gyorsan futni néhány kört az épület körül",
+      "egy nagy pohár cukros üdítőt meginni",
+      "hangosan kiabálni a folyosón"
+     ],
+     "answer": 0,
+     "explanation": "A lassú, mély légzés, különösen a hosszú kilégzés, segít visszakapcsolni a testet nyugalmi állapotba."
+    }
+   ]
+  },
+  {
+   "id": "bod_r16",
+   "pack": 4,
+   "title": "Rövidlátás, távollátás és a szemüveg",
+   "summary": "Rövidlátásnál a távoli, távollátásnál a közeli dolgok homályosak, és mindkettő szemüveggel vagy kontaktlencsével javítható.",
+   "everyday": "Az osztályban valaki hunyorogva próbálja kibetűzni a táblát, egy nagymama pedig messzire eltartja magától az újságot, hogy elolvashassa. Mindkettőjüknek más a gondja, és mindkettőn segíthet egy jó szemüveg.",
+   "explanation": "Az éles látáshoz a fénysugaraknak pontosan az ideghártyán kell találkozniuk. Rövidlátásnál a kép az ideghártya előtt áll össze, ezért a közeli dolgokat élesen látjuk, a távoliakat homályosan; ezt szóró lencsével javítják. Távollátásnál a kép az ideghártya mögé esne, ezért a közeli dolgok homályosak; ezt gyűjtőlencsével javítják. Idősebb korban a szemlencse kevésbé rugalmas, ezért sokaknak olvasószemüveg kell. A szemorvos betűtáblával vizsgálja meg, mennyire éles a látásunk. A kutatások szerint a sok szabadban töltött idő csökkenti annak esélyét, hogy egy gyerek rövidlátóvá váljon.",
+   "example": "Hogyan veszed észre, ha rosszul látsz? Ha a táblán lévő írást csak hunyorogva tudod elolvasni, vagy közelebb kell ülnöd, ha estére fáj a fejed, vagy ha a könyvet nagyon közel kell tartanod a szemedhez, szólj a szüleidnek. A szemorvos egyszerű vizsgálattal kideríti, kell-e szemüveg.",
+   "didYouKnow": "A hunyorgás valóban segít egy kicsit élesebben látni, mert a szűk résen át érkező fény kevésbé szóródik. Ezért hunyorognak azok, akik rosszul látnak, de ez nem helyettesíti a szemüveget.",
+   "takeaways": [
+    "Rövidlátás: a távoli dolgok homályosak.",
+    "Távollátás: a közeli dolgok homályosak.",
+    "A szabadban töltött idő jót tesz a szemnek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r16_q1",
+     "question": "Mi a rövidlátás?",
+     "options": [
+      "a közeli dolgok homályosak, a távoliak élesek",
+      "a távoli dolgok homályosak, a közeliek élesek",
+      "semmit sem lát az ember sötétben",
+      "az ember nem látja a színeket"
+     ],
+     "answer": 1,
+     "explanation": "Rövidlátásnál a kép az ideghártya előtt áll össze, ezért a távoli dolgok homályosak."
+    },
+    {
+     "id": "bod_r16_q2",
+     "question": "Egy osztálytársad csak hunyorogva tudja elolvasni a táblán lévő írást. Mit tanácsolsz neki?",
+     "options": [
+      "üljön a terem leghátsó padjába",
+      "hunyorogjon még erősebben",
+      "ne nézzen soha a táblára",
+      "szóljon a szüleinek, és menjen el szemorvoshoz"
+     ],
+     "answer": 3,
+     "explanation": "A hunyorgás arra utalhat, hogy rosszul lát; a szemorvos megvizsgálja, és ha kell, szemüveget ír fel."
+    }
+   ]
+  },
+  {
+   "id": "bod_r17",
+   "pack": 4,
+   "title": "Színlátás és színtévesztés",
+   "summary": "A szemünkben háromféle színérzékelő sejt van; ha valamelyik másképp működik, az ember egyes színeket nehezen különböztet meg.",
+   "everyday": "Előfordul, hogy valaki nem látja a különbséget egy piros és egy zöld ceruza között, pedig a szeme egyébként éles. Nem figyelmetlenség: ő színtévesztő.",
+   "explanation": "Az ideghártyán kétféle fényérzékelő sejt van. A pálcikák a gyenge fényben dolgoznak, de színeket nem látnak, ezért szürkületben minden szürkésnek tűnik. A csapok erős fényben működnek, és háromfélék: a vörös, a zöld és a kék fényre a legérzékenyebbek. A három csapfajta jelzéseiből az agy keveri ki az összes színt, ahogy egy képernyő is három alapszínből állít elő minden árnyalatot. Ha valamelyik csapfajta másképp működik, az ember színtévesztő: leggyakrabban a vöröset és a zöldet keveri össze. A színtévesztés öröklődik, és a fiúknál sokkal gyakoribb, mint a lányoknál.",
+   "example": "Hogyan vizsgálják a színlátást? A szemorvos egy olyan könyvet mutat, amelyben sok apró, színes pöttyből álló körök vannak. Egyes pöttyök egy számot rajzolnak ki, amelyet a jól látó ember könnyen elolvas, a színtévesztő viszont nem lát, vagy más számot lát benne.",
+   "didYouKnow": "A közlekedési lámpán a piros mindig felül, a zöld alul van, így a színtévesztők a lámpa helyzetéből is tudják, mit jelez.",
+   "takeaways": [
+    "A pálcikák félhomályban, a csapok színekben látnak.",
+    "Háromféle csap: vörös, zöld, kék.",
+    "A színtévesztés a fiúknál gyakoribb."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r17_q1",
+     "question": "Melyik sejtek felelősek a színlátásért?",
+     "options": [
+      "a pálcikák",
+      "a csapok",
+      "a fehérvérsejtek",
+      "az idegsejtek a fülben"
+     ],
+     "answer": 1,
+     "explanation": "A színeket a háromféle csap érzékeli, a pálcikák a gyenge fényben dolgoznak, színek nélkül."
+    },
+    {
+     "id": "bod_r17_q2",
+     "question": "Miért tűnik szürkületben minden szürkésnek a kertben?",
+     "options": [
+      "mert este a virágok elszürkülnek",
+      "mert a levegő este szürke",
+      "mert gyenge fényben a színt nem látó pálcikák dolgoznak",
+      "mert este a csapok erősebben működnek"
+     ],
+     "answer": 2,
+     "explanation": "Gyenge fényben főleg a pálcikák dolgoznak, ezek pedig nem érzékelik a színeket."
+    }
+   ]
+  },
+  {
+   "id": "bod_r18",
+   "pack": 4,
+   "title": "Szemed és a képernyő",
+   "summary": "A hosszú képernyőnézés fárasztja a szemet, de egyszerű szokásokkal, például a 20-20-20 szabállyal kímélheted.",
+   "everyday": "Ha egy filmet vagy videót nézel, vagy sokáig játszol a tableten, a szemed este fáradt, száraz és égő lehet. A szemednek is szüksége van szünetekre, ahogy a lábadnak egy hosszú séta után.",
+   "explanation": "Ha közelre nézünk, a szem apró izmai megfeszülnek, hogy élesre állítsák a képet, és ha ez órákig tart, elfáradnak. Képernyőnézés közben ráadásul sokkal ritkábban pislogunk, ezért a szem kiszárad, és égő érzés jelentkezhet. Segít a 20-20-20 szabály: minden 20 perc képernyőzés után nézz legalább 20 másodpercig valamire, ami körülbelül 6 méterre van tőled, például ki az ablakon. Fontos, hogy a képernyő ne legyen túl közel, a szoba ne legyen sötét, és időnként tudatosan pislogj. A szabadban töltött idő is pihenteti a szemet.",
+   "example": "Tervezz egy képernyőbarát délutánt! Ha egy órát tanulsz a számítógépen, az 3 · 20 perc. Minden 20 perc után nézz ki az ablakon 20 másodpercig, és pislogj néhányat. Így egy óra alatt háromszor pihenteted a szemed, és este sem lesz annyira fáradt.",
+   "didYouKnow": "A pislogás egy pillanatra minden alkalommal benedvesíti és megtisztítja a szem felszínét, mint egy ablaktörlő.",
+   "takeaways": [
+    "Képernyőzéskor ritkábban pislogunk, ezért szárad a szem.",
+    "20 percenként nézz 20 másodpercig messzire.",
+    "A szabadban töltött idő pihenteti a szemet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r18_q1",
+     "question": "Mit jelent a 20-20-20 szabály?",
+     "options": [
+      "20 percenként 20 másodpercig nézz messzire",
+      "naponta 20 órát nézhetsz képernyőt",
+      "20 centiméterről nézd a képernyőt",
+      "20 évesen kell először szemorvoshoz menni"
+     ],
+     "answer": 0,
+     "explanation": "Minden 20 perc képernyőzés után nézz legalább 20 másodpercig egy kb. 6 méterre lévő dologra."
+    },
+    {
+     "id": "bod_r18_q2",
+     "question": "Egy hosszú filmezés után égő, száraz a szemed. Mi lehet az egyik oka?",
+     "options": [
+      "túl sokat pislogtál a film alatt",
+      "képernyőnézés közben ritkábban pislogtál",
+      "a film színei megfestették a szemed",
+      "a hangos zene kiszárította a szemed"
+     ],
+     "answer": 1,
+     "explanation": "Képernyőnézés közben sokkal ritkábban pislogunk, ezért a szem felszíne kiszárad."
+    }
+   ]
+  },
+  {
+   "id": "bod_r19",
+   "pack": 4,
+   "title": "A haj és a köröm",
+   "summary": "A haj és a köröm keratinból áll, folyamatosan nő, és a látható része már élettelen, ezért nem fáj, amikor levágjuk.",
+   "everyday": "Ha levágod a körmödet vagy a fodrásznál levágják a hajadat, egyáltalán nem fáj. Ha viszont valaki meghúzza a hajadat, az nagyon is fáj. Hogyan lehet ez?",
+   "explanation": "A haj és a köröm keratin nevű kemény fehérjéből áll, ugyanabból, mint az állatok szőre, tolla, szarva és karma. Mindkettő a bőrben lévő gyökérből, illetve körömágyból nő, ahol élő, osztódó sejtek vannak. A kinőtt rész azonban már elhalt sejtekből áll, ezért nincs benne ideg, és nem fáj a vágás. A haj meghúzása azért fáj, mert a hajhagyma körül sok ideg van. A haj havonta körülbelül 1 centimétert nő, a kézköröm havonta nagyjából 3 millimétert. Naponta természetes módon 50–100 hajszálat is elveszíthetünk, de helyettük újak nőnek.",
+   "example": "Számoljunk! Ha a hajad havonta 1 centimétert nő, egy év alatt 12 centimétert. Ha most a vállad fölött 20 centiméterrel ér véget, és a derekadig szeretnéd növeszteni, ami még további 40 centiméter, akkor 40 : 12 ≈ 3,3, vagyis több mint három évig kell növesztened.",
+   "didYouKnow": "A körmök nyáron általában gyorsabban nőnek, mint télen, és az ügyesebb kezed körmei is egy kicsit gyorsabban.",
+   "takeaways": [
+    "A haj és a köröm keratinból áll.",
+    "A kinőtt rész élettelen, ezért nem fáj a vágás.",
+    "A haj havonta kb. 1 cm-t nő."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r19_q1",
+     "question": "Miért nem fáj, amikor levágják a hajadat?",
+     "options": [
+      "mert a haj gyorsan visszanő",
+      "mert a kinőtt része élettelen, nincs benne ideg",
+      "mert a fodrász óvatos",
+      "mert a haj vízből van"
+     ],
+     "answer": 1,
+     "explanation": "A haj kinőtt része elhalt sejtekből áll, nincs benne ideg, ezért nem fáj a vágás."
+    },
+    {
+     "id": "bod_r19_q2",
+     "question": "Melyik anyagból áll a hajunk és a körmünk is?",
+     "options": [
+      "kalciumból",
+      "zsírból",
+      "porcból",
+      "keratinból"
+     ],
+     "answer": 3,
+     "explanation": "A haj és a köröm is keratin nevű kemény fehérjéből áll, akárcsak az állatok szőre és karma."
+    }
+   ]
+  },
+  {
+   "id": "bod_r20",
+   "pack": 4,
+   "title": "Tüsszentés, köhögés, ásítás",
+   "summary": "A tüsszentés, a köhögés és az ásítás önkéntelen reflexek, amelyek tisztítják a légutakat, vagy friss levegőhöz juttatnak.",
+   "everyday": "Egy poros padláson kotorászva hirtelen tüsszentened kell. Egy unalmas előadáson valaki ásít, és pár másodperc múlva te is. Ezeket a dolgokat nem te döntöd el: a tested önmagától csinálja.",
+   "explanation": "A tüsszentés az orr tisztító reflexe: ha por, pollen vagy kórokozó ingerli az orr nyálkahártyáját, a tüdőből hirtelen, nagy erővel tör ki a levegő az orron és a szájon át. A köhögés a légcső és a tüdő tisztítója: kilöki a félrenyelt falatot, a nyálkát és a port. Tüsszentéskor és köhögéskor apró cseppek repülnek szét, amelyekben kórokozók is lehetnek, ezért a könyökhajlatunkba vagy zsebkendőbe tüsszentsünk és köhögjünk. Az ásítás okát a kutatók még ma is vizsgálják; az egyik magyarázat szerint az agy hűtésében és az éberség fokozásában segít.",
+   "example": "Miért a könyöködbe tüsszents, és ne a tenyeredbe? Ha a tenyeredbe tüsszentesz, a kórokozók a kezedre kerülnek, és onnan a kilincsre, a ceruzára, a barátod kezére. A könyökhajlatoddal ritkán érsz meg bármit, így ott nem tudnak továbbterjedni.",
+   "didYouKnow": "Az ásítás ragályos: ha látjuk vagy halljuk, hogy valaki ásít, sokszor mi is ásítani kezdünk, sőt néha már attól is, ha olvasunk róla.",
+   "takeaways": [
+    "A tüsszentés az orrot, a köhögés a légutakat tisztítja.",
+    "A könyökhajlatodba tüsszents és köhögj!",
+    "Az ásítás ragályos."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r20_q1",
+     "question": "Mi a köhögés feladata?",
+     "options": [
+      "felmelegíti a torkot",
+      "kitisztítja a légcsövet és a tüdőt",
+      "erősíti a hangszalagokat",
+      "segíti az emésztést"
+     ],
+     "answer": 1,
+     "explanation": "A köhögés kilöki a légutakból a félrenyelt falatot, a nyálkát és a port."
+    },
+    {
+     "id": "bod_r20_q2",
+     "question": "Az órán tüsszentened kell, és nincs nálad zsebkendő. Mit teszel?",
+     "options": [
+      "a könyökhajlatodba tüsszentesz",
+      "a tenyeredbe tüsszentesz",
+      "a padtársad felé fordulsz",
+      "visszatartod, amíg ki nem csengetnek"
+     ],
+     "answer": 0,
+     "explanation": "A könyökhajlatba tüsszentve a kórokozók nem kerülnek a kezedre, és nem terjednek tovább."
+    }
+   ]
+  },
+  {
+   "id": "bod_r21",
+   "pack": 5,
+   "title": "A nyál és a nyelés",
+   "summary": "A nyál megnedvesíti és bontani kezdi az ételt, nyeléskor pedig egy kis fedő gondoskodik arról, hogy a falat ne a légcsőbe menjen.",
+   "everyday": "Ha a kedvenc ételedre gondolsz, vagy friss kalács illatát érzed, összefut a nyál a szádban. Ez nem véletlen: a tested már készül az evésre.",
+   "explanation": "A szájban több nyálmirigy termeli a nyálat, naponta körülbelül egy liternyit. A nyál megnedvesíti a falatot, hogy könnyen lenyelhető legyen, és egy anyag segítségével már a szájban bontani kezdi a keményítőt. A nyál a szájat is tisztítja és védi. Nyeléskor a nyelv hátratolja a falatot, és a gége bejáratát egy kis porcos fedő, a gégefedő zárja le, így a falat a nyelőcsőbe megy, nem a légcsőbe. Ha evés közben beszélünk vagy nevetünk, a gégefedő nem zár időben, és félrenyelünk: ilyenkor a köhögés kilöki a falatot.",
+   "example": "Miért ne beszélj teli szájjal? Beszédhez és nevetéshez levegő kell, ezért a gége bejárata nyitva van. Ha közben nyelni próbálsz, a falat vagy egy korty ital a nyitott légcső felé indulhat. Ilyenkor félrenyelsz, és erős köhögés tör rád, amíg a tested ki nem löki.",
+   "didYouKnow": "Ha nagyon izgulsz, kiszáradhat a szád, mert az izgalom alatt a test kevesebb nyálat termel.",
+   "takeaways": [
+    "Naponta kb. egy liter nyál termelődik.",
+    "A nyál megnedvesíti és bontani kezdi a falatot.",
+    "Nyeléskor a gégefedő zárja le a légcsövet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r21_q1",
+     "question": "Mi akadályozza meg nyeléskor, hogy a falat a légcsőbe kerüljön?",
+     "options": [
+      "a fogak, amelyek összezáródnak",
+      "a nyelv hegye, amely felemelkedik",
+      "a gégefedő, amely lezárja a gége bejáratát",
+      "az orr, amely bezárul"
+     ],
+     "answer": 2,
+     "explanation": "Nyeléskor a gégefedő lezárja a gége bejáratát, így a falat a nyelőcsőbe megy."
+    },
+    {
+     "id": "bod_r21_q2",
+     "question": "Ebéd közben nevetsz, és hirtelen erős köhögés tör rád. Mi történt?",
+     "options": [
+      "megfáztál ebéd közben",
+      "túl sós volt az étel",
+      "félrenyeltél, mert nevetés közben nyitva volt a légcső",
+      "a nyálad elfogyott"
+     ],
+     "answer": 2,
+     "explanation": "Nevetés közben a gége bejárata nyitva van, ezért a falat a légcső felé indulhat, és a köhögés kilöki."
+    }
+   ]
+  },
+  {
+   "id": "bod_r22",
+   "pack": 5,
+   "title": "Éhség és jóllakottság",
+   "summary": "Az éhség és a jóllakottság a test jelzései arról, mikor van szüksége ételre, és mikor kapott eleget.",
+   "everyday": "Délelőtt a negyedik óra vége felé korog a gyomrod, és egyre nehezebben figyelsz. Ebéd után viszont jóllakottan, elégedetten mész vissza az osztályba. A tested pontosan jelzi, mire van szüksége.",
+   "explanation": "Ha a gyomor és a belek egy ideje üresek, a test jelzéseket küld az agynak: ilyenkor érezzük az éhséget. A gyomorkorgás a gyomor és a belek izmainak mozgása, amely üres gyomornál hallhatóbb. Evés közben a gyomor megtelik és kitágul, a tápanyagok a vérbe jutnak, és a test jelez, hogy elég volt: ez a jóllakottság. A jóllakottság jelzése azonban csak körülbelül húsz perc alatt ér el az agyba. Ezért jó, ha lassan, nyugodtan eszünk, és figyelünk a testünk jelzéseire. Ha nagyon éhesek vagyunk, nehezebben figyelünk, ingerlékenyebbek is lehetünk.",
+   "example": "Mit jelent a húsz perc? Ha valaki öt perc alatt bekapja az ebédjét, a jóllakottság jelzése még meg sem érkezett az agyába, ezért úgy érezheti, még ehetne. Ha ugyanezt az ebédet nyugodtan, beszélgetve, húsz perc alatt eszi meg, időben megérzi, hogy elég volt.",
+   "didYouKnow": "A gyomorkorgás nem csak éhesen történik: a belek mindig mozognak, csak teli hasnál a táplálék tompítja a hangot.",
+   "takeaways": [
+    "Az éhség a test jelzése, hogy enni kell.",
+    "A jóllakottság jelzése kb. húsz perc alatt ér az agyba.",
+    "Egyél lassan, és figyelj a tested jelzéseire!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r22_q1",
+     "question": "Körülbelül mennyi idő alatt ér el a jóllakottság jelzése az agyba?",
+     "options": [
+      "körülbelül húsz perc alatt",
+      "azonnal, az első falatnál",
+      "körülbelül két óra alatt",
+      "csak másnap reggelre"
+     ],
+     "answer": 0,
+     "explanation": "A jóllakottság jelzése körülbelül húsz perc alatt ér el az agyba, ezért érdemes lassan enni."
+    },
+    {
+     "id": "bod_r22_q2",
+     "question": "Mi okozza a gyomorkorgást?",
+     "options": [
+      "egy kis állat a hasunkban",
+      "a szív dobogása a gyomor mellett",
+      "a gyomor és a belek izmainak mozgása",
+      "a tüdőből lecsúszó levegő"
+     ],
+     "answer": 2,
+     "explanation": "A korgást a gyomor és a belek mozgása okozza, üres gyomornál ez hallhatóbb."
+    }
+   ]
+  },
+  {
+   "id": "bod_r23",
+   "pack": 5,
+   "title": "A bélbaktériumok, a láthatatlan segítők",
+   "summary": "A beleinkben rengeteg hasznos baktérium él, amelyek segítenek megemészteni a táplálékot, és védik a testünket.",
+   "everyday": "Ha baktériumra gondolsz, valószínűleg betegség jut eszedbe. Pedig a beledben élő baktériumok nagy része a barátod: velük együtt emészted meg az ebédedet.",
+   "explanation": "A vastagbélben sok ezer milliárd baktérium él, sokféle fajból. Ezek a baktériumok lebontják azokat a növényi rostokat, amelyeket mi magunk nem tudunk megemészteni, és közben a test számára hasznos anyagokat készítenek, köztük egyes vitaminokat. A sok hasznos baktérium a kórokozóknak sem hagy helyet, így véd a fertőzésektől. A bélbaktériumok a rostban gazdag ételeket szeretik: zöldséget, gyümölcsöt, teljes kiőrlésű gabonát, babot, lencsét. Az antibiotikum a rossz baktériumok mellett a jókat is elpusztíthatja, ezért csak orvosi utasításra szabad szedni.",
+   "example": "Hogyan etesd a bélbaktériumaidat? Egy almában, egy marék dióban vagy egy tál lencsefőzelékben sok rost van. A rostot te nem emészted meg, de a bélbaktériumaid igen, és közben neked is hasznos anyagokat termelnek. A joghurt és a kefir élő, hasznos baktériumokat is tartalmaz.",
+   "didYouKnow": "A bélbaktériumok együttes tömege egy felnőttben nagyjából néhány száz gramm, és több bennük a különféle gén, mint az emberi sejtekben.",
+   "takeaways": [
+    "A vastagbélben rengeteg hasznos baktérium él.",
+    "Lebontják a rostokat, és vitaminokat készítenek.",
+    "A rostos ételek táplálják őket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "bod_r23_q1",
+     "question": "Mit csinálnak a beleinkben élő hasznos baktériumok?",
+     "options": [
+      "megeszik a vörösvértesteket",
+      "betegséget okoznak minden nap",
+      "lebontják a rostokat, és hasznos anyagokat készítenek",
+      "elzárják a beleket a tápláléktól"
+     ],
+     "answer": 2,
+     "explanation": "A bélbaktériumok lebontják a számunkra emészthetetlen rostokat, és közben hasznos anyagokat, például vitaminokat termelnek."
+    },
+    {
+     "id": "bod_r23_q2",
+     "question": "Melyik ételt szeretik leginkább a bélbaktériumaid?",
+     "options": [
+      "a cukros üdítőt",
+      "a sima ásványvizet",
+      "a rostban gazdag lencsefőzeléket",
+      "a sós chipset"
+     ],
+     "answer": 2,
+     "explanation": "A bélbaktériumok a rostokban gazdag ételekből élnek, például a lencséből, a zöldségekből és a gyümölcsökből."
+    }
+   ]
+  },
+  {
+   "id": "bod_r24",
+   "pack": 5,
+   "title": "A vitaminok",
+   "summary": "A vitaminok kis mennyiségben is nélkülözhetetlen anyagok, amelyeket főleg változatos táplálkozással kapunk meg.",
+   "everyday": "Télen a szüleid talán gyakrabban tesznek az asztalra citrusféléket, paprikát, savanyú káposztát. Azért, hogy elegendő vitaminhoz juss akkor is, amikor kevesebb a friss gyümölcs és zöldség.",
+   "explanation": "A vitaminok olyan anyagok, amelyekből csak kevés kell, de nélkülük a test nem működik rendesen. Az A-vitamin a látáshoz és a bőrhöz kell, sok van belőle a sárgarépában, a sütőtökben. A B-vitaminok az idegrendszert és az energiatermelést segítik, a gabonákban, a tojásban, a húsban vannak. A C-vitamin az immunrendszert és a sebgyógyulást segíti, sok van a paprikában, a citrusfélékben, a savanyú káposztában. A D-vitamin a csontokhoz kell, és a napfényen készül a bőrünkben. Ha valaki változatosan eszik, általában minden vitaminhoz hozzájut.",
+   "example": "Mi történt a régi tengerészekkel? Hónapokig tartó hajóutakon friss gyümölcs és zöldség nélkül sokan megbetegedtek: vérzett az ínyük, lassan gyógyultak a sebeik. Ez a skorbut volt, a C-vitamin hiánya. Amikor rájöttek, hogy a citrom és a savanyú káposzta megelőzi, a hajókra is vittek belőle.",
+   "didYouKnow": "A vitamin szó a latin élet szóból ered, mert az első kutatók észrevették, hogy ezek az anyagok az élethez nélkülözhetetlenek.",
+   "takeaways": [
+    "A vitaminokból kevés kell, de nélkülözhetetlenek.",
+    "A, B, C, D: mindegyiknek más a feladata.",
+    "Változatos étrenddel minden vitamin megvan."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r24_q1",
+     "question": "Melyik vitamin hiánya okozta a régi tengerészek skorbutját?",
+     "options": [
+      "a C-vitaminé",
+      "a D-vitaminé",
+      "az A-vitaminé",
+      "a B-vitaminé"
+     ],
+     "answer": 0,
+     "explanation": "A skorbut a C-vitamin hiánya miatt alakult ki, amikor a hajókon hónapokig nem volt friss gyümölcs és zöldség."
+    },
+    {
+     "id": "bod_r24_q2",
+     "question": "Télen kevés a friss gyümölcs. Melyik hagyományos magyar étel segíthet C-vitamint pótolni?",
+     "options": [
+      "a fehér kenyér",
+      "a savanyú káposzta",
+      "a sós keksz",
+      "a cukros szörp"
+     ],
+     "answer": 1,
+     "explanation": "A savanyú káposzta sok C-vitamint tartalmaz, ezért télen is jó vitaminforrás."
+    }
+   ]
+  },
+  {
+   "id": "bod_r25",
+   "pack": 5,
+   "title": "Ásványi anyagok: vas, kalcium, jód",
+   "summary": "Az ásványi anyagok, például a vas, a kalcium és a jód, kis mennyiségben is fontos építőelemei és segítői a testnek.",
+   "everyday": "Talán hallottad már, hogy a sóba jódot kevernek, vagy hogy a tej jó a csontoknak. Ezek a hétköznapi ételek ásványi anyagokat adnak a testednek, amelyek nélkül nem lehetnél egészséges.",
+   "explanation": "A vas a vörösvértestek oxigénszállító festékanyagának része: ha kevés van belőle, fáradékonyak, sápadtak lehetünk. Vas van a húsban, a tojásban, a babban, a lencsében és a zöld leveles zöldségekben. A kalcium a csontok és a fogak fő építőanyaga, a tejtermékekben, a mákban és a szezámban van sok. A jód a pajzsmirigy működéséhez kell, amely a nyakban helyezkedik el, és a növekedést és az anyagcserét segíti; Magyarországon ezért a konyhasót jóddal dúsítják. A fogkrémekben lévő fluorid a fogzománcot erősíti. Ezekből az anyagokból is csak kis mennyiség kell, de rendszeresen.",
+   "example": "Hogyan segíti a C-vitamin a vas felvételét? A növényekben lévő vasat a test nehezebben veszi fel. Ha a lencsefőzelék mellé egy kis paprikát vagy egy pohár narancslevet fogyasztasz, a bennük lévő C-vitamin segít a vasnak bejutni a vérbe. Így a két tápanyag együtt jobban dolgozik.",
+   "didYouKnow": "A pajzsmirigy nevét az alakjáról kapta: úgy fekszik a gége előtt, mint egy kis pajzs.",
+   "takeaways": [
+    "Vas: a vér oxigénszállításához kell.",
+    "Kalcium: a csontok és fogak építőanyaga.",
+    "Jód: a pajzsmirigy működéséhez kell, ezért jódozzák a sót."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r25_q1",
+     "question": "Melyik ásványi anyag szükséges a pajzsmirigy működéséhez, és ezért keverik a konyhasóba?",
+     "options": [
+      "a jód",
+      "a vas",
+      "a kalcium",
+      "a fluorid"
+     ],
+     "answer": 0,
+     "explanation": "A jód a pajzsmirigy működéséhez kell, Magyarországon ezért jódozzák a konyhasót."
+    },
+    {
+     "id": "bod_r25_q2",
+     "question": "Lencsefőzeléket eszel. Mit igyál vagy egyél mellé, hogy jobban felszívódjon belőle a vas?",
+     "options": [
+      "egy nagy pohár cukros kakaót",
+      "sok sós kekszet",
+      "C-vitaminban gazdag paprikát vagy narancslevet",
+      "semmit, mert az segít a legjobban"
+     ],
+     "answer": 2,
+     "explanation": "A C-vitamin segíti a növényi vas felszívódását, ezért jó párosítás a paprika vagy a narancslé."
+    }
+   ]
+  },
+  {
+   "id": "bod_r26",
+   "pack": 6,
+   "title": "A láz és a lázmérő",
+   "summary": "A láz a test védekezésének része: a megemelt hőmérséklet segít legyőzni a kórokozókat.",
+   "everyday": "Ha beteg vagy, és kipirult, forró az arcod, anya vagy apa elővesz egy lázmérőt. Ha 38 fokot mutat, az már láz. De miért melegszik fel ennyire a test?",
+   "explanation": "Egészséges emberben a testhőmérséklet körülbelül 36 és 37 fok között van, és napközben kicsit ingadozik. Fertőzés esetén az agy a testhőmérsékletet magasabbra állítja, mint egy termosztátot: ez a láz. A magasabb hőmérséklet nehezíti a kórokozók szaporodását, és gyorsítja a védekező sejtek munkáját. A láz elején sokszor fázunk és borzongunk, mert a test az új, magasabb értékre próbál felmelegedni. Lázas betegnek pihennie és sokat innia kell, mert izzadva sok vizet veszít. Ha a láz nagyon magas, sokáig tart, vagy a beteg nagyon rosszul van, orvoshoz kell fordulni.",
+   "example": "Hogyan mérd a lázat? A digitális lázmérőt a hónaljadba vagy a nyelved alá kell tenni, és meg kell várni, amíg sípol. Ha 37,5 fokot mutat, az hőemelkedés, ha 38 fok vagy több, akkor láz. Mérés előtt ne igyál forró teát vagy hideg vizet, mert ez megzavarja a nyelv alatti mérést.",
+   "didYouKnow": "A régi higanyos lázmérőket ma már nem használják, mert ha eltörnek, a kifolyó higany mérgező. A digitális lázmérő biztonságosabb.",
+   "takeaways": [
+    "A normál testhőmérséklet kb. 36–37 fok.",
+    "A láz a kórokozók elleni védekezés része.",
+    "Lázasan pihenj, és igyál sokat!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r26_q1",
+     "question": "Hány foktól beszélünk általában lázról?",
+     "options": [
+      "35 foktól",
+      "36,5 foktól",
+      "38 foktól",
+      "42 foktól"
+     ],
+     "answer": 2,
+     "explanation": "38 fok vagy a fölött beszélünk lázról, a 37 és 38 közötti érték hőemelkedés."
+    },
+    {
+     "id": "bod_r26_q2",
+     "question": "Lázas vagy, és a láz elején fázol, borzongsz, pedig forró a homlokod. Mi ennek az oka?",
+     "options": [
+      "a lázmérő rosszul mér",
+      "a szoba túl hideg",
+      "a test ilyenkor lehűl",
+      "a test a magasabbra állított hőmérsékletre melegíti magát"
+     ],
+     "answer": 3,
+     "explanation": "Láz kezdetén az agy magasabbra állítja a hőmérsékletet, és a test borzongással próbál felmelegedni."
+    }
+   ]
+  },
+  {
+   "id": "bod_r27",
+   "pack": 6,
+   "title": "Megfázás vagy influenza?",
+   "summary": "A megfázást és az influenzát is vírusok okozzák, de az influenza hirtelen kezdődik, és sokkal erősebb tünetekkel jár.",
+   "everyday": "Télen az osztályban egyszerre többen hiányoznak: valaki csak náthás, és pár nap múlva visszajön, valaki viszont egy hétig magas lázzal fekszik otthon. Mi a különbség?",
+   "explanation": "A megfázás, vagyis a nátha, lassan kezdődik: folyik az orrunk, tüsszögünk, kaparja a torkunkat, és legfeljebb hőemelkedésünk van. Néhány nap alatt általában magától elmúlik. Az influenzát az influenzavírus okozza, és hirtelen tör ránk: magas láz, erős fejfájás, izom- és végtagfájdalom, nagy gyengeség, és köhögés jellemzi. Az influenza kimerítőbb, és tovább tart. Mindkettő ellen a pihenés, a sok folyadék és a kórokozók terjedésének megakadályozása segít, az antibiotikum egyik ellen sem hat. Az influenza ellen minden évben új védőoltás készül, mert a vírus változik.",
+   "example": "Hasonlítsuk össze két beteg tüneteit! Annának két napja folyik az orra, tüsszög, kicsit kapar a torka, de játszani van kedve: ez valószínűleg megfázás. Bence tegnap még jól volt, ma hirtelen 39 fokos láza lett, fáj mindene, és fel sem tud kelni: ez inkább influenza, neki orvoshoz kell mennie.",
+   "didYouKnow": "A megfázást a vírusok több száz különféle fajtája okozhatja, ezért lehet egy télen többször is náthás valaki.",
+   "takeaways": [
+    "A megfázás lassan kezdődik, enyhébb.",
+    "Az influenza hirtelen kezdődik, magas lázzal, izomfájdalommal.",
+    "Az influenza ellen évente új oltás készül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r27_q1",
+     "question": "Melyik tünet jellemző inkább az influenzára, mint a megfázásra?",
+     "options": [
+      "enyhe orrfolyás és tüsszögés",
+      "egy kis kaparás a torokban",
+      "hirtelen kezdődő magas láz és izomfájdalom",
+      "semmilyen tünet nincs"
+     ],
+     "answer": 2,
+     "explanation": "Az influenza hirtelen tör ránk, magas lázzal, izom- és végtagfájdalommal, a megfázás enyhébb."
+    },
+    {
+     "id": "bod_r27_q2",
+     "question": "Miért kell az influenza elleni védőoltást minden évben újra beadni?",
+     "options": [
+      "mert az oltás egy év után kiürül a vérből",
+      "mert a vírus évről évre változik",
+      "mert az influenza csak nyáron fertőz",
+      "mert az oltás csak egy napig hat"
+     ],
+     "answer": 1,
+     "explanation": "Az influenzavírus folyamatosan változik, ezért minden évre új, hozzá igazított oltás készül."
+    }
+   ]
+  },
+  {
+   "id": "bod_r28",
+   "pack": 6,
+   "title": "Az allergia",
+   "summary": "Allergiánál az immunrendszer egy ártalmatlan anyagot, például virágport vagy port, veszélyesnek hisz, és túl erősen védekezik ellene.",
+   "everyday": "Augusztus végén sok ember szeme könnyezik, folyik az orra, és folyamatosan tüsszög, pedig nem is beteg. Allergiás, valószínűleg a parlagfű virágporára.",
+   "explanation": "Az immunrendszer feladata, hogy megvédjen a kórokozóktól. Allergiánál azonban tévesen egy ártalmatlan anyagot, például virágport, házipor-atkát, macskaszőrt vagy egy ételt is ellenségnek tekint, és erős védekezésbe kezd. Ennek tünetei lehetnek a tüsszögés, az orrfolyás, a szemviszketés, a bőrkiütés vagy a köhögés. Magyarországon az egyik legtöbb gondot okozó növény a parlagfű, amely nyár végén virágzik, és rengeteg virágport szór. Az allergiát az orvos vizsgálatokkal tudja kideríteni, és gyógyszert is adhat. Ritkán súlyos allergiás reakció is előfordul, például ha arc vagy torok megdagad, nehéz a légzés: ilyenkor azonnal a 112-t kell hívni.",
+   "example": "Miért segít a parlagfű kigyomlálása? Egyetlen parlagfű növény rengeteg virágport termel, amelyet a szél kilométerekre elvisz. Ha a parlagfüvet még virágzás előtt kitépik, kevesebb virágpor kerül a levegőbe, és az allergiásoknak könnyebb lesz a nyár vége. Ezért a telektulajdonosoknak kötelező irtaniuk.",
+   "didYouKnow": "A pollenjelentés, amelyet a híradók időjárás-jelentése után is hallhatsz, megmutatja, mely növények virágpora van éppen nagy mennyiségben a levegőben.",
+   "takeaways": [
+    "Allergiánál az immunrendszer egy ártalmatlan anyag ellen védekezik.",
+    "Tünetek: tüsszögés, orrfolyás, szemviszketés, kiütés.",
+    "Súlyos allergiás reakciónál azonnal hívd a 112-t!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r28_q1",
+     "question": "Mi történik allergia esetén a testben?",
+     "options": [
+      "egy vírus megfertőzi az orrot",
+      "a csontok meggyengülnek",
+      "a szív lassabban kezd verni",
+      "az immunrendszer egy ártalmatlan anyag ellen is védekezik"
+     ],
+     "answer": 3,
+     "explanation": "Allergiánál az immunrendszer tévesen ártalmatlan anyagot, például virágport tekint ellenségnek."
+    },
+    {
+     "id": "bod_r28_q2",
+     "question": "Egy gyerek darázscsípés után nehezen kezd lélegezni, és megdagad az arca. Mi a teendő?",
+     "options": [
+      "várni, hátha magától elmúlik",
+      "hideg vizet itatni vele, és lefektetni",
+      "azonnal hívni a 112-t",
+      "egy krémmel bekenni, és hazaküldeni"
+     ],
+     "answer": 2,
+     "explanation": "A légzési nehézség és az arc duzzanata súlyos allergiás reakcióra utal, azonnal segítséget kell hívni."
+    }
+   ]
+  },
+  {
+   "id": "bod_r29",
+   "pack": 6,
+   "title": "Szúnyog és kullancs",
+   "summary": "A szúnyogcsípés legtöbbször csak viszket, a kullancsot viszont gyorsan és helyesen kell eltávolítani, mert betegséget terjeszthet.",
+   "everyday": "Egy nyári esti grillezés után a lábadon csupa viszkető szúnyogcsípés van. Egy erdei túra után pedig a szüleid gondosan átnéznek, nincs-e rajtad kullancs. Mindkettőnek megvan az oka.",
+   "explanation": "Csak a nőstény szúnyogok csípnek, mert a petéik fejlődéséhez vérre van szükségük. A csípéskor a bőrbe juttatott nyáltól viszket és dagad meg a csípés helye; vakarni nem érdemes, mert csak rosszabb lesz, a hűtés segít. A kullancs az erdőkben, réteken a fűszálakon várakozik, és ráakad az arra járókra, majd a bőrbe fúrja magát. A kullancsok betegségeket, például Lyme-kórt és agyvelőgyulladást is terjeszthetnek, ezért minél előbb el kell távolítani őket. Túra után mindig át kell nézni a testet, különösen a hajlatokat, a hajas fejbőrt és a fülek mögötti részt.",
+   "example": "Hogyan távolítsd el a kullancsot? Kérj meg egy felnőttet, hogy egy kullancseltávolító csipesszel vagy hegyes csipesszel fogja meg a kullancsot a bőrhöz minél közelebb, és egyenletesen, egyenesen húzza ki, csavargatás és nyomkodás nélkül. Ne kend be olajjal, vajjal vagy krémmel. Utána fertőtlenítsd a helyét, és figyeld, nem pirosodik-e körülötte a bőr: ha igen, menjetek orvoshoz.",
+   "didYouKnow": "A kullancs okozta agyvelőgyulladás ellen védőoltás is van, amelyet sokan beadatnak, akik sokat járnak az erdőben.",
+   "takeaways": [
+    "Csak a nőstény szúnyog csíp, a petéihez kell a vér.",
+    "Túra után nézd át a testedet kullancs után kutatva.",
+    "A kullancsot csipesszel, egyenesen húzzák ki, olaj nélkül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r29_q1",
+     "question": "Miért csípnek csak a nőstény szúnyogok?",
+     "options": [
+      "mert a petéik fejlődéséhez vérre van szükségük",
+      "mert a hímeknek nincs szájuk",
+      "mert a hímek csak nappal repülnek",
+      "mert a nőstények nagyobbak és éhesebbek"
+     ],
+     "answer": 0,
+     "explanation": "A nőstény szúnyogoknak a peték fejlődéséhez kell a vér, a hímek növényi nedvekkel táplálkoznak."
+    },
+    {
+     "id": "bod_r29_q2",
+     "question": "Túra után a térdhajlatodban egy kullancsot találtok. Mi a helyes megoldás?",
+     "options": [
+      "olajjal bekenitek, és megvárjátok, hogy kimásszon",
+      "ujjal összenyomjátok, és ott hagyjátok",
+      "egy felnőtt csipesszel, egyenesen kihúzza",
+      "forró vízzel leöntitek a helyét"
+     ],
+     "answer": 2,
+     "explanation": "A kullancsot csipesszel, a bőrhöz közel megfogva, egyenesen kell kihúzni, olaj és nyomkodás nélkül."
+    }
+   ]
+  },
+  {
+   "id": "bod_r30",
+   "pack": 6,
+   "title": "Hogyan véd a védőoltás?",
+   "summary": "A védőoltás megtanítja az immunrendszert egy kórokozó felismerésére, így ha a valódi kórokozó támad, a test gyorsan legyőzi.",
+   "everyday": "Talán emlékszel, amikor az iskolaorvos beoltott, és egy kicsit csípett a tű. Ez a pillanatnyi kellemetlenség évekig tartó védelmet adhat egy súlyos betegség ellen.",
+   "explanation": "Az immunrendszer megjegyzi azokat a kórokozókat, amelyekkel már találkozott, és legközelebb sokkal gyorsabban védekezik ellenük. A védőoltás ezt használja ki: legyengített vagy elpusztított kórokozót, vagy annak egy ártalmatlan darabját juttatja a testbe. Az immunrendszer ezt felismeri, és emlékező sejteket hoz létre, anélkül, hogy valódi betegség alakulna ki. Ha később a valódi kórokozó támad, a test azonnal felismeri, és legyőzi, mielőtt megbetegítene. Ha egy közösségben sokan be vannak oltva, a kórokozó nem tud terjedni, így azok is védve vannak, akiket valamilyen okból nem lehet beoltani.",
+   "example": "Miért véd mindenkit, ha sokan be vannak oltva? Képzeld el, hogy egy beteg gyerek tíz osztálytársával találkozik. Ha mind a tíz be van oltva, a kórokozó nem tud továbbterjedni, és a járvány ott megáll. Ha senki sincs beoltva, mindegyikük megbetegedhet, és ők is továbbadhatják másoknak.",
+   "didYouKnow": "A himlő nevű súlyos betegséget a világméretű oltási programoknak köszönhetően teljesen legyőzték: 1980 óta hivatalosan nincs a Földön.",
+   "takeaways": [
+    "Az immunrendszer emlékszik a kórokozókra.",
+    "Az oltás betegség nélkül tanítja meg a testet a védekezésre.",
+    "Ha sokan be vannak oltva, a kórokozó nem tud terjedni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r30_q1",
+     "question": "Mit csinál a védőoltás a testben?",
+     "options": [
+      "megtanítja az immunrendszert egy kórokozó felismerésére",
+      "elpusztítja az összes baktériumot a testben",
+      "erősebbé teszi a csontokat",
+      "azonnal meggyógyítja a már beteg embert"
+     ],
+     "answer": 0,
+     "explanation": "Az oltás betegség nélkül tanítja meg az immunrendszert a kórokozó felismerésére, így később gyorsan védekezik."
+    },
+    {
+     "id": "bod_r30_q2",
+     "question": "Egy osztályban szinte mindenki be van oltva egy betegség ellen. Mi történik, ha egy beteg gyerek érkezik?",
+     "options": [
+      "a kórokozó nem tud továbbterjedni az osztályban",
+      "az egész osztály azonnal megbetegszik",
+      "csak a beoltottak betegszenek meg",
+      "a beoltottakból is továbbterjed"
+     ],
+     "answer": 0,
+     "explanation": "Ha a legtöbben védettek, a kórokozó nem talál új áldozatot, így a terjedése megáll."
+    }
+   ]
+  },
+  {
+   "id": "bod_r31",
+   "pack": 7,
+   "title": "Mit tesz a mozgás a testtel?",
+   "summary": "A rendszeres mozgás erősíti a szívet, a tüdőt, az izmokat és a csontokat, és jobb kedvet, jobb alvást ad.",
+   "everyday": "Egy délutáni focizás vagy kerékpározás után kipirulva, de valahogy jókedvűen érsz haza, és este hamar elalszol. Ez nem véletlen: a mozgás az egész testedre jó hatással van.",
+   "explanation": "Mozgás közben az izmoknak több oxigén kell, ezért a szív gyorsabban ver, és erősebben pumpál, a tüdő pedig mélyebben lélegzik. Ha rendszeresen mozgunk, a szívizom megerősödik, nyugalomban kevesebbet kell vernie ugyanannyi vér továbbításához. Az izmok erősebbek és ügyesebbek lesznek, a csontok sűrűbbek. Mozgás közben az agyban jó érzést keltő anyagok szabadulnak fel, ezért mozgás után vidámabbak, nyugodtabbak vagyunk. Aki napközben sokat mozog, éjszaka jobban alszik, és a tanulásban is könnyebben figyel. A gyerekeknek naponta legalább egy óra közepes vagy élénk mozgás ajánlott.",
+   "example": "Gyűjtsd össze, mennyit mozogtál egy nap! Reggel 15 perc gyaloglás az iskolába, a tesiórán 45 perc, délután 30 perc biciklizés: 15 + 45 + 30 = 90 perc. Ez másfél óra, több, mint a napi ajánlott egy óra. Ha a gyaloglást busszal váltod ki, és nincs tesióra, könnyen kevesebb lesz.",
+   "didYouKnow": "Az edzett sportolók szíve nyugalomban sokszor jóval lassabban ver, mint az átlagemberé, mert minden dobbanással több vért pumpál.",
+   "takeaways": [
+    "A mozgás erősíti a szívet, a tüdőt, az izmokat és a csontokat.",
+    "Jobb kedvet és jobb alvást ad.",
+    "Naponta legalább egy óra mozgás ajánlott."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r31_q1",
+     "question": "Mi történik a szívvel, ha valaki rendszeresen mozog?",
+     "options": [
+      "meggyengül, és gyorsabban kell vernie",
+      "kisebb lesz, és elfárad",
+      "teljesen változatlan marad",
+      "megerősödik, és nyugalomban kevesebbet kell vernie"
+     ],
+     "answer": 3,
+     "explanation": "Rendszeres mozgással a szívizom megerősödik, és minden dobbanással több vért pumpál."
+    },
+    {
+     "id": "bod_r31_q2",
+     "question": "Egy nap 20 percet gyalogoltál, 30 percet fociztál, 25 percet bicikliztél. Elérted a napi ajánlott egy órát?",
+     "options": [
+      "nem, csak 45 percet mozogtál",
+      "igen, 75 percet mozogtál",
+      "nem, csak 50 percet mozogtál",
+      "igen, pontosan 60 percet mozogtál"
+     ],
+     "answer": 1,
+     "explanation": "20 + 30 + 25 = 75 perc, ez több, mint a napi ajánlott egy óra."
+    }
+   ]
+  },
+  {
+   "id": "bod_r32",
+   "pack": 7,
+   "title": "Egyensúly és ügyesség",
+   "summary": "Az egyensúlyunkat a belső fül, a szem és az izmokban, ízületekben lévő érzékelők együtt tartják meg, és gyakorlással fejleszthető.",
+   "everyday": "Egy keskeny padkán végigsétálni, egy lábon állni, biciklizni: mindegyikhez egyensúly kell. Talán észrevetted, hogy ezek egyre jobban mennek, minél többet gyakorolsz.",
+   "explanation": "Az egyensúly megtartásához az agy háromféle forrásból kap jelzést. A belső fül érzékeli a fej helyzetét és mozgását. A szem megmutatja, hogyan állunk a környezethez képest. Az izmokban, az inakban és az ízületekben lévő érzékelők pedig folyamatosan jelzik, melyik testrészünk hol van, még csukott szemmel is. A kisagy ezeket a jelzéseket összehangolja, és apró izommozgásokkal folyamatosan korrigál. Ha valamelyik jelzés kiesik, például becsukjuk a szemünket, nehezebb egyensúlyozni. Az egyensúlyérzék gyakorlással, például egy lábon állással, gerendán járással, korcsolyázással fejleszthető.",
+   "example": "Próbáld ki! Állj egy lábon nyitott szemmel, és számold, meddig bírod: talán könnyen eléred a 30 másodpercet. Most csináld ugyanezt csukott szemmel: sokkal hamarabb megbillensz, mert az agyad elvesztette a szemedből érkező jelzéseket. Ha naponta gyakorolsz, mindkét idő javulni fog.",
+   "didYouKnow": "Csukott szemmel is meg tudod érinteni az orrod hegyét, mert az izmaidban és ízületeidben lévő érzékelők pontosan jelzik az agyadnak, hol van a kezed.",
+   "takeaways": [
+    "Egyensúly: belső fül, szem és testhelyzet-érzékelők.",
+    "A kisagy hangolja össze a jelzéseket.",
+    "Az egyensúlyérzék gyakorlással fejleszthető."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "bod_r32_q1",
+     "question": "Miért nehezebb csukott szemmel egy lábon állni?",
+     "options": [
+      "mert a fül csukott szemmel nem hall",
+      "mert a láb csukott szemmel gyengébb",
+      "mert kiesik a szemből érkező jelzés",
+      "mert sötétben nehezebb a test"
+     ],
+     "answer": 2,
+     "explanation": "Az egyensúlyhoz a szem jelzései is kellenek; ha becsukod, az agy kevesebb információt kap."
+    },
+    {
+     "id": "bod_r32_q2",
+     "question": "Honnan tudod csukott szemmel is, hol van a kezed?",
+     "options": [
+      "a kezed melege elárulja",
+      "a füleddel hallod a kezed mozgását",
+      "a bőröd látja a kezedet",
+      "az izmokban és ízületekben lévő érzékelőkből"
+     ],
+     "answer": 3,
+     "explanation": "Az izmokban, inakban és ízületekben lévő érzékelők folyamatosan jelzik az agynak a testrészek helyzetét."
+    }
+   ]
+  },
+  {
+   "id": "bod_r33",
+   "pack": 7,
+   "title": "A test termosztátja",
+   "summary": "Az agy egy kis része termosztátként tartja a testhőmérsékletet nagyjából 37 fok körül, akár meleg, akár hideg van kint.",
+   "everyday": "Egy hideg téli reggelen vacogsz a buszmegállóban, egy forró nyári napon pedig kipirul az arcod, és izzadsz. Mindkét esetben a tested ugyanazért dolgozik: hogy belül a hőmérséklet ne változzon.",
+   "explanation": "Az agy egyik apró területe folyamatosan figyeli a vér hőmérsékletét, és úgy működik, mint a lakás fűtésének termosztátja. Ha túl meleg van, a bőr erei kitágulnak, több meleg vér áramlik a bőr felé, ezért kipirulunk, és a hő a bőrön át távozik; közben izzadunk is. Ha hideg van, a bőr erei összeszűkülnek, ezért sápadtak leszünk, és a meleg a test belsejében marad. Ha ez nem elég, borzongunk, vacogunk: az izmok gyors, apró összehúzódásai hőt termelnek. Ez a rendszer tartja a belső hőmérsékletünket 37 fok körül.",
+   "example": "Miért vacog a fogad a hidegben? A vacogás nem véletlen: az állkapcsod izmai gyorsan, akaratlanul összehúzódnak, és közben hőt termelnek. Ugyanez történik a borzongáskor az egész testedben. A tested így próbál felmelegedni, amíg be nem érsz a melegbe, vagy fel nem veszel még egy pulóvert.",
+   "didYouKnow": "A pingvinek és sok sarki állat lábában a meleg és hideg vért szállító erek szorosan egymás mellett futnak, így a láb felé tartó vér melege visszakerül a test felé, és kevés meleg vész el a jégen.",
+   "takeaways": [
+    "Az agy egy része termosztátként szabályozza a testhőt.",
+    "Melegben kipirulunk és izzadunk, hidegben sápadunk.",
+    "A borzongás és a vacogás hőt termel."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r33_q1",
+     "question": "Mi a borzongás feladata a hidegben?",
+     "options": [
+      "a bőr így szárad meg",
+      "az izmok apró összehúzódásai hőt termelnek",
+      "a test így jelzi, hogy éhes",
+      "így pihennek meg az izmok"
+     ],
+     "answer": 1,
+     "explanation": "Borzongáskor az izmok gyorsan, apró mozdulatokkal húzódnak össze, és közben hőt termelnek."
+    },
+    {
+     "id": "bod_r33_q2",
+     "question": "Futás után kipirul az arcod. Mi történik ilyenkor a testedben?",
+     "options": [
+      "a bőr erei összeszűkülnek, hogy megtartsák a meleget",
+      "a szív lelassul, hogy pihenjen",
+      "a vér hidegebb lesz a bőr alatt",
+      "a bőr erei kitágulnak, hogy leadják a meleget"
+     ],
+     "answer": 3,
+     "explanation": "Melegben a bőr erei kitágulnak, több vér jut a bőrbe, és a hő ott távozik, ezért pirulunk ki."
+    }
+   ]
+  },
+  {
+   "id": "bod_r34",
+   "pack": 7,
+   "title": "A test a hidegben",
+   "summary": "Télen réteges öltözködéssel, sapkával és kesztyűvel védhetjük meg a testünket a kihűléstől és a fagyási sérülésektől.",
+   "everyday": "Egy havas délutánon órákig szánkózol, és csak akkor veszed észre, hogy már nem érzed a lábujjaidat, amikor hazaérsz. A hideg alattomos: lassan, észrevétlenül hűti ki a testet.",
+   "explanation": "Hidegben a test a belső szervek melegét védi, ezért a kéz- és lábujjakba, a fülbe és az orrba kevesebb vér jut, ezek hűlnek ki a leghamarabb. Ha nagyon lehűlnek, fagyási sérülés alakulhat ki: a bőr sápadt vagy szürkés, érzéketlen lesz. Ilyenkor a testrészt lassan, langyos vízzel vagy testmelegen kell felmelegíteni; hóval dörzsölni tilos, mert csak további sérülést okoz. A legjobb a réteges öltözködés: a rétegek között megrekedt levegő jól szigetel. A sapka, a sál és a kesztyű különösen fontos. A nedves ruha sokkal gyorsabban hűt, ezért az átázott ruhát mielőbb le kell cserélni.",
+   "example": "Miért melegebb három vékony pulóver, mint egy vastag? A pulóverek között vékony levegőrétegek maradnak, és a levegő rossz hővezető, ezért jól megtartja a meleget. Ráadásul, ha melegen leszel, egy réteget le tudsz venni, mielőtt beleizzadnál, mert az izzadt ruha később hidegen tapadna a testedre.",
+   "didYouKnow": "A régi mondással ellentétben nem a fejünkön veszítjük el a testhő nagy részét, de a sapka mégis fontos, mert a fej és a fülek gyorsan kihűlnek, és a fülek könnyen megfagyhatnak.",
+   "takeaways": [
+    "Hidegben az ujjak, a fülek, az orr hűlnek ki elsőként.",
+    "Réteges öltözködés, sapka, sál, kesztyű!",
+    "Fagyási sérülést langyosan melegíts, hóval soha ne dörzsölj!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r34_q1",
+     "question": "Miért melegít jobban a réteges öltözködés?",
+     "options": [
+      "mert a rétegek között megrekedt levegő jól szigetel",
+      "mert több ruha nehezebb, és ez melegít",
+      "mert a ruhák egymást melegítik dörzsöléssel",
+      "mert a rétegek visszaverik a napfényt"
+     ],
+     "answer": 0,
+     "explanation": "A rétegek között megrekedt levegő rossz hővezető, ezért jól megtartja a test melegét."
+    },
+    {
+     "id": "bod_r34_q2",
+     "question": "Szánkózás után egy barátod ujjai sápadtak és érzéketlenek. Mit tegyetek?",
+     "options": [
+      "dörzsöljétek meg hóval, hogy átmelegedjen",
+      "menjetek melegre, és lassan, langyos vízzel melegítsétek",
+      "tegyétek forró vízbe, hogy gyorsan felmelegedjen",
+      "maradjatok kint, és szánkózzatok tovább"
+     ],
+     "answer": 1,
+     "explanation": "A kihűlt ujjakat lassan, langyosan kell melegíteni; a hóval dörzsölés és a forró víz további sérülést okoz."
+    }
+   ]
+  },
+  {
+   "id": "bod_r35",
+   "pack": 7,
+   "title": "Elsősegély: rándulás és darázscsípés",
+   "summary": "Bokarándulásnál pihentetés, hűtés, rögzítés és felpolcolás segít, darázscsípésnél pedig a hűtés, és légzési nehézségnél azonnal a 112.",
+   "everyday": "Egy focimeccsen rosszul lépsz, kifordul a bokád, és megdagad. Egy nyári pikniken pedig megcsíp egy darázs. Jó tudni, mit kell ilyenkor tenni, amíg egy felnőtt segít.",
+   "explanation": "Ha a boka kifordul, az ízületet tartó szalagok megsérülhetnek: ez a rándulás. Ilyenkor a lábat pihentetni kell, nem szabad ráterhelni. A sérült részt hűteni kell, egy törölközőbe csavart jégakkuval vagy hideg borogatással, körülbelül 20 percig, a jeget sosem közvetlenül a bőrre téve. Rugalmas pólyával finoman rögzíthető, és jó, ha a lábat a szív magassága fölé polcoljuk. Ha nagyon fáj, nem lehet ráállni, orvoshoz kell menni, mert törés is lehet. Darázscsípés után a csípés helyét hűteni kell. Ha méh csípett meg, a bőrben maradt fullánkot óvatosan, például egy kártya élével kell kikaparni. Ha valakinek a csípés után nehéz lesz a légzése, vagy megdagad az arca, a torka, azonnal a 112-t kell hívni.",
+   "example": "Jegyezd meg a sorrendet egy rándulásnál! Először: állj meg, és pihentesd a lábad. Másodszor: hűtsd törölközőbe csavart jéggel. Harmadszor: tekerd be finoman rugalmas pólyával. Negyedszer: polcold fel párnára. Ezt a négy lépést a sportolók is így alkalmazzák.",
+   "didYouKnow": "A darazsak többször is tudnak csípni, a méh viszont a fullánkja bőrben maradó horgai miatt csak egyszer.",
+   "takeaways": [
+    "Rándulás: pihentetés, hűtés, rögzítés, felpolcolás.",
+    "A jeget sose tedd közvetlenül a bőrre!",
+    "Légzési nehézség csípés után: azonnal 112!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r35_q1",
+     "question": "Mi a helyes első lépés egy bokarándulás után?",
+     "options": [
+      "pihentetni a lábat, és nem ráterhelni",
+      "tovább futni, hogy bemelegedjen",
+      "forró vízbe tenni a bokát",
+      "erősen megmasszírozni a dagadt részt"
+     ],
+     "answer": 0,
+     "explanation": "Rándulásnál a lábat pihentetni kell, majd hűteni, rögzíteni és felpolcolni."
+    },
+    {
+     "id": "bod_r35_q2",
+     "question": "Egy méh megcsípett, és a fullánkja a bőrödben maradt. Hogyan távolítsd el?",
+     "options": [
+      "óvatosan kikaparni egy kártya élével",
+      "erősen kinyomni az ujjaiddal",
+      "benne hagyni, hogy magától kijöjjön",
+      "forró vízzel leöblíteni"
+     ],
+     "answer": 0,
+     "explanation": "A fullánkot egy kártya élével óvatosan ki kell kaparni, mert a kinyomkodás még több mérget juttathat a bőrbe."
+    }
+   ]
+  },
+  {
+   "id": "bod_r36",
+   "pack": 8,
+   "title": "Hogyan nőünk?",
+   "summary": "A csontok végein lévő növekedési porcok miatt nőünk, és a növekedés főleg alvás közben, jó táplálkozás és mozgás mellett zajlik.",
+   "everyday": "Az ajtófélfára talán évről évre bejelölitek, milyen magas vagy. Minden évben feljebb kerül a vonal. De mi történik közben a testedben?",
+   "explanation": "A hosszú csontok, például a combcsont vagy a sípcsont két végénél porcos lemez, növekedési porc található. Itt folyamatosan új porcsejtek keletkeznek, amelyek később csonttá alakulnak, így a csont hosszabb lesz. A növekedést hormonok, főleg a növekedési hormon irányítják, amelyből a legtöbb mély alvás közben termelődik. A növekedéshez jó táplálkozás, elég alvás és mozgás is kell. A gyerekek nem egyenletesen nőnek: vannak időszakok, amikor gyorsabban, és vannak, amikor lassabban. A kamaszkor végén a növekedési porcok csonttá alakulnak, és a hossznövekedés megáll.",
+   "example": "Számoljunk! Egy gyerek 9 évesen 132 centiméter, 10 évesen 138 centiméter magas. Egy év alatt 138 − 132 = 6 centimétert nőtt, vagyis havonta átlagosan fél centimétert. Minden gyerek a saját ütemében nő, ezért egy osztályon belül nagyon különbözőek lehetnek a magasságok.",
+   "didYouKnow": "A röntgenfelvételen a növekedési porcok sötét csíkként látszanak a csontok végén; ebből az orvos azt is meg tudja becsülni, nő-e még valaki.",
+   "takeaways": [
+    "A csontok végén lévő növekedési porcok miatt nőünk.",
+    "A növekedési hormon főleg mély alvásban termelődik.",
+    "A kamaszkor végén a hossznövekedés megáll."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r36_q1",
+     "question": "Hol történik a hosszú csontok hossznövekedése?",
+     "options": [
+      "a csontok végein lévő növekedési porcokban",
+      "a csontok közepén lévő üregben",
+      "a csontokat borító bőrben",
+      "az ízületi folyadékban"
+     ],
+     "answer": 0,
+     "explanation": "A hosszú csontok két végén lévő növekedési porcokban keletkeznek az új sejtek, ezért hosszabbodik a csont."
+    },
+    {
+     "id": "bod_r36_q2",
+     "question": "Miért fontos a növekedéshez az elegendő alvás?",
+     "options": [
+      "mert alvás közben nem kell enni",
+      "mert az ágyban kinyúlik a test",
+      "mert alvás közben nem mozognak a csontok",
+      "mert mély alvásban termelődik a legtöbb növekedési hormon"
+     ],
+     "answer": 3,
+     "explanation": "A növekedési hormon nagy része a mély alvás során termelődik."
+    }
+   ]
+  },
+  {
+   "id": "bod_r37",
+   "pack": 8,
+   "title": "Az ikrek titkai",
+   "summary": "Az egypetéjű ikrek egyetlen petesejtből fejlődnek, ezért szinte azonosak, a kétpetéjű ikrek pedig olyanok, mint két egyszerre született testvér.",
+   "everyday": "Talán ismersz olyan ikreket, akiket alig lehet megkülönböztetni, és olyan ikerpárt is, ahol az egyik fiú, a másik lány. Mindkét pár iker, mégis egészen mások. Miért?",
+   "explanation": "Egypetéjű ikrek akkor születnek, amikor egy megtermékenyített petesejt a fejlődés legelején kettéválik, és mindkét részéből egy-egy baba fejlődik. Mivel ugyanabból a sejtből erednek, a génjeik szinte teljesen megegyeznek: mindig azonos neműek, és nagyon hasonlítanak egymásra. Kétpetéjű ikrek akkor születnek, amikor az anyában egyszerre két petesejt termékenyül meg. Ők annyira hasonlítanak egymásra, mint bármelyik két testvér, lehetnek különböző neműek is. Az ikrek kutatása segített megérteni a tudósoknak, hogy mely tulajdonságainkat befolyásolják inkább a gének, és melyeket a környezet.",
+   "example": "Döntsük el, milyen ikrek! Panna és Peti egyszerre született, de az egyikük lány, a másik fiú: biztosan kétpetéjű ikrek, mert az egypetéjűek mindig azonos neműek. Bori és Dóri annyira hasonlít, hogy a tanáruk is összekeveri őket, és a vércsoportjuk is azonos: valószínűleg egypetéjű ikrek.",
+   "didYouKnow": "Az egypetéjű ikrek között is vannak apró különbségek: az ujjlenyomatuk eltér, és a tükörikreknél az egyik balkezes, a másik jobbkezes lehet.",
+   "takeaways": [
+    "Egypetéjű ikrek: egy petesejtből, szinte azonos gének.",
+    "Kétpetéjű ikrek: két petesejtből, mint két testvér.",
+    "Az egypetéjű ikrek mindig azonos neműek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r37_q1",
+     "question": "Mitől lesznek az egypetéjű ikrek ennyire hasonlók?",
+     "options": [
+      "mert ugyanazt eszik egész életükben",
+      "mert mindig ugyanolyan ruhát hordanak",
+      "mert egyszerre tanulnak meg járni",
+      "egyetlen petesejtből fejlődnek, ezért szinte azonosak a génjeik"
+     ],
+     "answer": 3,
+     "explanation": "Az egypetéjű ikrek egyetlen kettévált petesejtből fejlődnek, ezért génjeik szinte teljesen megegyeznek."
+    },
+    {
+     "id": "bod_r37_q2",
+     "question": "Egy ikerpár egyik tagja fiú, a másik lány. Milyen ikrek?",
+     "options": [
+      "biztosan egypetéjű ikrek",
+      "tükörikrek",
+      "biztosan kétpetéjű ikrek",
+      "ezt nem lehet tudni"
+     ],
+     "answer": 2,
+     "explanation": "Az egypetéjű ikrek mindig azonos neműek, ezért egy fiú-lány ikerpár csak kétpetéjű lehet."
+    }
+   ]
+  },
+  {
+   "id": "bod_r38",
+   "pack": 8,
+   "title": "Miért vagyunk különbözőek?",
+   "summary": "Minden ember egyedi, mert a génjeink és a környezetünk együtt alakítják, milyenek leszünk.",
+   "everyday": "Nézz körül az osztályban: van, aki magas, van, aki alacsony, van szőke, barna, fekete hajú, van, aki zenél, más rajzol vagy focizik. Nincs két egyforma ember. Mi tesz ennyire különbözővé minket?",
+   "explanation": "A legtöbb tulajdonságunkat nem egyetlen gén, hanem sok gén együtt befolyásolja. Például a magasságunkat több száz gén alakítja, ezért nem csak magas vagy alacsony emberek vannak, hanem nagyon sokféle magasság. A szemszínt, a hajszínt is több gén befolyásolja, ezért lehet, hogy egy gyerek szeme egyik szülőjére sem hasonlít. A környezet is nagyon fontos: a táplálkozás, az alvás, a mozgás befolyásolja, milyen magasra nőünk, a tanulás és a gyakorlás pedig azt, mit tudunk. Az egypetéjű ikrek kivételével mindenkinek egyedi a génkészlete, így a Földön minden ember egyszeri és megismételhetetlen.",
+   "example": "Miért lehet egy gyerek magasabb mindkét szülőjénél? Mindkét szülőtől sok gént örököl, és ezek új keverékben találkoznak benne. Ráadásul ma a gyerekek általában jobban táplálkoznak, mint a szüleik gyerekkorában, és ez is segíti a növekedést. Ezért a mai fiatalok átlagosan magasabbak, mint a nagyszüleik voltak.",
+   "didYouKnow": "Az elmúlt száz évben a jobb táplálkozás és egészségügy miatt sok országban több centiméterrel nőtt a felnőttek átlagmagassága.",
+   "takeaways": [
+    "A legtöbb tulajdonságot sok gén együtt alakítja.",
+    "A környezet, a táplálkozás és a tanulás is formál.",
+    "Minden ember egyedi és megismételhetetlen."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r38_q1",
+     "question": "Miért van annyiféle magasság az emberek között?",
+     "options": [
+      "mert csak egy gén dönti el",
+      "mert mindenki egyforma magasra nő",
+      "mert sok gén és a környezet is befolyásolja",
+      "mert csak a cipő számít"
+     ],
+     "answer": 2,
+     "explanation": "A magasságot több száz gén és a környezet, például a táplálkozás együtt alakítja."
+    },
+    {
+     "id": "bod_r38_q2",
+     "question": "Egy lány magasabb lett mindkét szüleinél. Mi lehet ennek a magyarázata?",
+     "options": [
+      "biztosan nem a szülei gyereke",
+      "túl sokat aludt délután",
+      "a génjei új keveréke és a jó táplálkozás",
+      "a magasság soha nem öröklődik"
+     ],
+     "answer": 2,
+     "explanation": "A szülőktől örökölt gének új keverékben találkoznak, és a jobb táplálkozás is segíti a növekedést."
+    }
+   ]
+  },
+  {
+   "id": "bod_r39",
+   "pack": 8,
+   "title": "Mit vizsgál az orvos?",
+   "summary": "Az orvos egyszerű eszközökkel, mint a fonendoszkóp, a vérnyomásmérő és a fülvizsgáló lámpa, sokat megtud az egészségedről.",
+   "everyday": "Az iskolaorvosnál vagy a gyerekorvosnál levetkőzöl derékig, az orvos a hátadra teszi a hideg fonendoszkópot, és azt mondja: vegyél mély levegőt! Mit hall, és miért fontos ez?",
+   "explanation": "A fonendoszkóppal az orvos a szív és a tüdő hangjait hallgatja: a szívverés ritmusából és a levegő áramlásának hangjából sok mindenre következtetni tud. A vérnyomásmérő mandzsettáját a felkarra teszik, és felfújják; a mérés két számot ad, a nagyobb a szív összehúzódásakor, a kisebb az elernyedésekor mért nyomás. A fülvizsgáló lámpával a hallójáratot és a dobhártyát nézi meg, egy spatulával a torkodat, miközben azt mondod: ááá. Megméri a magasságodat és a testsúlyodat is, hogy lássa, jól fejlődsz-e. A rendszeres vizsgálatok segítenek időben felfedezni a problémákat.",
+   "example": "Miért kérik, hogy vegyél mély levegőt? Ha mélyen lélegzel, sok levegő áramlik a tüdődbe, és az orvos jobban hallja, hogy minden része egyformán telik-e meg. Egy tüdőgyulladásnál például egy-egy helyen recsegő, sercegő hangot hallhat, ami egészséges tüdőnél nincs.",
+   "didYouKnow": "A fonendoszkóp elődjét 1816-ban egy francia orvos, Laennec találta fel, aki először egy összetekert papírlapon át hallgatta egy beteg szívverését.",
+   "takeaways": [
+    "A fonendoszkóppal a szív és a tüdő hangját hallgatják.",
+    "A vérnyomásmérés két számot ad.",
+    "A rendszeres vizsgálat segít időben felfedezni a bajt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r39_q1",
+     "question": "Mire használja az orvos a fonendoszkópot?",
+     "options": [
+      "a láz megmérésére",
+      "a magasság megmérésére",
+      "a fül belsejének megvilágítására",
+      "a szív és a tüdő hangjainak meghallgatására"
+     ],
+     "answer": 3,
+     "explanation": "A fonendoszkóppal az orvos a szív és a tüdő hangjait hallgatja meg."
+    },
+    {
+     "id": "bod_r39_q2",
+     "question": "A vérnyomásmérés után az orvos két számot mond. Mit jelent a két szám?",
+     "options": [
+      "a nyomást a szív összehúzódásakor és elernyedésekor",
+      "a reggeli és az esti testhőmérsékletet",
+      "a jobb és a bal kéz erejét",
+      "a pulzust és a magasságot"
+     ],
+     "answer": 0,
+     "explanation": "A nagyobb szám a szív összehúzódásakor, a kisebb az elernyedésekor mért nyomás."
+    }
+   ]
+  },
+  {
+   "id": "bod_r40",
+   "pack": 8,
+   "title": "A test csodálatos számai",
+   "summary": "Testünk egy nap alatt elképesztő munkát végez: sok tízezer szívdobbanás, sok ezer levegővétel és pislogás.",
+   "everyday": "Amíg ezt a mondatot elolvasod, a szíved többször megdobban, kétszer-háromszor levegőt veszel, és talán pislogsz is egyet. Észre sem veszed, de a tested egész nap, egész éjjel dolgozik.",
+   "explanation": "Egy gyerek szíve nyugalomban percenként nagyjából 80–100-at ver, ez egy nap alatt több mint százezer dobbanás. Percenként körülbelül 15–20 levegővétel egy nap alatt több mint húszezer légvételt jelent. Percenként körülbelül 15–20-at pislogunk, napi több ezret, és minden pislogás benedvesíti a szemet. Egy átlagos ember élete során több mint kétmilliárdot dobban a szíve. A hajad havonta körülbelül egy centimétert nő, egy egész életen át ez sok méter. Ezek a számok azt mutatják, milyen kitartóan dolgozik a tested, ezért érdemes vigyázni rá.",
+   "example": "Számoljunk! Ha percenként 18-at lélegzel, egy órában 18 · 60 = 1080-at, egy nap alatt pedig 1080 · 24 = 25 920-at. Ha percenként 15-öt pislogsz, és naponta 16 órát vagy ébren, akkor 15 · 60 · 16 = 14 400 pislogás egy nap alatt.",
+   "didYouKnow": "Ha az emberi test összes erét, a legvékonyabb hajszálereket is, egy vonalba fektetnénk, ez a vonal többször is körbeérné a Földet.",
+   "takeaways": [
+    "Naponta több mint százezer szívdobbanás.",
+    "Naponta több mint húszezer levegővétel.",
+    "A test egész nap, egész éjjel dolgozik, vigyázz rá!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "bod_r40_q1",
+     "question": "Körülbelül hányat dobban egy gyerek szíve egy nap alatt?",
+     "options": [
+      "több mint százezret",
+      "körülbelül százat",
+      "körülbelül ezret",
+      "körülbelül tízet"
+     ],
+     "answer": 0,
+     "explanation": "Percenként 80–100 dobbanás egy nap alatt több mint százezer szívverést jelent."
+    },
+    {
+     "id": "bod_r40_q2",
+     "question": "Ha valaki percenként 20-at lélegzik, hányat lélegzik egy óra alatt?",
+     "options": [
+      "1200-at",
+      "120-at",
+      "200-at",
+      "12 000-et"
+     ],
+     "answer": 0,
+     "explanation": "20 · 60 = 1200, tehát egy óra alatt 1200 levegővétel."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "szív",
+   "b": "vért pumpál"
+  },
+  {
+   "a": "tüdő",
+   "b": "gázcsere"
+  },
+  {
+   "a": "vese",
+   "b": "vért szűr"
+  },
+  {
+   "a": "vékonybél",
+   "b": "tápanyagfelvétel"
+  },
+  {
+   "a": "vastagbél",
+   "b": "víz visszaszívása"
+  },
+  {
+   "a": "nagyagy",
+   "b": "gondolkodás"
+  },
+  {
+   "a": "kisagy",
+   "b": "egyensúly"
+  },
+  {
+   "a": "agytörzs",
+   "b": "légzés irányítása"
+  },
+  {
+   "a": "csiga",
+   "b": "hallás"
+  },
+  {
+   "a": "szivárványhártya",
+   "b": "a szem színe"
+  },
+  {
+   "a": "pupilla",
+   "b": "fényt enged be"
+  },
+  {
+   "a": "vörösvértest",
+   "b": "oxigénszállítás"
+  },
+  {
+   "a": "fehérvérsejt",
+   "b": "védekezés"
+  },
+  {
+   "a": "vérlemezke",
+   "b": "véralvadás"
+  },
+  {
+   "a": "hangszalag",
+   "b": "hangképzés"
+  },
+  {
+   "a": "kengyel",
+   "b": "legkisebb csont"
+  },
+  {
+   "a": "combcsont",
+   "b": "leghosszabb csont"
+  },
+  {
+   "a": "fogzománc",
+   "b": "legkeményebb anyag"
+  },
+  {
+   "a": "112",
+   "b": "segélyhívó"
+  },
+  {
+   "a": "104",
+   "b": "mentők"
+  },
+  {
+   "a": "máj",
+   "b": "méregtelenítés"
+  },
+  {
+   "a": "inzulin",
+   "b": "vércukor"
+  },
+  {
+   "a": "adrenalin",
+   "b": "izgalom"
+  },
+  {
+   "a": "melatonin",
+   "b": "elalvás"
+  },
+  {
+   "a": "Landsteiner",
+   "b": "vércsoportok"
+  },
+  {
+   "a": "keratin",
+   "b": "haj és köröm"
+  },
+  {
+   "a": "gömbízület",
+   "b": "váll és csípő"
+  },
+  {
+   "a": "kalcium",
+   "b": "erős csontok"
+  },
+  {
+   "a": "jód",
+   "b": "pajzsmirigy"
+  },
+  {
+   "a": "D-vitamin",
+   "b": "napfény"
+  },
+  {
+   "a": "parlagfű",
+   "b": "allergia"
+  },
+  {
+   "a": "kullancs",
+   "b": "csipesz"
+  },
+  {
+   "a": "csapok",
+   "b": "színlátás"
+  },
+  {
+   "a": "pálcikák",
+   "b": "félhomály"
+  },
+  {
+   "a": "rövidlátás",
+   "b": "szóró lencse"
+  },
+  {
+   "a": "fonendoszkóp",
+   "b": "szívhang"
+  }
+ ],
+ "words": [
+  {
+   "word": "SEJT",
+   "hint": "A test legkisebb élő egysége",
+   "lang": "hu"
+  },
+  {
+   "word": "CSONT",
+   "hint": "Egy felnőttben 206 van belőle",
+   "lang": "hu"
+  },
+  {
+   "word": "IZOM",
+   "hint": "Csak húzni tud, tolni nem",
+   "lang": "hu"
+  },
+  {
+   "word": "SZÍV",
+   "hint": "Ökölnyi pumpa a mellkasban",
+   "lang": "hu"
+  },
+  {
+   "word": "TÜDŐ",
+   "hint": "Itt jut oxigén a vérbe",
+   "lang": "hu"
+  },
+  {
+   "word": "GYOMOR",
+   "hint": "Savas emésztőszerv a nyelőcső után",
+   "lang": "hu"
+  },
+  {
+   "word": "VESE",
+   "hint": "Bab alakú, megszűri a vért",
+   "lang": "hu"
+  },
+  {
+   "word": "KISAGY",
+   "hint": "Az egyensúly őre a tarkó fölött",
+   "lang": "hu"
+  },
+  {
+   "word": "PUPILLA",
+   "hint": "Sötétben kitágul, világosban szűkül",
+   "lang": "hu"
+  },
+  {
+   "word": "DOBHÁRTYA",
+   "hint": "A hang elsőként ezt rezegteti meg",
+   "lang": "hu"
+  },
+  {
+   "word": "KENGYEL",
+   "hint": "Legkisebb csontunk, a fülben",
+   "lang": "hu"
+  },
+  {
+   "word": "FOGZOMÁNC",
+   "hint": "A test legkeményebb anyaga",
+   "lang": "hu"
+  },
+  {
+   "word": "REFLEX",
+   "hint": "Villámgyors, önkéntelen válasz",
+   "lang": "hu"
+  },
+  {
+   "word": "GÉGE",
+   "hint": "Itt feszülnek a hangszalagok",
+   "lang": "hu"
+  },
+  {
+   "word": "VÉRLEMEZKE",
+   "hint": "Alvadáskor a sebnél összetapad",
+   "lang": "hu"
+  },
+  {
+   "word": "FEHÉRJE",
+   "hint": "Az izmok építőanyaga",
+   "lang": "hu"
+  },
+  {
+   "word": "MUTÁLÁS",
+   "hint": "Kamaszkorban így mélyül a fiúk hangja",
+   "lang": "hu"
+  },
+  {
+   "word": "BŐR",
+   "hint": "A legnagyobb szervünk",
+   "lang": "hu"
+  },
+  {
+   "word": "ÍZÜLET",
+   "hint": "Két csont mozgatható kapcsolata",
+   "lang": "hu"
+  },
+  {
+   "word": "GERINC",
+   "hint": "Kb. 33 csigolyából álló oszlop",
+   "lang": "hu"
+  },
+  {
+   "word": "MÁJ",
+   "hint": "A legnagyobb belső szervünk",
+   "lang": "hu"
+  },
+  {
+   "word": "HORMON",
+   "hint": "Vegyi hírvivő a vérben",
+   "lang": "hu"
+  },
+  {
+   "word": "ADRENALIN",
+   "hint": "Ijedtségkor kerül a vérbe",
+   "lang": "hu"
+  },
+  {
+   "word": "VITAMIN",
+   "hint": "Kevés kell belőle, de nélkülözhetetlen",
+   "lang": "hu"
+  },
+  {
+   "word": "KALCIUM",
+   "hint": "A csontok keménységét adja",
+   "lang": "hu"
+  },
+  {
+   "word": "ALLERGIA",
+   "hint": "Túlzott védekezés ártalmatlan anyag ellen",
+   "lang": "hu"
+  },
+  {
+   "word": "KULLANCS",
+   "hint": "Erdei vérszívó, csipesszel kell kihúzni",
+   "lang": "hu"
+  },
+  {
+   "word": "LÁZMÉRŐ",
+   "hint": "Ezzel mérjük a testhőt",
+   "lang": "hu"
+  },
+  {
+   "word": "SZEMÜVEG",
+   "hint": "Ezzel javítják a rövidlátást",
+   "lang": "hu"
+  },
+  {
+   "word": "VÉRCSOPORT",
+   "hint": "A, B, AB vagy 0",
+   "lang": "hu"
+  },
+  {
+   "word": "KERATIN",
+   "hint": "A haj és a köröm anyaga",
+   "lang": "hu"
+  },
+  {
+   "word": "EMLÉKEZET",
+   "hint": "Rövid és hosszú távú is van",
+   "lang": "hu"
+  }
+ ]
+}

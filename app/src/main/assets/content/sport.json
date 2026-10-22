@@ -1,0 +1,2796 @@
+{
+ "category": "SPORT",
+ "cards": [
+  {
+   "id": "spo_b01",
+   "pack": 0,
+   "title": "Az ókori olimpiai játékok",
+   "summary": "Az olimpiai játékok az ókori Görögországban, Olümpiában kezdődtek, Zeusz főisten tiszteletére.",
+   "everyday": "Ha a családoddal nézed a tévében az olimpiát, zászlókat, érmeket és boldog sportolókat látsz. De tudtad, hogy ennek a versenynek több mint 2700 éves története van? Minden Görögországban kezdődött, egy Olümpia nevű szent helyen.",
+   "explanation": "Az ókori olimpiai játékokat Olümpiában rendezték, a görögök főistene, Zeusz tiszteletére. Az első feljegyzett játékok Kr. e. 776-ban voltak, és ettől kezdve négyévente tartották meg őket. A két játék közötti négyéves időszakot olümpiásznak nevezték, és a görögök ezzel számolták az időt is. A játékok idején fegyvernyugvás volt, hogy a sportolók és a nézők biztonságban eljuthassanak Olümpiába. A győztes nem pénzt vagy érmet kapott, hanem olajágból font koszorút, otthon pedig hősként ünnepelték. Csak férfiak versenyezhettek, a versenyszámok között volt futás, birkózás, ökölvívás és kocsiverseny is.",
+   "example": "Számoljunk visszafelé! Ha az első játékok Kr. e. 776-ban voltak, a következők négy évvel később, Kr. e. 772-ben. Krisztus előtt ugyanis az évszámok egyre kisebbek, ahogy közeledünk az időszámításunk kezdetéhez, ezért kivonunk: 776 − 4 = 772. A harmadik játékok éve így Kr. e. 768 lett.",
+   "didYouKnow": "A stadion szó is innen ered: a sztadion eredetileg egy körülbelül 192 méteres futószám neve volt, az ókori olimpiák legrégebbi versenyszáma.",
+   "takeaways": [
+    "Az első feljegyzett játékok: Kr. e. 776, Olümpia.",
+    "Négyévente rendezték, a játékok alatt fegyvernyugvás volt.",
+    "A győztes olajágkoszorút kapott, csak férfiak versenyeztek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b01_q1",
+     "question": "Mit kapott jutalmul az ókori olimpiai játékok győztese?",
+     "options": [
+      "olajágból font koszorút",
+      "aranyból készült érmet",
+      "egy zsák ezüstpénzt",
+      "egy díszes bronzkupát"
+     ],
+     "answer": 0,
+     "explanation": "Az ókori győztes olajágkoszorút kapott, otthon pedig hősként ünnepelték."
+    },
+    {
+     "id": "spo_b01_q2",
+     "question": "Ha egy ókori olimpiát Kr. e. 480-ban rendeztek, melyik évben volt a következő?",
+     "options": [
+      "Kr. e. 484-ben",
+      "Kr. e. 476-ban",
+      "Kr. e. 482-ben",
+      "Kr. e. 470-ben"
+     ],
+     "answer": 1,
+     "explanation": "Krisztus előtt az évszámok csökkennek, ezért négy év múlva 480 − 4 = 476, vagyis Kr. e. 476 jön."
+    }
+   ]
+  },
+  {
+   "id": "spo_b02",
+   "pack": 0,
+   "title": "A modern olimpia születése",
+   "summary": "A modern olimpiai játékokat Pierre de Coubertin francia báró kezdeményezésére 1896-ban rendezték meg először, Athénban.",
+   "everyday": "Gondolj bele: ha az osztályotok kitalálna egy régi, elfeledett játékot, és szeretnétek, hogy az egész iskola játssza, sok embert kellene meggyőznötök. Pierre de Coubertin ennél sokkal többre vállalkozott: azt akarta, hogy az egész világ újra olimpiát rendezzen.",
+   "explanation": "Az ókori játékok megszűnése után körülbelül másfél ezer évig nem volt olimpia. Pierre de Coubertin francia báró úgy gondolta, hogy a sport neveli a fiatalokat, és közelebb hozza egymáshoz a népeket. Kezdeményezésére 1894-ben megalakult a Nemzetközi Olimpiai Bizottság, két évvel később, 1896-ban pedig Athénban megrendezték az első modern olimpiát. A helyszínt az ókori hagyomány tiszteletére választották. Magyarország is ott volt, és Hajós Alfréd lett az első magyar olimpiai bajnok: 100 méteren és 1200 méteren is ő nyerte a gyorsúszást, a nyílt tengeren. Ekkor mindössze 18 éves volt.",
+   "example": "Hány nyári olimpia lehetett volna 1896 és 2024 között? 2024 − 1896 = 128 év, ez 128 : 4 = 32 négyéves szakasz, és az elsővel együtt 33 alkalom. A világháborúk miatt azonban 1916-ban, 1940-ben és 1944-ben elmaradtak a játékok. Így 33 − 3 = 30 nyári olimpiát rendeztek meg.",
+   "didYouKnow": "Hajós Alfréd később építész lett, ő tervezte a budapesti Margitszigeten álló uszodát, amely ma az ő nevét viseli.",
+   "takeaways": [
+    "Coubertin báró újította fel az olimpiát.",
+    "Az első modern olimpia: 1896, Athén.",
+    "Hajós Alfréd volt az első magyar olimpiai bajnok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b02_q1",
+     "question": "Ki volt az első magyar olimpiai bajnok?",
+     "options": [
+      "Papp László",
+      "Puskás Ferenc",
+      "Hajós Alfréd",
+      "Gerevich Aladár"
+     ],
+     "answer": 2,
+     "explanation": "Hajós Alfréd 1896-ban Athénban két gyorsúszó számot is megnyert, ő lett az első magyar olimpiai bajnok."
+    },
+    {
+     "id": "spo_b02_q2",
+     "question": "Az unokatestvéred pontosan 100 évvel az első modern olimpia után született. Melyik évben?",
+     "options": [
+      "1994-ben",
+      "1986-ban",
+      "1996-ban",
+      "2000-ben"
+     ],
+     "answer": 2,
+     "explanation": "Az első modern olimpia 1896-ban volt, és 1896 + 100 = 1996. Ebben az évben Atlantában éppen a 100 éves jubileumi olimpiát rendezték."
+    }
+   ]
+  },
+  {
+   "id": "spo_b03",
+   "pack": 0,
+   "title": "Az olimpia jelképei",
+   "summary": "Az olimpia legismertebb jelképei az öt összefonódó karika, az olimpiai láng és a jelmondat.",
+   "everyday": "Egy iskolai sportnapon vagy egy osztálykiránduláson is jó, ha van egy közös zászló vagy jelvény, amely összetartja a csapatot. Az olimpiának is vannak ilyen jelképei, amelyeket a világ minden táján felismernek.",
+   "explanation": "A legismertebb jelkép az öt egymásba fonódó karika fehér alapon: kék, sárga, fekete, zöld és piros. A karikák az öt földrész egységét jelképezik, és azt, hogy a világ minden részéről érkeznek sportolók. Az olimpiai lángot a játékok előtt Görögországban, Olümpiában gyújtják meg: egy homorú tükör a napsugarakat egy pontba gyűjti, és ott lobban lángra a fáklya. A lángot fáklyás váltóval viszik el a rendező városba, ahol a nyitóünnepségen meggyújtják vele az olimpiai tüzet. Az olimpia jelmondata latinul: Citius, Altius, Fortius, vagyis gyorsabban, magasabbra, erősebben. 2021-ben a jelmondat kiegészült a Communiter, azaz együtt szóval.",
+   "example": "Kapcsoljuk össze a jelmondat szavait sportágakkal! Citius, gyorsabban: a sprinter a lehető leghamarabb akar célba érni; Altius, magasabbra: a magasugró egyre feljebb teteti a lécet. Fortius, erősebben: a súlyemelő egyre nehezebb súlyt emel; Communiter, együtt: a váltófutók és a csapatok csak közösen győzhetnek.",
+   "didYouKnow": "Az olimpiai aranyérem valójában nagyrészt ezüstből készül, és csak egy vékony aranyréteg borítja.",
+   "takeaways": [
+    "Az öt karika az öt földrész egységét jelképezi.",
+    "Az olimpiai lángot Olümpiában, napfénnyel gyújtják meg.",
+    "Jelmondat: Citius, Altius, Fortius – Communiter."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b03_q1",
+     "question": "Mit jelképez az öt összefonódó olimpiai karika?",
+     "options": [
+      "az öt legrégebbi sportágat",
+      "az első öt rendező várost",
+      "az öt földrész egységét",
+      "az öt legjobb csapatot"
+     ],
+     "answer": 2,
+     "explanation": "Az öt karika az öt földrész egységét jelképezi: a világ minden részéről érkeznek sportolók."
+    },
+    {
+     "id": "spo_b03_q2",
+     "question": "Egy magasugró új csúcsot ugrik, a lécet minden eddiginél feljebb teszik. A jelmondat melyik szava illik hozzá a legjobban?",
+     "options": [
+      "Altius, vagyis magasabbra",
+      "Citius, vagyis gyorsabban",
+      "Fortius, vagyis erősebben",
+      "Communiter, vagyis együtt"
+     ],
+     "answer": 0,
+     "explanation": "Az Altius jelentése magasabbra, és a magasugró éppen egyre magasabbra jut."
+    }
+   ]
+  },
+  {
+   "id": "spo_b04",
+   "pack": 0,
+   "title": "A paralimpia",
+   "summary": "A paralimpia a fogyatékossággal élő sportolók olimpiája, amelyet az olimpia után ugyanabban a városban rendeznek meg.",
+   "everyday": "Láttál már kerekesszékes kosárlabdázót, vagy egy vak futót, aki egy társával együtt fut? Ők ugyanolyan keményen edzenek, mint bárki más, és a paralimpián mérik össze a tudásukat a világ legjobbjaival.",
+   "explanation": "A paralimpia ötlete Ludwig Guttmann orvoshoz kötődik, aki Angliában, a Stoke Mandeville-i kórházban gerincsérült betegeket kezelt. Úgy látta, hogy a sport segít nekik erőt és önbizalmat gyűjteni, ezért 1948-ban kerekesszékes íjászversenyt szervezett, ugyanazon a napon, amikor a londoni olimpia megnyílt. Ezekből a Stoke Mandeville-i versenyekből nőtt ki a paralimpia: az első nyári paralimpiát 1960-ban rendezték Rómában. Ma a paralimpiát az olimpia után néhány héttel, ugyanabban a városban és ugyanazokon a helyszíneken tartják. A sportolókat a fogyatékosságuk fajtája és mértéke szerint osztályokba sorolják, hogy igazságos legyen a verseny. A vak futók egy látó vezetőfutóval futnak, akit egy rövid kötél köt hozzájuk.",
+   "example": "Nézzük meg az úszást! A mozgássérült úszók az S1–S10, a látássérültek az S11–S13 osztályokban versenyeznek, és minden csoportban igaz: minél kisebb a szám, annál súlyosabb a fogyatékosság. Ha tehát egy S5-ös és egy S9-es úszót hasonlítunk össze, az S5-ös úszónak nehezebb a mozgás. Így mindenki hozzá hasonló versenytársakkal méri össze a tudását.",
+   "didYouKnow": "A goalball nevű paralimpiai csapatjátékot látássérült sportolók játsszák: a labdában csengők vannak, így a játékosok hallás alapján követik. A nézőknek játék közben csendben kell lenniük.",
+   "takeaways": [
+    "A paralimpia Ludwig Guttmann ötletéből született.",
+    "Az első nyári paralimpia: 1960, Róma.",
+    "Az olimpia után, ugyanabban a városban rendezik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b04_q1",
+     "question": "Hol rendezték az első nyári paralimpiát 1960-ban?",
+     "options": [
+      "Rómában",
+      "Londonban",
+      "Athénban",
+      "Párizsban"
+     ],
+     "answer": 0,
+     "explanation": "Az első nyári paralimpiát 1960-ban Rómában tartották, ugyanott, ahol abban az évben az olimpiát is."
+    },
+    {
+     "id": "spo_b04_q2",
+     "question": "Két látássérült úszó közül az egyik az S11-es, a másik az S13-as osztályban versenyez. Melyik állítás igaz?",
+     "options": [
+      "Az S13-as úszó lát kevésbé.",
+      "Az S11-es úszó lát kevésbé.",
+      "A két úszó pontosan ugyanúgy lát.",
+      "Az S11-es úszó nem is látássérült."
+     ],
+     "answer": 1,
+     "explanation": "Az osztályokban minél kisebb a szám, annál súlyosabb a fogyatékosság, ezért az S11-es úszó lát kevésbé."
+    }
+   ]
+  },
+  {
+   "id": "spo_b05",
+   "pack": 0,
+   "title": "A téli olimpia",
+   "summary": "A téli olimpián havon és jégen versenyeznek a sportolók; az elsőt 1924-ben rendezték a franciaországi Chamonix-ban.",
+   "everyday": "Szánkóztál már egy havas dombon, vagy csúszkáltál a korcsolyapályán? Ha igen, egy kicsit már kipróbáltad a téli sportokat. A legjobbak négyévente a téli olimpián versenyeznek.",
+   "explanation": "A téli olimpia sportágai havon vagy jégen zajlanak: ilyen az alpesi sí, a műkorcsolya, a jégkorong és a rövidpályás gyorskorcsolya, de a síugrás és a biatlon is. Az elsőt 1924-ben rendezték Chamonix-ban, a francia Alpokban. Akkor még téli sporthétnek hívták, és csak utólag nyilvánították az első téli olimpiának. 1992-ig a nyári és a téli olimpiát ugyanabban az évben tartották, azóta két évvel eltolva rendezik őket. Magyarország első téli olimpiai aranyérmét 2018-ban, Dél-Koreában nyerte a rövidpályás gyorskorcsolyázók férfi váltója 5000 méteren: a Liu testvérek, Liu Shaolin Sándor és Liu Shaoang, valamint Burján Csaba és Knoch Viktor. 2022-ben Liu Shaoang 500 méteren egyéni olimpiai bajnok is lett.",
+   "example": "Mikor van téli olimpia? 1994 óta a nyári és a téli olimpia kétévente váltja egymást. A nyári 2024-ben Párizsban volt, a téli 2026-ban Olaszországban, a következő nyári 2028-ban Los Angelesben lesz, a következő téli pedig 2030-ban. Így minden második évben van valamilyen olimpia.",
+   "didYouKnow": "A rövidpályás gyorskorcsolya pályája mindössze 111,12 méter hosszú, és egy jégkorongpálya méretű jégfelületre jelölik ki.",
+   "takeaways": [
+    "Az első téli olimpia: 1924, Chamonix.",
+    "1994 óta kétévente váltja egymást a nyári és a téli olimpia.",
+    "Első téli aranyunk: 2018, rövidpályás férfi váltó."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b05_q1",
+     "question": "Melyik sportágban nyerte Magyarország az első téli olimpiai aranyérmét?",
+     "options": [
+      "páros műkorcsolyában",
+      "alpesi sízésben, lesiklásban",
+      "síugrásban, a nagysáncon",
+      "rövidpályás gyorskorcsolyában"
+     ],
+     "answer": 3,
+     "explanation": "Az első magyar téli olimpiai aranyat 2018-ban a rövidpályás gyorskorcsolyázók férfi váltója nyerte."
+    },
+    {
+     "id": "spo_b05_q2",
+     "question": "Ha egy nyári olimpiát 2032-ben rendeznek, melyik évben lesz az utána következő téli olimpia?",
+     "options": [
+      "2033-ban",
+      "2036-ban",
+      "2034-ben",
+      "2032-ben"
+     ],
+     "answer": 2,
+     "explanation": "1994 óta a téli olimpia két évvel a nyári után következik: 2032 + 2 = 2034."
+    }
+   ]
+  },
+  {
+   "id": "spo_b06",
+   "pack": 0,
+   "title": "Magyar olimpiai legendák",
+   "summary": "Magyarország a lakosságához képest kiemelkedően sok olimpiai érmet nyert, és sok legendás bajnokunk van.",
+   "everyday": "Lehet, hogy egy iskolát, uszodát vagy sportcsarnokot a te környékeden is egy olimpiai bajnokról neveztek el. Budapesten például Papp László nevét viseli a nagy sportaréna. Ezek a nevek azért maradnak velünk, mert ezek a sportolók egész életükben példát mutattak.",
+   "explanation": "Magyarország a nyári olimpiákon eddig több mint 180 aranyérmet nyert, ami egy ilyen kis országtól kiemelkedően sok. Gerevich Aladár kardvívó 7 aranyérmével a legtöbb aranyat nyert magyar olimpikon: hat egymást követő olimpián lett bajnok. Papp László ökölvívó 1948-ban, 1952-ben és 1956-ban is aranyat nyert, ő volt a világon az első háromszoros olimpiai bajnok ökölvívó. Egerszegi Krisztina úszó 14 évesen, 1988-ban lett először olimpiai bajnok, és összesen 5 aranyérmet szerzett hátúszásban és vegyesúszásban. Kis termete miatt Egérkének becézték.",
+   "example": "Számoljuk meg Gerevich olimpiáit! 1932-ben és 1936-ban versenyzett, 1940-ben és 1944-ben a háború miatt nem volt olimpia, utána 1948-ban, 1952-ben, 1956-ban és 1960-ban újra indult. Ez hat olimpia, és mindegyiken nyert aranyat: hatszor csapatban, egyszer egyéniben, így lett 6 + 1 = 7 aranyérme. 1960-ban, a római olimpián már 50 éves volt.",
+   "didYouKnow": "Egerszegi Krisztina 200 méteres hátúszásban három egymást követő olimpián, 1988-ban, 1992-ben és 1996-ban is győzött.",
+   "takeaways": [
+    "Gerevich Aladár: 7 aranyérem vívásban.",
+    "Papp László: 3 aranyérem ökölvívásban.",
+    "Egerszegi Krisztina: 5 aranyérem úszásban."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b06_q1",
+     "question": "Hány olimpiai aranyérmet nyert Gerevich Aladár?",
+     "options": [
+      "3",
+      "7",
+      "5",
+      "10"
+     ],
+     "answer": 1,
+     "explanation": "Gerevich Aladár hat olimpián összesen 7 aranyérmet nyert, ő a legtöbb aranyat szerzett magyar olimpikon."
+    },
+    {
+     "id": "spo_b06_q2",
+     "question": "Egy úszó 14 évesen lesz olimpiai bajnok, majd a következő két olimpián is győz. Hány éves a harmadik győzelmekor?",
+     "options": [
+      "18 éves",
+      "22 éves",
+      "20 éves",
+      "26 éves"
+     ],
+     "answer": 1,
+     "explanation": "Az olimpiák között négy év telik el, így 14 + 4 + 4 = 22. Egerszegi Krisztinával pontosan ez történt."
+    }
+   ]
+  },
+  {
+   "id": "spo_b07",
+   "pack": 0,
+   "title": "A labdarúgás és az Aranycsapat",
+   "summary": "A labdarúgás a világ egyik legnépszerűbb sportja, a magyar Aranycsapat pedig az 1950-es években az egész világot elkápráztatta.",
+   "everyday": "Az udvaron vagy a grundon talán te is fociztál már a barátaiddal, és két kabát jelölte a kaput. A szabályok ott is hasonlók, mint a nagy stadionokban: gólt kell rúgni, és nem szabad kézzel hozzányúlni a labdához.",
+   "explanation": "A labdarúgásban két csapat játszik, mindkettőből 11 játékos van a pályán, közülük egy a kapus. A mezőnyjátékosok nem érhetnek kézzel a labdához, a kapus viszont a saját büntetőterületén, a tizenhatoson belül kézzel is megfoghatja. A mérkőzés kétszer 45 percig tart, és az a csapat nyer, amelyik több gólt lő. Az 1950-es évek magyar válogatottját Aranycsapatnak nevezték: 1952-ben Helsinkiben olimpiai bajnok lett, 1953-ban pedig a londoni Wembley-stadionban 6:3-ra legyőzte Angliát. Angliát addig hazai pályán még egyetlen, a Brit-szigeteken kívüli válogatott sem győzte le. A csapat kapitánya és legismertebb játékosa Puskás Ferenc volt.",
+   "example": "Számoljunk a híres meccsel! A 6:3-as eredménynél összesen 6 + 3 = 9 gól esett, és a magyar csapat kétszer annyi gólt lőtt, mint az angol. Fél évvel később, 1954-ben Budapesten volt a visszavágó, ott 7:1-re nyertek a magyarok.",
+   "didYouKnow": "A FIFA 2009 óta minden évben odaítéli a Puskás Ferencről elnevezett díjat az év legszebb góljáért. Puskás a magyar válogatottban 85 mérkőzésen 84 gólt lőtt.",
+   "takeaways": [
+    "Csapatonként 11 játékos van a pályán, egyikük a kapus.",
+    "Aranycsapat: 1952 olimpiai bajnok, 1953-ban 6:3 a Wembleyben.",
+    "A Puskás-díjat az év legszebb góljáért adják."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b07_q1",
+     "question": "Milyen eredménnyel győzte le az Aranycsapat Angliát 1953-ban a Wembleyben?",
+     "options": [
+      "6:3",
+      "3:2",
+      "7:1",
+      "2:2"
+     ],
+     "answer": 0,
+     "explanation": "Az Aranycsapat 1953-ban a londoni Wembley-stadionban 6:3-ra győzött. A 7:1 a budapesti visszavágó eredménye volt."
+    },
+    {
+     "id": "spo_b07_q2",
+     "question": "Egy meccsen a kapus kifut a tizenhatosán kívülre, és ott kézzel kapja el a labdát. Mi történik?",
+     "options": [
+      "gól jár érte a saját csapatának",
+      "szabálytalanság, mert ott nem foghatja meg",
+      "semmi, a kapus bárhol megfoghatja",
+      "a játékot középkezdéssel indítják újra"
+     ],
+     "answer": 1,
+     "explanation": "A kapus csak a saját büntetőterületén belül érhet kézzel a labdához, azon kívül ez szabálytalanság."
+    }
+   ]
+  },
+  {
+   "id": "spo_b08",
+   "pack": 0,
+   "title": "A vízilabda",
+   "summary": "A vízilabda a medencében játszott csapatjáték, amelyben a magyar férfi válogatott a világ legsikeresebb csapata.",
+   "everyday": "Próbáltál már a strandon a mély vízben labdát dobni úgy, hogy közben nem ér le a lábad? Elég hamar elfáradsz. A vízilabdázók egy egész mérkőzésen át így játszanak, miközben úsznak, passzolnak és kapura lőnek.",
+   "explanation": "A vízilabdában mindkét csapatból 6 mezőnyjátékos és 1 kapus van a vízben. A medence olyan mély, hogy a játékosok nem érnek le, ezért folyamatosan taposniuk kell a vizet, hogy fennmaradjanak. A mezőnyjátékosok csak egy kézzel érhetnek a labdához, a kapus két kézzel is. A cél az, hogy a labdát az ellenfél kapujába dobják. A magyar férfi válogatott 9 olimpiai aranyérmet nyert, ezzel a sportág legsikeresebb csapata a világon. Kemény Dénes szövetségi kapitány vezetésével 2000-ben, 2004-ben és 2008-ban egymás után háromszor lettek olimpiai bajnokok.",
+   "example": "Hány játékos van egyszerre a vízben? Csapatonként 6 + 1 = 7, a két csapatban összesen 2 · 7 = 14. A magyar aranyérmek évei: 1932, 1936, 1952, 1956, 1964, 1976, 2000, 2004 és 2008, ha megszámolod, éppen 9.",
+   "didYouKnow": "A vízilabdázók fejét színes sapka védi, amelyen fülvédő is van, hogy a labda ne sértse meg a fülüket. A két csapat sapkája eltérő színű, a kapusoké pedig piros.",
+   "takeaways": [
+    "Csapatonként 6 mezőnyjátékos és 1 kapus van a vízben.",
+    "A mezőnyjátékos csak egy kézzel érhet a labdához.",
+    "A magyar férfi válogatott 9-szeres olimpiai bajnok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b08_q1",
+     "question": "Hány olimpiai aranyérmet nyert a magyar férfi vízilabda-válogatott?",
+     "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+     ],
+     "answer": 2,
+     "explanation": "A magyar férfi vízilabda-válogatott 9 olimpiai aranyat nyert, ezzel a sportág legsikeresebb csapata."
+    },
+    {
+     "id": "spo_b08_q2",
+     "question": "Egy mezőnyjátékos elkapja a labdát, és két kézzel a feje fölé emeli. Mi a gond ezzel?",
+     "options": [
+      "a labdát csak lábbal szabad továbbítani",
+      "vízilabdában tilos elkapni a labdát",
+      "a labdát mindig a víz alatt kell tartani",
+      "mezőnyjátékos csak egy kézzel érhet a labdához"
+     ],
+     "answer": 3,
+     "explanation": "A vízilabdában csak a kapus foghatja két kézzel a labdát, a mezőnyjátékos egy kézzel játszik."
+    }
+   ]
+  },
+  {
+   "id": "spo_b09",
+   "pack": 0,
+   "title": "Az úszásnemek",
+   "summary": "Négy úszásnem van: gyorsúszás, mellúszás, hátúszás és pillangóúszás, és mindegyiknek megvan a maga szabálya.",
+   "everyday": "Az iskolai úszásórán valószínűleg először a mellúszást vagy a hátúszást tanultad. Ha nézel úszóversenyt, láthatod, hogy a versenyzők egészen különböző mozdulatokkal haladnak, és mindegyiknek külön versenyszámai vannak.",
+   "explanation": "Gyorsúszásban bármilyen úszásnemet szabad használni, de mindenki a leggyorsabbat, a kraulmozgást úszza, váltott karral és folyamatos lábtempóval. Mellúszásban a két kar és a két láb egyszerre mozog, kicsit úgy, mint a békáé. Hátúszásban a hátunkon fekve, felváltva húzunk a karokkal. A pillangóúszás a legfiatalabb úszásnem, a mellúszásból alakult ki: a két kar egyszerre lendül előre a víz fölött, a lábak pedig együtt csapnak, mint egy delfin farka. Az egyéni vegyesúszásban az úszó mind a négyet úszik, ebben a sorrendben: pillangó, hát, mell, gyors. A versenyzők rajtkőről fejessel rajtolnak, kivéve a hátúszókat, akik a vízből indulnak, a medence végén pedig gyors fordulóval fordulnak vissza.",
+   "example": "Hogyan oszlik meg a 400 méteres egyéni vegyes? A 400 métert négy egyforma részre osztjuk: 400 : 4 = 100 méter jut minden úszásnemre. Az úszó tehát 100 méter pillangóval kezd, utána 100 méter hát, 100 méter mell, végül 100 méter gyors jön. Ebben a számban nyert 2016-ban olimpiai aranyat világcsúccsal Hosszú Katinka.",
+   "didYouKnow": "A vegyes váltóban más a sorrend: hát, mell, pillangó, gyors. Azért a hátúszó kezd, mert ő a vízből rajtol, a váltásoknál pedig a többiek a rajtkőről indulnak.",
+   "takeaways": [
+    "Négy úszásnem: gyors, mell, hát, pillangó.",
+    "Egyéni vegyes sorrendje: pillangó, hát, mell, gyors.",
+    "A hátúszók a vízből rajtolnak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b09_q1",
+     "question": "Melyik úszásnemmel kezdődik az egyéni vegyesúszás?",
+     "options": [
+      "gyorsúszással",
+      "pillangóúszással",
+      "hátúszással",
+      "mellúszással"
+     ],
+     "answer": 1,
+     "explanation": "Az egyéni vegyes sorrendje: pillangó, hát, mell, gyors, tehát pillangóval kezdődik."
+    },
+    {
+     "id": "spo_b09_q2",
+     "question": "Egy 200 méteres egyéni vegyesen az úszó már megtett 150 métert. Melyik úszásnemben halad most?",
+     "options": [
+      "gyorsúszásban",
+      "mellúszásban",
+      "hátúszásban",
+      "pillangóúszásban"
+     ],
+     "answer": 0,
+     "explanation": "200 méteren mindegyik úszásnemre 50 méter jut: pillangó, hát, mell, majd 150 méter után az utolsó, a gyors."
+    }
+   ]
+  },
+  {
+   "id": "spo_b10",
+   "pack": 0,
+   "title": "Az atlétika",
+   "summary": "Az atlétika a futás, az ugrás és a dobás sportja, ezért szokták a sportok királynőjének is nevezni.",
+   "everyday": "A tesiórán futottál már versenyt, távolugrottál a homokba, vagy dobtál kislabdát? Akkor már kipróbáltad az atlétika mindhárom nagy csoportját: a futást, az ugrást és a dobást.",
+   "explanation": "A futószámok között vannak rövid, gyors sprintek, mint a 100 méter, középtávok, mint a 800 és az 1500 méter, és hosszútávok, mint az 5000 és a 10 000 méter. A gátfutásban akadályokat kell átugrani, a váltófutásban pedig négy futó adja át egymásnak a váltóbotot. Az ugrószámok: távolugrás, magasugrás, rúdugrás és hármasugrás. A dobószámok: súlylökés, diszkoszvetés, gerelyhajítás és kalapácsvetés; kalapácsvetésben a magyar Pars Krisztián 2012-ben olimpiai bajnok lett. A tízpróbában a férfiak két nap alatt tíz számban versenyeznek, a hétpróbában a nők hétben, és az eredményeikért járó pontokat összeadják.",
+   "example": "Csoportosítsuk a tízpróba tíz számát! Futás: 100 méter, 400 méter, 110 méter gát és 1500 méter, ez 4 szám. Ugrás: távolugrás, magasugrás és rúdugrás, ez 3 szám; dobás: súlylökés, diszkoszvetés és gerelyhajítás, ez is 3. Összesen 4 + 3 + 3 = 10.",
+   "didYouKnow": "A kalapácsvetés kalapácsa nem igazi kalapács, hanem egy acélhuzalon lógó, fogantyús fémgolyó; a férfiaké több mint 7 kilogramm.",
+   "takeaways": [
+    "Az atlétika három nagy csoportja: futás, ugrás, dobás.",
+    "Tízpróba: férfiak, 10 szám; hétpróba: nők, 7 szám.",
+    "A váltóban négy futó adja át a váltóbotot."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b10_q1",
+     "question": "Melyik versenyszám tartozik az atlétika dobószámai közé?",
+     "options": [
+      "hármasugrás",
+      "gátfutás",
+      "rúdugrás",
+      "diszkoszvetés"
+     ],
+     "answer": 3,
+     "explanation": "A diszkoszvetés dobószám, a hármasugrás és a rúdugrás ugrás, a gátfutás pedig futás."
+    },
+    {
+     "id": "spo_b10_q2",
+     "question": "Egy sportoló két nap alatt futott, ugrott és dobott is, összesen hét számban. Melyik versenyen indult?",
+     "options": [
+      "a tízpróbán",
+      "a hétpróbán",
+      "a maratonon",
+      "a váltófutáson"
+     ],
+     "answer": 1,
+     "explanation": "A hétpróba két nap alatt hét számból áll, futásból, ugrásból és dobásból is."
+    }
+   ]
+  },
+  {
+   "id": "spo_b11",
+   "pack": 0,
+   "title": "Kosárlabda és kézilabda",
+   "summary": "A kosárlabdában öt, a kézilabdában hét játékos van egy csapatból a pályán, és mindkettőben kézzel irányítják a labdát.",
+   "everyday": "A tesiórán gyakran kerül elő a kosárlabda vagy a kézilabda, mert sokan játszhatják egyszerre, és nagyon pörgős. Mindkettőben kézzel kell irányítani a labdát, mégis egészen mások a szabályaik.",
+   "explanation": "A kosárlabdát 1891-ben James Naismith kanadai születésű testnevelő tanár találta ki az Egyesült Államokban, hogy diákjai télen is mozoghassanak a tornateremben. Kosárnak két barackos kosarat szögeztek fel a terem erkélyének korlátjára, és eleinte minden kosár után ki kellett venni belőle a labdát. Kosárlabdában egy csapatból 5 játékos van a pályán, és a labdát pattogtatva lehet vinni. A kézilabdában csapatonként 7 játékos játszik, 6 mezőnyjátékos és 1 kapus, és a labdát a kapuba kell dobni. A kapu előtt 6 méteres kapuelőtér van, ahová a mezőnyjátékosok nem léphetnek be. Magyarországon a kézilabda nagyon népszerű, a győri női csapat például többször megnyerte a Bajnokok Ligáját.",
+   "example": "Hány játékos van egyszerre a pályán? Kosárlabdában 2 · 5 = 10, kézilabdában 2 · 7 = 14, vagyis a kézilabdapályán 14 − 10 = 4 játékossal több van. Igaz, a pálya is nagyobb: a kézilabdapálya 40 méter hosszú, a kosárlabdapálya csak 28.",
+   "didYouKnow": "A kosárgyűrű ma is 3,05 méter magasan van, ugyanolyan magasan, mint ahol Naismith barackos kosarai lógtak 1891-ben.",
+   "takeaways": [
+    "A kosárlabdát James Naismith találta ki 1891-ben.",
+    "Kosárlabdában 5, kézilabdában 7 játékos van csapatonként a pályán.",
+    "A kézilabda-kapuelőtérbe mezőnyjátékos nem léphet be."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b11_q1",
+     "question": "Mit használt kosárként James Naismith az első kosárlabdajátékhoz?",
+     "options": [
+      "fémvödröket",
+      "halászhálókat",
+      "virágcserepeket",
+      "barackos kosarakat"
+     ],
+     "answer": 3,
+     "explanation": "Az első játékhoz két barackos kosarat szögeztek fel a terem erkélyének korlátjára, innen kapta nevét a kosárlabda."
+    },
+    {
+     "id": "spo_b11_q2",
+     "question": "Egy meccsen mindkét csapatból 7 játékos van a pályán, egyikük kapus, és a labdát kézzel dobják a kapuba. Melyik sportág ez?",
+     "options": [
+      "kosárlabda",
+      "röplabda",
+      "kézilabda",
+      "labdarúgás"
+     ],
+     "answer": 2,
+     "explanation": "A kézilabdában csapatonként 6 mezőnyjátékos és 1 kapus van, és kézzel dobják a labdát a kapuba."
+    }
+   ]
+  },
+  {
+   "id": "spo_b12",
+   "pack": 0,
+   "title": "A vívás",
+   "summary": "A vívásnak három fegyverneme van, a tőr, a párbajtőr és a kard, és mindegyikben máshová lehet érvényes találatot adni.",
+   "everyday": "A kalózos vagy lovagos filmekben gyakran látni kardpárbajt. A sportvívás is a régi kardforgatásból született, de ma már biztonságos: a vívók maszkot és erős ruhát viselnek, a fegyverek hegye pedig tompa.",
+   "explanation": "A vívók egy keskeny, 14 méter hosszú pályán, a páston küzdenek egymással. Tőrvívásban csak a fegyver hegyével lehet szúrni, és csak a törzsre adott találat érvényes. Párbajtőrben szintén szúrnak, de a test bármely része, a fejtől a lábfejig, érvényes találati felület. Kardvívásban szúrni és vágni is lehet, a deréktól felfelé, vagyis a karok és a fej is érvényes találati felület. A találatokat elektromos jelzés mutatja: a vívók zsinórral kapcsolódnak egy géphez, amely találatkor színes lámpát gyújt. A magyar kardvívás világhírű, kardvívóink nagyon sok olimpiai aranyérmet nyertek egyéniben és csapatban is.",
+   "example": "Gondoljuk végig! Egy vívó a lábszárán találja el az ellenfelét. Párbajtőrben ez érvényes, mert ott az egész test találati felület. Tőrben viszont nem, mert ott csak a törzs számít, és kardban sem, mert ott csak a derék fölötti rész.",
+   "didYouKnow": "Szilágyi Áron 2012-ben, 2016-ban és 2020-ban is megnyerte az egyéni kardvívást az olimpián; egyéni kardban előtte senkinek sem sikerült háromszor egymás után győznie.",
+   "takeaways": [
+    "Három fegyvernem: tőr, párbajtőr, kard.",
+    "Párbajtőrben az egész test találati felület.",
+    "Kardban szúrni és vágni is lehet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b12_q1",
+     "question": "Hogy hívják azt a keskeny pályát, amelyen a vívók küzdenek?",
+     "options": [
+      "tatami",
+      "ring",
+      "pást",
+      "palánk"
+     ],
+     "answer": 2,
+     "explanation": "A vívók a 14 méter hosszú, keskeny páston vívnak."
+    },
+    {
+     "id": "spo_b12_q2",
+     "question": "Egy kardvívó vágással eltalálja az ellenfele karját. Mi történik?",
+     "options": [
+      "érvénytelen, mert csak szúrni szabad",
+      "érvényes a találat, pontot kap",
+      "érvénytelen, mert a kar nem számít",
+      "a vívót kizárják a versenyből"
+     ],
+     "answer": 1,
+     "explanation": "Kardban a vágás is érvényes, és a derék fölött a kar is találati felület, ezért pontot kap."
+    }
+   ]
+  },
+  {
+   "id": "spo_b13",
+   "pack": 0,
+   "title": "Torna és ritmikus gimnasztika",
+   "summary": "A tornában a nők négy, a férfiak hat szeren versenyeznek, a ritmikus gimnasztikában pedig zenére, kéziszerekkel tornáznak.",
+   "everyday": "A tesiórán biztosan csináltál már gurulóátfordulást a tornaszőnyegen, vagy ugrottál a zsámolyról. Ezek a torna alapjai. Az olimpián a tornászok ugyanilyen alapokból építenek fel hihetetlenül nehéz, látványos gyakorlatokat.",
+   "explanation": "A női tornászok négy szeren versenyeznek: ugrás, felemás korlát, gerenda és talaj. A férfiaknak hat szerük van: talaj, lólengés, gyűrű, ugrás, korlát és nyújtó. A gerenda mindössze 10 centiméter széles, mégis szaltókat és forgásokat mutatnak be rajta. A ritmikus gimnasztikában zenére tornáznak, és közben kéziszert használnak: kötelet, karikát, labdát, buzogányt vagy szalagot. A pontozók a gyakorlat nehézségét és a kivitelezés szépségét, pontosságát is értékelik. A magyar Berki Krisztián 2012-ben Londonban lólengésben lett olimpiai bajnok.",
+   "example": "Hány különböző tornaszer van összesen? A nők 4 és a férfiak 6 szerét összeadva 4 + 6 = 10 jön ki. Csakhogy az ugrás és a talaj mindkét listán szerepel, ezeket nem számolhatjuk kétszer. Így 10 − 2 = 8 különböző versenyszer van.",
+   "didYouKnow": "Az új, addig senki által be nem mutatott elemeket arról a tornászról nevezik el, aki először bemutatja őket egy nagy versenyen. A kétszeres olimpiai bajnok Magyar Zoltánról lólengéselemet neveztek el: ez a Magyar-vándor.",
+   "takeaways": [
+    "Női szerek: ugrás, felemás korlát, gerenda, talaj.",
+    "Férfi szerek: talaj, lólengés, gyűrű, ugrás, korlát, nyújtó.",
+    "Ritmikus gimnasztika: zene és kéziszerek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b13_q1",
+     "question": "Melyik versenyszámban lett olimpiai bajnok Berki Krisztián 2012-ben?",
+     "options": [
+      "gyűrűgyakorlatban",
+      "lólengésben",
+      "nyújtógyakorlatban",
+      "korlátgyakorlatban"
+     ],
+     "answer": 1,
+     "explanation": "Berki Krisztián 2012-ben Londonban lólengésben nyert olimpiai aranyat."
+    },
+    {
+     "id": "spo_b13_q2",
+     "question": "A tévében egy versenyző egy mindössze 10 centiméter széles szeren szaltózik. Milyen versenyszámot nézel?",
+     "options": [
+      "férfi tornát, nyújtógyakorlatot",
+      "női tornát, gerendagyakorlatot",
+      "ritmikus gimnasztikát, szalaggal",
+      "férfi tornát, lólengést"
+     ],
+     "answer": 1,
+     "explanation": "A 10 centiméter széles gerenda a női tornászok szere."
+    }
+   ]
+  },
+  {
+   "id": "spo_b14",
+   "pack": 0,
+   "title": "A kajak-kenu",
+   "summary": "A kajak-kenu az egyik legsikeresebb magyar sportág: kajakban ülve, kenuban térdelve eveznek a versenyzők.",
+   "everyday": "Ha nyáron a Tiszán vagy a Balatonon csónakáztál, talán láttál kajakosokat vagy kenusokat elsuhanni melletted. Első ránézésre hasonló a két hajó, mégis egészen máshogy kell bennük evezni.",
+   "explanation": "A kajakban a versenyző ül, és kétlapátos evezővel hajt, felváltva hol a jobb, hol a bal oldalon húzva a vizet. A kenuban térdelnek, és egylapátos evezővel csak az egyik oldalon eveznek. A versenykenunak nincs kormánya, ezért a kenusnak az evezővel is kormányoznia kell, a kajakot viszont a versenyző a lábával mozgatott kormánnyal irányítja. A hajók neve egy betűből és egy számból áll: a K kajakot, a C kenut jelent, a szám pedig azt, hányan ülnek benne. A kajak-kenu a legtöbb olimpiai érmet hozó magyar sportágak közé tartozik. Kozák Danuta hatszoros olimpiai bajnok, ő a legtöbb aranyérmet nyert magyar női sportoló.",
+   "example": "Fejtsük meg a versenyszámok nevét! A K-4 500 méter azt jelenti: kajak, négyen ülnek benne, és 500 métert kell megtenniük. A C-2 pedig egy kenu, amelyben ketten eveznek. Ha egy K-2-es és egy C-1-es hajó áll a rajtnál, összesen 2 + 1 = 3 versenyző evez.",
+   "didYouKnow": "Szegeden, a Maty-éren épült versenypályán rendszeresen rendeznek világkupát, és többször világbajnokságot is.",
+   "takeaways": [
+    "Kajak: ülve, kétlapátos evezővel.",
+    "Kenu: térdelve, egylapátos evezővel.",
+    "Kozák Danuta hatszoros olimpiai bajnok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b14_q1",
+     "question": "Hogyan helyezkedik el a versenyző a versenykenuban?",
+     "options": [
+      "ül benne",
+      "térdel benne",
+      "áll benne",
+      "hason fekszik benne"
+     ],
+     "answer": 1,
+     "explanation": "A kenuban térdelve, egylapátos evezővel eveznek, a kajakban ülve."
+    },
+    {
+     "id": "spo_b14_q2",
+     "question": "A tévében egy hajót látsz, benne négy versenyző ül, és mindegyik kétlapátos evezővel hajt. Melyik versenyszámot nézed?",
+     "options": [
+      "C-4",
+      "K-2",
+      "C-1",
+      "K-4"
+     ],
+     "answer": 3,
+     "explanation": "Ülve és kétlapátos evezővel kajakban hajtanak, és négyen vannak, tehát ez a K-4."
+    }
+   ]
+  },
+  {
+   "id": "spo_b15",
+   "pack": 0,
+   "title": "A fair play",
+   "summary": "A fair play sportszerűséget jelent: tisztességesen játszani, és tisztelni az ellenfelet, a játékvezetőt és a szabályokat.",
+   "everyday": "Biztos előfordult már, hogy egy társasjátékban vagy egy focimeccsen valaki csalt, vagy dühösen otthagyta a játékot, amikor vesztett. Ilyenkor mindenkinek elmegy a kedve. A sportban is így van: a játék csak akkor jó, ha mindenki betartja a szabályokat.",
+   "explanation": "A fair play angol kifejezés, magyarul sportszerűséget, tisztességes játékot jelent. A sportszerű játékos akkor is betartja a szabályokat, ha a játékvezető éppen nem figyel. Tiszteli az ellenfelét, hiszen nélküle nem is lehetne versenyezni, és elfogadja a játékvezető döntését, még ha nem is ért vele egyet. A győzelemnek úgy örül, hogy közben nem csúfolja a vesztest, a vereséget pedig méltósággal fogadja el, és gratulál a győztesnek. A meccs végén a játékosok kezet fognak egymással és a játékvezetőkkel. A tiltott teljesítményfokozó szerek, vagyis a dopping használata is súlyos sportszerűtlenség, ezért a sportolókat rendszeresen ellenőrzik.",
+   "example": "Gondoljuk végig egy focimeccsen! Az egyik játékos megsérül, és a földön fekszik, a labda éppen nálad van. Sportszerű megoldás, ha kirúgod a labdát az oldalvonalon túl, hogy ellássák a sérültet. Utána az ellenfél a bedobásnál általában visszaadja nektek a labdát, ez is a fair play része.",
+   "didYouKnow": "Sok sportágban köszöntéssel fejezik ki a tiszteletet: a judóban és a karatéban a versenyzők meghajolnak egymás előtt, a teniszben pedig a háló fölött fognak kezet.",
+   "takeaways": [
+    "Fair play: sportszerűség, tisztességes játék.",
+    "Tiszteld az ellenfelet és a játékvezetőt!",
+    "Nyerni és veszíteni is szépen kell tudni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b15_q1",
+     "question": "Mit jelent magyarul a fair play kifejezés?",
+     "options": [
+      "gyors játék",
+      "csapatjáték",
+      "sportszerűség",
+      "győzelem"
+     ],
+     "answer": 2,
+     "explanation": "A fair play sportszerűséget, tisztességes játékot jelent."
+    },
+    {
+     "id": "spo_b15_q2",
+     "question": "A meccs végén a csapatod kikapott. Mi a sportszerű viselkedés?",
+     "options": [
+      "kezet fogsz az ellenféllel, és gratulálsz",
+      "kézfogás nélkül azonnal elrohansz",
+      "hangosan mondogatod, hogy a bíró csalt",
+      "kicsúfolod a győztes csapat játékosait"
+     ],
+     "answer": 0,
+     "explanation": "A sportszerű játékos a vereséget is méltósággal fogadja, és gratulál a győztesnek."
+    }
+   ]
+  },
+  {
+   "id": "spo_b16",
+   "pack": 0,
+   "title": "Bemelegítés és levezetés",
+   "summary": "Sportolás előtt be kell melegíteni, utána pedig le kell vezetni, hogy a testünk felkészüljön, és elkerüljük a sérüléseket.",
+   "everyday": "Reggel, amikor kikelsz az ágyból, a tested még kicsit merev és lassú. Ha ilyenkor rögtön teljes erőből sprintelnél, könnyen meghúzódhatna egy izmod. Ezért kezdődik minden tesióra és edzés bemelegítéssel.",
+   "explanation": "Bemelegítéskor a szívünk gyorsabban kezd verni, több vér jut az izmokba, és az izmok szó szerint felmelegednek. A meleg izom rugalmasabb, az ízületek könnyebben mozognak, így kisebb az esélye a húzódásnak és más sérüléseknek. A bemelegítés könnyű kocogással kezdődik, majd dinamikus mozgások jönnek: karkörzés, térdemelés, sarokemelés, oldalazás, szökdelés. Ezután jöhetnek a sportágra jellemző gyakorlatok, például labdás feladatok. Edzés után a levezetés segít a testnek lassan megnyugodni: könnyű kocogás vagy séta közben a szívverés fokozatosan lelassul. A levezetés végén jó alkalom a nyújtásra, amikor az izmok még melegek.",
+   "example": "Mérd meg a pulzusodat! Tedd két ujjadat a csuklód belső oldalára, számold meg, hányat ver a szíved 15 másodperc alatt, és szorozd meg néggyel. Ha nyugalomban 22-t számolsz, az 22 · 4 = 88 ütés percenként. Bemelegítés után már 30-at is számolhatsz, ami 30 · 4 = 120, és ez jelzi, hogy a tested készen áll a mozgásra.",
+   "didYouKnow": "Egy felnőtt szíve nyugalomban percenként nagyjából 5 liter vért pumpál, erős edzés közben ennek a többszörösét is.",
+   "takeaways": [
+    "A bemelegítés felkészíti az izmokat és az ízületeket.",
+    "Kezdd könnyű kocogással, folytasd dinamikus mozgásokkal!",
+    "Edzés után levezetés és nyújtás következik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b16_q1",
+     "question": "Miért fontos a bemelegítés sportolás előtt?",
+     "options": [
+      "mert utána nem kell inni",
+      "mert így rövidebb lesz az edzés",
+      "mert csökkenti a sérülések esélyét",
+      "mert lehűti az izmokat"
+     ],
+     "answer": 2,
+     "explanation": "A bemelegítés felkészíti az izmokat és az ízületeket, így kisebb a sérülés esélye."
+    },
+    {
+     "id": "spo_b16_q2",
+     "question": "Kosárlabdaedzésre érkezel, és hideg van a teremben. Melyik a jó sorrend?",
+     "options": [
+      "azonnal játék, a végén egy kis kocogás",
+      "nyújtás hideg izommal, aztán sprintelés",
+      "sprintelés, utána leülés és pihenés",
+      "kocogás, dinamikus mozgások, utána játék"
+     ],
+     "answer": 3,
+     "explanation": "Először könnyű kocogás és dinamikus mozgások melegítik be a testet, csak utána jöhet a játék."
+    }
+   ]
+  },
+  {
+   "id": "spo_b17",
+   "pack": 0,
+   "title": "Folyadék és energia sportoláskor",
+   "summary": "Sportolás közben izzadunk, ezért rendszeresen kell innunk, és jó, ha előtte időben eszünk valamit.",
+   "everyday": "Egy hosszú futkározás után az udvaron kipirul az arcod, nedves a homlokod, és nagyon megszomjazol. A tested ilyenkor jelzi, hogy vizet veszített, és pótolnod kell.",
+   "explanation": "Mozgás közben az izmaink dolgoznak, és közben hő termelődik. A test izzadással hűti magát: a bőrön lévő verejték elpárolog, és ez lehűti a bőrt. Az izzadsággal azonban vizet veszítünk, ezért sportolás előtt, közben és után is innunk kell. A legjobb, ha kortyonként, rendszeresen iszunk, nem pedig egyszerre egy nagy pohárral a végén; a legtöbb sporthoz a sima víz a legjobb ital. Edzés előtt 2–3 órával jó egy rendes étkezés, közvetlenül előtte pedig legfeljebb egy kis falat, például egy banán. Teli hassal nehéz futni, üres gyomorral viszont hamar elfogy az erő.",
+   "example": "Tervezzünk meg egy szombati meccsnapot! Ha a meccs 10 órakor kezdődik, 7 és 8 óra között érdemes reggelizni, 9 óra körül pedig még ehetsz egy banánt. Ha a 60 perces meccs alatt 15 percenként iszol néhány kortyot, akkor 60 : 15 = 4 alkalommal iszol. A meccs után is igyál, és egyél egy jó ebédet.",
+   "didYouKnow": "Az izzadságban só is van, ezért érezheted sósnak a bőrödet egy nagy futás után.",
+   "takeaways": [
+    "Izzadáskor vizet veszítünk, ezt pótolni kell.",
+    "Igyál kortyonként, rendszeresen, leginkább vizet!",
+    "Edzés előtt 2–3 órával étkezz, közvetlenül előtte csak keveset."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b17_q1",
+     "question": "Miért izzadunk sportolás közben?",
+     "options": [
+      "mert a bőr így tisztul meg",
+      "mert túl sokat ittunk előtte",
+      "mert az izmok vizet termelnek",
+      "mert az izzadás hűti a testet"
+     ],
+     "answer": 3,
+     "explanation": "A verejték elpárolog a bőrről, és ez lehűti a testet."
+    },
+    {
+     "id": "spo_b17_q2",
+     "question": "Fél óra múlva kezdődik az úszóedzésed. Mit érdemes most enni?",
+     "options": [
+      "egy nagy tányér rántott húst",
+      "egy kis falatot, például egy banánt",
+      "semmit, és inni sem szabad",
+      "egy egész tábla csokoládét"
+     ],
+     "answer": 1,
+     "explanation": "Közvetlenül edzés előtt csak egy kis falat jó, mert teli hassal nehéz mozogni."
+    }
+   ]
+  },
+  {
+   "id": "spo_b18",
+   "pack": 0,
+   "title": "A sakk, a gondolkodás sportja",
+   "summary": "A sakk a gondolkodás sportja, amelyben az nyer, aki mattot ad az ellenfél királyának.",
+   "everyday": "Lehet, hogy otthon a nagypapáddal vagy az iskolai szakkörön már sakkoztál. Ilyenkor nem az izmaid dolgoznak a legtöbbet, hanem a fejed: előre kell gondolkodnod, mit lép majd a másik.",
+   "explanation": "A sakktábla 64 mezőből áll, és mindkét játékos 16 bábuval kezd. A király egyet léphet bármerre, a vezér bármennyit egyenesen vagy átlósan, a bástya egyenesen, a futó átlósan, a huszár pedig L alakban ugrik, akár más bábukat is átugorva; a gyalog előre lép, és átlósan üt. Ha a királyt támadás éri, az a sakk, ha pedig a király sehogy sem tud kimenekülni a támadásból, az a matt, és vége a játszmának. Polgár Judit minden idők legerősebb női sakkozója: 15 évesen lett nagymester, fiatalabban, mint előtte bárki. Később a világ legjobb tíz sakkozója közé is bekerült, a férfiakat és a nőket együtt számolva. Nővérei is kiváló sakkozók: Polgár Zsuzsa női világbajnok lett, Polgár Zsófia pedig nemzetközi mester.",
+   "example": "Számoljunk a táblán! A tábla 8 sorból és 8 oszlopból áll, így 8 · 8 = 64 mező van rajta. A játék elején mindkét félnek 16 bábuja van, összesen 2 · 16 = 32, vagyis a mezők pontosan fele foglalt, a másik 64 − 32 = 32 üres.",
+   "didYouKnow": "1988-ban a magyar női csapat, benne a három Polgár nővérrel, megnyerte a sakkolimpiát, a sakkozók nagy nemzetközi csapatversenyét.",
+   "takeaways": [
+    "A sakktábla 64 mezős, mindkét fél 16 bábuval kezd.",
+    "Matt: a király nem tud kimenekülni a támadásból.",
+    "Polgár Judit 15 évesen lett nagymester."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b18_q1",
+     "question": "Hány évesen lett nagymester Polgár Judit?",
+     "options": [
+      "10 évesen",
+      "21 évesen",
+      "15 évesen",
+      "30 évesen"
+     ],
+     "answer": 2,
+     "explanation": "Polgár Judit 15 évesen lett nagymester, fiatalabban, mint előtte bárki más."
+    },
+    {
+     "id": "spo_b18_q2",
+     "question": "Egy játszmában a királyt támadás éri, és nincs olyan lépés, amellyel megmenekülhetne. Hogy hívják ezt a helyzetet?",
+     "options": [
+      "patt",
+      "sáncolás",
+      "döntetlen",
+      "matt"
+     ],
+     "answer": 3,
+     "explanation": "Ha a megtámadott király sehogy sem tud kimenekülni, az matt, és vége a játszmának."
+    }
+   ]
+  },
+  {
+   "id": "spo_b19",
+   "pack": 0,
+   "title": "A maraton",
+   "summary": "A maraton 42,195 kilométeres futóverseny, amelynek neve egy ókori görög legendából származik.",
+   "everyday": "Lehet, hogy a városotokban is rendeznek futófesztivált, ahol több ezer ember fut az utcákon, a családok pedig a járda szélén szurkolnak. A leghosszabb táv ilyenkor gyakran a maraton, amelyre a futók hónapokig készülnek.",
+   "explanation": "A legenda szerint Kr. e. 490-ben a görögök Marathón síkságán legyőzték a perzsákat, és egy hírnök végigfutott Athénig, hogy elvigye a győzelem hírét. A táv körülbelül 40 kilométer volt, és a monda szerint a hírnök a hír kimondása után kimerülten összeesett. Ennek emlékére már az első modern olimpián, 1896-ban rendeztek maratoni futást. A ma használt 42,195 kilométeres táv az 1908-as londoni olimpiától ered, ahol a pályát a windsori kastélytól a stadionig jelölték ki, és később ezt fogadták el hivatalosnak. A futók hónapokig készülnek: fokozatosan növelik a távot, hetente egyszer hosszabban futnak, és pihenőnapokat is tartanak. A maratont felnőttek futják, a gyerekeknek rövidebb, néhány kilométeres futamokat rendeznek.",
+   "example": "Mennyi idő alatt ér célba egy futó, aki minden kilométert 6 perc alatt tesz meg? 42 kilométer 42 · 6 = 252 perc, a maradék 195 méter még körülbelül 1 perc, ez összesen kb. 253 perc. Mivel 4 · 60 = 240, és 253 − 240 = 13, a futó körülbelül 4 óra 13 perc alatt ér célba.",
+   "didYouKnow": "2019-ben a kenyai Eliud Kipchoge Bécsben 2 óránál rövidebb idő alatt futotta le a maratoni távot. Ez mégsem hivatalos világcsúcs, mert felváltva érkező iramfutók és egy előtte haladó autó segítették.",
+   "takeaways": [
+    "A maraton hossza 42,195 km.",
+    "A név egy görög legendából ered, Marathóntól Athénig.",
+    "A felkészülés hónapokig tart, a táv fokozatosan nő."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b19_q1",
+     "question": "Milyen hosszú a maratoni futás?",
+     "options": [
+      "42,195 km",
+      "10 km",
+      "21 km",
+      "50 km"
+     ],
+     "answer": 0,
+     "explanation": "A maraton hivatalos távja 42,195 kilométer, ez az 1908-as londoni olimpia óta így van."
+    },
+    {
+     "id": "spo_b19_q2",
+     "question": "Egy maratoni futó a 30. kilométernél tart. Körülbelül mennyi van még hátra?",
+     "options": [
+      "körülbelül 12 km",
+      "körülbelül 2 km",
+      "körülbelül 22 km",
+      "körülbelül 30 km"
+     ],
+     "answer": 0,
+     "explanation": "A teljes táv 42,195 km, így 42 − 30 = 12, vagyis még körülbelül 12 kilométer van hátra."
+    }
+   ]
+  },
+  {
+   "id": "spo_b20",
+   "pack": 0,
+   "title": "Mérés a sportban",
+   "summary": "A sportban az eredményeket nagyon pontosan mérik: századmásodpercre, célfotóval, érintőlappal, vagy bírók pontozzák őket.",
+   "everyday": "Ha két barátod versenyt fut, és szinte egyszerre érnek célba, könnyen összevesztek, ki volt az első. A nagy versenyeken ezt nem lehet szemre eldönteni, ezért pontos gépek mérik az időt.",
+   "explanation": "A futásban és az úszásban az időt századmásodpercre mérik, a rajtjel pedig elektronikusan indítja az órát. A futás célvonalánál célfotó készül: egy kamera másodpercenként több ezer képet készít, és az ér előbb célba, akinek a törzse előbb éri el a vonalat. Az úszásban a medence falán érintőlap van, így az úszó maga állítja meg az óráját, amikor hozzáér. Vannak sportágak, ahol nem idő vagy távolság dönt, hanem a bírók pontozása, például a tornában és a műugrásban. A sprintben és a távolugrásban a szelet is mérik: ha a hátszél gyorsabb 2 méter per másodpercnél, az eredmény nem lehet hivatalos rekord, mert a szél segítette a versenyzőt.",
+   "example": "Egy műugrást hét bíró pontoz: 7,0; 7,5; 7,5; 8,0; 8,0; 8,5; 9,0. A két legmagasabb és a két legalacsonyabb pontszámot elhagyják, így 7,5 + 8,0 + 8,0 = 23,5 marad. Ezt megszorozzák az ugrás nehézségi fokával, például 2,0-val: 23,5 · 2 = 47 pont.",
+   "didYouKnow": "Ha egy futó a rajtjel után egytized másodpercen belül elindul, kiugrásnak számít, mert ilyen gyorsan ember nem tud reagálni a hangra. Ezt a rajtgépbe épített érzékelők jelzik.",
+   "takeaways": [
+    "Az időt századmásodpercre mérik.",
+    "Célfotónál a törzs számít, amikor eléri a célvonalat.",
+    "2 m/s fölötti hátszélnél nem hitelesíthető a rekord."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_b20_q1",
+     "question": "Melyik testrészének kell elérnie a célvonalat a futónak, hogy a célfotó szerint célba érjen?",
+     "options": [
+      "a kinyújtott kezének",
+      "a törzsének",
+      "a fejének",
+      "a lábfejének"
+     ],
+     "answer": 1,
+     "explanation": "A célfotón az számít, mikor éri el a futó törzse a célvonalat."
+    },
+    {
+     "id": "spo_b20_q2",
+     "question": "Egy sprinter új világcsúcsidőt fut, de a mért hátszél 3 m/s volt. Mi történik?",
+     "options": [
+      "az eredményt rekordként elismerik",
+      "a futamot azonnal megismétlik",
+      "az idejéhez 3 másodpercet hozzáadnak",
+      "az eredmény nem lehet hivatalos rekord"
+     ],
+     "answer": 3,
+     "explanation": "2 m/s fölötti hátszélnél a szél segítette a futót, ezért az eredmény nem hitelesíthető rekordként."
+    }
+   ]
+  },
+  {
+   "id": "spo_r01",
+   "pack": 1,
+   "title": "A tenisz",
+   "summary": "A teniszben két vagy négy játékos ütővel üti át a labdát a háló fölött, és különleges pontszámítással számolják az eredményt.",
+   "everyday": "Ha egy teniszmérkőzést nézel a tévében, furcsa számokat hallasz: tizenöt, harminc, negyven, egyenlő, előny. Elsőre olyan, mintha egy titkos nyelvet beszélnének, de valójában egyszerű a szabály.",
+   "explanation": "A teniszben a labdát úgy kell átütni a háló fölött, hogy az ellenfél ne tudja szabályosan visszaütni. Egy játékon belül a pontokat így számolják: nulla, tizenöt, harminc, negyven, és ha valaki ezután is pontot szerez, megnyeri a játékot. Ha mindkét játékos 40-nél tart, az egyenlő; ilyenkor két pontot egymás után kell nyerni, az első után előnyben van a játékos. Hat megnyert játékkal lehet megnyerni egy szettet, legalább két játék különbséggel. A négy legrangosabb verseny, a Grand Slam-tornák: az Australian Open, a párizsi Roland Garros salakon, a londoni Wimbledon füvön és a US Open.",
+   "example": "Kövessünk egy játékot! Anna nyeri az első labdamenetet: 15–0. Aztán Bori nyer kettőt: 15–30. Anna kettőt: 40–30. Bori egyet: 40–40, egyenlő. Anna nyer egyet: előny Annának. Ha a következőt is ő nyeri, övé a játék; ha Bori, újra egyenlő.",
+   "didYouKnow": "A furcsa 15–30–40 számolás eredetére nincs biztos magyarázat. Az egyik elképzelés szerint régen egy óra számlapján jelölték a pontokat negyedórás lépésekben.",
+   "takeaways": [
+    "Pontszámítás: 15, 30, 40, majd játék.",
+    "Egyenlőnél két pontot kell egymás után nyerni.",
+    "Négy Grand Slam-torna van."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r01_q1",
+     "question": "Mit jelent a teniszben az egyenlő állás?",
+     "options": [
+      "mindkét játékos 40-nél tart egy játékban",
+      "mindkét játékos nulla ponton áll",
+      "a mérkőzés döntetlennel véget ér",
+      "a labda a hálóba akadt"
+     ],
+     "answer": 0,
+     "explanation": "Ha egy játékban mindkét játékos 40-nél tart, az egyenlő, és két pontot kell egymás után nyerni."
+    },
+    {
+     "id": "spo_r01_q2",
+     "question": "Egy játékban 30–15 az állás az adogató javára. Ha ő nyeri a következő labdamenetet is, mennyi lesz?",
+     "options": [
+      "45–15",
+      "40–15",
+      "30–30",
+      "játék neki"
+     ],
+     "answer": 1,
+     "explanation": "A 30 után a 40 következik, tehát 40–15 lesz az állás."
+    }
+   ]
+  },
+  {
+   "id": "spo_r02",
+   "pack": 1,
+   "title": "Az asztalitenisz és a magyar aranykor",
+   "summary": "Az asztaliteniszben a magyarok a 20. század első felében a világ legjobbjai voltak, Barna Viktor például ötször nyert egyéni világbajnokságot.",
+   "everyday": "Az iskolai pingpongasztal körül szünetekben mindig nagy a tolongás. A pingpong, hivatalos nevén asztalitenisz, gyors, ügyességet és villámgyors reakciót kívánó sport.",
+   "explanation": "Az asztaliteniszben egy 2,74 méter hosszú asztalon, a háló fölött ütik egymásnak a pici, könnyű labdát, amely ma 40 milliméter átmérőjű. A labdának az ütés után egyszer az ellenfél térfelén kell pattannia. A labdát nagyon gyorsan és sokféle pörgetéssel lehet megütni, ezért kiváló reflexek kellenek. Az első asztalitenisz-világbajnokságot 1926-ban rendezték Londonban, és a férfi egyest a magyar Jacobi Roland nyerte. Ezután évtizedekig a magyarok uralták a sportágat. Barna Viktor ötször nyert egyéni világbajnokságot, párosban és csapatban is sokszor győzött, de Bellák László, Szabados Miklós és mások is a világ élvonalába tartoztak.",
+   "example": "Hogyan pörgeti meg a labdát a játékos? Ha az ütő felülről lefelé, a labda hátsó részét súrolva mozdul, a labda visszafelé forog, és lassabban, alacsonyabban pattan. Ha alulról felfelé súrolja, előrefelé forog, és lefelé bukik az ellenfél asztalán. Az ellenfélnek ezt ki kell találnia, különben rossz irányba üt vissza.",
+   "didYouKnow": "A labdát 2000-ben kicsit megnagyobbították, hogy lassabb legyen, és a nézők jobban tudják követni a meneteket.",
+   "takeaways": [
+    "Az első asztalitenisz-vb-t 1926-ban rendezték.",
+    "A magyarok uralták a sportág első évtizedeit.",
+    "Barna Viktor ötszörös egyéni világbajnok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r02_q1",
+     "question": "Ki nyerte az első asztalitenisz-világbajnokság férfi egyesét 1926-ban?",
+     "options": [
+      "Puskás Ferenc",
+      "Papp László",
+      "Jacobi Roland",
+      "Hajós Alfréd"
+     ],
+     "answer": 2,
+     "explanation": "Az 1926-os első világbajnokságon a magyar Jacobi Roland nyerte a férfi egyest."
+    },
+    {
+     "id": "spo_r02_q2",
+     "question": "Az ellenfeled ütése után a labda visszafelé forogva, alacsonyan érkezik. Mire kell figyelned?",
+     "options": [
+      "hogy a pörgetés miatt máshogy pattan, ehhez kell igazítani az ütést",
+      "hogy a labda mindig egyenesen pattan, ezért nem számít",
+      "hogy a pörgetett labdát tilos visszaütni",
+      "hogy ilyenkor a labdának kétszer kell pattannia"
+     ],
+     "answer": 0,
+     "explanation": "A pörgetés megváltoztatja a labda pattanását és röppályáját, ezért az ütést hozzá kell igazítani."
+    }
+   ]
+  },
+  {
+   "id": "spo_r03",
+   "pack": 1,
+   "title": "A jégkorong",
+   "summary": "A jégkorong a jégen játszott, nagyon gyors csapatsport, amelyben korcsolyázó játékosok ütővel juttatják a korongot az ellenfél kapujába.",
+   "everyday": "Ha egy jégkorongmeccsen ülsz a lelátón, alig tudod követni a korongot, olyan gyorsan cikázik a jégen. A játékosok korcsolyán száguldanak, közben pontos passzokat adnak, és nagyokat ütköznek a palánkon.",
+   "explanation": "A jégkorongban mindkét csapatból egyszerre hat játékos van a jégen: öt mezőnyjátékos és egy kapus. A mérkőzés háromszor húsz perc tiszta játékidőből áll. A játékosok gyakran cserélnek, mert a nagy sebesség és az ütközések miatt egy-egy játékos csak rövid ideig tud teljes erővel játszani. A korong kemény gumiból készül, és a mérkőzés előtt lefagyasztják, hogy kevésbé pattogjon. A játékosok sisakot, védőfelszerelést viselnek, a kapus pedig vastag párnázatot. A szabálytalanságot elkövető játékos néhány percre a büntetőpadra kerül, és addig csapata emberhátrányban játszik.",
+   "example": "Mit jelent az emberhátrány? Ha az egyik csapat egyik játékosa két percre a büntetőpadra kerül, akkor csapata 5 helyett csak 4 mezőnyjátékossal játszik az ellenfél 5 játékosa ellen. Ez a két perc nagy esély a másik csapatnak a gólszerzésre.",
+   "didYouKnow": "A jégkorongban egy jól eltalált lövés után a korong óránként 150 kilométernél is gyorsabban repülhet a kapu felé.",
+   "takeaways": [
+    "Csapatonként hat játékos van a jégen, egyikük a kapus.",
+    "A mérkőzés 3 · 20 perc tiszta játékidő.",
+    "A szabálytalankodó játékos a büntetőpadra kerül."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r03_q1",
+     "question": "Hány játékos van egyszerre a jégen egy jégkorongcsapatból?",
+     "options": [
+      "tizenegy, közülük egy a kapus",
+      "öt, kapus nélkül",
+      "hat, közülük egy a kapus",
+      "hét, közülük kettő kapus"
+     ],
+     "answer": 2,
+     "explanation": "Jégkorongban csapatonként öt mezőnyjátékos és egy kapus, vagyis hat játékos van a jégen."
+    },
+    {
+     "id": "spo_r03_q2",
+     "question": "Miért fagyasztják le a korongot a mérkőzés előtt?",
+     "options": [
+      "hogy könnyebb legyen",
+      "hogy jobban látszódjon",
+      "hogy gyorsabban elolvadjon",
+      "hogy kevésbé pattogjon a jégen"
+     ],
+     "answer": 3,
+     "explanation": "A lefagyasztott gumikorong keményebb, és kevésbé pattog, így könnyebb irányítani."
+    }
+   ]
+  },
+  {
+   "id": "spo_r04",
+   "pack": 1,
+   "title": "A műkorcsolya",
+   "summary": "A műkorcsolyában a versenyzők zenére adnak elő ugrásokat, forgásokat és lépéssorokat a jégen, a bírók pedig pontozzák őket.",
+   "everyday": "Ha láttál már műkorcsolyázót forogni a jégen, tudod, hogy egyszer csak olyan sebességgel pörög, hogy elmosódik a körvonala. Hogyan képes valaki egy keskeny korcsolyaélen ennyire gyorsan forogni?",
+   "explanation": "A műkorcsolyában egyéni, páros és jégtánc versenyszámok vannak. A versenyzők zenére adnak elő egy gyakorlatot, amelyben ugrások, forgások és lépéssorozatok követik egymást. Az ugrások neve gyakran arról a korcsolyázóról szól, aki először bemutatta: az axel a norvég Axel Paulsenről kapta a nevét, aki 1882-ben ugrotta először. A bírók a technikai nehézséget és a kivitelezés szépségét, a zenéhez illeszkedést is értékelik. A gyors forgás titka a fizika: ha a korcsolyázó behúzza a karjait a teste mellé, sokkal gyorsabban kezd forogni, ha kinyújtja őket, lelassul.",
+   "example": "Próbáld ki egy forgószéken, egy felnőtt felügyeletével! Ülj le kinyújtott karokkal, és kérj meg valakit, hogy óvatosan pörgessen meg. Amikor már forogsz, húzd be a karjaidat a mellkasodhoz: a szék hirtelen gyorsabban kezd forogni. Ha újra kinyújtod őket, lelassul. A műkorcsolyázók ugyanezt csinálják.",
+   "didYouKnow": "A legjobb korcsolyázók már négyfordulatos ugrásokat is bemutatnak, vagyis a levegőben négyszer pördülnek körbe, mielőtt egyetlen korcsolyaélre érkeznek.",
+   "takeaways": [
+    "Műkorcsolya: ugrások, forgások, lépéssorok zenére.",
+    "Az axel ugrás Axel Paulsenről kapta a nevét.",
+    "Behúzott karral gyorsabb a forgás."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r04_q1",
+     "question": "Miért pörög gyorsabban a műkorcsolyázó, amikor behúzza a karjait?",
+     "options": [
+      "mert a karok behúzásakor erősebben rúg a lábával",
+      "mert a jég ilyenkor csúszósabb lesz",
+      "mert a zene ilyenkor gyorsabb",
+      "mert a test közelebb húzott része miatt gyorsul a forgás"
+     ],
+     "answer": 3,
+     "explanation": "Ha a forgó test tömegét közelebb húzzuk a tengelyhez, a forgás felgyorsul."
+    },
+    {
+     "id": "spo_r04_q2",
+     "question": "Egy forgás végén a korcsolyázó lassítani szeretne. Mit tesz?",
+     "options": [
+      "kinyújtja a karjait",
+      "még szorosabban behúzza a karjait",
+      "leguggol, és felugrik",
+      "becsukja a szemét"
+     ],
+     "answer": 0,
+     "explanation": "Ha kinyújtja a karjait, a forgás lelassul."
+    }
+   ]
+  },
+  {
+   "id": "spo_r05",
+   "pack": 1,
+   "title": "Usain Bolt, a villám",
+   "summary": "A jamaicai Usain Bolt 2009-ben 100 méteren 9,58, 200 méteren 19,19 másodperces világcsúcsot futott, és ezek a csúcsok hosszú évekig megdönthetetlennek bizonyultak.",
+   "everyday": "Képzeld el, hogy egy 100 méteres pálya mellett állsz, és valaki kevesebb mint tíz másodperc alatt elszáguld előtted a rajttól a célig. Mire kétszer pislogtál, már ott is van.",
+   "explanation": "Usain Bolt jamaicai sprinter a 21. század első két évtizedének legnagyobb futója volt. A 2009-es berlini világbajnokságon 100 méteren 9,58, 200 méteren 19,19 másodperces világcsúcsot futott, és ezek az eredmények sokáig érintetlenek maradtak. Három olimpián, 2008-ban, 2012-ben és 2016-ban is megnyerte a 100 és a 200 métert. Bolt nagyon magas volt egy sprinterhez képest, ezért kevesebb, de nagyobb lépéssel futotta végig a távot. Mozdulatairól és jókedvű, villámot formázó győzelmi pózáról ismerte az egész világ.",
+   "example": "Milyen gyors volt Bolt? 100 méter 9,58 másodperc alatt: 100 : 9,58 ≈ 10,4 méter másodpercenként. Ha ezt megszorozzuk 3,6-tal, megkapjuk km/h-ban: 10,4 · 3,6 ≈ 37,5 km/h. Ez az átlagsebessége, a leggyorsabb szakaszon pedig 44 km/h fölött is száguldott, gyorsabban, mint egy városi autó.",
+   "didYouKnow": "Bolt a 100 métert körülbelül 41 lépéssel futotta le, a legtöbb élvonalbeli sprinter ehhez 44–46 lépést tesz meg.",
+   "takeaways": [
+    "100 m: 9,58 mp, 200 m: 19,19 mp, mindkettő 2009-ben.",
+    "Három olimpián nyerte meg a 100 és a 200 métert.",
+    "Átlagsebessége a 100 méteren kb. 37 km/h."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r05_q1",
+     "question": "Mennyi Usain Bolt 100 méteres világcsúcsa?",
+     "options": [
+      "10,58 másodperc",
+      "9,58 másodperc",
+      "8,58 másodperc",
+      "9,85 másodperc"
+     ],
+     "answer": 1,
+     "explanation": "Usain Bolt 2009-ben Berlinben 9,58 másodperc alatt futotta le a 100 métert."
+    },
+    {
+     "id": "spo_r05_q2",
+     "question": "Ha valaki 100 métert 10 másodperc alatt fut le, mennyi az átlagsebessége méter per másodpercben?",
+     "options": [
+      "1 méter másodpercenként",
+      "100 méter másodpercenként",
+      "10 méter másodpercenként",
+      "1000 méter másodpercenként"
+     ],
+     "answer": 2,
+     "explanation": "100 méter : 10 másodperc = 10 méter másodpercenként."
+    }
+   ]
+  },
+  {
+   "id": "spo_r06",
+   "pack": 2,
+   "title": "A kerékpározás és a Tour de France",
+   "summary": "A Tour de France a világ leghíresebb kerékpárversenye, amelyet 1903 óta rendeznek, és három hét alatt több ezer kilométert tesznek meg a versenyzők.",
+   "everyday": "Nyáron a tévében hosszú kerékpáros mezőnyt látsz, amely hegyeken, falvakon, napraforgóföldeken át kígyózik. Ez a Tour de France, ahol a kerékpárosok három hétig minden nap több száz kilométert tekernek.",
+   "explanation": "A Tour de France-t 1903-ban rendezték meg először, és azóta minden nyáron megtartják. A verseny körülbelül 21 szakaszból áll, összesen nagyjából 3500 kilométer, és két pihenőnapot tartanak közben. Az összetett versenyben vezető a sárga trikót viseli, a legjobb hegyi menő pöttyös, a pontversenyben vezető pedig zöld trikót. A kerékpárosok csapatokban versenyeznek: a társaik szél elől védik, és segítik a csapat vezérét. Az olasz körverseny, a Giro d'Italia 2022-ben Budapestről rajtolt, és 2021-ben Valter Attila lett az első magyar, aki a Giro rózsaszín trikóját, vagyis az összetett vezetőjének trikóját viselte.",
+   "example": "Miért haladnak a kerékpárosok egymás mögött, sorban? Az elöl haladó versenyzőnek kell legyőznie a légellenállást, a mögötte tekerő kevesebb erővel haladhat, mert az első szél elől védi. A csapattársak felváltva állnak az élre, így mindenki pihenhet egy kicsit, és a csapat együtt gyorsabb.",
+   "didYouKnow": "Egy Tour de France-kerékpáros egy nehéz hegyi szakaszon több ezer kilokalóriányi energiát is elhasznál, ezért verseny közben is sokat esznek és isznak.",
+   "takeaways": [
+    "A Tour de France 1903 óta létezik.",
+    "Az összetett vezetője a sárga trikót viseli.",
+    "A Giro 2022-ben Budapestről rajtolt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r06_q1",
+     "question": "Milyen színű trikót visel a Tour de France összetett versenyének vezetője?",
+     "options": [
+      "sárgát",
+      "zöldet",
+      "rózsaszínt",
+      "pöttyöset"
+     ],
+     "answer": 0,
+     "explanation": "A Tour de France-on az összetett vezetője a sárga trikót viseli."
+    },
+    {
+     "id": "spo_r06_q2",
+     "question": "Miért tekernek a kerékpárosok sorban, egymás mögött?",
+     "options": [
+      "mert az elöl haladó védi a többieket a széltől",
+      "mert az úton nincs elég hely egymás mellett",
+      "mert így könnyebb beszélgetni",
+      "mert a szabály tiltja az egymás mellett haladást"
+     ],
+     "answer": 0,
+     "explanation": "Az első versenyző küzd meg a légellenállással, a mögötte haladók kevesebb erővel tekerhetnek."
+    }
+   ]
+  },
+  {
+   "id": "spo_r07",
+   "pack": 2,
+   "title": "A judo, a szelíd út",
+   "summary": "A judo japán küzdősport, amelyben az ellenfél erejét felhasználva dobják és szorítják le egymást a versenyzők.",
+   "everyday": "Egy judoedzésen a gyerekek fehér ruhában, mezítláb lépnek a szőnyegre, és először meghajolnak egymás előtt. Aztán gurulni, esni tanulnak, mielőtt bárkit is ledobnának.",
+   "explanation": "A judót Kano Dzsigoro japán tanár alapította 1882-ben, a régi japán harcművészetekből. A judo szó azt jelenti: szelíd út, mert a lényege, hogy nem erővel győzzük le az ellenfelet, hanem az ő lendületét és erejét fordítjuk ellene. Az edzés első lépése a biztonságos esés megtanulása. A versenyzők dobásokkal, leszorításokkal pontot szereznek; a legtisztább, tökéletes dobás az ippon, amellyel azonnal meg lehet nyerni a küzdelmet. Az övek színe mutatja a tudást, a fehértől a feketéig. A judo 1964 óta olimpiai sport, és Kovács Antal 1992-ben olimpiai bajnok lett.",
+   "example": "Hogyan használja ki a judós az ellenfél erejét? Ha az ellenfél erősen előre lép és tol, a judós nem tol vissza, hanem hátralép, és húzza egy kicsit. Az ellenfél a saját lendületétől kibillen, és egy ügyes lábsöprés vagy csípődobás könnyen ledönti, kevés erővel.",
+   "didYouKnow": "Magyarul a judót cselgáncsnak is nevezik, és a magyar versenyzők sok világ- és Európa-bajnoki érmet nyertek.",
+   "takeaways": [
+    "A judót Kano Dzsigoro alapította 1882-ben.",
+    "A judo jelentése: szelíd út.",
+    "Először a biztonságos esést tanulják meg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r07_q1",
+     "question": "Mit jelent a judo szó?",
+     "options": [
+      "erős ütés",
+      "gyors láb",
+      "szelíd út",
+      "harcos szív"
+     ],
+     "answer": 2,
+     "explanation": "A judo jelentése szelíd út: nem nyers erővel, hanem az ellenfél erejét felhasználva győznek."
+    },
+    {
+     "id": "spo_r07_q2",
+     "question": "Miért a biztonságos esést tanulják meg elsőként a judósok?",
+     "options": [
+      "mert a judo csak esésből áll",
+      "mert a dobások után sérülés nélkül kell földet érni",
+      "mert a judós soha nem dobhat",
+      "mert így gyorsabban lesz fekete öve"
+     ],
+     "answer": 1,
+     "explanation": "A judóban sokszor dobják le egymást, ezért először a sérülésmentes esést kell megtanulni."
+    }
+   ]
+  },
+  {
+   "id": "spo_r08",
+   "pack": 2,
+   "title": "Vitorlázás és a Kékszalag",
+   "summary": "A vitorlázók a szél erejét használják a haladáshoz, a Balatonon pedig 1934 óta rendezik meg a híres Kékszalag-versenyt.",
+   "everyday": "Nyáron a Balaton tele van fehér vitorlákkal. Ha figyeled őket, láthatod, hogy nemcsak a széllel együtt, hanem cikcakkban a széllel szemben is haladnak. Hogyan lehetséges ez?",
+   "explanation": "A vitorlás hajót a szél hajtja. Hátszélben egyszerű: a szél tolja a vitorlát. A vitorla azonban úgy is beállítható, hogy a szél oldalról érkezve, a repülőgép szárnyához hasonlóan, előre húzza a hajót. Szembeszélben egyenesen nem lehet haladni, ezért a vitorlázók cikcakkban, szöget bezárva haladnak, ezt cirkálásnak nevezik. A Balaton körüli Kékszalag-versenyt 1934 óta rendezik meg, a táv körülbelül 160 kilométer, és ez a magyar vitorlázás legrangosabb eseménye. Az evezés más sport: ott a versenyzők háttal ülnek a haladás irányának, és evezőlapáttal hajtják a hajót.",
+   "example": "Hogyan juthat el egy vitorlás a széllel szemben fekvő kikötőbe? Nem egyenesen indul, hanem ferdén balra, aztán egy fordulóval ferdén jobbra, majd megint balra. Minden cikcakkal közelebb ér a célhoz. Bár hosszabb utat tesz meg, mint légvonalban, így a szembeszél ellenére is odaér.",
+   "didYouKnow": "A vitorlázók a szél erősségét és irányát a víz felszínének fodrozódásából is leolvassák: a sötétebb, fodros foltok erősebb széllökést jeleznek.",
+   "takeaways": [
+    "A vitorlás hajót a szél hajtja.",
+    "Szembeszélben cikcakkban, cirkálva haladnak.",
+    "A Kékszalag 1934 óta a Balaton legrangosabb versenye."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r08_q1",
+     "question": "Hogyan halad a vitorlás a széllel szemben?",
+     "options": [
+      "egyenesen a szélnek",
+      "hátrafelé tolatva",
+      "cikcakkban, ferdén cirkálva",
+      "sehogy, ilyenkor nem tud haladni"
+     ],
+     "answer": 2,
+     "explanation": "Szembeszélben a vitorlások cikcakkban, szöget bezárva haladnak, ezt cirkálásnak nevezik."
+    },
+    {
+     "id": "spo_r08_q2",
+     "question": "Melyik híres vitorlásversenyt rendezik meg a Balatonon 1934 óta?",
+     "options": [
+      "a Tour de France-t",
+      "a Wimbledont",
+      "a Giro d'Italiát",
+      "a Kékszalagot"
+     ],
+     "answer": 3,
+     "explanation": "A Balaton körüli Kékszalag-versenyt 1934 óta rendezik meg."
+    }
+   ]
+  },
+  {
+   "id": "spo_r09",
+   "pack": 2,
+   "title": "Az öttusa",
+   "summary": "Az öttusa öt különböző sportágból álló verseny, amelyet Coubertin báró talált ki, és amelyben a magyarok kiemelkedően sikeresek.",
+   "everyday": "Képzeld el, hogy egyetlen napon kell vívnod, úsznod, lovagolnod, lőnöd és futnod. Ehhez nemcsak erő és állóképesség kell, hanem sokoldalúság és nagy összpontosítás is.",
+   "explanation": "Az öttusát Pierre de Coubertin, a modern olimpia megalapítója találta ki, egy katona feladatait mintázva, akinek ellenséges területen át kell eljuttatnia egy üzenetet: lovagol, vív, úszik, lő és fut. Az öttusa 1912 óta olimpiai sportág. Ma a versenyzők párbajtőrrel vívnak, 200 métert úsznak, a lőlapra lőnek és futnak; a lovaglást a jövőben egy akadálypályás versenyszám váltja fel. A magyar öttusázók rengeteg érmet nyertek: Balczó András 1972-ben olimpiai bajnok lett, a 2024-es párizsi olimpián pedig Gulyás Michelle nyert aranyat a nőknél.",
+   "example": "Miért nehéz az öttusa? A lövéshez nyugodt kéz és lassú szívverés kell, a futáshoz viszont gyors szívverés. A versenyzőknek futás közben kell megállniuk lőni, ezért meg kell tanulniuk néhány másodperc alatt lecsillapítani magukat, majd újra nekiiramodni.",
+   "didYouKnow": "A futás és a lövés közös versenyszámát lézerfutásnak hívják, mert a versenyzők ma már lézerpisztollyal lőnek a célra.",
+   "takeaways": [
+    "Az öttusát Coubertin találta ki.",
+    "Vívás, úszás, lövés, futás és egy akadálypályás vagy lovas szám.",
+    "Balczó András és Gulyás Michelle olimpiai bajnok."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r09_q1",
+     "question": "Ki találta ki az öttusát?",
+     "options": [
+      "Kano Dzsigoro",
+      "Pierre de Coubertin",
+      "James Naismith",
+      "William Morgan"
+     ],
+     "answer": 1,
+     "explanation": "Az öttusát a modern olimpia megalapítója, Pierre de Coubertin találta ki."
+    },
+    {
+     "id": "spo_r09_q2",
+     "question": "Mi teszi különösen nehézzé a lézerfutást?",
+     "options": [
+      "hogy a pályán végig úszni is kell",
+      "hogy közben lovagolni is kell",
+      "futás után gyorsan meg kell nyugodni a pontos lövéshez",
+      "hogy a lövészek csukott szemmel lőnek"
+     ],
+     "answer": 2,
+     "explanation": "A gyors futástól hevesen ver a szív, a pontos lövéshez viszont nyugalom kell, ezért nehéz a váltás."
+    }
+   ]
+  },
+  {
+   "id": "spo_r10",
+   "pack": 2,
+   "title": "A tollaslabda",
+   "summary": "A tollaslabdában a pihekönnyű labda a leggyorsabb az ütős sportok között, és hihetetlen reflexeket kíván.",
+   "everyday": "A kertben, egy nyári délutánon talán már te is játszottál tollaslabdát, és a szél folyton elvitte a labdát. A versenyeken ezért zárt teremben játszanak, ahol a labda pontosan oda repül, ahová ütik.",
+   "explanation": "A tollaslabdát egy könnyű, parafa fejből és körülbelül 16 lúdtollból álló labdával játsszák, amely ütéskor nagyon gyorsan indul, de a tollak miatt hamar lelassul. A legerősebb lecsapások után a labda óránként több száz kilométeres sebességgel indul, ezért a tollaslabdát a leggyorsabb ütős sportnak tartják. A labda nem pattanhat le a földre: ha a játékos térfelén földet ér, az ellenfél kap pontot. Egyéniben és párosban is játsszák. A tollaslabda 1992 óta olimpiai sportág, és különösen Ázsiában, például Kínában és Indonéziában nagyon népszerű, Európában pedig Dániában.",
+   "example": "Miért lassul le olyan gyorsan a labda? A tollak nagy légellenállást keltenek, mint egy ejtőernyő. Egy erős lecsapás után a labda az első pillanatban szélsebesen indul, de mire a háló túloldalán leér, már jóval lassabb. Ezért van esélye az ellenfélnek visszaütni.",
+   "didYouKnow": "A tollaslabdázók egy mérkőzés alatt rengeteget futnak, ugranak, és több száz hirtelen irányváltást végeznek, ezért ez az egyik legfárasztóbb ütős sport.",
+   "takeaways": [
+    "A labda parafa fejből és tollakból áll.",
+    "A lecsapás a leggyorsabb az ütős sportokban.",
+    "1992 óta olimpiai sportág."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r10_q1",
+     "question": "Miért nem játsszák a versenyeken a tollaslabdát a szabadban?",
+     "options": [
+      "mert a napfény megolvasztja a labdát",
+      "mert a fű túl puha",
+      "mert a szél elvinné a könnyű labdát",
+      "mert kint túl hideg van"
+     ],
+     "answer": 2,
+     "explanation": "A könnyű, tollas labdát a szél könnyen eltéríti, ezért zárt teremben játszanak."
+    },
+    {
+     "id": "spo_r10_q2",
+     "question": "Egy erős lecsapás után a labda szélsebesen indul, mégis vissza lehet ütni. Miért?",
+     "options": [
+      "mert a labda mindig lassan repül",
+      "mert a labda menet közben megáll",
+      "mert a tollak miatt hamar lelassul",
+      "mert a háló lefékezi"
+     ],
+     "answer": 2,
+     "explanation": "A tollak nagy légellenállása miatt a labda gyorsan veszít a sebességéből."
+    }
+   ]
+  },
+  {
+   "id": "spo_r11",
+   "pack": 3,
+   "title": "Röplabda és strandröplabda",
+   "summary": "A röplabdában a labdát a háló fölött kell átütni úgy, hogy az a másik térfélen leérjen, és egy csapat legfeljebb háromszor érintheti.",
+   "everyday": "Egy nyári strandon a homokban ugrálva, a háló két oldalán állva röplabdáztok. A labda nem eshet le a homokba, ezért mindenki figyel, ugrik, és segít a csapattársának.",
+   "explanation": "A röplabdát 1895-ben az amerikai William Morgan találta ki, hogy egy kevésbé durva, de mozgalmas teremjátékot adjon a fiataloknak. A teremröplabdában csapatonként hat játékos van a pályán. Egy csapat legfeljebb háromszor érintheti a labdát, mielőtt átüti, és ugyanaz a játékos nem érhet hozzá kétszer egymás után. A tipikus támadás: fogadás, feladás, leütés. A strandröplabdát homokon, csapatonként két játékossal játsszák. A teremröplabda 1964, a strandröplabda 1996 óta olimpiai sport.",
+   "example": "Kövessünk egy jó támadást! Az ellenfél átüti a labdát. Az egyik játékos alkarral fogadja, és felpasszolja a feladónak: ez az első érintés. A feladó ujjaival pontosan a háló közelébe emeli: második érintés. A támadó felugrik, és lecsapja az ellenfél térfelére: harmadik érintés, pont!",
+   "didYouKnow": "A strandröplabdázók mezítláb játszanak a homokban, ami erősíti a lábukat, de a forró homok nyáron égetheti is a talpukat.",
+   "takeaways": [
+    "A röplabdát William Morgan találta ki 1895-ben.",
+    "Egy csapat legfeljebb háromszor érintheti a labdát.",
+    "Teremben hat, strandon két játékos van csapatonként."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r11_q1",
+     "question": "Hányszor érintheti legfeljebb a labdát egy röplabdacsapat, mielőtt átüti?",
+     "options": [
+      "háromszor",
+      "egyszer",
+      "ötször",
+      "akárhányszor"
+     ],
+     "answer": 0,
+     "explanation": "Egy csapat legfeljebb háromszor érintheti a labdát, mielőtt át kell ütnie."
+    },
+    {
+     "id": "spo_r11_q2",
+     "question": "Egy strandröplabda-csapatban hány játékos van?",
+     "options": [
+      "hat",
+      "négy",
+      "kettő",
+      "tizenegy"
+     ],
+     "answer": 2,
+     "explanation": "A strandröplabdában csapatonként két játékos játszik."
+    }
+   ]
+  },
+  {
+   "id": "spo_r12",
+   "pack": 3,
+   "title": "Alpesi sí és síugrás",
+   "summary": "Az alpesi sízők kapuk között száguldanak le a hegyről, a síugrók pedig a sáncról elrugaszkodva több száz métert repülnek.",
+   "everyday": "Ha egy téli nyaraláson síelni tanultál, tudod, milyen izgalmas egy hosszú lejtőn lesiklani. A versenyzők ugyanezt csinálják, csak óránként több mint száz kilométeres sebességgel.",
+   "explanation": "Az alpesi síben több versenyszám van. A lesiklás a leggyorsabb, a sízők itt óránként 130 kilométernél is gyorsabban száguldhatnak. A műlesiklásban és az óriás-műlesiklásban sűrűbben elhelyezett kapuk között kell kanyarogni, itt az ügyesség és a gyors irányváltás a fontos. A síugrásban a versenyző egy meredek sáncon nekilendül, a végén elrugaszkodik, és a levegőben V alakban tartott lécekkel szinte siklórepülést végez. Az ugrásért a távolságért és a stílusért is pontot kapnak. A legnagyobb sáncokon, a sírepülésben körülbelül 250 méteres ugrások is születnek.",
+   "example": "Miért tartják V alakban a léceket a síugrók? Régen párhuzamosan tartották őket, de kiderült, hogy a V alak nagyobb felületet ad, amelyre a levegő fel tud nyomni. A síugró így szinte siklórepülőként vitorlázik, tovább marad a levegőben, és messzebbre ugrik.",
+   "didYouKnow": "A síugrók lécei hosszabbak, mint a lesiklóké, mert a nagyobb felület jobban megtartja őket a levegőben.",
+   "takeaways": [
+    "A lesiklás a leggyorsabb alpesi szám.",
+    "A műlesiklásban kapuk között kanyarognak.",
+    "A síugrók V alakban tartják a léceiket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r12_q1",
+     "question": "Miért tartják V alakban a léceiket a síugrók a levegőben?",
+     "options": [
+      "mert így könnyebb leszállni",
+      "mert így a bírók jobban látják őket",
+      "mert párhuzamosan tartani tilos",
+      "mert így nagyobb felületen tartja meg őket a levegő"
+     ],
+     "answer": 3,
+     "explanation": "A V alakú lécek nagyobb felületet adnak, a levegő jobban fenntartja őket, így messzebb ugranak."
+    },
+    {
+     "id": "spo_r12_q2",
+     "question": "Melyik alpesi síszámban a legnagyobb a sebesség?",
+     "options": [
+      "a műlesiklásban",
+      "a lesiklásban",
+      "az óriás-műlesiklásban",
+      "a síugrásban"
+     ],
+     "answer": 1,
+     "explanation": "A lesiklásban óránként 130 km fölötti sebességgel is száguldanak a sízők."
+    }
+   ]
+  },
+  {
+   "id": "spo_r13",
+   "pack": 3,
+   "title": "A birkózás",
+   "summary": "A birkózás az egyik legősibb sport, amelyben két versenyző fogásokkal próbálja a másikat a hátára fektetni.",
+   "everyday": "Talán a testvéreddel vagy a barátaiddal te is birkóztál már a szőnyegen, játékosan. A birkózás azonban ennél sokkal szabályozottabb, nagy erőt, technikát és állóképességet kívánó sport.",
+   "explanation": "A birkózás már az ókori olimpiai játékok műsorán is szerepelt. Ma két fajtája van: a kötöttfogású birkózásban csak deréktól felfelé lehet fogást venni, és a lábakat nem szabad támadni; a szabadfogású birkózásban a lábakra is lehet fogást venni. A győzelem legbiztosabb módja, ha a versenyző mindkét vállánál fogva a szőnyeghez szorítja az ellenfelét: ez a tus. Ha ez nem sikerül, a pontok döntenek. A magyar birkózók sok olimpiai aranyat nyertek, például Kozma István kétszer, és Lőrincz Tamás 2021-ben, Tokióban lett olimpiai bajnok.",
+   "example": "Hogyan győz egy birkózó? Képzeld el, hogy a mérkőzés végén 6–4 az állás, de az utolsó másodpercekben a vesztésre álló birkózó mindkét vállánál fogva lefogja az ellenfelét. Ez tus, és bármi is volt az állás, ő nyeri a mérkőzést.",
+   "didYouKnow": "A birkózók súlycsoportokban versenyeznek, hogy hasonló testméretű ellenfelekkel küzdjenek, így igazságos a verseny.",
+   "takeaways": [
+    "A birkózás ősi olimpiai sport.",
+    "Kötöttfogású és szabadfogású birkózás van.",
+    "A tus azonnali győzelem."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r13_q1",
+     "question": "Mi a különbség a kötöttfogású és a szabadfogású birkózás között?",
+     "options": [
+      "szabadfogásban tilos a fogás",
+      "kötöttfogásban kötéllel birkóznak",
+      "kötöttfogásban a lábakat nem szabad támadni",
+      "semmi, csak más a nevük"
+     ],
+     "answer": 2,
+     "explanation": "A kötöttfogású birkózásban csak deréktól felfelé lehet fogást venni, a szabadfogásúban a lábakra is."
+    },
+    {
+     "id": "spo_r13_q2",
+     "question": "Mit jelent a birkózásban a tus?",
+     "options": [
+      "az ellenfél kilép a szőnyegről",
+      "a bíró figyelmeztetést ad",
+      "a mérkőzés döntetlen lesz",
+      "az ellenfél mindkét vállát a szőnyeghez szorítják"
+     ],
+     "answer": 3,
+     "explanation": "A tus, vagyis az ellenfél mindkét vállának a szőnyeghez szorítása, azonnali győzelmet jelent."
+    }
+   ]
+  },
+  {
+   "id": "spo_r14",
+   "pack": 3,
+   "title": "A súlyemelés",
+   "summary": "A súlyemelésben két fogásnemben, szakításban és lökésben emelik a súlyzót, és a nyers erő mellett a technika is döntő.",
+   "everyday": "Ha egy súlyemelőversenyt nézel, láthatod, ahogy egy versenyző egyetlen villámgyors mozdulattal a feje fölé emel egy olyan súlyzót, amely nehezebb két felnőttnél. Ehhez nemcsak erő kell, hanem tökéletes technika is.",
+   "explanation": "A súlyemelésben két fogásnem van. A szakításban a versenyző a súlyzót egyetlen mozdulattal emeli a feje fölé. A lökésben két részletben: előbb a vállára, aztán onnan a feje fölé. A két legjobb eredmény összege dönt. A súlyemelés nemcsak erőt, hanem gyorsaságot, hajlékonyságot és nagyon pontos technikát kíván, ezért a versenyzők évekig gyakorolják a mozdulatokat könnyű súlyokkal vagy akár csak egy rúddal. Gyerekeknek fontos, hogy csak edző felügyelete mellett, helyes technikával kezdjenek, és ne a súly nagyságát hajszolják. Földi Imre magyar súlyemelő 1972-ben olimpiai bajnok lett.",
+   "example": "Számoljunk! Egy versenyző szakításban 100 kilogrammot, lökésben 125 kilogrammot emel. Az összetett eredménye 100 + 125 = 225 kilogramm. Ha egy másik versenyző szakításban 105-öt, lökésben 118-at emel, az ő összetettje 223 kilogramm, tehát az első nyer.",
+   "didYouKnow": "Földi Imre öt olimpián is indult, és a magyar súlyemelés egyik legendája lett.",
+   "takeaways": [
+    "Két fogásnem: szakítás és lökés.",
+    "A technika ugyanolyan fontos, mint az erő.",
+    "Gyerekeknek csak edzővel, helyes technikával."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r14_q1",
+     "question": "Mi a különbség a szakítás és a lökés között?",
+     "options": [
+      "szakításban csak egy kézzel emelnek",
+      "lökésben a súlyzót el kell dobni",
+      "szakításban egy mozdulattal, lökésben két részletben emelik a fej fölé",
+      "a szakítás csak a nőknél van"
+     ],
+     "answer": 2,
+     "explanation": "Szakításban egyetlen mozdulattal, lökésben előbb a vállra, majd onnan a fej fölé emelik a súlyzót."
+    },
+    {
+     "id": "spo_r14_q2",
+     "question": "Egy versenyző szakításban 90, lökésben 110 kilogrammot emel. Mennyi az összetett eredménye?",
+     "options": [
+      "110 kilogramm",
+      "180 kilogramm",
+      "200 kilogramm",
+      "220 kilogramm"
+     ],
+     "answer": 2,
+     "explanation": "Az összetett eredmény a két fogásnem összege: 90 + 110 = 200 kilogramm."
+    }
+   ]
+  },
+  {
+   "id": "spo_r15",
+   "pack": 3,
+   "title": "A lovassportok",
+   "summary": "A lovassportokban ló és lovas együtt alkot csapatot; a magyar fogathajtók a világ legjobbjai közé tartoznak.",
+   "everyday": "Egy lovasversenyen a ló könnyedén átugrik egy akadályt, mintha csak egy kis árkot lépne át. Mögötte azonban rengeteg közös edzés, bizalom és türelem rejlik ló és lovas között.",
+   "explanation": "A díjugratásban a lovasnak egy akadálypályát kell hibátlanul és minél gyorsabban teljesítenie: ha a ló leveri a rudat, vagy megtagadja az ugrást, hibapontot kapnak. A díjlovaglásban a ló és a lovas előre megadott, elegáns mozdulatsorokat mutat be, szinte táncol. A lovastusa több szám összessége. A fogathajtásban a hajtó egy vagy több ló vontatta kocsit vezet akadályok között; ebben a magyar hajtók világszerte híresek, Lázár Zoltán és Lázár Vilmos például sokszoros világbajnok. Lovagláskor mindig kötelező a bukósisak.",
+   "example": "Miért fontos a bizalom ló és lovas között? A ló sokkal erősebb a lovasánál, és ha megijed, nem lehet erővel visszatartani. Ha viszont bízik a lovasában, nyugodt marad, és követi a jelzéseit. Ezért a lovasok rengeteg időt töltenek a lovuk ápolásával, etetésével és a közös gyakorlással.",
+   "didYouKnow": "A díjugratásban a legmagasabb akadályok magasabbak lehetnek egy felnőtt embernél.",
+   "takeaways": [
+    "Díjugratás, díjlovaglás, lovastusa, fogathajtás.",
+    "A magyar fogathajtók világhírűek.",
+    "Lovagláskor kötelező a bukósisak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r15_q1",
+     "question": "Melyik lovassportban híresek különösen a magyar versenyzők?",
+     "options": [
+      "a lóversenyen a sivatagban",
+      "a pólóban",
+      "a rodeóban",
+      "a fogathajtásban"
+     ],
+     "answer": 3,
+     "explanation": "A magyar fogathajtók, például a Lázár testvérek, sokszoros világbajnokok."
+    },
+    {
+     "id": "spo_r15_q2",
+     "question": "Mi a legfontosabb biztonsági felszerelés lovagláskor?",
+     "options": [
+      "a napszemüveg",
+      "a karóra",
+      "a bukósisak",
+      "a hátizsák"
+     ],
+     "answer": 2,
+     "explanation": "Lovagláskor kötelező a bukósisak, mert esésnél védi a fejet."
+    }
+   ]
+  },
+  {
+   "id": "spo_r16",
+   "pack": 4,
+   "title": "Műugrás és szinkronúszás",
+   "summary": "A műugrók tíz méter magasból is ugranak, és szinte csobbanás nélkül érkeznek a vízbe, a szinkronúszók pedig zenére, tökéletes összhangban mozognak.",
+   "everyday": "Ha egy uszodában felnézel a tízméteres toronyra, már onnan is szédítőnek tűnik. A műugrók onnan ugranak, és a levegőben szaltóznak, csavarodnak, mielőtt a vízbe érnének.",
+   "explanation": "A műugrásban 3 méteres rugalmas deszkáról és 10 méteres toronyról ugranak. A versenyzők néhány másodperc alatt szaltókat és csavarokat mutatnak be, majd függőlegesen, nyújtott testtel érkeznek a vízbe. Minél kisebb a csobbanás, annál jobb a pontszám. A tízméteres toronyról a műugró körülbelül 50 km/h-s sebességgel csapódik a vízbe. A szinkronúszást 2017 óta művészi úszásnak nevezik: a versenyzők zenére adnak elő tökéletesen összehangolt gyakorlatot. Orrukon orrcsipesz van, hogy ne menjen víz az orrukba, és a víz alatti hangszórókból hallják a zenét.",
+   "example": "Miért kell függőlegesen érkezni a vízbe? Ha a műugró hassal vagy háttal csapódik a vízbe, a víz nagy felületen fékezi le, és ez nagyon fájdalmas, sőt veszélyes is lehet. Ha kinyújtott kézzel, függőlegesen érkezik, a víz kis felületen nyílik meg előtte, és szinte csobbanás nélkül bukik alá.",
+   "didYouKnow": "A művészi úszók a gyakorlataik közben hosszú másodpercekig, akár közel egy percig is a víz alatt maradnak, aztán mosolyogva bukkannak fel.",
+   "takeaways": [
+    "Műugrás: 3 m-es deszka és 10 m-es torony.",
+    "A kis csobbanás jobb pontot ér.",
+    "A szinkronúszás neve ma művészi úszás."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r16_q1",
+     "question": "Milyen magasról ugranak a műugrók az olimpián a toronyból?",
+     "options": [
+      "3 méter",
+      "10 méter",
+      "25 méter",
+      "50 méter"
+     ],
+     "answer": 1,
+     "explanation": "A műugrásban 3 méteres deszkáról és 10 méteres toronyról ugranak."
+    },
+    {
+     "id": "spo_r16_q2",
+     "question": "Miért viselnek orrcsipeszt a művészi úszók?",
+     "options": [
+      "hogy szebben nézzenek ki a bírók előtt",
+      "hogy jobban hallják a zenét",
+      "hogy ne menjen víz az orrukba a víz alatt",
+      "hogy ne fázzanak a vízben"
+     ],
+     "answer": 2,
+     "explanation": "Az orrcsipesz megakadályozza, hogy a víz alatti mozdulatok közben víz menjen az orrukba."
+    }
+   ]
+  },
+  {
+   "id": "spo_r17",
+   "pack": 4,
+   "title": "A triatlon",
+   "summary": "A triatlon három sportág egymás után: úszás, kerékpározás és futás, megállás nélkül.",
+   "everyday": "Képzeld el, hogy kiúszol a tóból, rohansz a kerékpárodhoz, és elkezdesz tekerni, majd leugrasz a bicikliről, és futni kezdesz. Ez a triatlon: egy verseny, amelyben a váltás is számít.",
+   "explanation": "A triatlonban a versenyzők először úsznak, majd kerékpároznak, végül futnak, az idő pedig végig megy. Az olimpiai távon 1,5 kilométert úsznak, 40 kilométert kerékpároznak és 10 kilométert futnak. A leghosszabb, legendás táv az Ironman, vagyis vasember: 3,8 kilométer úszás, 180 kilométer kerékpár és egy teljes, 42,2 kilométeres maraton. Az úszás és a kerékpár, illetve a kerékpár és a futás közötti átöltözés, az úgynevezett depózás is a versenyidő része, ezért gyorsan kell csinálni. A triatlon 2000 óta olimpiai sportág.",
+   "example": "Mennyi az olimpiai táv összesen? 1,5 + 40 + 10 = 51,5 kilométer. Az Ironman távja 3,8 + 180 + 42,2 = 226 kilométer, vagyis több mint négyszer olyan hosszú, mint az olimpiai táv.",
+   "didYouKnow": "A triatlonosok cipőjén gyakran rugalmas cipőfűző van, hogy a depóban egy mozdulattal fel tudják húzni, ne kelljen kötözgetni.",
+   "takeaways": [
+    "Triatlon: úszás, kerékpár, futás egymás után.",
+    "Olimpiai táv: 1,5 + 40 + 10 km.",
+    "A depózás ideje is beleszámít."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r17_q1",
+     "question": "Milyen sorrendben követik egymást a triatlon számai?",
+     "options": [
+      "futás, úszás, kerékpár",
+      "kerékpár, futás, úszás",
+      "úszás, futás, kerékpár",
+      "úszás, kerékpár, futás"
+     ],
+     "answer": 3,
+     "explanation": "A triatlonban először úsznak, aztán kerékpároznak, végül futnak."
+    },
+    {
+     "id": "spo_r17_q2",
+     "question": "Miért gyakorolják a triatlonosok a depózást, vagyis az átöltözést?",
+     "options": [
+      "mert a depóban pontokat lehet szerezni",
+      "mert a depózás egy külön sportág",
+      "mert az átöltözés ideje is beleszámít a versenyidőbe",
+      "mert a depóban ki kell pihenniük magukat"
+     ],
+     "answer": 2,
+     "explanation": "A váltás ideje is a versenyidő része, ezért minden megspórolt másodperc számít."
+    }
+   ]
+  },
+  {
+   "id": "spo_r18",
+   "pack": 4,
+   "title": "Új sportok az olimpián",
+   "summary": "Az olimpia műsora változik: 2021-ben bekerült a gördeszka, a sportmászás és a szörf, 2024-ben pedig a breaking.",
+   "everyday": "Talán a parkban láttál már gördeszkásokat trükköket gyakorolni, vagy egy mászófalon kapaszkodó fiatalokat. Ezek a sportok ma már az olimpián is ott vannak.",
+   "explanation": "A Nemzetközi Olimpiai Bizottság időről időre új sportágakat vesz fel a műsorba, hogy a fiatalok által kedvelt sportok is szerepeljenek. A 2021-ben megtartott tokiói olimpián debütált a gördeszka, a sportmászás és a szörf. A sportmászásban háromféle versenyszám van: a nehézségi mászás egy magas falon, a boulder alacsony, de nagyon nehéz falakon kötél nélkül, és a gyorsasági mászás, ahol egy szabványos falon versenyt másznak. A 2024-es párizsi olimpián a breaking, vagyis a táncos akrobatika is bemutatkozott. Egyes sportok csak egy-egy olimpián szerepelnek, a rendező ország javaslatára.",
+   "example": "Mitől olyan gyors a gyorsasági mászás? A fal mindig ugyanolyan, 15 méter magas, és a fogások mindig ugyanott vannak. A versenyzők ezért fejből tudják a mozdulatsort, és a legjobbak öt másodperc körüli idő alatt felérnek a tetejére. Ez másodpercenként körülbelül 3 méter mászást jelent!",
+   "didYouKnow": "A boulderfalak a versenyeken csak néhány méter magasak, de a mászók alatt vastag szőnyeg védi őket, ha lepottyannak.",
+   "takeaways": [
+    "2021: gördeszka, sportmászás, szörf.",
+    "2024: breaking.",
+    "Sportmászás: nehézségi, boulder, gyorsasági."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r18_q1",
+     "question": "Melyik sportág NEM a 2021-es tokiói olimpián debütált?",
+     "options": [
+      "a gördeszka",
+      "a sportmászás",
+      "az úszás",
+      "a szörf"
+     ],
+     "answer": 2,
+     "explanation": "Az úszás már az első modern olimpián is szerepelt, a gördeszka, a sportmászás és a szörf 2021-ben debütált."
+    },
+    {
+     "id": "spo_r18_q2",
+     "question": "Egy gyorsasági mászó a 15 méteres falon 5 másodperc alatt ér fel. Hány métert mászik átlagosan másodpercenként?",
+     "options": [
+      "3 métert",
+      "5 métert",
+      "15 métert",
+      "1 métert"
+     ],
+     "answer": 0,
+     "explanation": "15 méter : 5 másodperc = 3 méter másodpercenként."
+    }
+   ]
+  },
+  {
+   "id": "spo_r19",
+   "pack": 4,
+   "title": "A labdarúgó-világbajnokság",
+   "summary": "A labdarúgó-világbajnokság a világ egyik legnézettebb sporteseménye; a magyar válogatott kétszer, 1938-ban és 1954-ben jutott a döntőbe.",
+   "everyday": "Amikor világbajnokság van, sok országban szinte megáll az élet: a családok együtt nézik a meccseket, az utcán zászlók lengenek. Magyarország is volt már nagyon közel a világbajnoki címhez.",
+   "explanation": "Az első labdarúgó-világbajnokságot 1930-ban Uruguayban rendezték, és a házigazda nyerte meg. Azóta általában négyévente rendezik. A legtöbb világbajnoki címet Brazília nyerte, ötöt. A magyar válogatott kétszer jutott a döntőbe: 1938-ban Franciaországban Olaszország ellen, 1954-ben Svájcban az NSZK ellen veszített; a berni döntőben az Aranycsapat 3:2-re kapott ki, pedig az esélyesebb volt. A 2026-os világbajnokságon már 48 csapat vett részt, az Egyesült Államokban, Kanadában és Mexikóban.",
+   "example": "Számoljunk! Ha az első világbajnokság 1930-ban volt, és négyévente rendezik, akkor 1934, 1938 következett. 1942-ben és 1946-ban a háború miatt elmaradt, aztán 1950-ben folytatódott. Így 1930 és 2026 között nem 25, hanem 23 tornát rendeztek.",
+   "didYouKnow": "A berni döntőt a németek a berni csodának, a magyarok pedig sokáig nagy szomorúsággal emlegették, mert az Aranycsapat előtte négy évig veretlen volt.",
+   "takeaways": [
+    "Az első vb 1930-ban volt, Uruguayban.",
+    "A legtöbb címet Brazília nyerte, ötöt.",
+    "Magyarország 1938-ban és 1954-ben vb-döntős volt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r19_q1",
+     "question": "Melyik két évben jutott a magyar válogatott a labdarúgó-vb döntőjébe?",
+     "options": [
+      "1930-ban és 1950-ben",
+      "1966-ban és 1986-ban",
+      "1938-ban és 1954-ben",
+      "1952-ben és 1953-ban"
+     ],
+     "answer": 2,
+     "explanation": "A magyar válogatott 1938-ban és 1954-ben játszott vb-döntőt, mindkétszer ezüstérmes lett."
+    },
+    {
+     "id": "spo_r19_q2",
+     "question": "Az 1954-es döntőben az esélyesnek tartott Aranycsapat kikapott. Mit tanít ez a sportban?",
+     "options": [
+      "hogy a jobb csapat mindig nyer",
+      "hogy a döntőket nem érdemes lejátszani",
+      "hogy a meccset a pályán kell megnyerni, az esélyesség nem elég",
+      "hogy az esélyesebb csapatnak nem kell edzenie"
+     ],
+     "answer": 2,
+     "explanation": "Az esélyesség nem garantálja a győzelmet: minden mérkőzést a pályán kell megnyerni."
+    }
+   ]
+  },
+  {
+   "id": "spo_r20",
+   "pack": 4,
+   "title": "Nők az olimpián",
+   "summary": "Az ókori olimpián nők nem versenyezhettek, a modern olimpián 1900-ban indulhattak először, ma pedig ugyanannyi női és férfi sportoló versenyez.",
+   "everyday": "Ha ma olimpiát nézel, a női és a férfi versenyszámok egyformán izgalmasak. Nem volt ez mindig így: a nőknek hosszú utat kellett bejárniuk, hogy versenyezhessenek.",
+   "explanation": "Az ókori olimpiai játékokon csak férfiak versenyezhettek. Az első modern olimpián, 1896-ban sem indulhattak nők. 1900-ban Párizsban már 22 női versenyző is részt vett, és a brit Charlotte Cooper teniszben lett az első női olimpiai bajnok. Az első magyar női olimpiai bajnok a tőrvívó Elek Ilona volt 1936-ban. A női versenyszámok száma lassan nőtt, és a 2024-es párizsi olimpia volt az első, ahol pontosan ugyanannyi női és férfi sportoló indulhatott. Ma a nők szinte minden olimpiai sportágban versenyeznek.",
+   "example": "Hasonlítsuk össze! 1900-ban körülbelül ezer versenyző közül csak 22 volt nő, ez nagyon kis rész. 2024-ben a sportolók fele, vagyis minden második versenyző nő volt. A változás több mint száz évig tartott, de végül megtörtént.",
+   "didYouKnow": "Elek Ilona 1948-ban, Londonban is olimpiai bajnok lett, így ő az első kétszeres magyar női olimpiai bajnok.",
+   "takeaways": [
+    "Az ókori olimpián nők nem versenyezhettek.",
+    "Nők 1900 óta indulnak a modern olimpián.",
+    "2024-ben ugyanannyi női és férfi sportoló versenyzett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r20_q1",
+     "question": "Ki volt az első magyar női olimpiai bajnok?",
+     "options": [
+      "Egerszegi Krisztina",
+      "Kozák Danuta",
+      "Elek Ilona",
+      "Polgár Judit"
+     ],
+     "answer": 2,
+     "explanation": "Az első magyar női olimpiai bajnok a tőrvívó Elek Ilona volt 1936-ban."
+    },
+    {
+     "id": "spo_r20_q2",
+     "question": "Melyik olimpián vettek részt először nők?",
+     "options": [
+      "az 1900-as párizsin",
+      "az ókori olümpiai játékokon",
+      "az 1896-os athénin",
+      "csak 2024 óta"
+     ],
+     "answer": 0,
+     "explanation": "A modern olimpián 1900-ban, Párizsban indulhattak először nők."
+    }
+   ]
+  },
+  {
+   "id": "spo_r21",
+   "pack": 5,
+   "title": "Sérülések megelőzése a sportban",
+   "summary": "A sportsérülések többsége megelőzhető megfelelő felszereléssel, bemelegítéssel, jó technikával és elég pihenéssel.",
+   "everyday": "Egy focimeccsen valaki sípcsontvédő nélkül játszik, és egy ütközés után sántítva jön le a pályáról. Ha viselte volna a védőt, valószínűleg semmi baja sem lett volna.",
+   "explanation": "Minden sportnak megvan a maga védőfelszerelése: a biciklizéshez, gördeszkázáshoz, lovagláshoz bukósisak, a focihoz sípcsontvédő, a jégkoronghoz és a kosárlabdához is fogvédő, a görkorcsolyához könyök- és térdvédő kell. A bemelegítés, a helyes technika megtanulása és a fokozatos terhelés is sokat számít. Fontos, hogy fájdalommal ne játsszunk tovább: a fájdalom a test jelzése, hogy baj van, és ha figyelmen kívül hagyjuk, kisebb sérülésből nagyobb lehet. A fáradt sportoló is könnyebben megsérül, ezért a pihenés is a megelőzés része.",
+   "example": "Mi a teendő, ha meccs közben megrándul a bokád? Ne játssz tovább, hanem szólj az edzőnek, és állj ki. A sérült bokát kímélni kell, és az edző vagy egy felnőtt eldönti, kell-e orvoshoz menni. Egy kihagyott meccs sokkal kevesebb, mint ha hetekre kiesnél egy rosszabb sérülés miatt.",
+   "didYouKnow": "A sportolók sérüléseinek jelentős része túlterhelésből ered, vagyis abból, hogy túl sokat edzenek túl kevés pihenéssel.",
+   "takeaways": [
+    "A megfelelő védőfelszerelés sok sérüléstől megóv.",
+    "Fájdalommal ne játssz tovább!",
+    "A pihenés is a megelőzés része."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r21_q1",
+     "question": "Mit tegyél, ha edzés közben éles fájdalmat érzel a térdedben?",
+     "options": [
+      "összeszorított foggal folytatod",
+      "abbahagyod, és szólsz az edzőnek",
+      "még erősebben edzel, hogy elmúljon",
+      "titokban tartod, hogy ne hagyd cserben a csapatot"
+     ],
+     "answer": 1,
+     "explanation": "A fájdalom a test jelzése, hogy baj van; ha folytatod, kisebb sérülésből nagyobb lehet."
+    },
+    {
+     "id": "spo_r21_q2",
+     "question": "Melyik védőfelszerelés kötelező a fociban?",
+     "options": [
+      "a bukósisak",
+      "az orrcsipesz",
+      "a könyökvédő",
+      "a sípcsontvédő"
+     ],
+     "answer": 3,
+     "explanation": "A labdarúgásban a sípcsontvédő viselése kötelező, ez védi a lábszárat az ütközésektől."
+    }
+   ]
+  },
+  {
+   "id": "spo_r22",
+   "pack": 5,
+   "title": "A fejlődés titka: fokozatosság és pihenés",
+   "summary": "A test az edzés utáni pihenés alatt erősödik meg, ezért a fokozatosan növekvő terhelés és a pihenőnapok egyaránt fontosak.",
+   "everyday": "Ha szeretnél gyorsabban futni, kézenfekvőnek tűnik, hogy minden nap minél többet fuss. Pedig a sportolók tudják: a fejlődés titka nemcsak az edzés, hanem a pihenés is.",
+   "explanation": "Az edzés során a test elfárad, az izmokban apró sérülések keletkeznek, az energiatartalékok kiürülnek. A pihenés alatt a test nemcsak helyreállítja magát, hanem kicsit erősebbre is építi magát, hogy legközelebb jobban bírja a terhelést. Ezért a fejlődéshez kell az edzés és a pihenés váltakozása. Ha valaki pihenés nélkül, egyre többet edz, a teste nem tud felépülni, fáradt lesz, gyengébben teljesít, és könnyebben megsérül. A terhelést fokozatosan kell növelni: a futók egy ismert ökölszabálya szerint egyik hétről a másikra legfeljebb körülbelül egytizedével érdemes növelni a lefutott távot.",
+   "example": "Tervezz futóprogramot! Ha ezen a héten összesen 10 kilométert futottál, a következő héten legfeljebb körülbelül 11 kilométert ajánlott, mert 10-nek a tizede 1. Az azt követő héten nagyjából 12-t. Néhány hét után pedig érdemes beiktatni egy könnyebb hetet is, hogy a test pihenhessen.",
+   "didYouKnow": "A sportolók edzésterve gyakran nemcsak napokra, hanem hetekre, hónapokra előre meg van tervezve, és a könnyű és nehéz időszakok tudatosan váltakoznak.",
+   "takeaways": [
+    "A test a pihenés alatt erősödik meg.",
+    "Fokozatosan növeld a terhelést!",
+    "A pihenőnap az edzés része."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r22_q1",
+     "question": "Mikor erősödik meg valójában a test az edzés hatására?",
+     "options": [
+      "a pihenés alatt, amikor helyreállítja magát",
+      "az edzés legnehezebb pillanatában",
+      "csak a versenyeken",
+      "soha, a test nem változik"
+     ],
+     "answer": 0,
+     "explanation": "A pihenés alatt a test helyreállítja és erősebbre építi magát."
+    },
+    {
+     "id": "spo_r22_q2",
+     "question": "Egy héten 20 kilométert futottál. A fokozatosság szabálya szerint körülbelül mennyit fuss jövő héten?",
+     "options": [
+      "körülbelül 40 kilométert",
+      "körülbelül 60 kilométert",
+      "körülbelül 5 kilométert",
+      "körülbelül 22 kilométert"
+     ],
+     "answer": 3,
+     "explanation": "A heti távot legfeljebb kb. egytizedével érdemes növelni: 20-nak a tizede 2, így kb. 22 kilométer."
+    }
+   ]
+  },
+  {
+   "id": "spo_r23",
+   "pack": 5,
+   "title": "Alvás és regeneráció",
+   "summary": "A jó alvás a sportolók egyik legfontosabb edzéseszköze: alvás közben épülnek újjá az izmok, és rendeződik a megtanult mozgás.",
+   "everyday": "Egy nagy verseny előtti este izgatott vagy, és sokáig forgolódsz. Másnap fáradtan ébredsz, és úgy érzed, a lábad is nehezebb. Az alvás a teljesítményre is hatással van.",
+   "explanation": "Alvás közben a test helyreállítja az edzésen megerőltetett izmokat, és feltölti az energiatartalékait. Az agy alvás közben rendezi és megerősíti a napközben tanult mozdulatokat, ezért egy új technika másnapra sokszor jobban megy. A kipihent sportoló gyorsabban reagál, pontosabban dönt, és ritkábban sérül meg. Sok élsportoló különösen figyel az alvására: rendszeresen, ugyanabban az időben fekszik le, és nagy versenyek előtt is igyekszik eleget aludni. Vannak, akik a napi két edzés között rövid délutáni alvást is beiktatnak.",
+   "example": "Hogyan aludj jól egy verseny előtt? Ne az utolsó estén próbáld bepótolni az egész heti alvást, hanem a verseny előtti napokban is feküdj le időben. Este ne nézz izgalmas filmet, és ne képernyőzz lefekvés előtt. Ha izgulsz, és nem jön az álom, ne aggódj: az előző napok jó alvása is sokat számít.",
+   "didYouKnow": "Egyes vizsgálatok szerint a sportolók gyorsabban futnak és pontosabban dobnak, ha néhány hétig a szokásosnál többet alszanak.",
+   "takeaways": [
+    "Alvás közben épülnek újjá az izmok.",
+    "Az agy alvás közben rögzíti a tanult mozdulatokat.",
+    "A kipihent sportoló gyorsabban reagál."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r23_q1",
+     "question": "Miért megy sokszor másnapra jobban egy új mozdulat, amit edzésen tanultál?",
+     "options": [
+      "mert éjjel a test titokban gyakorol",
+      "mert az agy alvás közben megerősíti a tanultakat",
+      "mert reggel mindig könnyebb a tested",
+      "mert a mozdulatok maguktól megtanulódnak"
+     ],
+     "answer": 1,
+     "explanation": "Alvás közben az agy rendezi és megerősíti a napközben tanult mozdulatokat."
+    },
+    {
+     "id": "spo_r23_q2",
+     "question": "Szombaton fontos versenyed lesz. Mi a legjobb alvási terv?",
+     "options": [
+      "már a hét közepétől időben lefeküdni",
+      "péntek éjjel fennmaradni, és szombaton reggel kipihenni",
+      "egész héten keveset aludni, hogy szombaton fáradt legyél",
+      "péntek délután hosszan aludni, este éjfélig játszani"
+     ],
+     "answer": 0,
+     "explanation": "Az egész héten át tartó jó alvás segít a legjobban a versenyen nyújtott teljesítményben."
+    }
+   ]
+  },
+  {
+   "id": "spo_r24",
+   "pack": 5,
+   "title": "Fejben dől el",
+   "summary": "A sportban a fej is nagyon fontos: az összpontosítás, a magabiztosság és az izgalom kezelése sokszor eldönti a győzelmet.",
+   "everyday": "Két egyformán jó kosaras közül az egyik a döntő pillanatban, a büntetővonalnál magabiztosan bedobja a labdát, a másiknak remeg a keze, és hibázik. Nem a karjuk erejében különböznek, hanem a fejükben.",
+   "explanation": "A sportolók nemcsak a testüket, hanem a gondolkodásukat is edzik. Az elképzelés, vagyis vizualizáció során fejben, csukott szemmel újra és újra lejátsszák a tökéletes mozdulatot vagy versenyt; ez segíti a valódi teljesítményt. Sokan rutinokat alakítanak ki: a büntetődobás előtt mindig ugyanannyit pattintanak, ugyanúgy vesznek levegőt. Ez megnyugtatja őket, és segít összpontosítani. A hibák után fontos gyorsan továbblépni, és a következő feladatra figyelni. Sok élsportoló sportpszichológussal is dolgozik.",
+   "example": "Próbáld ki az elképzelést! Ha kosárra dobsz, csukd be a szemed, és képzeld el részletesen: hogyan állsz, hogyan hajlítod a térded, hogyan engeded el a labdát, és hogyan suhan a gyűrűbe. Ha ezt naponta néhányszor fejben is gyakorolod, a valódi dobásaid is pontosabbak lehetnek.",
+   "didYouKnow": "A kutatások szerint a mozdulat elképzelése közben az agyban részben ugyanazok a területek dolgoznak, mint a valódi mozgáskor.",
+   "takeaways": [
+    "A vizualizáció fejben gyakorolja a mozdulatot.",
+    "A rutinok megnyugtatnak és segítenek összpontosítani.",
+    "Hiba után lépj tovább, figyelj a következőre!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r24_q1",
+     "question": "Mi a vizualizáció a sportban?",
+     "options": [
+      "videót nézni a riválisokról",
+      "a pálya méreteinek felírása",
+      "fejben, csukott szemmel lejátszani a tökéletes mozdulatot",
+      "a mezek színének kiválasztása"
+     ],
+     "answer": 2,
+     "explanation": "A vizualizáció során a sportoló fejben lejátssza a mozdulatot, és ez segíti a valódi teljesítményt."
+    },
+    {
+     "id": "spo_r24_q2",
+     "question": "Egy teniszező elront egy könnyű labdát, és dühös lesz. Mi segíti a legjobban a folytatásban?",
+     "options": [
+      "egy mély levegő, és figyelni a következő labdára",
+      "az ütő földhöz vágása",
+      "a hibán való gondolkodás a meccs végéig",
+      "a bíró hibáztatása"
+     ],
+     "answer": 0,
+     "explanation": "A hibák után gyorsan tovább kell lépni, és a következő feladatra kell összpontosítani."
+    }
+   ]
+  },
+  {
+   "id": "spo_r25",
+   "pack": 5,
+   "title": "A jó csapatkapitány",
+   "summary": "A jó csapatkapitány nemcsak a legjobb játékos, hanem az, aki összetartja, bátorítja és példát mutat a csapatnak.",
+   "everyday": "A csapatodban valakit csapatkapitánynak választotok. Talán nem a leggyorsabbat vagy a legtöbb gólt lövőt, hanem azt, akire mindenki számíthat, és aki nehéz helyzetben is lelket önt a többiekbe.",
+   "explanation": "A csapatkapitány a csapat vezetője a pályán, sokszor karszalag jelöli. Feladata, hogy bátorítsa a társait, különösen akkor, ha a csapat hátrányban van, és hogy a csapat nevében beszéljen a játékvezetővel. A jó kapitány példát mutat: keményen edz, betartja a szabályokat, tiszteli az ellenfelet. Odafigyel a csendesebb csapattársakra is, és segít megoldani a vitákat. Nem kiabál a hibázókra, hanem segít nekik újra összeszedni magukat. Puskás Ferenc az Aranycsapat kapitányaként is így irányította a társait.",
+   "example": "Mit tesz a jó kapitány, ha a csapat két góllal vezet, de egy csapattárs súlyos hibát vét, és gólt kapnak? Nem szidja, hanem odamegy hozzá: Semmi baj, még mindig vezetünk, csináljuk tovább! Aztán az egész csapatot összehívja egy pillanatra, és mindenkit emlékeztet a tervre.",
+   "didYouKnow": "Sok csapatsportban nemcsak egy kapitány van, hanem több helyettes is, akik segítenek a csapat vezetésében.",
+   "takeaways": [
+    "A kapitány bátorít és összetart.",
+    "Ő beszél a csapat nevében a játékvezetővel.",
+    "A jó kapitány példát mutat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r25_q1",
+     "question": "Mi a jó csapatkapitány egyik legfontosabb feladata?",
+     "options": [
+      "egyedül lőni az összes gólt",
+      "kiabálni a hibázó társakkal",
+      "vitatkozni minden ítéletnél a bíróval",
+      "bátorítani a csapattársakat, főleg nehéz helyzetben"
+     ],
+     "answer": 3,
+     "explanation": "A jó kapitány bátorítja és összetartja a csapatot, különösen, ha nehéz a helyzet."
+    },
+    {
+     "id": "spo_r25_q2",
+     "question": "Egy csapattársad hibájából gólt kapott a csapat. Mit tesz egy jó kapitány?",
+     "options": [
+      "leküldi a pályáról",
+      "odamegy hozzá, és bátorítja, hogy folytassa",
+      "az egész csapat előtt kineveti",
+      "nem szól hozzá a meccs végéig"
+     ],
+     "answer": 1,
+     "explanation": "A jó kapitány nem szidja a hibázót, hanem segít neki újra összeszedni magát."
+    }
+   ]
+  },
+  {
+   "id": "spo_r26",
+   "pack": 6,
+   "title": "Paralimpiai sportágak",
+   "summary": "A paralimpián sok különleges sportág van, például a kerekesszékes vívás, a boccia és az ülőröplabda, amelyekben a magyar sportolók is sikeresek.",
+   "everyday": "Egy paralimpiai közvetítésen láthatod, hogy a kerekesszékes vívók egymással szemben ülnek, és villámgyorsan csapnak egymás felé. Ugyanolyan izgalmas, mint bármelyik más vívóverseny.",
+   "explanation": "A paralimpián sok olyan sportág van, amelyet az olimpiáról is ismerünk, más szabályokkal, és vannak egészen különlegesek is. A kerekesszékes vívásban a kerekesszékeket a földhöz rögzítik, így a vívók csak a felsőtestükkel mozognak, és a gyorsaság és a technika dönt. A magyar kerekesszékes vívók rengeteg paralimpiai érmet nyertek. A bocciában a versenyzők labdákat dobnak vagy gurítanak egy kis fehér célgolyó közelébe. Az ülőröplabdában a játékosok a földön ülve játszanak, alacsonyabb hálóval. A goalballban látássérült sportolók csengős labdával játszanak.",
+   "example": "Hogyan zajlik egy boccia-játék? Először egy fehér célgolyót dobnak a pályára. Aztán a két versenyző felváltva próbálja a saját színes golyóit minél közelebb juttatni hozzá. Az kap pontot, akinek a golyója közelebb van. Ehhez nagy pontosság és jó taktika kell, nem nagy erő.",
+   "didYouKnow": "A paralimpiai sportolók között vannak olyanok, akik az olimpián is indultak: például egy-egy látássérült vagy amputált futó, úszó vagy íjász.",
+   "takeaways": [
+    "Kerekesszékes vívás, boccia, ülőröplabda, goalball.",
+    "A kerekesszékes vívásban a székeket rögzítik.",
+    "A magyar kerekesszékes vívók nagyon sikeresek."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r26_q1",
+     "question": "Hogyan vívnak a kerekesszékes vívók?",
+     "options": [
+      "a földhöz rögzített kerekesszékben ülve, felsőtesttel mozogva",
+      "kerekesszékkel körbe-körbe gurulva a páston",
+      "állva, a kerekesszéket maguk mellett tartva",
+      "egymásnak háttal, csak hallás alapján"
+     ],
+     "answer": 0,
+     "explanation": "A kerekesszékes vívásban a székeket a földhöz rögzítik, a vívók csak a felsőtestükkel mozognak."
+    },
+    {
+     "id": "spo_r26_q2",
+     "question": "Miben a legfontosabb a pontosság a bocciában?",
+     "options": [
+      "a labdát a kapuba kell rúgni",
+      "a golyókat a fehér célgolyó közelébe kell juttatni",
+      "a labdát a háló fölött kell átütni",
+      "a golyót a lehető legmesszebbre kell dobni"
+     ],
+     "answer": 1,
+     "explanation": "A bocciában az nyer pontot, akinek a golyója közelebb kerül a fehér célgolyóhoz."
+    }
+   ]
+  },
+  {
+   "id": "spo_r27",
+   "pack": 6,
+   "title": "Arany, ezüst, bronz és a dobogó",
+   "summary": "Az olimpián az első három helyezett arany-, ezüst- és bronzérmet kap, és a dobogón áll fel; ez a hagyomány 1904 óta létezik.",
+   "everyday": "Egy verseny után az első három helyezett felmegy a dobogóra: középen, legmagasabban a győztes, két oldalán pedig a második és a harmadik helyezett. Aztán felcsendül a győztes országának himnusza.",
+   "explanation": "Az első modern olimpián, 1896-ban a győztesek még ezüstérmet és olajágat kaptak, a másodikok bronzérmet. Az arany-, ezüst- és bronzérem a harmadik helyezettnek az 1904-es St. Louis-i olimpián vált szokássá. A dobogón középen áll a győztes, a legmagasabb fokon, mellette a második és a harmadik helyezett. Az érmek mellett a negyediktől a nyolcadik helyezettig oklevelet is adnak. Az országok éremtáblázatában általában az aranyérmek száma dönt: akinek több aranya van, az előrébb áll, egyenlőség esetén az ezüst, majd a bronz.",
+   "example": "Rakjuk sorba az éremtáblázatot! Az A országnak 3 arany, 1 ezüst, 5 bronz, a B országnak 2 arany, 6 ezüst, 4 bronz érme van. Bár B-nek összesen 12, A-nak csak 9 érme van, A áll előrébb, mert több aranyérmet nyert.",
+   "didYouKnow": "Az olimpiai himnuszt is lejátsszák a nyitóünnepségen, amikor felvonják az ötkarikás zászlót.",
+   "takeaways": [
+    "Arany, ezüst, bronz: 1904 óta az első három helynek.",
+    "A dobogón középen áll a győztes.",
+    "Az éremtáblázatban az aranyak száma dönt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r27_q1",
+     "question": "Mit kaptak a győztesek az első modern olimpián 1896-ban?",
+     "options": [
+      "aranyérmet és koronát",
+      "pénzjutalmat és kupát",
+      "ezüstérmet és olajágat",
+      "bronzérmet és oklevelet"
+     ],
+     "answer": 2,
+     "explanation": "1896-ban a győztesek még ezüstérmet és olajágat kaptak; a mai rendszer 1904-ben alakult ki."
+    },
+    {
+     "id": "spo_r27_q2",
+     "question": "Az X ország 4 aranyat, 2 ezüstöt, Y ország 3 aranyat, 8 ezüstöt nyert. Melyik áll előrébb az éremtáblázaton?",
+     "options": [
+      "Y, mert összesen több érme van",
+      "egyformán állnak",
+      "X, mert több aranyat nyert",
+      "az, amelyiknek nagyobb a lakossága"
+     ],
+     "answer": 2,
+     "explanation": "Az éremtáblázatban először az aranyérmek száma dönt, X-nek több aranya van."
+    }
+   ]
+  },
+  {
+   "id": "spo_r28",
+   "pack": 6,
+   "title": "Sport és tudomány",
+   "summary": "A tudomány és a technika segíti a sportolókat: jobb cipők, úszódresszek, mérőeszközök születnek, de a szabályok ügyelnek arra, hogy a verseny igazságos maradjon.",
+   "everyday": "Egy élsportoló cipője ma könnyebb, rugalmasabb és a lábához igazított, egy kerékpárosé pedig szinte olyan, mint egy kis repülőgép-alkatrész. A siker egy része a laboratóriumokban és a szélcsatornákban születik.",
+   "explanation": "A kerékpárosok és a síugrók szélcsatornában tesztelik a testtartásukat és a ruhájukat, hogy minél kisebb legyen a légellenállás. A futócipőkbe rugalmas anyagokat és merevítő lemezeket építenek. Az edzők érzékelőkkel mérik a sportolók szívverését, sebességét, lefutott távolságát. A technika azonban nem adhat igazságtalan előnyt: 2008 és 2009 között az úszók különleges, testhez simuló, műanyag úszódresszekben egymás után döntötték meg a világcsúcsokat, ezért 2010-től ezeket betiltották. A szabályok így biztosítják, hogy a verseny a sportolók tudásáról szóljon.",
+   "example": "Miért számít a testtartás a kerékpárban? Nagy sebességnél a levegő nagyon erősen fékez. Ha a kerékpáros felegyenesedve ül, nagy felületen ütközik a levegőnek. Ha előrehajol, behúzza a könyökét, és a fejét leengedi, kisebb felületet mutat a szélnek, így ugyanannyi erővel gyorsabban halad.",
+   "didYouKnow": "A teniszlabdák, futball-labdák és golflabdák felületét is a tudósok tervezik: a golflabda apró mélyedései például segítenek, hogy messzebbre repüljön.",
+   "takeaways": [
+    "A szélcsatorna segít csökkenteni a légellenállást.",
+    "Érzékelők mérik az edzés adatait.",
+    "A szabályok tiltják az igazságtalan technikai előnyt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r28_q1",
+     "question": "Miért tiltották be 2010-ben az úszók különleges, műanyag úszódresszeit?",
+     "options": [
+      "mert túl drágák voltak",
+      "mert nem voltak szépek",
+      "mert elszíneződtek a vízben",
+      "mert túl nagy, igazságtalan előnyt adtak"
+     ],
+     "answer": 3,
+     "explanation": "A különleges úszódresszekben egymás után dőltek a világcsúcsok, ezért a verseny igazsága érdekében betiltották őket."
+    },
+    {
+     "id": "spo_r28_q2",
+     "question": "Egy kerékpáros nagy sebességnél előrehajol, és behúzza a könyökét. Miért?",
+     "options": [
+      "hogy jobban lássa az utat",
+      "hogy kényelmesebben üljön",
+      "hogy könnyebb legyen a kerékpár",
+      "hogy kisebb legyen a légellenállás"
+     ],
+     "answer": 3,
+     "explanation": "Előrehajolva kisebb felületen ütközik a levegőnek, így ugyanannyi erővel gyorsabban halad."
+    }
+   ]
+  },
+  {
+   "id": "spo_r29",
+   "pack": 6,
+   "title": "Hogyan lesz egy város olimpiai rendező?",
+   "summary": "Az olimpia rendezőjét a Nemzetközi Olimpiai Bizottság választja ki, sok évvel a játékok előtt, hogy legyen idő a felkészülésre.",
+   "everyday": "Egy olimpia megrendezése óriási feladat: stadionokat, uszodákat, olimpiai falut kell építeni, több tízezer sportolót, edzőt és nézőt kell fogadni. Hogyan dől el, melyik város kapja meg ezt a lehetőséget?",
+   "explanation": "Az olimpiát a Nemzetközi Olimpiai Bizottság ítéli oda, amelynek székhelye a svájci Lausanne-ban van. A pályázó városoknak részletes terveket kell bemutatniuk a helyszínekről, a közlekedésről, a szállásokról és a költségekről. A döntés régebben általában hét évvel a játékok előtt született, ma ez rugalmasabb, de mindig sok év marad a felkészülésre. A 2028-as nyári olimpiát Los Angeles, a 2032-est az ausztráliai Brisbane rendezi, a 2030-as téli játékokat pedig a francia Alpok. Ma arra is figyelnek, hogy minél több már meglévő létesítményt használjanak, és ne épüljenek feleslegesen óriási stadionok.",
+   "example": "Számoljunk! Ha a 2032-es olimpia rendezőjét 2021-ben választották ki, akkor a városnak 2032 − 2021 = 11 éve volt a felkészülésre. A 2024-es párizsi olimpia rendezőjéről 2017-ben döntöttek: 2024 − 2017 = 7 év.",
+   "didYouKnow": "Az olimpiai falu az a lakónegyed, ahol a játékok idején a sportolók laknak; a verseny után a lakásokat gyakran a helyiek kapják meg.",
+   "takeaways": [
+    "Az olimpia rendezőjét a NOB választja ki.",
+    "A döntés sok évvel a játékok előtt születik.",
+    "2028: Los Angeles, 2032: Brisbane."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r29_q1",
+     "question": "Ki választja ki az olimpiai játékok rendező városát?",
+     "options": [
+      "a rendező ország királya",
+      "a Nemzetközi Olimpiai Bizottság",
+      "az előző olimpia győztesei",
+      "a világ összes iskolája"
+     ],
+     "answer": 1,
+     "explanation": "Az olimpia rendezőjét a Nemzetközi Olimpiai Bizottság választja ki."
+    },
+    {
+     "id": "spo_r29_q2",
+     "question": "Ha egy olimpia rendezőjét hét évvel előtte választják ki, mikor döntenek a 2040-es nyári olimpiáról?",
+     "options": [
+      "körülbelül 2040-ben",
+      "körülbelül 2020-ban",
+      "körülbelül 2033-ban",
+      "körülbelül 2047-ben"
+     ],
+     "answer": 2,
+     "explanation": "2040 − 7 = 2033, tehát nagyjából 2033-ban."
+    }
+   ]
+  },
+  {
+   "id": "spo_r30",
+   "pack": 6,
+   "title": "A lovasíjászat",
+   "summary": "A lovasíjászat a honfoglaló magyarok harcmodorát idéző sport, amelyet Kassai Lajos dolgozott ki a mai formájában.",
+   "everyday": "Képzeld el, hogy egy vágtató lovon ülsz, a kezedben íjat tartasz, és vágta közben, gyeplő nélkül kell célba lőnöd. A honfoglaló magyarok mesterei voltak ennek.",
+   "explanation": "A honfoglaló magyarok kiváló lovasok és íjászok voltak: lóhátról, vágta közben is pontosan lőttek, akár hátrafelé fordulva is. Ezt a tudást a 20. század végén Kassai Lajos elevenítette fel, és versenysporttá alakította. A lovasíjász versenyen a lovas egy egyenes pályán vágtat, és a ló hátán ülve, gyeplő nélkül, a pálya mellett elhelyezett céltáblákra lő. A pontszámot a találatok és a ló sebessége együtt határozza meg. Kassai Lajos központja a Kaposmérő melletti völgyben van, és ma már számos országban versenyeznek lovasíjászok.",
+   "example": "Miért kell gyeplő nélkül lovagolni? A lovasnak mindkét kezére szüksége van: az egyikkel az íjat tartja, a másikkal a nyilat helyezi fel és feszíti meg. A lovat ezért a lábával, a testsúlya áthelyezésével és a hangjával irányítja. Ehhez rengeteg közös gyakorlás és nagy bizalom kell ló és lovas között.",
+   "didYouKnow": "A honfoglalás kori magyar íj visszacsapó íj volt, amelynek a végei a felajzatlan íjon előrehajlanak; ez kis méret mellett is nagy erőt adott.",
+   "takeaways": [
+    "A lovasíjászat a honfoglaló magyarok harcmodorát idézi.",
+    "Kassai Lajos alakította versenysporttá.",
+    "A lovas gyeplő nélkül, vágta közben lő."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r30_q1",
+     "question": "Ki alakította a lovasíjászatot a mai versenysporttá?",
+     "options": [
+      "Kovács Antal",
+      "Kassai Lajos",
+      "Balczó András",
+      "Földi Imre"
+     ],
+     "answer": 1,
+     "explanation": "A lovasíjászatot Kassai Lajos elevenítette fel és alakította versenysporttá."
+    },
+    {
+     "id": "spo_r30_q2",
+     "question": "Hogyan irányítja a lovát a lovasíjász vágta közben?",
+     "options": [
+      "a gyeplővel, két kézzel",
+      "távirányítóval",
+      "egy segítő vezeti a lovat",
+      "a lábával, a testsúlyával és a hangjával"
+     ],
+     "answer": 3,
+     "explanation": "A lovasíjásznak mindkét keze az íjjal dolgozik, ezért lábbal, testsúllyal és hanggal irányít."
+    }
+   ]
+  },
+  {
+   "id": "spo_r31",
+   "pack": 7,
+   "title": "Hogyan fejlődtek a sportszerek?",
+   "summary": "A sportszerek fejlődése sok sportágban forradalmat hozott: a rúdugrásban például a bambuszrudat a hajlékony üvegszálas rúd váltotta fel.",
+   "everyday": "Ha egy régi fényképen egy rúdugrót látsz, egészen más rudat tart a kezében, mint a mai sportolók. A régi, merev rúddal ma már senki sem ugrana olyan magasra, mint egy modern, hajlékony rúddal.",
+   "explanation": "A rúdugrásban a 20. század elején bambuszrúddal ugrottak, majd fémrudakat használtak. Az 1960-as évektől terjedt el a hajlékony üvegszálas, később szénszálas rúd, amely ugrás közben nagyon meghajlik, és mint egy rugó, visszalöki a versenyzőt a magasba. Ettől a csúcseredmények rövid idő alatt sokat javultak, és ma a legjobb férfi rúdugrók több mint 6 méter magasra ugranak. Más sportokban is hasonló a helyzet: a teniszütők könnyebbek és erősebbek lettek, a síléceket és a futócipőket is folyamatosan fejlesztik.",
+   "example": "Hasonlítsuk össze! Ha valaki bambuszrúddal 4 métert ugrott, a mai rekorder pedig 6 métert, akkor a különbség 6 − 4 = 2 méter, vagyis a mai ugrás másfélszer olyan magas. Persze nemcsak a rúd, hanem az edzés és a technika is sokat fejlődött.",
+   "didYouKnow": "Az ukrán Szergej Bubka volt az első ember, aki 6 méter fölé ugrott rúdugrásban, 1985-ben.",
+   "takeaways": [
+    "A rúdugrásban a bambuszt a hajlékony üvegszálas rúd váltotta fel.",
+    "A hajlékony rúd rugóként visszalöki a versenyzőt.",
+    "A mai csúcs több mint 6 méter."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r31_q1",
+     "question": "Miből készülnek a modern rúdugró rudak?",
+     "options": [
+      "bambuszból",
+      "tömör vasból",
+      "fenyőfából",
+      "hajlékony üvegszálból vagy szénszálból"
+     ],
+     "answer": 3,
+     "explanation": "A mai rudak hajlékony üvegszálból vagy szénszálból készülnek, ezek rugóként visszalökik a versenyzőt."
+    },
+    {
+     "id": "spo_r31_q2",
+     "question": "Miért javultak gyorsan a rúdugrás csúcseredményei az 1960-as évektől?",
+     "options": [
+      "mert alacsonyabbra tették a lécet",
+      "mert a rúdugrók nehezebbek lettek",
+      "mert megjelent a hajlékony, rugózó rúd",
+      "mert eltörölték a szabályokat"
+     ],
+     "answer": 2,
+     "explanation": "A hajlékony üvegszálas rúd rugóként lökte magasba a versenyzőket, ezért a csúcsok gyorsan javultak."
+    }
+   ]
+  },
+  {
+   "id": "spo_r32",
+   "pack": 7,
+   "title": "Úszni tudni: vízbiztonság",
+   "summary": "Az úszni tudás életet menthet, és a vízparton néhány egyszerű szabály betartásával elkerülhetők a balesetek.",
+   "everyday": "Nyáron a strandon, a Balatonon vagy egy folyóparton mindenki vidáman fürdik. A víz azonban veszélyes is lehet, ezért fontos, hogy jól tudj úszni, és ismerd a vízparti szabályokat.",
+   "explanation": "Az úszás nemcsak sport, hanem életmentő tudás is. Soha ne fürödj egyedül, és csak kijelölt fürdőhelyen, ahol felnőtt vagy úszómester figyel. Ne ugorj fejest ismeretlen, sekély vízbe, mert az alján kövek, sekély rész lehetnek. Nagyon felhevült testtel ne ugorj a hideg vízbe, előbb fokozatosan hűtsd le magad. A Balatonon a viharjelző fények villogására figyelni kell, és vihar közeledtekor azonnal ki kell jönni a vízből. A folyók sodrása erősebb, mint amilyennek látszik, ezért folyóban csak kijelölt helyen fürödj.",
+   "example": "Mit tegyél, ha valaki a vízben bajba kerül? Ne ugorj utána, ha nem vagy képzett vízimentő, mert könnyen te is bajba kerülhetsz. Kiálts segítségért, szólj egy felnőttnek vagy az úszómesternek, és dobj felé valamit, ami úszik: mentőövet, labdát, egy üres kulacsot. Ha szükséges, hívd a 112-t.",
+   "didYouKnow": "A vízbe fulladó ember sokszor nem kiabál és nem integet, mert minden erejével a levegővételre koncentrál. Ezért kell a fürdőzőkre folyamatosan figyelni.",
+   "takeaways": [
+    "Soha ne fürödj egyedül, csak kijelölt helyen!",
+    "Ismeretlen vízbe ne ugorj fejest!",
+    "Vihar közeledtekor azonnal gyere ki a vízből!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r32_q1",
+     "question": "Miért nem szabad fejest ugrani ismeretlen vízbe?",
+     "options": [
+      "mert sekély lehet, és kövek lehetnek az alján",
+      "mert a fejes ugrás mindig tilos",
+      "mert a víz túl meleg lehet",
+      "mert a halak megijednek"
+     ],
+     "answer": 0,
+     "explanation": "Ismeretlen vízben nem tudhatod, milyen mély és mi van az alján, ezért veszélyes fejest ugrani."
+    },
+    {
+     "id": "spo_r32_q2",
+     "question": "Egy gyerek bajba kerül a vízben, és te nem vagy vízimentő. Mi a helyes teendő?",
+     "options": [
+      "segítséget hívsz, és dobsz felé valamit, ami úszik",
+      "azonnal utána ugrasz, és kihúzod",
+      "elszaladsz, és nem szólsz senkinek",
+      "várod, hogy magától kijöjjön"
+     ],
+     "answer": 0,
+     "explanation": "Ha nem vagy képzett mentő, ne ugorj utána; hívj segítséget, és dobj felé úszó tárgyat."
+    }
+   ]
+  },
+  {
+   "id": "spo_r33",
+   "pack": 7,
+   "title": "A tájfutás",
+   "summary": "A tájfutásban térkép és iránytű segítségével kell minél gyorsabban végigfutni az erdőben kijelölt ellenőrzőpontokon.",
+   "everyday": "Képzeld el, hogy egy erdőben állsz, a kezedben egy részletes térkép és egy iránytű, és sorban meg kell találnod tíz elrejtett narancssárga-fehér jelzőt. Aki a leggyorsabban végez, nyer. Ez a tájfutás.",
+   "explanation": "A tájfutók a rajtban kapják meg a térképet, amelyen az ellenőrzőpontok helye és sorrendje be van jelölve. A pontokat narancssárga-fehér jelzőbója mutatja a terepen, ahol a versenyzők egy elektronikus dugókával igazolják, hogy ott jártak. Nem az a lényeg, hogy a legrövidebb úton fuss, hanem hogy a leggyorsabbat válaszd: néha jobb egy ösvényen kerülni, mint egy sűrű bozóton vagy egy meredek domboldalon átvágni. A tájfutás egyszerre fejleszti az állóképességet és a gondolkodást. Magyarországon népszerű sport, és a magyar tájfutók nemzetközi versenyeken is sikeresek.",
+   "example": "Melyik utat válaszd? A következő pont 500 méterre van légvonalban, de közben egy meredek domb emelkedik. Átmehetsz a tetején, ahol lassan haladsz, vagy megkerülheted egy 800 méteres ösvényen, ahol gyorsan futhatsz. Ha a dombon 6, az ösvényen 4 perc alatt érsz oda, az ösvény a jobb választás, bár hosszabb.",
+   "didYouKnow": "A tájfutó térképek nagyon részletesek: a fák, a sziklák, a gödrök, sőt a növényzet sűrűsége is be van rajtuk jelölve különböző színekkel.",
+   "takeaways": [
+    "Térkép és iránytű segítségével kell megtalálni a pontokat.",
+    "Nem a legrövidebb, hanem a leggyorsabb út számít.",
+    "Az erőnlétet és a gondolkodást is fejleszti."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r33_q1",
+     "question": "Mivel tájékozódnak a tájfutók az erdőben?",
+     "options": [
+      "telefonos navigációval",
+      "a többi versenyző követésével",
+      "térképpel és iránytűvel",
+      "csak a Nap állása alapján"
+     ],
+     "answer": 2,
+     "explanation": "A tájfutók részletes térképet és iránytűt használnak."
+    },
+    {
+     "id": "spo_r33_q2",
+     "question": "A következő ponthoz egy rövid, de meredek, bozótos úton 7, egy hosszabb ösvényen 5 perc alatt érsz. Melyiket választod?",
+     "options": [
+      "a rövid, bozótos utat, mert rövidebb",
+      "egyiket sem, inkább feladod",
+      "mindkettőt felváltva",
+      "a hosszabb ösvényt, mert gyorsabb"
+     ],
+     "answer": 3,
+     "explanation": "A tájfutásban nem a táv, hanem az idő dönt, ezért a gyorsabb, hosszabb ösvény a jobb választás."
+    }
+   ]
+  },
+  {
+   "id": "spo_r34",
+   "pack": 7,
+   "title": "Sportstatisztika és átlagszámítás",
+   "summary": "A sportban sokat számolunk: átlagokat, százalékokat, rekordokat, és a statisztikából sok minden kiderül egy csapatról vagy játékosról.",
+   "everyday": "Egy kosárlabdameccs után a tévében táblázatot mutatnak: ki hány pontot szerzett, hány büntetőt dobott be, hány labdát szerzett. Ezekből a számokból az edzők sokat tanulnak.",
+   "explanation": "Az átlag megmutatja, hogy egy játékos általában mennyit teljesít: összeadjuk az eredményeket, és elosztjuk a mérkőzések számával. A dobószázalék azt mutatja, a kísérletek hányad része sikerült: ha valaki 10 büntetőből 8-at dob be, az 80 százalék. A statisztikából kiderül, mi megy jól egy csapatnak, és miben kell fejlődnie. Az edzők és a játékosok ez alapján tervezik meg az edzéseket és a taktikát. A statisztikát azonban mindig értelmesen kell olvasni: egyetlen mérkőzés eredménye még nem mutatja meg, milyen jó valaki.",
+   "example": "Számoljunk átlagot! Egy kosaras öt mérkőzésen 12, 18, 9, 15 és 21 pontot szerzett. Összesen 12 + 18 + 9 + 15 + 21 = 75 pont. 75 : 5 = 15, tehát átlagosan 15 pontot szerzett mérkőzésenként.",
+   "didYouKnow": "A baseballban és a kosárlabdában különösen sok statisztikát vezetnek: minden dobást, passzt, lepattanót feljegyeznek, és ezekből a számokból hatalmas adatbázisok készülnek.",
+   "takeaways": [
+    "Átlag: az összeg osztva a darabszámmal.",
+    "Százalék: a sikeres kísérletek aránya.",
+    "A statisztika segít a fejlődés tervezésében."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r34_q1",
+     "question": "Egy játékos négy meccsen 10, 14, 6 és 10 gólt dobott. Mennyi az átlaga?",
+     "options": [
+      "14",
+      "40",
+      "10",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "10 + 14 + 6 + 10 = 40, és 40 : 4 = 10."
+    },
+    {
+     "id": "spo_r34_q2",
+     "question": "Egy kosaras 20 büntetőből 15-öt dobott be. Hány százalékos a büntetődobása?",
+     "options": [
+      "15 százalékos",
+      "75 százalékos",
+      "50 százalékos",
+      "25 százalékos"
+     ],
+     "answer": 1,
+     "explanation": "15 : 20 = 0,75, vagyis 75 százalék."
+    }
+   ]
+  },
+  {
+   "id": "spo_r35",
+   "pack": 7,
+   "title": "Matematika a pályán",
+   "summary": "A sportpályák méretei, a futópálya sávjai és a pontszámok mind matematikát rejtenek.",
+   "everyday": "Ha a futóversenyen a 400 méteren a külső sávban rajtolsz, előrébb indulsz, mint a belső sávban futó társad. Elsőre igazságtalannak tűnik, de valójában a matematika teszi igazságossá a versenyt.",
+   "explanation": "A szabványos futópályán egy kör a legbelső sávban 400 méter. A kanyarokban a külső sávok hosszabbak, mert nagyobb körívet írnak le. Ezért a 400 méteres futásban a külső sávban futók előrébb rajtolnak, így mindenki pontosan ugyanannyit fut. A labdarúgópálya nagyjából 105 méter hosszú és 68 méter széles, ennek területe több mint 7000 négyzetméter. A kosárlabdapálya 28 méter hosszú és 15 méter széles. A sportban gyakran kell kerületet, területet, átlagot és sebességet számolni.",
+   "example": "Számoljuk ki a kosárlabdapálya kerületét és területét! A pálya 28 méter hosszú és 15 méter széles. A kerülete 2 · (28 + 15) = 2 · 43 = 86 méter, ennyit futsz, ha körbefutod. A területe 28 · 15 = 420 négyzetméter.",
+   "didYouKnow": "A szabványos futópálya két egyenesből és két félkör alakú kanyarból áll, és a két kanyar együtt hosszabb, mint a két egyenes.",
+   "takeaways": [
+    "A futópálya belső sávja 400 méter.",
+    "A külső sávban előrébb rajtolnak, hogy egyforma legyen a táv.",
+    "Kerület: 2 · (a + b); terület: a · b."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spo_r35_q1",
+     "question": "Miért rajtol előrébb a külső sávban futó a 400 méteren?",
+     "options": [
+      "mert ő a leglassabb futó",
+      "mert ő érkezett elsőként a pályára",
+      "mert a kanyarokban a külső sáv hosszabb",
+      "mert a külső sávban csúszósabb a pálya"
+     ],
+     "answer": 2,
+     "explanation": "A külső sáv a kanyarokban hosszabb, ezért előrébb rajtolnak, hogy mindenki ugyanannyit fusson."
+    },
+    {
+     "id": "spo_r35_q2",
+     "question": "Egy edzőpálya 40 méter hosszú és 20 méter széles. Mennyi a kerülete?",
+     "options": [
+      "60 méter",
+      "800 méter",
+      "120 méter",
+      "80 méter"
+     ],
+     "answer": 2,
+     "explanation": "A kerület 2 · (40 + 20) = 2 · 60 = 120 méter."
+    }
+   ]
+  },
+  {
+   "id": "spo_r36",
+   "pack": 8,
+   "title": "Győzelem és vereség",
+   "summary": "A sportban mindenki megtapasztalja a győzelmet és a vereséget is; mindkettőből lehet tanulni, és mindkettőt méltósággal kell fogadni.",
+   "everyday": "Egy fontos meccs után a csapatod kikap, és könnyek szöknek a szemedbe. Egy hét múlva viszont győztök, és repestek az örömtől. Mindkét érzés a sport része.",
+   "explanation": "A legnagyobb bajnokok is sokszor veszítettek, mielőtt nyerni kezdtek. A vereség után természetes, hogy szomorúak vagy csalódottak vagyunk. Utána azonban érdemes megnézni, mit lehet belőle tanulni: mi ment jól, min kell javítani. A vereség nem azt jelenti, hogy rossz vagy, hanem azt, hogy most valaki jobb volt, vagy valami nem sikerült. A győzelemnek szabad örülni, de úgy, hogy közben nem alázzuk meg a vesztest. A legfontosabb, hogy a sport öröm maradjon, és ne csak az eredmény számítson.",
+   "example": "Mit kérdezz magadtól egy vereség után? Először: mit csináltam jól? Másodszor: miben tudnék fejlődni? Harmadszor: mit gyakorolok a következő héten? Ha a válaszokat leírod egy füzetbe, a vereségből fejlődési terv lesz.",
+   "didYouKnow": "Sok világhírű sportoló meséli, hogy pályafutása legfontosabb leckéit nem a győzelmekből, hanem a vereségekből tanulta.",
+   "takeaways": [
+    "Vereség után szabad szomorúnak lenni.",
+    "Mindkettőből tanulni lehet.",
+    "A győztes ne alázza meg a vesztest."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r36_q1",
+     "question": "Mit érdemes tenni egy vereség után, amikor már kicsit megnyugodtál?",
+     "options": [
+      "elhatározni, hogy soha többé nem sportolsz",
+      "a csapattársakat hibáztatni",
+      "átgondolni, mit csináltál jól, és miben fejlődhetsz",
+      "elfelejteni az egészet, és nem gondolni rá"
+     ],
+     "answer": 2,
+     "explanation": "A vereségből tanulni lehet, ha végiggondolod, mi ment jól, és min kell javítani."
+    },
+    {
+     "id": "spo_r36_q2",
+     "question": "A csapatod nagy különbséggel nyert. Mi a sportszerű viselkedés?",
+     "options": [
+      "kinevetni a vesztes csapatot",
+      "a meccs után kiabálva ünnepelni az ellenfél előtt",
+      "örülni, de gratulálni az ellenfélnek is",
+      "kézfogás nélkül elsétálni"
+     ],
+     "answer": 2,
+     "explanation": "A győzelemnek lehet örülni, de a vesztest tisztelni kell."
+    }
+   ]
+  },
+  {
+   "id": "spo_r37",
+   "pack": 8,
+   "title": "Sport egy életen át",
+   "summary": "A sport nemcsak a fiataloké: aki gyerekkorában megszereti a mozgást, egész életében egészségesebb és jókedvűbb lehet.",
+   "everyday": "A parkban reggelente idős emberek tornáznak, a nagypapád talán még ma is biciklizik, a szüleid futni járnak. A mozgás minden életkorban jó barát.",
+   "explanation": "A rendszeres mozgás egész életen át erősíti a szívet, a csontokat és az izmokat, javítja a hangulatot és az alvást. Idősebb korban segít megőrizni az egyensúlyt és a mozgékonyságot, így kevesebb az esés. Vannak sportok, amelyeket bármely korban lehet űzni: úszás, kerékpározás, gyaloglás, túrázás, tánc, tenisz. Sok országban szenior versenyeket is rendeznek, ahol 70, 80, sőt 90 éves sportolók is indulnak. A legfontosabb, hogy a mozgás örömet okozzon, mert csak azt csináljuk szívesen sokáig, amit szeretünk.",
+   "example": "Tervezz családi sporthétvégét! Szombaton délelőtt kerékpártúra a környéken, délután tollaslabda a kertben, vasárnap egy kirándulás a közeli erdőben. Így a nagyszülőktől a kisebb testvérekig mindenki mozog, és közben együtt is vagytok.",
+   "didYouKnow": "Vannak olyan versenyek, ahol a 100 évnél idősebb versenyzők is futnak vagy úsznak, és számukra külön korosztályt hirdetnek.",
+   "takeaways": [
+    "A mozgás minden életkorban egészséges.",
+    "Vannak sportok, amelyeket bármely korban lehet űzni.",
+    "Az öröm a legfontosabb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r37_q1",
+     "question": "Melyik sport űzhető szinte bármely életkorban?",
+     "options": [
+      "a súlyemelés nagy súlyokkal",
+      "a sírepülés",
+      "az úszás",
+      "a jégkorong profi szinten"
+     ],
+     "answer": 2,
+     "explanation": "Az úszás kíméletes, bármely életkorban űzhető mozgás."
+    },
+    {
+     "id": "spo_r37_q2",
+     "question": "Miért fontos, hogy a gyerekek megszeressék a mozgást?",
+     "options": [
+      "mert így nem kell iskolába járniuk",
+      "mert akkor felnőttként is szívesen mozognak",
+      "mert felnőttkorban tilos a sport",
+      "mert csak gyerekkorban egészséges a mozgás"
+     ],
+     "answer": 1,
+     "explanation": "Aki gyerekkorában megszereti a mozgást, az egész életében szívesebben sportol."
+    }
+   ]
+  },
+  {
+   "id": "spo_r38",
+   "pack": 8,
+   "title": "Hogyan találd meg a sportodat?",
+   "summary": "Mindenkinek van olyan sport, amelyet igazán szeret; érdemes többfélét kipróbálni, hogy megtaláld a sajátodat.",
+   "everyday": "Az egyik barátod a focipályán érzi magát a legjobban, a másik a medencében, a harmadik a tánc- vagy a tornateremben. Nincs egyetlen jó sport: mindenkinek más illik hozzá.",
+   "explanation": "A sportágakat sokféleképpen lehet csoportosítani. Csapatsportban, például fociban, kosárlabdában, a közös munka és a társaság a vonzó. Egyéni sportban, például úszásban, atlétikában, teniszben, a saját fejlődés a fő mérce. Vannak küzdősportok, ahol egy ellenféllel mérkőzünk, és vannak művészi sportok, mint a tánc vagy a ritmikus gimnasztika. Érdemes kipróbálni több sportot, mielőtt választasz: az iskolai sportkörök, nyári táborok, nyílt edzések erre jó alkalmat adnak. Az a jó sport, amelyre szívesen jársz, és amely örömet okoz.",
+   "example": "Kérdezd meg magadtól! Szeretek csapatban játszani, vagy inkább egyedül? Szeretek labdázni, vízben lenni, zenére mozogni? Szeretem a gyorsaságot vagy inkább a pontosságot? Ha a válaszaidat összeveted, máris kiderül, mely sportokat érdemes kipróbálnod.",
+   "didYouKnow": "Sok olimpiai bajnok gyerekként egészen más sporttal kezdte, és csak később találta meg azt, amelyben világklasszis lett.",
+   "takeaways": [
+    "Csapat-, egyéni, küzdő- és művészi sportok vannak.",
+    "Érdemes több sportot kipróbálni.",
+    "Az a jó sport, amelyik örömet okoz."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r38_q1",
+     "question": "Mi a legfontosabb szempont, amikor sportot választasz?",
+     "options": [
+      "hogy örömet okozzon, és szívesen járj rá",
+      "hogy a legdrágább felszerelés kelljen hozzá",
+      "hogy a barátod is azt válassza",
+      "hogy a legtöbb érem legyen benne"
+     ],
+     "answer": 0,
+     "explanation": "Az a jó sport, amelyet szívesen csinálsz, mert az örömből lesz a kitartás."
+    },
+    {
+     "id": "spo_r38_q2",
+     "question": "Egy gyerek szereti a zenét és a mozgást, de nem szereti a labdajátékokat. Mit érdemes kipróbálnia?",
+     "options": [
+      "vízilabdát",
+      "kosárlabdát",
+      "táncot vagy ritmikus gimnasztikát",
+      "labdarúgást"
+     ],
+     "answer": 2,
+     "explanation": "A zenére végzett, művészi mozgás, például a tánc, jól illik hozzá."
+    }
+   ]
+  },
+  {
+   "id": "spo_r39",
+   "pack": 8,
+   "title": "Magyar sportlétesítmények",
+   "summary": "Magyarországon világszínvonalú sportlétesítmények épültek, ahol világbajnokságokat és nagy nemzetközi versenyeket rendeznek.",
+   "everyday": "Ha Budapesten jársz, láthatod a hatalmas Puskás Arénát, a Duna-parti Duna Arénát vagy a csepeli Nemzeti Atlétikai Központot. Ezekben a létesítményekben a világ legjobb sportolói versenyeztek már.",
+   "explanation": "A Puskás Aréna 2019-ben nyílt meg Budapesten, és körülbelül 67 000 néző fér el benne; nevét a legendás Puskás Ferencről kapta. A Duna Aréna a 2017-es vizes világbajnokságra épült, ott úszók, műugrók, vízilabdázók versenyeztek. A Nemzeti Atlétikai Központ a 2023-as atlétikai világbajnokság helyszíne volt. A Papp László Budapest Sportaréna kézilabda-, jégkorong- és sok más esemény otthona. A mogyoródi Hungaroringen 1986 óta rendeznek Forma–1-es futamot. Ezek a létesítmények az amatőr és az utánpótlás sportolóknak is helyet adnak.",
+   "example": "Hány néző fér el a Puskás Arénában egy város lakóihoz képest? Ha egy kisváros 33 500 lakosú, akkor 67 000 : 33 500 = 2, vagyis a stadionba egy ilyen kisváros minden lakója kétszer is beférne.",
+   "didYouKnow": "Magyarország 2023-ban rendezett először szabadtéri atlétikai világbajnokságot, a fedett pályás vb-t korábban már kétszer is megrendezte.",
+   "takeaways": [
+    "Puskás Aréna: 2019, kb. 67 000 néző.",
+    "Duna Aréna: a 2017-es vizes vb-re épült.",
+    "Nemzeti Atlétikai Központ: 2023-as atlétikai vb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r39_q1",
+     "question": "Melyik eseményre épült a budapesti Duna Aréna?",
+     "options": [
+      "az 1896-os millenniumra",
+      "a 2017-es vizes világbajnokságra",
+      "a 2023-as atlétikai világbajnokságra",
+      "egy Forma–1-es futamra"
+     ],
+     "answer": 1,
+     "explanation": "A Duna Aréna a 2017-es vizes világbajnokságra épült."
+    },
+    {
+     "id": "spo_r39_q2",
+     "question": "Miről kapta a nevét a budapesti Puskás Aréna?",
+     "options": [
+      "egy budapesti utcáról",
+      "egy hadvezérről",
+      "a legendás labdarúgóról, Puskás Ferencről",
+      "egy híres építészről"
+     ],
+     "answer": 2,
+     "explanation": "A Puskás Aréna az Aranycsapat legendás játékosáról, Puskás Ferencről kapta a nevét."
+    }
+   ]
+  },
+  {
+   "id": "spo_r40",
+   "pack": 8,
+   "title": "A kötélugrás, a bajnokok edzése",
+   "summary": "A kötélugrás egyszerű, de nagyon hatékony mozgás, amelyet ökölvívók, táncosok és sokféle sportoló használ edzésre.",
+   "everyday": "Az iskolaudvaron talán te is ugráltál már kötelet, egyedül vagy hosszú kötéllel, amelyet ketten hajtottak. Gondoltad volna, hogy a világ legjobb ökölvívói is ezzel edzenek?",
+   "explanation": "A kötélugrás javítja az állóképességet, a ritmusérzéket, az egyensúlyt és a láb erejét, és egyszerre dolgoztatja a szívet, a lábakat és a karokat. Az ökölvívók azért szeretik, mert gyors, könnyed lábmunkát fejleszt, ami a ringben is kell. A kötélugrásnak versenysport változata is van, ahol egyéni és csapat gyakorlatokat mutatnak be: van, ahol két kötelet hajtanak egymással szemben, és a versenyzők a kettő között ugrálnak, trükköket mutatnak be. Egy jó ugrókötél, egy sima talaj és egy pár sportcipő elég hozzá.",
+   "example": "Számoljunk! Ha egy perc alatt 100-at ugrasz, és ezt naponta háromszor csinálod, az 300 ugrás egy nap alatt. Egy hét alatt 300 · 7 = 2100 ugrás. Ha minden héten egy kicsit gyorsabb leszel, a fejlődést is mérheted.",
+   "didYouKnow": "A legjobb kötélugrók egy perc alatt több mint 200 ugrást is képesek bemutatni, és egyetlen ugrás alatt akár többször is átforgatják a kötelet maguk alatt.",
+   "takeaways": [
+    "A kötélugrás állóképességet, ritmust és egyensúlyt fejleszt.",
+    "Az ökölvívók a lábmunkájuk fejlesztésére használják.",
+    "Versenysportként is űzik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spo_r40_q1",
+     "question": "Miért használják az ökölvívók a kötélugrást edzésre?",
+     "options": [
+      "mert a kötéllel a karjukat erősítik ütésre",
+      "mert a ringben is kötél van",
+      "mert ez az egyetlen engedélyezett edzés",
+      "mert gyors, könnyed lábmunkát fejleszt"
+     ],
+     "answer": 3,
+     "explanation": "A kötélugrás a gyors, könnyed lábmunkát fejleszti, ami az ökölvívásban is kell."
+    },
+    {
+     "id": "spo_r40_q2",
+     "question": "Ha naponta 150 ugrást csinálsz, hány ugrás lesz ez egy hét alatt?",
+     "options": [
+      "1050",
+      "157",
+      "750",
+      "1500"
+     ],
+     "answer": 0,
+     "explanation": "150 · 7 = 1050 ugrás egy hét alatt."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Hajós Alfréd",
+   "b": "gyorsúszás"
+  },
+  {
+   "a": "Egerszegi",
+   "b": "hátúszás"
+  },
+  {
+   "a": "Gerevich Aladár",
+   "b": "kardvívás"
+  },
+  {
+   "a": "Papp László",
+   "b": "ökölvívás"
+  },
+  {
+   "a": "Puskás Ferenc",
+   "b": "labdarúgás"
+  },
+  {
+   "a": "Kozák Danuta",
+   "b": "kajak"
+  },
+  {
+   "a": "Polgár Judit",
+   "b": "sakk"
+  },
+  {
+   "a": "Berki Krisztián",
+   "b": "lólengés"
+  },
+  {
+   "a": "Liu Shaoang",
+   "b": "gyorskorcsolya"
+  },
+  {
+   "a": "Pars Krisztián",
+   "b": "kalapácsvetés"
+  },
+  {
+   "a": "Kemény Dénes",
+   "b": "vízilabda"
+  },
+  {
+   "a": "James Naismith",
+   "b": "kosárlabda"
+  },
+  {
+   "a": "Ludwig Guttmann",
+   "b": "paralimpia"
+  },
+  {
+   "a": "Coubertin",
+   "b": "modern olimpia"
+  },
+  {
+   "a": "Citius",
+   "b": "gyorsabban"
+  },
+  {
+   "a": "Altius",
+   "b": "magasabbra"
+  },
+  {
+   "a": "Fortius",
+   "b": "erősebben"
+  },
+  {
+   "a": "Barna Viktor",
+   "b": "asztalitenisz"
+  },
+  {
+   "a": "Usain Bolt",
+   "b": "9,58 mp"
+  },
+  {
+   "a": "Kano Dzsigoro",
+   "b": "Kodokan"
+  },
+  {
+   "a": "Balczó András",
+   "b": "öttusa"
+  },
+  {
+   "a": "Lőrincz Tamás",
+   "b": "birkózás"
+  },
+  {
+   "a": "Földi Imre",
+   "b": "súlyemelés"
+  },
+  {
+   "a": "Kassai Lajos",
+   "b": "lovasíjászat"
+  },
+  {
+   "a": "Valter Attila",
+   "b": "rózsaszín trikó"
+  },
+  {
+   "a": "Tour de France",
+   "b": "sárga trikó"
+  },
+  {
+   "a": "Kékszalag",
+   "b": "Balaton"
+  },
+  {
+   "a": "William Morgan",
+   "b": "röplabda"
+  },
+  {
+   "a": "Elek Ilona",
+   "b": "első női aranyunk"
+  },
+  {
+   "a": "Axel Paulsen",
+   "b": "axel ugrás"
+  },
+  {
+   "a": "Szergej Bubka",
+   "b": "6 méter"
+  },
+  {
+   "a": "Duna Aréna",
+   "b": "vizes vb 2017"
+  },
+  {
+   "a": "Gulyás Michelle",
+   "b": "Párizs 2024"
+  }
+ ],
+ "words": [
+  {
+   "word": "OLIMPIA",
+   "hint": "Négyévente rendezett világverseny",
+   "lang": "hu"
+  },
+  {
+   "word": "ÉREM",
+   "hint": "Arany, ezüst vagy bronz jutalom",
+   "lang": "hu"
+  },
+  {
+   "word": "FÁKLYA",
+   "hint": "Ezzel viszik a lángot Olümpiából",
+   "lang": "hu"
+  },
+  {
+   "word": "KARIKA",
+   "hint": "Öt van belőle az olimpiai zászlón",
+   "lang": "hu"
+  },
+  {
+   "word": "KAPUS",
+   "hint": "Kézzel is megfoghatja a labdát",
+   "lang": "hu"
+  },
+  {
+   "word": "KAJAK",
+   "hint": "Ülve, kétlapátos evezővel hajtják",
+   "lang": "hu"
+  },
+  {
+   "word": "KENU",
+   "hint": "Térdelve, egylapátos evezővel hajtják",
+   "lang": "hu"
+  },
+  {
+   "word": "PÁST",
+   "hint": "A vívók 14 méteres pályája",
+   "lang": "hu"
+  },
+  {
+   "word": "GERENDA",
+   "hint": "Tíz centi széles női tornaszer",
+   "lang": "hu"
+  },
+  {
+   "word": "MARATON",
+   "hint": "42,195 kilométeres futás",
+   "lang": "hu"
+  },
+  {
+   "word": "SAKK",
+   "hint": "Táblás játék királlyal és vezérrel",
+   "lang": "hu"
+  },
+  {
+   "word": "VÁLTÓ",
+   "hint": "Négy futó adja át egymásnak a botot",
+   "lang": "hu"
+  },
+  {
+   "word": "CÉLFOTÓ",
+   "hint": "Eldönti a szoros befutót",
+   "lang": "hu"
+  },
+  {
+   "word": "BÍRÓ",
+   "hint": "Pontoz vagy vezeti a mérkőzést",
+   "lang": "hu"
+  },
+  {
+   "word": "LEVEZETÉS",
+   "hint": "Edzés utáni lassú lecsillapodás",
+   "lang": "hu"
+  },
+  {
+   "word": "TENISZ",
+   "hint": "Ütős sport, 15, 30, 40",
+   "lang": "hu"
+  },
+  {
+   "word": "KORONG",
+   "hint": "Fekete, lapos gumi, amit hokiütővel löknek a jégen",
+   "lang": "hu"
+  },
+  {
+   "word": "KORCSOLYA",
+   "hint": "Ezzel siklanak a jégen",
+   "lang": "hu"
+  },
+  {
+   "word": "KERÉKPÁR",
+   "hint": "Két kerékkel, pedálozva hajtják",
+   "lang": "hu"
+  },
+  {
+   "word": "CSELGÁNCS",
+   "hint": "A judo magyar neve",
+   "lang": "hu"
+  },
+  {
+   "word": "BIRKÓZÁS",
+   "hint": "Ősi küzdősport, tusig",
+   "lang": "hu"
+  },
+  {
+   "word": "SÚLYEMELÉS",
+   "hint": "Szakítás és lökés",
+   "lang": "hu"
+  },
+  {
+   "word": "TRIATLON",
+   "hint": "Úszás, kerékpár és futás",
+   "lang": "hu"
+  },
+  {
+   "word": "ÖTTUSA",
+   "hint": "Öt sportágból álló verseny",
+   "lang": "hu"
+  },
+  {
+   "word": "RÖPLABDA",
+   "hint": "Háromszor érinthetik a hálónál",
+   "lang": "hu"
+  },
+  {
+   "word": "DOBOGÓ",
+   "hint": "Itt állnak az érmesek",
+   "lang": "hu"
+  },
+  {
+   "word": "TÁJFUTÁS",
+   "hint": "Térképpel, iránytűvel futnak",
+   "lang": "hu"
+  }
+ ]
+}

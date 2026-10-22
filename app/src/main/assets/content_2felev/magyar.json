@@ -1,0 +1,2106 @@
+{
+ "category": "HUNGARIAN",
+ "availableFrom": "2026-12-20",
+ "cards": [
+  {
+   "id": "hu4_r41",
+   "pack": 9,
+   "title": "A -t toldalék",
+   "summary": "A -t toldalék a „Kit? Mit?” kérdésre felelő szavak végén áll.",
+   "everyday": "Ha azt mondod: „Látom a macskát”, a macska szó végére -t került, mert megkérdezheted: Kit látok? Ugyanígy lesz a labdából labdát, a kutyából kutyát.",
+   "explanation": "Ha a mondatban azt kérdezzük: kit? mit?, a válaszul kapott szó végére -t toldalék kerül. Ez a toldalék megmutatja, hogy a szó a cselekvés tárgya. Magánhangzó után többnyire csak -t áll: macskát, labdát. Mássalhangzó után gyakran kötőhang is kell elé: házat, kertet, könyvet. A kötőhang a szó hangrendjéhez igazodik.",
+   "example": "Anna olvassa a könyvet. Mit olvas? A könyvet. Péter rajzol egy házat. Mit rajzol? Egy házat. Látom Katit. Kit látok? Katit.",
+   "didYouKnow": "A magyarban azért változtathatod meg a szórendet („Anna olvassa a könyvet” és „A könyvet Anna olvassa”), mert a -t toldalék megmutatja, mi a tárgy.",
+   "takeaways": [
+    "A -t toldalékos szó a Kit? Mit? kérdésre felel.",
+    "A -t a cselekvés tárgyát jelöli.",
+    "Mássalhangzó után gyakran kötőhang is kell: házat, kertet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r41_q1",
+     "question": "Melyik kérdésre felel a -t toldalékos szó?",
+     "options": [
+      "Hol?",
+      "Mikor?",
+      "Kit? Mit?",
+      "Kivel?"
+     ],
+     "answer": 2,
+     "explanation": "A „Látom a macskát” mondatban a macskát a Kit látok? kérdésre felel, ezért kapott -t toldalékot."
+    },
+    {
+     "id": "hu4_r41_q2",
+     "question": "Hogyan írjuk helyesen: Mit vásároltál? – egy …",
+     "options": [
+      "könyvet",
+      "könyvt",
+      "könyvöt",
+      "könyveet"
+     ],
+     "answer": 0,
+     "explanation": "A könyv mássalhangzóra végződik, ezért kötőhang is kell a -t elé: könyv + et = könyvet."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r42",
+   "pack": 9,
+   "title": "A -val, -vel és a hasonulás",
+   "summary": "A -val, -vel toldalék v betűje a szó végén lévő mássalhangzóhoz hasonul.",
+   "everyday": "Azt mondjuk: „kézzel eszem”, „vonattal utazom”, „kanállal eszem a levest”. Nem mondjuk, hogy „kézvel”, „vonatval” vagy „kanálval”.",
+   "explanation": "Ha a szó mássalhangzóra végződik, a toldalék v betűje olyanná válik, mint az utolsó betű: kéz + vel = kézzel, vonat + val = vonattal, kanál + val = kanállal. Így kettős mássalhangzó keletkezik. Magánhangzó után a v megmarad: kefével, ceruzával. Mély hangrendű szó -val, magas hangrendű szó -vel toldalékot kap.",
+   "example": "kéz + vel = kézzel. busz + val = busszal. tej + vel = tejjel. ceruza + val = ceruzával (a v megmarad). kefe + vel = kefével.",
+   "didYouKnow": "Kimondva is hosszan ejtjük a mássalhangzót, a v-t nem halljuk: kézzel. Azért írjuk kettősen, hogy az írás is mutassa az ejtést.",
+   "takeaways": [
+    "Mássalhangzó után a -val, -vel v betűje hasonul.",
+    "Magánhangzó után a v megmarad.",
+    "Mély hangrendű szóhoz -val, magashoz -vel jön."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r42_q1",
+     "question": "Hogyan írjuk helyesen: kéz + vel?",
+     "options": [
+      "kézvel",
+      "kézel",
+      "kézzel",
+      "kézzvel"
+     ],
+     "answer": 2,
+     "explanation": "A kéz z-re végződik, ezért a toldalék v betűje is z lesz: kézzel."
+    },
+    {
+     "id": "hu4_r42_q2",
+     "question": "Melyik szó helyes?",
+     "options": [
+      "vonatval",
+      "vonatal",
+      "vonattval",
+      "vonattal"
+     ],
+     "answer": 3,
+     "explanation": "A vonat t-re végződik, a v hasonul hozzá: vonat + val = vonattal."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r43",
+   "pack": 9,
+   "title": "Amikor a szótő megváltozik",
+   "summary": "Néhány szó töve a toldalék előtt megváltozik, ezért a toldalékos alakot is meg kell tanulni.",
+   "everyday": "„Lovat látok” – mondod, nem „lót”. A ló szó közben megváltozott. Ugyanígy a tó is: „tavat látok”, „tavak”.",
+   "explanation": "Néhány szóban a tő a toldalék előtt rövidebb lesz, vagy egy hang megjelenik: ló – lovat, tó – tavat, kéz – kezet, víz – vizet, tűz – tüzet. A hosszú magánhangzó rövid lesz, vagy v hang ugrik be. Ha bizonytalan vagy, mondd ki a toldalékos alakot, és hallgasd meg.",
+   "example": "ló + t = lovat. tó + k = tavak. kéz + et = kezet. víz + et = vizet. tűz + et = tüzet.",
+   "didYouKnow": "A nyelvészek ezt tőváltozásnak hívják, és a magyar nyelv szinte minden szóra ismer ilyen szabályt.",
+   "takeaways": [
+    "Néhány szó töve a toldalék előtt megváltozik.",
+    "Például: ló – lovat, tó – tavak, kéz – kezet.",
+    "Kétség esetén mondd ki a toldalékos alakot."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r43_q1",
+     "question": "Melyik a helyes toldalékos alak: Látom a …",
+     "options": [
+      "lót",
+      "lovat",
+      "lóvat",
+      "lovot"
+     ],
+     "answer": 1,
+     "explanation": "A ló szó töve a toldalék előtt lov- lesz, ezért lovat."
+    },
+    {
+     "id": "hu4_r43_q2",
+     "question": "Mi a „kéz” -t toldalékos alakja?",
+     "options": [
+      "kézet",
+      "kézt",
+      "kezet",
+      "kezt"
+     ],
+     "answer": 2,
+     "explanation": "A kéz szóban a hosszú é rövid e lesz, és kötőhang is kell: kezet."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r44",
+   "pack": 9,
+   "title": "A levél",
+   "summary": "A levél olyan írott üzenet, amelyet egy meghatározott személynek küldünk, megszólítással kezdjük, elköszönéssel és aláírással zárjuk.",
+   "everyday": "Ha a nagymamának megírod, mi újság az iskolában, levelet írsz. A levelet csak ő olvassa majd, ezért neki szólsz benne.",
+   "explanation": "A levél részei: keltezés (hely és dátum), megszólítás (Kedves Nagyi!), a levél szövege, elköszönés és aláírás. A megszólítás után felkiáltójelet vagy vesszőt teszünk, és új sorban folytatjuk. A hangnem a címzetthez igazodik: barátnak közvetlenebbül, tanárnak udvariasabban írunk.",
+   "example": "Budapest, 2027. május 12. – Kedves Nagyi! – Remélem, jól vagy. Ma ötöst kaptam matematikából, és nagyon várom a hétvégét, mert hozzád megyek. – Sok puszit küld: Anna",
+   "didYouKnow": "Régen a levél napokig vagy hetekig úton volt, ma az e-mail pár másodperc alatt megérkezik.",
+   "takeaways": [
+    "A levél részei: keltezés, megszólítás, szöveg, elköszönés, aláírás.",
+    "A megszólítás után felkiáltójelet vagy vesszőt írunk.",
+    "A hangnem a címzetthez igazodik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r44_q1",
+     "question": "Melyik NEM része a levélnek?",
+     "options": [
+      "a megszólítás",
+      "a vázlat",
+      "az aláírás",
+      "az elköszönés"
+     ],
+     "answer": 1,
+     "explanation": "A vázlat a fogalmazás előkészítésére szolgál, a levélnek nem része."
+    },
+    {
+     "id": "hu4_r44_q2",
+     "question": "Mi a keltezés a levélben?",
+     "options": [
+      "a címzett neve",
+      "az aláírás",
+      "a hely és a dátum",
+      "a levél témája"
+     ],
+     "answer": 2,
+     "explanation": "A keltezés megmondja, hol és mikor írták a levelet."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r45",
+   "pack": 9,
+   "title": "Képeslap és üzenet",
+   "summary": "A képeslap és a rövid üzenet kevés szóban közli a legfontosabbat.",
+   "everyday": "Nyaralás közben a képeslapon csak néhány mondatnak van hely. Ezért azt írjuk meg, hol vagyunk, mit csinálunk, és kinek üzenünk.",
+   "explanation": "A képeslap egyik oldalán kép van, a másikon az üzenet és a cím. Rövid, tömör mondatokat írunk. Az üzenetben szerepel a megszólítás, a lényeg és az aláírás. A címzett az, akinek az üzenetet küldjük, a feladó pedig az, aki küldi. A címzést a képeslapon is gondosan kell megírni, hogy a posta ki tudja kézbesíteni.",
+   "example": "Kedves Dóri! A Balatonról üdvözöllek. Süt a nap, a víz meleg, naponta úszunk. Hétfőn érkezünk haza. Puszi: Peti. A címzett Dóri, a feladó Peti.",
+   "didYouKnow": "Az első képes levelezőlapok a 19. században jelentek meg, és ma is sokan gyűjtik őket.",
+   "takeaways": [
+    "A képeslapon rövid, lényegre törő mondatokat írunk.",
+    "Címzett: akinek küldjük. Feladó: aki küldi.",
+    "A megszólítás, a lényeg és az aláírás nem maradhat el."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r45_q1",
+     "question": "Ki a címzett?",
+     "options": [
+      "aki az üzenetet írja",
+      "aki a levelet kézbesíti",
+      "aki a bélyeget kiadja",
+      "akinek az üzenetet küldjük"
+     ],
+     "answer": 3,
+     "explanation": "A címzett az üzenet fogadója, a feladó pedig az, aki küldi."
+    },
+    {
+     "id": "hu4_r45_q2",
+     "question": "Mit érdemes írni egy képeslapra?",
+     "options": [
+      "hosszú, részletes elbeszélést",
+      "csak a címet",
+      "röviden: hol vagyok, mit csinálok",
+      "semmit, csak a képet"
+     ],
+     "answer": 2,
+     "explanation": "A képeslapon kevés a hely, ezért röviden a legfontosabbat írjuk meg."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r46",
+   "pack": 10,
+   "title": "SMS és e-mail",
+   "summary": "Az SMS és az e-mail gyors írásos üzenet, de itt is számít a helyesírás és az udvariasság.",
+   "everyday": "Ha az osztálytársadnak megírod, mikor találkoztok, rövid szöveg is elég. Ha viszont a tanárodnak írsz e-mailt, a megszólítás és az udvarias hangnem fontos.",
+   "explanation": "Az SMS rövid szöveg, amelyet telefonról küldünk. Az e-mailnek van tárgya (miről szól), címzettje, szövege és aláírása. Ha válaszolsz, a „Válasz” gombbal ugyanahhoz a beszélgetéshez írsz. A továbbítás azt jelenti, hogy egy kapott üzenetet másnak is elküldünk. Soha ne add meg a jelszavadat üzenetben, és ismeretlen feladótól érkezett hivatkozásra ne kattints.",
+   "example": "Tárgy: Házi feladat. – Kedves Tanárnő! Szeretném megkérdezni, mikor kell leadnom a projektet. Köszönöm a válaszát! – Üdvözlettel: Kati",
+   "didYouKnow": "Az első e-mailt 1971-ben küldték, és ekkor kezdték használni a @ jelet is a címekben.",
+   "takeaways": [
+    "Az e-mailnek tárgya, címzettje, szövege és aláírása van.",
+    "A továbbítás: egy kapott üzenetet másnak is elküldünk.",
+    "Jelszót és személyes adatot nem írunk üzenetben."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r46_q1",
+     "question": "Mit jelent az üzenet továbbítása?",
+     "options": [
+      "válaszolunk a feladónak",
+      "töröljük az üzenetet",
+      "kinyomtatjuk az üzenetet",
+      "a kapott üzenetet elküldjük másnak is"
+     ],
+     "answer": 3,
+     "explanation": "Továbbításkor a kapott üzenetet más címzettnek is elküldjük."
+    },
+    {
+     "id": "hu4_r46_q2",
+     "question": "Idegentől kapsz e-mailt egy ismeretlen hivatkozással. Mit teszel?",
+     "options": [
+      "azonnal rákattintok",
+      "nem nyitom meg, szólok egy felnőttnek",
+      "továbbküldöm az osztálynak",
+      "megadom a jelszavamat"
+     ],
+     "answer": 1,
+     "explanation": "Ismeretlen hivatkozás veszélyes lehet, ezért nem kattintunk rá, hanem szólunk egy felnőttnek."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r47",
+   "pack": 10,
+   "title": "Címzés a borítékon",
+   "summary": "A borítékra a címzett nevét és címét írjuk, hogy a posta kézbesíteni tudja a levelet.",
+   "everyday": "A levél azért érkezik meg a nagymamához, mert a borítékon áll a neve, a települése, az utca és a házszám, valamint az irányítószám.",
+   "explanation": "A hagyományos magyar címzés sorrendje: az első sor a címzett neve, a második a település neve, a harmadik az utca és a házszám, a negyedik az irányítószám. A magyar irányítószám négyjegyű. A boríték bal felső sarkába a feladó neve és címe kerül, a jobb felső sarokba pedig a bélyeg.",
+   "example": "Címzett: Nagy Anna – Győr – Fő utca 5. – 9021. Feladó: Kis Péter – Eger – Kert utca 12. – 3300.",
+   "didYouKnow": "A legtöbb országban irányítószám segíti a levelek válogatását, nálunk ez négy számjegyű.",
+   "takeaways": [
+    "Sorrend: név, település, utca és házszám, irányítószám.",
+    "A magyar irányítószám négyjegyű.",
+    "A feladó adatai a boríték bal felső sarkába kerülnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r47_q1",
+     "question": "Hány számjegyű a magyar irányítószám?",
+     "options": [
+      "háromjegyű",
+      "ötjegyű",
+      "hatjegyű",
+      "négyjegyű"
+     ],
+     "answer": 3,
+     "explanation": "A magyar irányítószám négy számjegyből áll."
+    },
+    {
+     "id": "hu4_r47_q2",
+     "question": "Mi áll a címzés első sorában?",
+     "options": [
+      "az irányítószám",
+      "az utca neve",
+      "a címzett neve",
+      "a feladó neve"
+     ],
+     "answer": 2,
+     "explanation": "A címzés a címzett nevével kezdődik, utána jön a település és az utca."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r48",
+   "pack": 10,
+   "title": "A tulajdonságot kifejező szavak",
+   "summary": "A tulajdonságot kifejező szavak azt mondják meg, milyen valaki vagy valami.",
+   "everyday": "Ha leírod a kutyádat, azt mondod: kicsi, szőrös, játékos, barátságos. Ezek a szavak a kutya tulajdonságait fejezik ki.",
+   "explanation": "A tulajdonságot kifejező szavak a „Milyen?” kérdésre felelnek: Milyen a kutya? Szőrös. A főnév előtt állnak: piros alma, magas fa, kedves gyerek. A tulajdonság lehet szín, méret, alak, íz, hang vagy érzés is. Segítenek abban, hogy a leírás pontos és színes legyen.",
+   "example": "Milyen a tél? Hideg, fehér, hosszú. Ezek a szavak a tél tulajdonságait mondják meg. Milyen az alma? Piros, kerek és édes.",
+   "didYouKnow": "A magyarban a pirosnak is sok árnyalata van, például vörös, bordó, bíbor és skarlát.",
+   "takeaways": [
+    "A tulajdonságot kifejező szavak a Milyen? kérdésre felelnek.",
+    "Lehet szín, méret, alak, íz, hang, érzés.",
+    "Pontosabbá, színesebbé teszik a leírást."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r48_q1",
+     "question": "Melyik kérdésre felel a tulajdonságot kifejező szó?",
+     "options": [
+      "Hány?",
+      "Mit csinál?",
+      "Ki?",
+      "Milyen?"
+     ],
+     "answer": 3,
+     "explanation": "A tulajdonságot kifejező szó azt mondja meg, milyen valaki vagy valami."
+    },
+    {
+     "id": "hu4_r48_q2",
+     "question": "Melyik szó fejez ki tulajdonságot?",
+     "options": [
+      "magas",
+      "fut",
+      "három",
+      "Anna"
+     ],
+     "answer": 0,
+     "explanation": "A magas azt mondja meg, milyen valaki, ezért tulajdonságot kifejező szó."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r49",
+   "pack": 10,
+   "title": "Fokozás: alapfok, középfok, felsőfok",
+   "summary": "A tulajdonságot kifejező szavakat fokozhatjuk: nagy, nagyobb, legnagyobb.",
+   "everyday": "Anna magas, Bence magasabb, Dávid pedig a legmagasabb az osztályban. Mindhárom szó ugyanarról a tulajdonságról szól, csak más fokon.",
+   "explanation": "Az alapfok a tulajdonság alapszava: magas. A középfok -bb toldalékkal készül: magasabb. A felsőfok a leg- előtaggal és a -bb toldalékkal: legmagasabb. A leg- előtagot a szóval egybeírjuk. Néhány szó szabálytalanul fokozódik: jó – jobb – legjobb.",
+   "example": "kicsi – kisebb – legkisebb. szép – szebb – legszebb. hosszú – hosszabb – leghosszabb. jó – jobb – legjobb.",
+   "didYouKnow": "A „legeslegszebb” szóban a leg- előtagot még egyszer megtoldjuk: ezt hívjuk túlzó fokozásnak.",
+   "takeaways": [
+    "Alapfok: magas, középfok: magasabb, felsőfok: legmagasabb.",
+    "A leg- előtagot egybeírjuk a szóval.",
+    "Szabálytalan: jó – jobb – legjobb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r49_q1",
+     "question": "Melyik a „szép” felsőfoka?",
+     "options": [
+      "szebbebb",
+      "leg szebb",
+      "legszépebb",
+      "legszebb"
+     ],
+     "answer": 3,
+     "explanation": "A szép középfoka szebb, felsőfoka legszebb, a leg- előtagot egybeírjuk."
+    },
+    {
+     "id": "hu4_r49_q2",
+     "question": "Mi a „jó” középfoka?",
+     "options": [
+      "jobb",
+      "jóbb",
+      "jóabb",
+      "legjobb"
+     ],
+     "answer": 0,
+     "explanation": "A jó szabálytalanul fokozódik: jó – jobb – legjobb."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r50",
+   "pack": 10,
+   "title": "Szóláshasonlatok",
+   "summary": "A szóláshasonlat egy tulajdonságot egy ismert dologhoz hasonlítva fejez ki.",
+   "everyday": "Ha valakire azt mondod: „erős, mint a medve”, nem azt gondolod, hogy medve, hanem hogy nagyon erős.",
+   "explanation": "A szóláshasonlat állandósult kifejezés: tulajdonság + mint + hasonlítás. Nem szó szerint értjük, hanem a tulajdonságra gondolunk. Például: ravasz, mint a róka, éhes, mint a farkas, büszke, mint a páva, szegény, mint a templom egere, fehér, mint a hó.",
+   "example": "Ravasz, mint a róka: nagyon ravasz ember. Éhes, mint a farkas: nagyon éhes. Szegény, mint a templom egere: nagyon szegény. Nem az állatról szólnak, hanem a tulajdonságról.",
+   "didYouKnow": "Az angolok is mondják, hogy „proud as a peacock”, vagyis büszke, mint a páva.",
+   "takeaways": [
+    "A szóláshasonlat tulajdonságot fejez ki egy ismert dologgal.",
+    "Nem szó szerint értjük.",
+    "Szerkezete: tulajdonság + mint + hasonlítás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r50_q1",
+     "question": "Mit jelent: „Szegény, mint a templom egere”?",
+     "options": [
+      "sok egere van a templomnak",
+      "a templomban él egy egér",
+      "az egér szegény ember",
+      "nagyon szegény"
+     ],
+     "answer": 3,
+     "explanation": "A szóláshasonlat azt fejezi ki, hogy valaki nagyon szegény."
+    },
+    {
+     "id": "hu4_r50_q2",
+     "question": "Melyik szóláshasonlat?",
+     "options": [
+      "büszke, mint a páva",
+      "Péter a piacra megy",
+      "fut a kutya",
+      "esik az eső"
+     ],
+     "answer": 0,
+     "explanation": "A büszke, mint a páva tulajdonságot hasonlít egy ismert dologhoz."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r51",
+   "pack": 11,
+   "title": "Állatleírás",
+   "summary": "Az állatleírásban pontosan megmutatjuk, milyen az állat, hogy más is el tudja képzelni.",
+   "everyday": "Ha elmeséled a barátodnak, milyen a kutyád, nem azt mondod, hogy „jó kutya”, hanem leírod: mekkora, milyen a szőre, és mit szeret csinálni.",
+   "explanation": "Az állatleírás szempontjai: kinézet (méret, szín, test), mozgás, hang, életmód és a te véleményed. Először anyagot gyűjtünk, aztán vázlatot készítünk, végül megírjuk a leírást. Tulajdonságot kifejező szavakat használunk: szőrös, fürge, nagy. A leírás jelen időben szól.",
+   "example": "Vázlat: 1. Ki ő? (Pamacs, a cicánk) 2. Milyen? (szürke, puha, kék szemű) 3. Hogyan mozog? (osonva, ugrálva) 4. Mit szeret? (tejet, játékot).",
+   "didYouKnow": "A természettudósok is így dolgoznak: megfigyelik az állatot, aztán pontosan leírják, amit láttak.",
+   "takeaways": [
+    "Szempontok: kinézet, mozgás, hang, életmód.",
+    "Előbb anyaggyűjtés és vázlat, aztán a megírás.",
+    "Tulajdonságot kifejező szavakkal tesszük színessé."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r51_q1",
+     "question": "Melyik NEM állatleírás-szempont?",
+     "options": [
+      "a kinézete",
+      "az életmódja",
+      "a mozgása",
+      "az állat vásárlási ára"
+     ],
+     "answer": 3,
+     "explanation": "Az állatleírásban azt írjuk le, milyen az állat, nem azt, mennyibe került."
+    },
+    {
+     "id": "hu4_r51_q2",
+     "question": "Melyik lépés előzi meg az állatleírás megírását?",
+     "options": [
+      "a javítás és a tisztázás",
+      "az értékelés",
+      "az előadás",
+      "az anyaggyűjtés és a vázlat"
+     ],
+     "answer": 3,
+     "explanation": "A leírás megírása előtt anyagot gyűjtünk, és vázlatot készítünk."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r52",
+   "pack": 11,
+   "title": "Személyleírás és beszélő nevek",
+   "summary": "A személyleírás megmutatja, milyen valaki, a beszélő név pedig a nevével elárul valamit a tulajdonságáról.",
+   "everyday": "A mesékben Kevély Kereki nevéből kitalálhatod, hogy büszke, hiszen a kevély szó büszkét jelent. Furfangos Támadi nevéből ravasz, találékony embert képzelsz el.",
+   "explanation": "A személyleírás szempontjai: külső (haj, szem, termet, ruha), belső tulajdonságok (kedves, bátor) és viselkedés. A beszélő név a jelentésével utal a szereplő tulajdonságára. A mesékben és a mondákban gyakoriak a beszélő nevek, és mi is kitalálhatunk ilyeneket.",
+   "example": "Zsófi magas, barna hajú lány. Mindig mosolyog, és szívesen segít. A kék kabátját szereti a legjobban. Beszélő nevek: Szószátyár Szilvi (sokat beszél), Bátor Bálint (nem fél semmitől).",
+   "didYouKnow": "A beszélő nevek sokszor rímelnek vagy ugyanazzal a betűvel kezdődnek, például Kevély Kereki.",
+   "takeaways": [
+    "Személyleírás: külső és belső tulajdonságok.",
+    "A beszélő név utal a szereplő tulajdonságára.",
+    "Sokféle tulajdonságot kifejező szóra van szükség."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r52_q1",
+     "question": "Mi a beszélő név?",
+     "options": [
+      "a hangosan kimondott név",
+      "a gyerek beceneve",
+      "olyan név, amely a tulajdonságra utal",
+      "a név, amelyet sokat ismételnek"
+     ],
+     "answer": 2,
+     "explanation": "A beszélő név a jelentésével elárul valamit a szereplő tulajdonságáról."
+    },
+    {
+     "id": "hu4_r52_q2",
+     "question": "Melyik név beszélő név?",
+     "options": [
+      "Kevély Kereki",
+      "Kovács Péter",
+      "Nagy Anna",
+      "Szabó Eszter"
+     ],
+     "answer": 0,
+     "explanation": "A kevély szó büszkét jelent, ezért Kevély Kereki nevéből kitalálható a tulajdonsága."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r53",
+   "pack": 11,
+   "title": "Tárgyleírás",
+   "summary": "A tárgyleírásból pontosan kitalálható, milyen a tárgy, még akkor is, ha nem látjuk.",
+   "everyday": "Ha elvesztetted a kabátod, a ruhatárosnak le kell írnod: milyen színű, mekkora, milyen anyagú, van-e rajta jel. Ebből tudja megtalálni.",
+   "explanation": "A tárgyleírás szempontjai: alak, méret, szín, anyag, részei és rendeltetése (mire használjuk). Csak a fontos adatokat írjuk le, hogy a leírás ne legyen túl hosszú. Először a lényeget, aztán a részleteket mondjuk el.",
+   "example": "A tolltartóm téglalap alakú, körülbelül 20 cm hosszú és kék. Vászonból készült. Cipzáras, és két rekesze van. A ceruzáimat és a radíromat tartom benne.",
+   "didYouKnow": "A régészek is így dolgoznak: egy ókori edényt méret, anyag és díszítés szerint írnak le.",
+   "takeaways": [
+    "Szempontok: alak, méret, szín, anyag, rendeltetés.",
+    "Csak a fontos adatokat írjuk le.",
+    "A leírásból más is felismeri a tárgyat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r53_q1",
+     "question": "Mit írunk le egy tárgyról?",
+     "options": [
+      "csak az árát",
+      "csak a tulajdonosát",
+      "semmit, csak a nevét",
+      "az alakját, méretét, színét, anyagát"
+     ],
+     "answer": 3,
+     "explanation": "A tárgyleírás a tárgy jellemzőit, vagyis alakját, méretét, színét és anyagát mutatja meg."
+    },
+    {
+     "id": "hu4_r53_q2",
+     "question": "Elvesztettél egy esernyőt. Mit mondasz a talált tárgyak irodájában?",
+     "options": [
+      "milyen színű, mekkora, milyen a nyele",
+      "csak azt, hogy esernyő",
+      "hogy az enyém",
+      "csak a nevemet"
+     ],
+     "answer": 0,
+     "explanation": "A pontos leírásból tudják megállapítani, hogy az esernyő valóban a tiéd."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r54",
+   "pack": 11,
+   "title": "Szövegalkotás képről",
+   "summary": "Egy képből történetet vagy leírást alkothatunk, ha megfigyeljük, mi látható rajta, és kitaláljuk, mi történt előtte és utána.",
+   "everyday": "Egy fényképen gyerekek szánkóznak. Meg tudod mondani, mi történt előtte (havazott), és mi lehet utána (hazamennek, és forró teát isznak).",
+   "explanation": "Először megnézzük a képet: kik, hol, mikor, mit csinálnak. Aztán kitaláljuk az előzményt (mi történt előtte), az eseményt (ez látható a képen) és a következményt (mi lesz utána). Tulajdonságot kifejező szavakkal és párbeszéddel színesebbé tehetjük. Végül címet adunk.",
+   "example": "Kép: egy kislány a patak partján egy kis békát nézeget. Előzmény: kimentek a kertbe. Esemény: a kislány meglátja a békát, és közelebbről megnézi. Következmény: visszateszi a fűbe. Cím: Találkozás a békával.",
+   "didYouKnow": "A filmeket is képekből építik fel: a rendezők előbb képsorokat rajzolnak, és ebből készül a forgatás.",
+   "takeaways": [
+    "Megnézzük, kik, hol, mikor, mit csinálnak.",
+    "Előzmény, esemény, következmény.",
+    "Adunk egy címet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r54_q1",
+     "question": "Mit kell kitalálni a képhez az eseményen kívül?",
+     "options": [
+      "az előzményt és a következményt",
+      "a rajzoló nevét",
+      "a kép árát",
+      "a keret színét"
+     ],
+     "answer": 0,
+     "explanation": "A képből készülő történethez az előzmény és a következmény is kell."
+    },
+    {
+     "id": "hu4_r54_q2",
+     "question": "Mi az előzmény?",
+     "options": [
+      "ami utána történik",
+      "ami éppen történik",
+      "ami előtte történt",
+      "a történet címe"
+     ],
+     "answer": 2,
+     "explanation": "Az előzmény az, ami a képen látható esemény előtt történt."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r55",
+   "pack": 11,
+   "title": "Számot, mennyiséget kifejező szavak",
+   "summary": "A számnevek azt mondják meg, hányan vagyunk, hány darab van valamiből, vagy hányadik valami a sorban.",
+   "everyday": "A boltban megkérdezik: „Hány kiflit kérsz?” Azt feleled: „Hármat.” Az osztályban azt mondod: „A harmadik padban ülök.” Mindkettő számot fejez ki.",
+   "explanation": "A számot, mennyiséget kifejező szavak a Hány? Hányadik? Mennyi? kérdésekre felelnek. Három fő csoportjuk van: tőszámnevek (egy, kettő, három), sorszámnevek (első, második) és törtszámnevek (fél, negyed). A határozatlan mennyiséget is kifejezhetjük szavakkal: sok, kevés, néhány.",
+   "example": "Hány alma van a kosárban? Öt. (tőszámnév) Hányadik a sorban Anna? A harmadik. (sorszámnév) Mennyi pizza maradt? Fél. (törtszámnév)",
+   "didYouKnow": "A magyar számnevek a tízes számrendszerre épülnek, ezért olyan könnyű összeépíteni őket: huszonhárom = húsz + három.",
+   "takeaways": [
+    "Kérdései: Hány? Hányadik? Mennyi?",
+    "Fajtái: tőszám, sorszám, törtszám.",
+    "Határozatlan mennyiség: sok, kevés, néhány."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r55_q1",
+     "question": "Melyik kérdésre felel a tőszámnév?",
+     "options": [
+      "Hányadik?",
+      "Hány?",
+      "Milyen?",
+      "Hol?"
+     ],
+     "answer": 1,
+     "explanation": "A tőszámnév a darabszámot mutatja, és a Hány? kérdésre felel."
+    },
+    {
+     "id": "hu4_r55_q2",
+     "question": "Melyik szó fejez ki határozatlan mennyiséget?",
+     "options": [
+      "néhány",
+      "hét",
+      "hetedik",
+      "fél"
+     ],
+     "answer": 0,
+     "explanation": "A néhány nem pontos számot jelent, ezért határozatlan mennyiséget fejez ki."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r56",
+   "pack": 12,
+   "title": "Tőszám és sorszám",
+   "summary": "A tőszámnév a darabszámot, a sorszámnév a sorban elfoglalt helyet mutatja.",
+   "everyday": "Négy gyerek áll sorban. Az első a legmagasabb, a negyedik a legalacsonyabb. A „négy” tőszámnév, az „első” és a „negyedik” sorszámnév.",
+   "explanation": "Tőszámnevek: egy, kettő, három, tíz, húsz, száz, ezer. Sorszámnevek: első, második, harmadik, negyedik és így tovább. A sorszámnév a tőszámnévből készül -adik vagy -edik toldalékkal (negyedik, hatodik, tizedik), de az első és a második különleges alakú. Számjeggyel a sorszámot ponttal jelöljük: 3. osztály, 5. hely.",
+   "example": "öt → ötödik, nyolc → nyolcadik, húsz → huszadik, tíz → tizedik. Az 1. és a 2. olvasata: első, második. A „4. b osztály” kimondva: negyedik b osztály.",
+   "didYouKnow": "Az olimpián az első, a második és a harmadik helyezett kap érmet: aranyat, ezüstöt és bronzot.",
+   "takeaways": [
+    "Tőszám: hány darab. Sorszám: hányadik a sorban.",
+    "A sorszámnév -adik, -edik toldalékot kap.",
+    "A sorszám jele után pontot teszünk: 3."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r56_q1",
+     "question": "Melyik a „hét” sorszámneve?",
+     "options": [
+      "hétödik",
+      "héttedik",
+      "hetedik",
+      "heted"
+     ],
+     "answer": 2,
+     "explanation": "A hét sorszámneve hetedik."
+    },
+    {
+     "id": "hu4_r56_q2",
+     "question": "Melyik szó sorszámnév?",
+     "options": [
+      "tíz",
+      "tizedik",
+      "tizenegy",
+      "sok"
+     ],
+     "answer": 1,
+     "explanation": "A tizedik azt mutatja meg, hányadik valami a sorban."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r57",
+   "pack": 12,
+   "title": "Törtszámnevek",
+   "summary": "A törtszámnév azt mutatja meg, hogy az egésznek hányad részéről van szó.",
+   "everyday": "Ha egy pizzát elfelezel, mindenki fél pizzát kap. Ha négy felé osztod, mindenkinek negyed pizza jut.",
+   "explanation": "Törtszámnevek: fél, harmad, negyed, ötöd, hatod és így tovább. Az egészből vett több részt is egy szóval mondjuk és írjuk: háromnegyed, kétharmad. Az óra állását is törtszámnévvel mondjuk: negyed öt (4 óra 15 perc), fél öt (4 óra 30 perc), háromnegyed öt (4 óra 45 perc), vagyis mindig a következő órához viszonyítunk.",
+   "example": "Negyed liter tej körülbelül két és fél deciliter. A háromnegyed óra 45 perc. Fél kiló kenyér ötven deka. Ha az óra negyed hatot mutat, akkor 5 óra 15 perc van.",
+   "didYouKnow": "Ez a szokás néhány közép-európai nyelvben is megvan, például a németben is mondják: viertel fünf.",
+   "takeaways": [
+    "Törtszámnevek: fél, harmad, negyed, ötöd.",
+    "Több rész: háromnegyed, kétharmad.",
+    "Negyed öt = 4:15, fél öt = 4:30, háromnegyed öt = 4:45."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r57_q1",
+     "question": "Hány perc a háromnegyed óra?",
+     "options": [
+      "15 perc",
+      "30 perc",
+      "45 perc",
+      "75 perc"
+     ],
+     "answer": 2,
+     "explanation": "Az óra negyede 15 perc, háromnegyede 3 · 15 = 45 perc."
+    },
+    {
+     "id": "hu4_r57_q2",
+     "question": "Mennyi az idő, ha az óra fél hatot mutat?",
+     "options": [
+      "6 óra 30 perc",
+      "5 óra 30 perc",
+      "6 óra",
+      "5 óra 15 perc"
+     ],
+     "answer": 1,
+     "explanation": "A fél hat a hatodik órához viszonyít: fél órával hat előtt, vagyis 5 óra 30 perc."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r58",
+   "pack": 12,
+   "title": "Számnevek helyesírása",
+   "summary": "A számneveket betűvel írva általában egybeírjuk, és a számnév után a főnév egyes számban marad.",
+   "everyday": "Ha egy kártyára betűvel írod a számot, azt írod: huszonhárom, nem „húsz három”. És azt mondjuk: három kutya, nem „három kutyák”.",
+   "explanation": "A tízes és az egyes szavait egybeírjuk: huszonhárom, negyvenöt. Kétezernél kisebb számnevet teljesen egybeírunk: hétszázötvenhárom. Kétezer fölött kötőjellel tagoljuk: kétezer-ötszáz. Ha számnév áll a főnév előtt, a főnév egyes számban marad: öt alma, hat gyerek.",
+   "example": "24 = huszonnégy. 305 = háromszázöt. Hét gyerek, nem hét gyerekek. Kétezer-huszonhat.",
+   "didYouKnow": "Fontos iratokon az összeget betűvel is leírják, hogy ne lehessen észrevétlenül átírni.",
+   "takeaways": [
+    "A számnév szavait egybeírjuk: huszonhárom.",
+    "Kétezer fölött kötőjellel tagolunk.",
+    "Számnév után a főnév egyes számban áll: öt alma."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r58_q1",
+     "question": "Melyik írásmód helyes?",
+     "options": [
+      "harminc egy",
+      "harmincegy",
+      "harminc-egy",
+      "harmincegyy"
+     ],
+     "answer": 1,
+     "explanation": "Kétezer alatt a tízes és az egyes egybe kerül: harmincegy."
+    },
+    {
+     "id": "hu4_r58_q2",
+     "question": "Melyik szószerkezet helyes?",
+     "options": [
+      "három kutyák",
+      "háromszor kutya",
+      "harom kutya",
+      "három kutya"
+     ],
+     "answer": 3,
+     "explanation": "Számnév után a főnév egyes számban áll, ezért három kutya a helyes."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r59",
+   "pack": 12,
+   "title": "Mennyiségek és mértékegységek írása",
+   "summary": "A mértékegységek jelét pont nélkül, a számtól szóközzel elválasztva írjuk.",
+   "everyday": "A receptben ez áll: 2 dl tej, 30 dkg liszt, 1 kg alma. Nem írunk utánuk pontot, és a szám meg a jel között kis hely marad.",
+   "explanation": "A leggyakoribb jelek: mm, cm, m, km (hosszúság), g, dkg, kg (tömeg), ml, dl, l (űrtartalom). A jelek kisbetűk, és nincs utánuk pont. A szám és a jel közé szóközt teszünk. A toldalékot kötőjellel kapcsoljuk a jelhez: 3 kg-os, 5 cm-es.",
+   "example": "Nem jó: 5 kg., 30dkg, 2 DL. Jó: 5 kg, 30 dkg, 2 dl. Egy 2 l-es üveg, egy 10 cm-es vonalzó.",
+   "didYouKnow": "A méter (m), a kilogramm (kg) és a másodperc (s) a nemzetközi mértékegység-rendszer alapegységei közé tartozik.",
+   "takeaways": [
+    "A mértékegység jele kisbetű, és nincs utána pont.",
+    "A szám és a jel között szóköz van.",
+    "Toldalék előtt kötőjelet írunk: 3 kg-os."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r59_q1",
+     "question": "Hogyan írjuk jellel a harminc dekagrammot?",
+     "options": [
+      "30 dkg.",
+      "30 dkg",
+      "30 DKG",
+      "30dkg"
+     ],
+     "answer": 1,
+     "explanation": "A mértékegység jele kisbetű, pont nélkül áll, és a számtól szóköz választja el."
+    },
+    {
+     "id": "hu4_r59_q2",
+     "question": "Hogyan írjuk le a kétliteres üveget a jel használatával?",
+     "options": [
+      "2 l-es üveg",
+      "2 l es üveg",
+      "2 lés üveg",
+      "2-l-es üveg"
+     ],
+     "answer": 0,
+     "explanation": "A -s toldalékot kötőjellel kapcsoljuk a jelhez: 2 l-es."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r60",
+   "pack": 12,
+   "title": "A hír",
+   "summary": "A hír rövid, pontos tájékoztatás arról, ami történt.",
+   "everyday": "Az iskolarádióban elhangzik: „Ma délután háromkor focimeccs lesz az udvaron.” Ez hír, mert megmondja, mi, mikor és hol történik.",
+   "explanation": "A hír a következő kérdésekre válaszol: Mi történt? Hol? Mikor? Ki? Miért? Rövid, tárgyilagos mondatokat használunk, és véleményt nem mondunk. A cím felhívja a figyelmet a hírre. A legfontosabb információ az elején áll.",
+   "example": "Cím: Új pad az iskolaudvaron. Szöveg: Hétfőn új padokat kapott a 4. b osztály udvara. A szülői munkaközösség adományából három pad készült. Az átadáson az igazgató is részt vett.",
+   "didYouKnow": "Az első magyar nyelvű újság, a Magyar Hírmondó 1780-ban jelent meg Pozsonyban.",
+   "takeaways": [
+    "A hír: mi, hol, mikor, ki, miért?",
+    "Rövid és tárgyilagos.",
+    "A fontos információ az elején áll."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r60_q1",
+     "question": "Melyik kérdésre NEM válaszol a hír?",
+     "options": [
+      "Mi történt?",
+      "Hogy tetszik a szerzőnek?",
+      "Hol?",
+      "Mikor?"
+     ],
+     "answer": 1,
+     "explanation": "A hír tényeket közöl, véleményt nem mond."
+    },
+    {
+     "id": "hu4_r60_q2",
+     "question": "Melyik a hír legfontosabb jellemzője?",
+     "options": [
+      "rövid, pontos és tárgyilagos",
+      "hosszú és költői",
+      "csak véleményt mond",
+      "kitalált történet"
+     ],
+     "answer": 0,
+     "explanation": "A hír pontosan és röviden közöl tényeket."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r61",
+   "pack": 13,
+   "title": "A hirdetés",
+   "summary": "A hirdetés rövid szöveg, amellyel valamit meghirdetünk, hogy más is megtudja.",
+   "everyday": "Ha elvesztettél egy kesztyűt, kitehetsz egy cetlit a folyosóra, hogy aki megtalálta, szóljon. Ez hirdetés.",
+   "explanation": "A hirdetés lehet elveszett tárgy keresése, eladás, csere vagy egy program meghirdetése. Rövid, figyelemfelkeltő, és tartalmazza a legfontosabbat: mit, kinek, hol, mikor, és hogyan lehet jelentkezni. Elérhetőséget is megadunk. Gyerekként nem a saját telefonszámunkat írjuk ki, hanem egy felnőttét.",
+   "example": "Elveszett! Egy kék sapka a tornateremben. Aki megtalálta, kérem, vigye a titkárságra! Köszönöm: Kata, 4. b.",
+   "didYouKnow": "A hirdetőoszlopokat a 19. században találták ki Berlinben: feltalálójuk neve után a magyarban litfaszoszlopnak is hívják őket.",
+   "takeaways": [
+    "A hirdetés rövid és figyelemfelkeltő.",
+    "Megmondja: mit, hol, mikor és hogyan.",
+    "Gyerekként felnőtt elérhetőségét adjuk meg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r61_q1",
+     "question": "Mit tartalmaz a jó hirdetés?",
+     "options": [
+      "a legfontosabb adatokat és az elérhetőséget",
+      "hosszú mesét",
+      "csak a címet",
+      "csak a nevemet"
+     ],
+     "answer": 0,
+     "explanation": "A hirdetésnek rövidnek kell lennie, de a legfontosabb adatokat tartalmaznia kell."
+    },
+    {
+     "id": "hu4_r61_q2",
+     "question": "Mi a hirdetés célja?",
+     "options": [
+      "hogy szórakoztasson",
+      "hogy másokat tájékoztasson valamiről",
+      "hogy véleményt kérjen",
+      "hogy elmeséljen egy történetet"
+     ],
+     "answer": 1,
+     "explanation": "A hirdetéssel valamit meghirdetünk, hogy mások is tudjanak róla."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r62",
+   "pack": 13,
+   "title": "A meghívó",
+   "summary": "A meghívó megmondja, ki hív meg kit, mire, hol és mikor.",
+   "everyday": "Ha a szülinapodra meghívod a barátaidat, megadod nekik az időpontot és a helyet, és kéred, hogy jelezzék, eljönnek-e.",
+   "explanation": "A meghívó részei: megszólítás, a meghívás oka (mire hívunk), az időpont, a helyszín, és ha kell, a visszajelzés módja. A hangja kedves és udvarias: „Szeretettel meghívlak”, „Várunk szeretettel”. A végén az aláírás áll, vagyis hogy ki hív. Díszes, látványos formában is elkészíthetjük.",
+   "example": "Kedves Anna! Szeretettel meghívlak a 10. születésnapomra. Időpont: 2027. május 8., szombat, 15 órától. Helyszín: Virág utca 4. Kérlek, jelezd, el tudsz-e jönni! Várlak: Bence",
+   "didYouKnow": "Régen a meghívókat kézzel írták, és pecséttel zárták le, ma sokszor elektronikus üzenetként küldjük.",
+   "takeaways": [
+    "A meghívó: ki, kit, mire, mikor, hol.",
+    "Udvarias és kedves hangú.",
+    "Visszajelzést kérünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r62_q1",
+     "question": "Mit kell mindenképpen tartalmaznia a meghívónak?",
+     "options": [
+      "az eseményt, az időpontot és a helyszínt",
+      "csak a vendég nevét",
+      "csak az ajándék árát",
+      "egy hosszú mesét"
+     ],
+     "answer": 0,
+     "explanation": "A meghívottnak tudnia kell, mire, mikor és hová hívják."
+    },
+    {
+     "id": "hu4_r62_q2",
+     "question": "Mit kérünk gyakran a meghívó végén?",
+     "options": [
+      "hogy hozzon ajándékot",
+      "hogy jelezze, eljön-e",
+      "hogy fizessen",
+      "hogy ne jöjjön el"
+     ],
+     "answer": 1,
+     "explanation": "A visszajelzésből tudjuk, hány vendégre számíthatunk."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r63",
+   "pack": 13,
+   "title": "A felhívás",
+   "summary": "A felhívás arra kér sok embert, hogy tegyenek valamit közösen.",
+   "everyday": "Az iskola faliújságán ott áll: „Gyűjtsünk papírt!” Ez nemcsak tájékoztat, hanem arra kér, hogy mindenki csatlakozzon.",
+   "explanation": "A felhívás célja, hogy az emberek tegyenek valamit: gyűjtsenek, segítsenek, vegyenek részt. Röviden megmondja, mit kérünk, kitől, mikor, hol és miért fontos. Gyakran felszólító módban fogalmazunk (gyűjts, segíts, csatlakozz), és buzdítással zárunk. A felhívás nyilvános, ezért érthetően és udvariasan írjuk.",
+   "example": "Segítsünk a madaraknak! Hozzatok napraforgómagot az iskolai madáretetőhöz! November 10-ig gyűjtsétek a tanterem sarkában lévő dobozba! Együtt több lesz! – Az Ökoiskola csapata",
+   "didYouKnow": "A véradásra és az adománygyűjtésre is felhívással hívják az embereket.",
+   "takeaways": [
+    "A felhívás cselekvésre kér.",
+    "Mit, kitől, mikor, miért?",
+    "Felszólító módot használunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r63_q1",
+     "question": "Miben különbözik a felhívás a hírtől?",
+     "options": [
+      "mindig hosszabb",
+      "mindig rímel",
+      "nem tartalmaz dátumot",
+      "cselekvésre kér, nem csak tájékoztat"
+     ],
+     "answer": 3,
+     "explanation": "A hír tényeket közöl, a felhívás pedig arra kér, hogy tegyünk valamit."
+    },
+    {
+     "id": "hu4_r63_q2",
+     "question": "Melyik mondat illik felhívásba?",
+     "options": [
+      "Tegnap esett az eső.",
+      "A tó mély.",
+      "Anna a kertben játszott.",
+      "Gyűjtsünk elemeket a szelektív gyűjtőbe!"
+     ],
+     "answer": 3,
+     "explanation": "A felhívás cselekvésre buzdít, ezért felszólító mondatot használ."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r64",
+   "pack": 13,
+   "title": "Az önálló fogalmazás lépései",
+   "summary": "A jó fogalmazás megírása előtt gyűjtünk, vázlatot készítünk, utána pedig kijavítjuk.",
+   "everyday": "Egy ház sem épül terv nélkül: előbb elképzeled, aztán megépíted, végül kijavítod a hibákat. A fogalmazás is így készül.",
+   "explanation": "A lépések: 1. a téma megértése, 2. anyaggyűjtés (ötletek, szavak), 3. vázlat (sorrend: bevezetés, tárgyalás, befejezés), 4. a szöveg megírása, 5. ellenőrzés és javítás (helyesírás, mondatok, cím). Fogalmazáskor sokféle szót használunk, és változatos hosszúságú mondatokat írunk.",
+   "example": "Téma: Egy kirándulás. Anyag: erdő, madár, patak, uzsonna. Vázlat: 1. indulás, 2. az erdő, 3. a patak, 4. hazaút. Aztán megírjuk, végül ellenőrizzük a helyesírást.",
+   "didYouKnow": "A neves írók is többször átírják a szövegeiket, mielőtt kinyomtatják.",
+   "takeaways": [
+    "Anyaggyűjtés, vázlat, megírás, javítás.",
+    "A vázlat sorrendet ad a gondolatainknak.",
+    "A kész szöveget mindig olvassuk át!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r64_q1",
+     "question": "Melyik az önálló fogalmazás utolsó lépése?",
+     "options": [
+      "az anyaggyűjtés",
+      "a vázlat elkészítése",
+      "a téma kiválasztása",
+      "az ellenőrzés és a javítás"
+     ],
+     "answer": 3,
+     "explanation": "A kész szöveget végül átolvassuk, és kijavítjuk a hibákat."
+    },
+    {
+     "id": "hu4_r64_q2",
+     "question": "Mi a fogalmazás vázlatának a szerepe?",
+     "options": [
+      "ez a kész szöveg",
+      "ez a fogalmazás címe",
+      "megadja a gondolatok sorrendjét",
+      "ez a javítás"
+     ],
+     "answer": 2,
+     "explanation": "A vázlat rövid terv: abban a sorrendben írjuk le a gondolatokat, ahogy a vázlatban szerepelnek."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r65",
+   "pack": 13,
+   "title": "A j hang kétféle jelölése: j és ly",
+   "summary": "Ugyanazt a j hangot kétféle betűvel jelölhetjük: j-vel vagy ly-nal.",
+   "everyday": "A „hajó” és a „folyó” szóban ugyanazt a hangot halljuk, mégis másképp írjuk. Arra, hogy melyiket kell írni, a szó eredete dönt.",
+   "explanation": "A j és az ly ejtése ugyanaz, ezért a helyesírást meg kell tanulni. A j gyakoribb. Az ly-os szavakat külön kell megtanulni: hely, mély, golyó, folyó, király, gólya, lyuk, kölyök. Ha bizonytalan vagy, nézd meg a szótárban.",
+   "example": "ly-nal: folyó, hely, király, gólya, lyuk, kölyök. j-vel: hajó, ajtó, fej, tojás, majom, január.",
+   "didYouKnow": "Régen az ly-t külön hangként, lágy l-ként ejtették, ma már ugyanúgy mondjuk, mint a j-t.",
+   "takeaways": [
+    "A j és az ly ugyanazt a hangot jelöli.",
+    "Az ly-os szavakat meg kell tanulni.",
+    "Bizonytalanság esetén nézzük meg a szótárban."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r65_q1",
+     "question": "Melyik szót írjuk ly-nal?",
+     "options": [
+      "hajó",
+      "ajtó",
+      "majom",
+      "gólya"
+     ],
+     "answer": 3,
+     "explanation": "A gólya szót ly-nal írjuk, a hajó, az ajtó és a majom j-vel áll."
+    },
+    {
+     "id": "hu4_r65_q2",
+     "question": "Hogyan ejtjük az ly betűt a mai magyarban?",
+     "options": [
+      "mint az l-et",
+      "mint az ny-et",
+      "mint az sz-t",
+      "ugyanúgy, mint a j-t"
+     ],
+     "answer": 3,
+     "explanation": "Ma az ly hangzása azonos a j hangéval."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r66",
+   "pack": 14,
+   "title": "Év végi ismétlés: a szavak fajtái",
+   "summary": "A szavak fajtái: megnevező, cselekvést kifejező, tulajdonságot kifejező, valamint számot és mennyiséget kifejező szavak.",
+   "everyday": "Anna két piros almát eszik. Anna és alma megnevez, eszik cselekvést, piros tulajdonságot, két pedig mennyiséget fejez ki.",
+   "explanation": "Megnevező szavak (Ki? Mi?): kutya, asztal, szeretet. Cselekvést, történést kifejező szavak (Mit csinál? Mi történik?): fut, esik. Tulajdonságot kifejező szavak (Milyen?): kék, gyors. Számot, mennyiséget kifejező szavak (Hány? Hányadik?): három, harmadik, sok. Egy mondatban többféle szó is előfordul.",
+   "example": "A kis cica elkapott három egeret. A cica és az egér megnevező szó, az elkapott cselekvést fejez ki, a kis tulajdonságot, a három pedig számot.",
+   "didYouKnow": "A magyar szavak többsége szótőből és toldalékból épül fel, ezért tudunk sok új szót alkotni.",
+   "takeaways": [
+    "Négy szócsoport: megnevező, cselekvést, tulajdonságot, mennyiséget kifejező.",
+    "Kérdések: Ki? Mi? Mit csinál? Milyen? Hány?",
+    "Egy mondatban több fajta is lehet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r66_q1",
+     "question": "Melyik szó cselekvést kifejező szó?",
+     "options": [
+      "fa",
+      "piros",
+      "fut",
+      "hat"
+     ],
+     "answer": 2,
+     "explanation": "A fut azt mondja meg, mit csinál valaki."
+    },
+    {
+     "id": "hu4_r66_q2",
+     "question": "Melyik szócsoportba tartozik a „harmadik”?",
+     "options": [
+      "a megnevezők közé",
+      "a számot, mennyiséget kifejező szavak közé",
+      "a cselekvést kifejezők közé",
+      "a tulajdonságot kifejezők közé"
+     ],
+     "answer": 1,
+     "explanation": "A harmadik sorszámnév, ezért a számot és mennyiséget kifejező szavak közé tartozik."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r67",
+   "pack": 14,
+   "title": "Kempelen Farkas és a sakkozógép",
+   "summary": "Kempelen Farkas magyar feltaláló híres sakkozó automatája azt hitette el a nézőkkel, hogy a gép maga gondolkodik.",
+   "everyday": "Képzeld el, hogy egy gép legyőzi a felnőtteket sakkban, pedig nem is gép játszik! A 18. században pontosan ez történt, és az egész ország ezen csodálkozott.",
+   "explanation": "Kempelen Farkas 1734-ben született Pozsonyban, mérnök és feltaláló volt. 1769-ben megépítette sakkozó automatáját, amelyet Mária Terézia udvarában mutatott be. A gép egy törökruhás bábu volt egy szekrény mögött, és a nézők úgy hitték, a gép maga mozgatja a bábukat. Valójában a szekrényben egy sakkozni tudó ember rejtőzött. Kempelen más találmányokat is készített, például beszélőgépet.",
+   "example": "A sakkozó automata a bábuk lépéseit egy titkos szerkezettel irányította. A közönség csodálkozott, hogy a „gép” nyerni tud. A trükk mögött azonban ember ült. Ma már a számítógépek valóban tudnak sakkozni, de ezt gondolkodó programok teszik, nem rejtőző emberek.",
+   "didYouKnow": "Kempelen beszélőgépet is épített, amely levegővel és fújtatóval hozott létre emberi hangokat.",
+   "takeaways": [
+    "Kempelen Farkas a 18. században élt magyar feltaláló.",
+    "Híres találmánya a sakkozó automata volt.",
+    "A gépben ember rejtőzött, ezért ez ügyes trükk volt, nem valódi gondolkodó gép."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r67_q1",
+     "question": "Mi volt a titka Kempelen sakkozógépének?",
+     "options": [
+      "elektromos motor működtette",
+      "egy tanult majom játszott",
+      "egy ember rejtőzött benne",
+      "előre felvett játszmák voltak benne"
+     ],
+     "answer": 2,
+     "explanation": "A sakkozógép trükk volt: a szekrényben egy sakkozni tudó ember ült."
+    },
+    {
+     "id": "hu4_r67_q2",
+     "question": "Kinek az udvarában mutatta be Kempelen a sakkozógépét?",
+     "options": [
+      "II. Katalinéban",
+      "Viktória királynőében",
+      "Mária Teréziáéban",
+      "Erzsébet királynééban"
+     ],
+     "answer": 2,
+     "explanation": "Kempelen Farkas a sakkozó automatáját Mária Terézia udvarában mutatta be."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r68",
+   "pack": 14,
+   "title": "Neumann János és a számítógép",
+   "summary": "Neumann János magyar származású tudós, aki a mai számítógépek működési elvét is segített megalkotni.",
+   "everyday": "Amikor a telefonodon egy játékot indítasz, a gép a programot a memóriájából olvassa be, és lépésről lépésre végrehajtja. Ennek az ötletnek az egyik kitalálója Neumann János.",
+   "explanation": "Neumann János 1903-ban született Budapesten, matematikus volt, és később az Egyesült Államokban dolgozott. Úgy gondolta, hogy a számítógép a programját és az adatokat is a memóriájában tárolhatja, nem kell minden feladathoz újra kábeleket átdugdosni. Ezt az elvet a mai számítógépek is használják.",
+   "example": "Egy számítógép három nagy részből áll: bemeneti eszközök (billentyűzet), a feldolgozó egység, amely a program lépéseit végzi, és kimeneti eszközök (képernyő). A program és az adatok a memóriában vannak. Neumann gondolatai nélkül nem lenne olyan egyszerű új programot betölteni.",
+   "didYouKnow": "Neumann János már hatévesen híres volt arról, hogy fejben nagy számokat el tudott osztani egymással.",
+   "takeaways": [
+    "Neumann János magyar származású matematikus volt.",
+    "A programot a számítógép memóriájában tárolja.",
+    "Gondolatait a mai számítógépek is használják."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r68_q1",
+     "question": "Hol született Neumann János?",
+     "options": [
+      "Budapesten",
+      "Pozsonyban",
+      "Bécsben",
+      "Debrecenben"
+     ],
+     "answer": 0,
+     "explanation": "Neumann János 1903-ban Budapesten született."
+    },
+    {
+     "id": "hu4_r68_q2",
+     "question": "Miben segített Neumann János?",
+     "options": [
+      "a repülőgép feltalálásában",
+      "az első rádió elkészítésében",
+      "a mai számítógépek működési elvének megalkotásában",
+      "az első autó megépítésében"
+     ],
+     "answer": 2,
+     "explanation": "Neumann János a számítógépek működési elvéhez adott fontos gondolatokat."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r69",
+   "pack": 14,
+   "title": "A repülés története",
+   "summary": "Az emberek évezredekig álmodtak a repülésről, és csak az utóbbi két évszázadban sikerült valóra váltaniuk.",
+   "everyday": "Amikor a madarakat nézed az égen, te is kíváncsi vagy, milyen lenne repülni. Régen az emberek is ugyanezt álmodták, és szárnyakat csináltak, de nem működtek.",
+   "explanation": "Az első hőlégballonnal 1783-ban emelkedtek a levegőbe a francia Montgolfier testvérek. A 19. század végén Lilienthal vitorlázógépekkel repült. Az első motoros repülés a Wright fivérek nevéhez fűződik: 1903-ban 12 másodpercig és 37 méter hosszan repültek. A repülőgépek gyorsan fejlődtek: ma már utasok százai utaznak egyszerre a nagy gépeken.",
+   "example": "A repülés története: ballon (1783), vitorlázó (19. század vége), motoros repülőgép (1903), sugárhajtású gép (20. század közepe). Minden lépés előrébb vitt: az ember előbb csak lebegett, aztán siklott, végül motorral repült.",
+   "didYouKnow": "Az első ballonos utasok egy bárány, egy kakas és egy kacsa voltak: a Montgolfier testvérek előbb állatokkal próbálták ki a repülést.",
+   "takeaways": [
+    "Az első légi utazás hőlégballonnal történt 1783-ban.",
+    "A Wright fivérek 1903-ban végrehajtották az első motoros repülést.",
+    "A repülés rövid idő alatt sokat fejlődött."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r69_q1",
+     "question": "Melyik repülő eszköz készült el legkorábban?",
+     "options": [
+      "a sugárhajtású repülőgép",
+      "a helikopter",
+      "az űrrepülőgép",
+      "a hőlégballon"
+     ],
+     "answer": 3,
+     "explanation": "A hőlégballon 1783-ban emelkedett fel, ez volt az első ember által használt repülő eszköz."
+    },
+    {
+     "id": "hu4_r69_q2",
+     "question": "Kik hajtották végre az első motoros repülést 1903-ban?",
+     "options": [
+      "a Wright fivérek",
+      "a Montgolfier testvérek",
+      "Lilienthal és Kempelen",
+      "a Grimm testvérek"
+     ],
+     "answer": 0,
+     "explanation": "A Wright fivérek 1903-ban repültek először motoros géppel."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r70",
+   "pack": 14,
+   "title": "Az ejtőernyő és a helikopter",
+   "summary": "Az ejtőernyő lassítja az esést, a helikopter pedig forgó szárnyaival emelkedik a levegőbe.",
+   "everyday": "Ha egy papírlapot elengedsz, lassan leereszkedik, nem zuhan olyan gyorsan, mint egy kő. Ezt használja ki az ejtőernyő is.",
+   "explanation": "Az ejtőernyő nagy, kupola alakú vászon, amely a levegő ellenállása miatt lelassítja az esést. A magyar származású Verancsics Faustus egy hagyomány szerint 1617-ben ejtőernyővel ereszkedett le egy toronyból. A helikopternek forgó szárnyai (rotorjai) vannak, ezért állni is tud a levegőben, és függőlegesen is fel tud szállni. Magyar mérnökök, például Asbóth Oszkár is építettek helikoptert.",
+   "example": "Ejtőernyő: a vászon a levegőt fogja, ezért lassabban esünk. Helikopter: a rotor forgása felhajtóerőt kelt. A helikoptert mentésre, hegyi balesetnél és katasztrófavédelemben is használják, mert kis helyen is le tud szállni.",
+   "didYouKnow": "Leonardo da Vinci már 1485 körül lerajzolt egy piramis alakú vászonernyőt, amely az ejtőernyő őse lehetett.",
+   "takeaways": [
+    "Az ejtőernyő a levegő ellenállásával lassítja az esést.",
+    "A helikopter rotorja forog, ezért tud lebegni és függőlegesen felszállni.",
+    "Magyar feltalálók is hozzájárultak a fejlődésükhöz."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r70_q1",
+     "question": "Miért tud a helikopter egy helyben lebegni?",
+     "options": [
+      "szárnyai nem forognak",
+      "a farkán ejtőernyő van",
+      "a forgó szárnyai felhajtóerőt keltenek",
+      "ballon van benne"
+     ],
+     "answer": 2,
+     "explanation": "A helikopter rotorjának forgása felfelé ható erőt kelt, ezért lebegni is tud."
+    },
+    {
+     "id": "hu4_r70_q2",
+     "question": "Mi lassítja le az ejtőernyős zuhanását?",
+     "options": [
+      "a kupola súlya",
+      "a föld vonzása",
+      "a szél hangja",
+      "a levegő ellenállása"
+     ],
+     "answer": 3,
+     "explanation": "Az ejtőernyő nagy felülete miatt a levegő erősen fékezi az esést."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r71",
+   "pack": 15,
+   "title": "Kozák Danuta, a kajak királynője",
+   "summary": "Kozák Danuta magyar kajakozó, aki hat olimpiai aranyérmet nyert.",
+   "everyday": "Ha egy csónakban ülsz, és kétoldalt evezel, nehéz egyenesen haladni. A kajakosnak ezt úgy kell csinálnia, hogy közben nagyon gyors is legyen.",
+   "explanation": "Kozák Danuta kajakozó. A kajak keskeny, könnyű, egy- vagy többüléses sportcsónak, amelyet kétoldalú lapáttal hajtunk. Kozák Danuta olimpiai bajnoki címeket nyert 2012-ben Londonban, 2016-ban Rióban és a 2020-as (2021-ben megrendezett) tokiói olimpián. Hat aranyérmével minden idők legeredményesebb magyar női olimpikonja.",
+   "example": "A kajakozó a víz felett ül, és kétoldalú lapáttal hajt. A versenyszámokat a táv és az ülések száma szerint nevezik: K-1 egy fő, K-2 két fő, K-4 négy fő. Az 500 méteres táv fél kilométer.",
+   "didYouKnow": "A kajakot eredetileg az északi sarkvidéken élő népek építették, állatbőrrel borított vázzal, vadászatra.",
+   "takeaways": [
+    "Kozák Danuta magyar kajakozó.",
+    "Hat olimpiai aranyérmet nyert.",
+    "Kitartó edzéssel lehet nagy sikert elérni."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r71_q1",
+     "question": "Melyik sportágban versenyez Kozák Danuta?",
+     "options": [
+      "úszásban",
+      "tornában",
+      "kajakozásban",
+      "vívásban"
+     ],
+     "answer": 2,
+     "explanation": "Kozák Danuta kajakozó, vagyis kétoldali lapáttal hajtott sportcsónakban versenyez."
+    },
+    {
+     "id": "hu4_r71_q2",
+     "question": "Hány olimpiai aranyérmet nyert Kozák Danuta Tokió után?",
+     "options": [
+      "hatot",
+      "egyet",
+      "tizenkettőt",
+      "nullát"
+     ],
+     "answer": 0,
+     "explanation": "Kozák Danuta összesen hat olimpiai bajnoki címet nyert, ezért ő minden idők legeredményesebb magyar női olimpikonja."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r72",
+   "pack": 15,
+   "title": "Milák Kristóf, a pillangókirály",
+   "summary": "Milák Kristóf magyar úszó, aki pillangóúszásban olimpiai bajnok lett.",
+   "everyday": "Az úszók négy fő úszásnem közül választanak, és a pillangó a legnehezebb: mindkét karral egyszerre csapunk a vízbe, a testünk pedig hullámzik.",
+   "explanation": "A pillangóúszásban a karok egyszerre, ívben haladnak előre, a lábak delfinmozgást végeznek. Milák Kristóf 2019-ben a világbajnokságon 200 méteren pillangón megdöntötte Michael Phelps tíz évig tartó világrekordját. A tokiói olimpián 200 méter pillangón olimpiai bajnok lett, a párizsi olimpián pedig 100 méter pillangón nyert aranyat.",
+   "example": "Az úszásnemek: gyors, hát, mell és pillangó. Ha egy versenyen mind a négyet ússzák, azt vegyesúszásnak hívjuk. 200 méteren a medencében négy hosszt úszunk, mert az olimpiai medence 50 méteres.",
+   "didYouKnow": "A pillangóúszás eredetileg a mellúszás egyik változata volt: az úszók a karokat a víz fölött vitték előre, és ebből lett önálló úszásnem.",
+   "takeaways": [
+    "Milák Kristóf pillangóúszó.",
+    "Olimpiai bajnok lett Tokióban 200 méteren és Párizsban 100 méteren.",
+    "A pillangó az egyik legnehezebb úszásnem."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r72_q1",
+     "question": "Melyik úszásnemben versenyez Milák Kristóf a legsikeresebben?",
+     "options": [
+      "hátúszásban",
+      "mellúszásban",
+      "gyorsúszásban",
+      "pillangóban"
+     ],
+     "answer": 3,
+     "explanation": "Milák Kristóf pillangóúszó, ebben nyert olimpiai és világbajnoki címeket."
+    },
+    {
+     "id": "hu4_r72_q2",
+     "question": "Hány hosszt kell úszni egy 50 méteres medencében 200 méteren?",
+     "options": [
+      "kettőt",
+      "hatot",
+      "tizenkettőt",
+      "négyet"
+     ],
+     "answer": 3,
+     "explanation": "A 200 méteres táv négy 50 méteres hossz."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r73",
+   "pack": 15,
+   "title": "Lackfi János, a mai költő",
+   "summary": "Lackfi János ma élő magyar költő és író, aki gyerekeknek is ír, és verseit szívesen kipróbálja gyerekeken.",
+   "everyday": "A legtöbb költőről azt hisszük, hogy már régen meghalt. Lackfi János viszont ma is él, és versei olyanok, mintha egy játékos osztálytárs mondaná őket.",
+   "explanation": "Lackfi János mai költő, író és műfordító. Versei humorosak, játékosak, és sokszor a hétköznapokról szólnak: utazásról, állatokról, a világ furcsaságairól. A tankönyvben róla szóló beszélgetés a „Gyerekeken tesztelve” címet viseli, mert a verseit gyerekeknek is felolvassa, és a reakcióikból tanul. Az „Az utazás” című versét is ismerheted.",
+   "example": "Egy mai költő nem hordja a régi nyelvet, hanem a mi mindennapi szavainkat használja. A vers lehet vicces, játékos, és rímelhet, de szabad vers is lehet. Ha te is írsz egy négysoros rímes versikét, ugyanazt teszed, amit ő.",
+   "didYouKnow": "A mai költők sokszor hangosan is előadják a verseiket, hogy a közönség a ritmusukat is hallja.",
+   "takeaways": [
+    "Lackfi János ma élő költő és író.",
+    "Gyerekeknek is ír, játékos, humoros verseket.",
+    "A költők ma is alkotnak, versek ma is születnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r73_q1",
+     "question": "Mit jelent, hogy egy költő a verseit „gyerekeken teszteli”?",
+     "options": [
+      "gyerekekkel írja a verseket",
+      "csak gyerekekről ír",
+      "felolvassa nekik, és a reakcióikból tanul",
+      "gyerekekkel nyomtat könyvet"
+     ],
+     "answer": 2,
+     "explanation": "A költő felolvassa a verseit a gyerekeknek, és megfigyeli, hogyan hatnak rájuk."
+    },
+    {
+     "id": "hu4_r73_q2",
+     "question": "Melyik állítás igaz Lackfi Jánosra?",
+     "options": [
+      "több száz éve élt költő",
+      "csak népmeséket gyűjtött",
+      "ma is élő költő",
+      "sosem írt gyerekverset"
+     ],
+     "answer": 2,
+     "explanation": "Lackfi János mai költő, aki gyerekeknek is ír."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r74",
+   "pack": 15,
+   "title": "Költői képek: hasonlat és megszemélyesítés",
+   "summary": "A költők a hasonlattal és a megszemélyesítéssel képszerűvé teszik a szöveget.",
+   "everyday": "Ha azt mondod: „a hó olyan fehér, mint a liszt”, vagy azt: „a szél dalol”, szinte látod és hallod, amiről beszélsz. Ezek költői képek.",
+   "explanation": "A hasonlatban két dolgot összehasonlítunk (olyan, mint, mintha): „fürge, mint a mókus”. A megszemélyesítésben az állatnak, tárgynak vagy természeti jelenségnek emberi tulajdonságot adunk: „a nap felébredt”, „a szél dalol”. A költői képek segítenek elképzelni, érezni azt, amiről a vers szól. Egy versben sok kép is lehet.",
+   "example": "Hasonlat: A hold olyan, mint egy lámpa. Megszemélyesítés: A felhők sétálnak az égen. Mindkettőben ismerős dolgot kapcsolunk össze másikkal, így lesz szebb és elevenebb a szöveg.",
+   "didYouKnow": "Már az ókori görög költők is használtak hasonlatokat: Homérosz hősei „oroszlán módjára” harcolnak.",
+   "takeaways": [
+    "Hasonlat: két dolog összehasonlítása (olyan, mint).",
+    "Megszemélyesítés: emberi tulajdonságot adunk a nem emberi dolognak.",
+    "A költői képek elevenebbé teszik a verset."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r74_q1",
+     "question": "Melyik mondat megszemélyesítés?",
+     "options": [
+      "A hó fehér, mint a liszt.",
+      "A szél dalolt a fák között.",
+      "A fa magas.",
+      "Kint hideg van."
+     ],
+     "answer": 1,
+     "explanation": "A szél nem tud dalolni, ezért emberi tulajdonságot kapott: ez a megszemélyesítés."
+    },
+    {
+     "id": "hu4_r74_q2",
+     "question": "Melyik mondat hasonlat?",
+     "options": [
+      "A felhő sétál az égen.",
+      "A nap felébredt.",
+      "Olyan fürge, mint egy mókus.",
+      "A tavasz megérkezett."
+     ],
+     "answer": 2,
+     "explanation": "A hasonlatban két dolgot hasonlítunk össze az olyan és a mint szavakkal."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r75",
+   "pack": 15,
+   "title": "Rímképletek: páros, kereszt és ölelkező rím",
+   "summary": "A rímelő sorok sorrendje szerint páros rímről, keresztrímről és ölelkező rímről beszélünk.",
+   "everyday": "Ha egy dal sorainak a végét hallgatod, észreveszed, mely sorok csengenek össze. Ez a rímelés adja a versnek a zenéjét.",
+   "explanation": "Három fontos rímképlet van. Páros rím (aabb): az első két sor rímel egymással, és a második kettő is. Keresztrím (abab): az első sor a harmadikkal, a második a negyedikkel rímel. Ölelkező rím (abba): az első és a negyedik sor, valamint a közbülső kettő rímel. A betűk mutatják, melyik sor melyikkel rímel.",
+   "example": "Páros: Fúj a szél, / mesét mesél, / fut a ló, / csillan a tó. Kereszt: Fúj a szél, / csillan a tó, / mesét mesél, / fut a ló. Ölelkező: Fúj a szél, / csillan a tó, / fut a ló, / mesét mesél.",
+   "didYouKnow": "A rím a magyar versek egyik legnépszerűbb hangzásbeli eszköze, de a modern versekben gyakran elhagyják: ezeket szabad verseknek hívjuk.",
+   "takeaways": [
+    "Páros rím: aabb.",
+    "Keresztrím: abab.",
+    "Ölelkező rím: abba."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r75_q1",
+     "question": "Melyik a páros rím képlete?",
+     "options": [
+      "abab",
+      "abba",
+      "aabb",
+      "abcd"
+     ],
+     "answer": 2,
+     "explanation": "Páros rímnél az első két sor rímel, majd a második kettő is: aabb."
+    },
+    {
+     "id": "hu4_r75_q2",
+     "question": "Melyik rímképletben rímel az első sor a harmadikkal?",
+     "options": [
+      "a páros rímben",
+      "az ölelkező rímben",
+      "a szabad versben",
+      "a keresztrímben"
+     ],
+     "answer": 3,
+     "explanation": "A keresztrím képlete abab: az első és a harmadik, a második és a negyedik sor rímel."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r76",
+   "pack": 16,
+   "title": "Csukás István meséi",
+   "summary": "Csukás István a gyerekeknek szóló versek és mesék kedvelt írója volt.",
+   "everyday": "Ha ismered Süsüt, a kedves, jó szívű sárkányt, akinek csak egy feje van, akkor Csukás István egyik hősét ismered.",
+   "explanation": "Csukás István 1936-ban született, és 2015-ben halt meg. Híres művei: Süsü, a sárkány, a Pom Pom meséi és a Keménykalap és krumpliorr. Meséi vidámak, de arra is tanítanak, hogy a kedvesség és a barátság fontos. A „Téli tücsök meséi” az egyik legismertebb mesekönyve, amelyből a tankönyvben is olvashatunk. Az író a mesékben sokszor humorosan, játékosan beszél.",
+   "example": "Süsü a sárkány egyszerre kedves és esetlen, és mindenki megkedveli, mert jó szívű. A mese mindannyiunknak azt üzeni: a külső nem számít, ha valaki jó. Ilyen tanulságot szoktak keresni a gyerekek mesékben is.",
+   "didYouKnow": "Süsü, a sárkány a magyar gyermekirodalom és a televíziós mesefilmek ismert alakja, és a gyerekek ma is szeretik.",
+   "takeaways": [
+    "Csukás István gyerekeknek írt verseket, meséket.",
+    "Híres hőse: Süsü, a sárkány.",
+    "Meséi vidámak, és tanulságosak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r76_q1",
+     "question": "Melyik mesehős Csukás István alkotása?",
+     "options": [
+      "Lúdas Matyi",
+      "Pinokkió",
+      "Micimackó",
+      "Süsü, a sárkány"
+     ],
+     "answer": 3,
+     "explanation": "Süsü, a sárkány Csukás István alkotása."
+    },
+    {
+     "id": "hu4_r76_q2",
+     "question": "Mit üzen általában Csukás István meséinek többsége?",
+     "options": [
+      "a gazdagság a legfontosabb",
+      "a kedvesség és a barátság fontos",
+      "a hősnek mindig erősnek kell lennie",
+      "a gyerekek ne játsszanak"
+     ],
+     "answer": 1,
+     "explanation": "Csukás István mesehősei kedvesek, jó szívűek, és a barátság fontosságát hangsúlyozzák."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r77",
+   "pack": 16,
+   "title": "Lázár Ervin meséi",
+   "summary": "Lázár Ervin a magyar mesék egyik legnagyobb írója, kitalált erdőt és különös lényeket teremtett.",
+   "everyday": "Az erdőben nem szoktunk négyszögletű kerek helyet találni, de Lázár Ervin meséjében ilyen van: mindenki más, és mégis jól megvannak egymással.",
+   "explanation": "Lázár Ervin 1936-ban született, és 2006-ban halt meg. Híres meséskönyve „A Négyszögletű Kerek Erdő”, amelyben állatok és különös lények élnek. Ismert még a „Bab Berci kalandjai” és „A kisfiú meg az oroszlánok”. Mesei humorral, de komoly gondolattal szól arról, hogy barátság, bátorság és elfogadás fontos. A tankönyvben szereplő „A csodapatika” című mese is az ő műve.",
+   "example": "A mesében mindenki más, és mégis együtt élnek a barátságos erdőben. A mese üzenete: ha elfogadjuk egymás hibáit és különbségeit, jól megférünk egymás mellett.",
+   "didYouKnow": "Csukás István „Kurta mese Lázár Ervinről” címmel rövid mesét írt a kollégájáról.",
+   "takeaways": [
+    "Lázár Ervin híres mesekönyve a Négyszögletű Kerek Erdő.",
+    "Meséiben állatok és különös lények élnek.",
+    "Üzenetük: a barátság és az elfogadás fontos."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r77_q1",
+     "question": "Melyik könyv Lázár Ervintől való?",
+     "options": [
+      "A kis herceg",
+      "Pom Pom meséi",
+      "Süsü, a sárkány",
+      "A Négyszögletű Kerek Erdő"
+     ],
+     "answer": 3,
+     "explanation": "A Négyszögletű Kerek Erdő Lázár Ervin híres meséskönyve."
+    },
+    {
+     "id": "hu4_r77_q2",
+     "question": "Mit szeretne üzenni Lázár Ervin meséinek többsége?",
+     "options": [
+      "fogadjuk el egymást, és legyünk barátok",
+      "csak az számít, aki erős",
+      "a tanulás fölösleges",
+      "a gazdagság boldoggá tesz"
+     ],
+     "answer": 0,
+     "explanation": "Lázár Ervin meséiben az elfogadás és a barátság a legfontosabb."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r78",
+   "pack": 16,
+   "title": "Móra Ferenc, a mesék és mondák írója",
+   "summary": "Móra Ferenc a gyerekek kedvelt írója, aki mesét, verset, történeteket és ifjúsági regényt is írt.",
+   "everyday": "Ha olvastad a „Kincskereső kisködmön” című könyvet, vagy tanultad a „Zengő ABC” egy versét, akkor ismered Móra Ferenc munkáit.",
+   "explanation": "Móra Ferenc 1879-ben született Kiskunfélegyházán, és 1934-ben halt meg. Író, költő, újságíró és múzeumigazgató volt. Híres művei: a „Zengő ABC” és „A cinege cipője” (versek gyerekeknek), a „Kincskereső kisködmön” (ifjúsági regény). A tankönyvben olvashatsz tőle: „Furfangos Támadi”, „Kevély Kereki”, „Bem apó kisdobosa”. Szeretett mesélni, és a népi bölcsességet is beépítette írásaiba.",
+   "example": "A „Kevély Kereki” egy népmese, a „Furfangos Támadi” pedig egy mondaszerű történet, amelyben a beszélő név elárul valamit a hőse tulajdonságáról. Móra Ferenc a magyar népi mesei hagyományt is beépítette.",
+   "didYouKnow": "Móra Ferenc szegedi múzeumigazgató volt, és ő is részt vett régészeti ásatásokon.",
+   "takeaways": [
+    "Móra Ferenc író és költő volt.",
+    "Híres műve: Kincskereső kisködmön, Zengő ABC.",
+    "A tankönyvben Furfangos Támadi, Kevély Kereki és Bem apó kisdobosa szerepel tőle."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r78_q1",
+     "question": "Melyik könyv Móra Ferenc műve?",
+     "options": [
+      "A Pál utcai fiúk",
+      "Kincskereső kisködmön",
+      "Kisfiú meg az oroszlánok",
+      "Pom Pom meséi"
+     ],
+     "answer": 1,
+     "explanation": "A Kincskereső kisködmön Móra Ferenc ifjúsági regénye."
+    },
+    {
+     "id": "hu4_r78_q2",
+     "question": "Melyik NEM Móra Ferenc műve?",
+     "options": [
+      "A Négyszögletű Kerek Erdő",
+      "Zengő ABC",
+      "A cinege cipője",
+      "Kincskereső kisködmön"
+     ],
+     "answer": 0,
+     "explanation": "A Négyszögletű Kerek Erdő Lázár Ervin műve."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r79",
+   "pack": 16,
+   "title": "József Attila: Mama",
+   "summary": "József Attila Mama című versében a költő az édesanyjára emlékezik.",
+   "everyday": "Ha egy régi szag vagy kép eszedbe juttatja valakit, aki már nincs veled, a szíved is megmozdul. A Mama című vers is ilyen emlék.",
+   "explanation": "József Attila 1905-ben született Budapesten, és 1937-ben halt meg. A 20. század egyik legnagyobb magyar költője. A Mama című versben a költő felnőttként emlékezik édesanyjára, aki mosónő volt, és sokat dolgozott. A vers egyszerű szavakkal szól nagy érzésekről: szeretetről és hiányról. Ritmusa nyugodt, szinte olyan, mint egy dal.",
+   "example": "A vers hangulata szomorú, de szeretetteljes. Az édesanyát munka közben látjuk magunk előtt. A költő szavaiból érezzük, mennyire szerette őt. Ilyen módon a vers az emlékezésről szól: arról, hogy a szeretet nem múlik el.",
+   "didYouKnow": "József Attila a Mamát 1934-ben írta, amikor édesanyja már régen nem élt.",
+   "takeaways": [
+    "József Attila a 20. század nagy költője.",
+    "A Mama az édesanyjára való emlékezés verse.",
+    "Egyszerű szavakkal fejez ki nagy érzéseket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r79_q1",
+     "question": "Kiről szól József Attila Mama című verse?",
+     "options": [
+      "a költő édesanyjáról",
+      "egy macskáról",
+      "egy hősi csatáról",
+      "a tavaszról"
+     ],
+     "answer": 0,
+     "explanation": "A Mama a költő édesanyjára emlékezik."
+    },
+    {
+     "id": "hu4_r79_q2",
+     "question": "Milyen a Mama hangulata?",
+     "options": [
+      "szomorú, de szeretetteljes",
+      "harsogóan vidám",
+      "ijesztő",
+      "haragos"
+     ],
+     "answer": 0,
+     "explanation": "A vers a hiányról és a szeretetről szól, ezért hangulata szomorkás és szeretetteljes."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r80",
+   "pack": 16,
+   "title": "Weöres Sándor, a nyelv zenésze",
+   "summary": "Weöres Sándor költő, aki a szavak hangzásával játszva írt verseket gyerekeknek és felnőtteknek.",
+   "everyday": "Ha egy versben a szavak úgy gurulnak, mint a labda, és szinte zenét hallasz, akkor Weöres Sándor versét olvasod.",
+   "explanation": "Weöres Sándor 1913-ban született Szombathelyen, és 1989-ben halt meg. Költő és műfordító volt. Gyerekverseit a ritmus és a hangok játéka jellemzi. Híres versei: a „Bóbita” és a „Ha a világ rigó lenne”. A tankönyvben a „Hold és felhő” című verse szerepel. Verseiben gyakran a természet, a hold, a fa és a csillagok jelennek meg.",
+   "example": "Ha hangosan olvasol egy Weöres-verset, érzed a ritmust, mintha dobolnál. A rímek és a hangismétlések olyanok, mint egy zenemű refrénje. A költő sokszor szavakat talál ki, amelyeknek a hangzása is mond valamit.",
+   "didYouKnow": "Weöres Sándor szívesen játszott a szavakkal: kitalált szavakat és hangutánzó sorokat is írt.",
+   "takeaways": [
+    "Weöres Sándor költő és műfordító.",
+    "Versei ritmusosak, zenések.",
+    "Híres verse a Bóbita és a Hold és felhő."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r80_q1",
+     "question": "Melyik vers Weöres Sándor alkotása?",
+     "options": [
+      "Hold és felhő",
+      "A Tisza",
+      "Mama",
+      "Kőből rakott mese"
+     ],
+     "answer": 0,
+     "explanation": "A Hold és felhő Weöres Sándor verse."
+    },
+    {
+     "id": "hu4_r80_q2",
+     "question": "Mi jellemzi Weöres Sándor gyerekverseit?",
+     "options": [
+      "a ritmus és a hangok játéka",
+      "hosszú, unalmas leírások",
+      "csak a történelem",
+      "szigorú tanítás"
+     ],
+     "answer": 0,
+     "explanation": "Weöres Sándor verseiben a hangok és a ritmus játéka a legfontosabb."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r81",
+   "pack": 17,
+   "title": "Radnóti Miklós versei",
+   "summary": "Radnóti Miklós 20. századi költő, aki a természet és az éjszaka hangulatáról is írt.",
+   "everyday": "Amikor este az ablakon kinézel, és az éjszakai csendet hallgatod, olyan érzések támadnak benned, mint amit Radnóti Miklós versei is kifejeznek.",
+   "explanation": "Radnóti Miklós 1909-ben született Budapesten, és 1944-ben halt meg. Költő és műfordító volt. A tankönyvben két verse szerepel: „A mécsvirág kinyílik” és „Éjszaka”. Verseire jellemző a hangulatos, szép nyelv és a természet közelsége. Az „Éjszaka” refrénes vers, vagyis egy-egy sora ismétlődik, ez adja a vers zeneiségét.",
+   "example": "A refrén olyan, mint egy dal ismétlődő része: segít megjegyezni a verset és megteremti a hangulatot. Ha egy versben egy sor visszatér, akkor refrénről beszélünk. A mécsvirág egy kis növény, amely éjszaka nyílik.",
+   "didYouKnow": "A mécsvirág este nyílik ki, és sárga virágaira éjszakai rovarok szállnak.",
+   "takeaways": [
+    "Radnóti Miklós 20. századi költő volt.",
+    "A tankönyvben A mécsvirág kinyílik és az Éjszaka szerepel.",
+    "A refrén egy versben ismétlődő sor vagy sorok."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r81_q1",
+     "question": "Mit nevezünk refrénnek?",
+     "options": [
+      "a vers címét",
+      "a költő nevét",
+      "a vers utolsó szavát",
+      "a versben ismétlődő sort vagy sorokat"
+     ],
+     "answer": 3,
+     "explanation": "A refrén olyan sor vagy sorcsoport, amely a versben többször ismétlődik."
+    },
+    {
+     "id": "hu4_r81_q2",
+     "question": "Melyik vers Radnóti Miklós alkotása?",
+     "options": [
+      "Hold és felhő",
+      "Mama",
+      "A Tisza",
+      "Éjszaka"
+     ],
+     "answer": 3,
+     "explanation": "Az Éjszaka Radnóti Miklós verse."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r82",
+   "pack": 17,
+   "title": "A népdal és az altatódal",
+   "summary": "A népdal ismeretlen szerző műve, amelyet nemzedékek énekeltek, az altatódal pedig a kisbabák elringatására szól.",
+   "everyday": "Ha a nagymama altatódalt énekel, a kisbaba megnyugszik. Ezek a dalok száz éve ugyanígy hangzanak, mert nemzedékről nemzedékre éneklik őket.",
+   "explanation": "A népdalnak nincs ismert szerzője: a nép alkotta, és szájról szájra terjedt. Szól a szerelemről, a természetről, a munkáról és az életről. A népdalokat Bartók Béla és Kodály Zoltán is gyűjtötte. Az altatódal (bölcsődal) lassú, nyugodt dal, amelyet a kisgyermekek elringatására énekelnek. Hangulata szelíd, dallama nyugodt.",
+   "example": "Az altatódalnak nyugodt a ritmusa, a szavai gyakran ismétlődnek, hogy a gyermek elaludjon. A tankönyvben cigány bölcsődal is szerepel (Leksa Manush). A népdalok gyakran természeti képekkel szólnak: virág, madár, folyó.",
+   "didYouKnow": "Bartók Béla és Kodály Zoltán fonográffal, vagyis a régi hangfelvevő géppel gyűjtötte a népdalokat a falvakban.",
+   "takeaways": [
+    "A népdalnak nincs ismert szerzője.",
+    "Bartók Béla és Kodály Zoltán gyűjtötte a népdalokat.",
+    "Az altatódal a kisgyermekek elringatására szól."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r82_q1",
+     "question": "Mit jelent, hogy a népdalnak nincs ismert szerzője?",
+     "options": [
+      "a szerző nevét elfelejtettük",
+      "a nép alkotta, és szájról szájra terjedt",
+      "a dal angol eredetű",
+      "a dalt gép írta"
+     ],
+     "answer": 1,
+     "explanation": "A népdalokat az emberek énekelték, és így maradtak fenn, szerzőjük nem ismert."
+    },
+    {
+     "id": "hu4_r82_q2",
+     "question": "Milyen az altatódal?",
+     "options": [
+      "gyors és hangos",
+      "lassú, nyugodt, ringató",
+      "harcias",
+      "tánczenei"
+     ],
+     "answer": 1,
+     "explanation": "Az altatódal nyugodt, hogy a kisgyermek könnyebben elaludjon."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r83",
+   "pack": 17,
+   "title": "Nemzeti ünnepünk: március 15.",
+   "summary": "Március 15. az 1848-as forradalom és szabadságharc kezdetének emléknapja.",
+   "everyday": "Március 15-én az iskolákban kokárdát tűznek ki, ünnepi műsort adnak, és a magyarok megemlékeznek a szabadság napjáról.",
+   "explanation": "1848. március 15-én Pesten a fiatalok, a Márciusi Ifjak, Petőfi Sándor és Jókai Mór is köztük voltak, követelték a sajtószabadságot. A tömeg előtt Petőfi elszavalta a Nemzeti dalt. Kinyomtatták a 12 pontot, a követeléseket, a cenzúra engedélye nélkül. Ez volt az első lépés a szabadságharc felé. A nemzeti színű kokárda piros, fehér és zöld.",
+   "example": "A 12 pont követelései között szerepelt a sajtószabadság és a törvény előtti egyenlőség. A Nemzeti dalt is akkor nyomtatták ki engedély nélkül. A kokárda piros-fehér-zöld színe a magyar zászló színeit viseli.",
+   "didYouKnow": "A Nemzeti Múzeum lépcsőjén szavalta el Petőfi a Nemzeti dalt, amelyben a magyarok azt ígérik, hogy többé nem lesznek rabok.",
+   "takeaways": [
+    "Március 15. az 1848-as forradalom napja.",
+    "A Márciusi Ifjak a 12 pontot nyomtatták ki.",
+    "A kokárda piros, fehér és zöld színű."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r83_q1",
+     "question": "Mit szavalt el Petőfi Sándor március 15-én?",
+     "options": [
+      "a Mamát",
+      "A Tiszát",
+      "Az Éjszakát",
+      "a Nemzeti dalt"
+     ],
+     "answer": 3,
+     "explanation": "Petőfi Sándor a Nemzeti dalt szavalta el a tömeg előtt."
+    },
+    {
+     "id": "hu4_r83_q2",
+     "question": "Milyen színű a kokárda?",
+     "options": [
+      "piros, fehér, zöld",
+      "kék, sárga, fehér",
+      "piros, kék, fehér",
+      "zöld, narancs, fekete"
+     ],
+     "answer": 0,
+     "explanation": "A nemzeti színek a piros, fehér és zöld, ezeket viseli a kokárda is."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r84",
+   "pack": 17,
+   "title": "Húsvét",
+   "summary": "A húsvét a tavasz és az újjászületés ünnepe, a keresztények szerint Jézus feltámadásáé.",
+   "everyday": "Húsvétkor a gyerekek hímes tojást keresnek, a fiúk locsolkodnak, és a család együtt ünnepel. Ezek a szokások ma is élnek.",
+   "explanation": "A húsvét a keresztény vallásban Jézus feltámadásának ünnepe. A húsvétvasárnap a tavaszi napéjegyenlőség utáni első holdtölte utáni vasárnap, ezért évente más napra esik. A népszokások közé tartozik a hímes tojás festése, a locsolkodás húsvéthétfőn és a sonka, a kalács és a tojás evése. A tojás az új élet jelképe. A nagyhét a húsvét előtti hét.",
+   "example": "A hímes tojás díszítése sokféle lehet: festett, karcolt vagy viaszolt. A locsolóvers is népszokás: a gyerekek rövid verset mondanak, és a megöntözött lányok vagy asszonyok megvendégelik őket. A víz a megújulás jelképe, és a nyuszi is a tavaszhoz kapcsolódik.",
+   "didYouKnow": "A húsvéti tojás díszítése már évszázadok óta népművészet: a magyar tojásokat a vidéktől függően másképp díszítették.",
+   "takeaways": [
+    "A húsvét Jézus feltámadásának ünnepe.",
+    "Szokásai: hímes tojás, locsolkodás.",
+    "A tojás az új élet jelképe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r84_q1",
+     "question": "Mi az új élet jelképe húsvétkor?",
+     "options": [
+      "a kard",
+      "a tojás",
+      "a gyertya",
+      "a harang"
+     ],
+     "answer": 1,
+     "explanation": "A tojás az új élet kezdetét jelképezi."
+    },
+    {
+     "id": "hu4_r84_q2",
+     "question": "Mikor locsolkodnak a legtöbbször?",
+     "options": [
+      "karácsonykor",
+      "szilveszterkor",
+      "anyák napján",
+      "húsvéthétfőn"
+     ],
+     "answer": 3,
+     "explanation": "A locsolkodás a húsvéthétfői hagyomány."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r85",
+   "pack": 17,
+   "title": "Anyák napja",
+   "summary": "Anyák napján köszöntjük az édesanyákat és a nagymamákat.",
+   "everyday": "Május elején sok gyerek verset mond, és virággal köszönti az édesanyját. Ez a nap arról szól, hogy megköszönjük a gondoskodást.",
+   "explanation": "Magyarországon az anyák napját május első vasárnapján tartjuk. Nálunk először 1925-ben ünnepelték meg. A gyerekek köszöntőket mondanak, verseket tanulnak, és ajándékot készítenek: virágot, rajzot, kézműves tárgyat. Az ünnep arra tanít, hogy becsüljük meg a családunkat, és mondjunk köszönetet azoknak, akik szeretnek minket.",
+   "example": "Egy anyák napi köszöntő rövid vers vagy szöveg lehet: megköszönjük az édesanyának, hogy gondoskodik, szeret és segít. Egy saját rajz vagy egy szál virág is sokat jelent. Ha nincs édesanyánk, a nagymamát vagy az otthoni gondoskodót is köszönthetjük.",
+   "didYouKnow": "Az anyák napját a világ sok országában ünneplik, de nem mindenhol ugyanazon a napon.",
+   "takeaways": [
+    "Az anyák napja május első vasárnapja.",
+    "Köszöntőt mondunk, virágot és ajándékot adunk.",
+    "Megköszönjük a gondoskodást."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r85_q1",
+     "question": "Mikor van Magyarországon az anyák napja?",
+     "options": [
+      "május első vasárnapján",
+      "december 6-án",
+      "március 15-én",
+      "húsvéthétfőn"
+     ],
+     "answer": 0,
+     "explanation": "Nálunk az anyák napját május első vasárnapján tartjuk."
+    },
+    {
+     "id": "hu4_r85_q2",
+     "question": "Mivel köszönthetjük az édesanyánkat?",
+     "options": [
+      "hangos zenével az éjszaka közepén",
+      "semmivel, mert nem fontos",
+      "csak ruhával",
+      "verssel, virággal, saját készítésű ajándékkal"
+     ],
+     "answer": 3,
+     "explanation": "Az anyák napi köszöntés legszebb formái a vers, a virág és a saját készítésű ajándék."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r86",
+   "pack": 18,
+   "title": "Olvasási módok",
+   "summary": "Nem minden szöveget olvasunk ugyanúgy: az olvasás célja szerint többféle módot választunk.",
+   "everyday": "Egy menetrendet nem olvasol végig, csak a saját járatodat keresed. Egy regényt viszont az elejétől a végéig, nyugodtan élvezed. Ezek különböző olvasási módok.",
+   "explanation": "Az áttekintő olvasás: a címet, képeket, alcímeket nézzük meg, hogy kiderüljön, miről szól a szöveg. Az átfutó olvasás: gyorsan végigfutjuk a szöveget. A kereső olvasás: egy konkrét adatot keresünk (például egy évszámot). A beleolvasó olvasás: néhány sort elolvasunk, hogy eldöntsük, érdekel-e. A részletes olvasás: alaposan, szinte szóról szóra elolvassuk, hogy mindent megértsünk.",
+   "example": "Ha egy könyv tartalomjegyzékét nézed, hogy megtudd, miről szól, áttekintő olvasást végzel. Ha a könyvben megkeresed, mikor született Széchenyi István, kereső olvasás. A házi feladat szövegét részletesen olvasod.",
+   "didYouKnow": "A gyors olvasók percenként több száz szót is el tudnak olvasni, de a megértés fontosabb, mint a sebesség.",
+   "takeaways": [
+    "Az olvasás célja dönti el az olvasási módot.",
+    "Fajták: áttekintő, átfutó, kereső, beleolvasó, részletes.",
+    "A megértés fontosabb a gyorsaságnál."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r86_q1",
+     "question": "Melyik olvasási módot használod, ha egy évszámot keresel a szövegben?",
+     "options": [
+      "a részletes olvasást",
+      "a kereső olvasást",
+      "a beleolvasó olvasást",
+      "az áttekintő olvasást"
+     ],
+     "answer": 1,
+     "explanation": "Ha egy konkrét adatot keresünk, a kereső olvasást használjuk."
+    },
+    {
+     "id": "hu4_r86_q2",
+     "question": "Mikor alkalmazzuk a részletes olvasást?",
+     "options": [
+      "amikor csak a címet nézzük",
+      "amikor egy adatot keresünk",
+      "amikor mindent pontosan meg akarunk érteni",
+      "amikor kihagyjuk a szöveget"
+     ],
+     "answer": 2,
+     "explanation": "A részletes olvasásnál alaposan, szóról szóra olvasunk, hogy mindent megértsünk."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r87",
+   "pack": 18,
+   "title": "A könyv adatai és a fülszöveg",
+   "summary": "Egy könyv borítóján és belső lapjain megtaláljuk a szerző, a cím és a kiadó adatait, a fülszöveg pedig röviden elmondja, miről szól.",
+   "everyday": "A könyvesboltban azt nézed meg, ki írta a könyvet, mi a címe, és mit mond a hátoldalán a rövid szöveg. Ebből döntöd el, hogy érdekel-e.",
+   "explanation": "A könyv adatai: a szerző a könyv írója, a cím a könyv neve, a kiadó az a cég, amely a könyvet kiadja. A borítón, a címoldalon és a belső lapokon is szerepelnek. A fülszöveg rövid leírás a könyv hátoldalán vagy a hajtókán: kedvet csinál az olvasáshoz, de nem árulja el a végét. A tartalomjegyzék a fejezetek sorrendjét mutatja, az illusztráció pedig a könyv képeit jelenti.",
+   "example": "A „Kincskereső kisködmön” szerzője Móra Ferenc, a cím Kincskereső kisködmön, a fülszöveg elmondja röviden, miről szól a könyv. A tartalomjegyzékből megnézheted, hol találod az egyes fejezeteket.",
+   "didYouKnow": "A könyvet régen kézzel másolták, a nyomtatás a 15. században terjedt el Európában Gutenberg találmánya nyomán.",
+   "takeaways": [
+    "Szerző: a könyv írója. Kiadó: aki kiadja a könyvet.",
+    "A fülszöveg röviden bemutatja a könyvet.",
+    "A tartalomjegyzék a fejezetek sorrendjét mutatja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r87_q1",
+     "question": "Mi a fülszöveg?",
+     "options": [
+      "a könyv utolsó fejezete",
+      "a szerző neve",
+      "rövid ismertető a könyv tartalmáról",
+      "a könyv képei"
+     ],
+     "answer": 2,
+     "explanation": "A fülszöveg röviden bemutatja a könyvet, hogy kedvet csináljon az olvasáshoz."
+    },
+    {
+     "id": "hu4_r87_q2",
+     "question": "Mit mutat a tartalomjegyzék?",
+     "options": [
+      "a könyv árát",
+      "a szerző életrajzát",
+      "a kiadó nevét",
+      "a fejezeteket és az oldalszámokat"
+     ],
+     "answer": 3,
+     "explanation": "A tartalomjegyzék a fejezetek címét és helyét adja meg."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r88",
+   "pack": 18,
+   "title": "Mese, monda, vers: miben különböznek?",
+   "summary": "A mese kitalált, a monda valós elemeket is tartalmaz, a vers pedig rövid sorokban, ritmussal szól.",
+   "everyday": "A „Süsü, a sárkány” kitalált történet, a csodaszarvas mondája a magyarok eredetéről szól, a „Hold és felhő” pedig egy vers.",
+   "explanation": "A mese kitalált történet, a mesehősök varázsolnak, és általában jó a vége. A monda valódi történelmi személyekről és eseményekről szól, de mesés elemek is vannak benne (például a csodaszarvas). A vers rövid sorokba rendezett, gyakran rímes szöveg, amelynek ritmusa és hangulata van. A prózai szöveg sorokba tördelés nélkül folyamatosan olvasható.",
+   "example": "Mese: „Egyszer volt, hol nem volt…”. Monda: Anonymus és a vérszerződés története a honfoglalásról. Vers: Petőfi Sándor: A Tisza. A mese elején nincs konkrét hely és idő, a mondában viszont igen.",
+   "didYouKnow": "A „Egyszer volt, hol nem volt” kezdőformula azért népszerű, mert jelzi: a mese kitalált, nem történt meg valóban.",
+   "takeaways": [
+    "A mese kitalált, mesei alakokkal.",
+    "A monda valós és mesei elemeket is tartalmaz.",
+    "A vers ritmusos, sorokba tördelt szöveg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r88_q1",
+     "question": "Melyikre jellemző, hogy valós történelmi személyekről is szól?",
+     "options": [
+      "a mesére",
+      "a találós kérdésre",
+      "a mondára",
+      "a mondókára"
+     ],
+     "answer": 2,
+     "explanation": "A monda valós történelmi alakokról és eseményekről szól, de mesés elemek is vannak benne."
+    },
+    {
+     "id": "hu4_r88_q2",
+     "question": "Mi a mese kezdőformulája?",
+     "options": [
+      "Tegnap délután…",
+      "Ma reggel…",
+      "Egyszer volt, hol nem volt…",
+      "A hír szerint…"
+     ],
+     "answer": 2,
+     "explanation": "A mesék jellegzetes kezdete az „Egyszer volt, hol nem volt”."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r89",
+   "pack": 18,
+   "title": "Erdély írói: Kányádi Sándor és Wass Albert",
+   "summary": "Erdély a magyar irodalom fontos tája, és sok híres magyar író és költő itt született.",
+   "everyday": "Erdély a mai Románia területén van, de ott régóta élnek magyar közösségek is, főleg a Székelyföldön. A hegyek, erdők és falvak sok költőt és írót megihlettek.",
+   "explanation": "Kányádi Sándor 1929-ben született Nagygalambfalván, Erdélyben, és 2018-ban halt meg. Költő és műfordító, gyermekverseket is írt. Híres verse például a „Valaki jár a fák hegyén”. Wass Albert 1908-ban született Erdélyben, író volt. Az „Adjátok vissza a hegyeimet!” című műve a szülőföld szeretetéről szól. A tankönyvben Kányádi Sándor „Ballada” című költeményét és Wass Albert egy részletét olvashatjuk.",
+   "example": "Erdély magyar vidékei: Székelyföld, Kalotaszeg, Mezőség. Az itteni írók műveiben gyakran jelenik meg a szülőföld, a hegyek és a népi hagyományok szeretete. A szülőföldhöz való kötődés az irodalom egyik legfontosabb témája.",
+   "didYouKnow": "A Székelyföldön ma is sok falu őrzi a régi népszokásokat, a népi építészetet, a népviseletet.",
+   "takeaways": [
+    "Erdély a magyar irodalom fontos tája.",
+    "Kányádi Sándor költő, műfordító volt.",
+    "Wass Albert író volt, műve az Adjátok vissza a hegyeimet!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r89_q1",
+     "question": "Melyik költő született Erdélyben?",
+     "options": [
+      "József Attila",
+      "Weöres Sándor",
+      "Radnóti Miklós",
+      "Kányádi Sándor"
+     ],
+     "answer": 3,
+     "explanation": "Kányádi Sándor Erdélyben született, Nagygalambfalván."
+    },
+    {
+     "id": "hu4_r89_q2",
+     "question": "Melyik mű szól a szülőföld szeretetéről?",
+     "options": [
+      "Süsü, a sárkány",
+      "Zengő ABC",
+      "Adjátok vissza a hegyeimet!",
+      "A Négyszögletű Kerek Erdő"
+     ],
+     "answer": 2,
+     "explanation": "Wass Albert műve a szülőföld szeretetéről szól."
+    }
+   ]
+  },
+  {
+   "id": "hu4_r90",
+   "pack": 18,
+   "title": "Év végi ismétlés: irodalom",
+   "summary": "Az év végén átnézzük a legfontosabb irodalmi fogalmakat és szerzőket.",
+   "everyday": "Mielőtt a nyári szünet elkezdődik, érdemes még egyszer felidézni a tanév olvasmányait, versét, meséit és mondáit, kedvenceidet és azt, miért szeretted őket.",
+   "explanation": "Műfajok: mese (kitalált), monda (valós és mesés elemek), vers (rímes, ritmusos), ismeretterjesztő szöveg (tényeket közöl). Verselemek: verssor, versszak, rím, ritmus, refrén. Költői képek: hasonlat, megszemélyesítés. Szerzők: Móra Ferenc, Petőfi Sándor, József Attila, Weöres Sándor, Csukás István, Lázár Ervin. Ünnepek: március 15., húsvét, anyák napja. Olvasási módok: áttekintő, átfutó, kereső, beleolvasó, részletes.",
+   "example": "„Kincskereső kisködmön” – Móra Ferenc, ifjúsági regény. „A Tisza” – Petőfi Sándor, vers. „Süsü, a sárkány” – Csukás István, mese. „A vérszerződés” – monda. Ezek példák a műfajokra és a szerzőkre.",
+   "didYouKnow": "A magyar irodalom évszázadokon át gazdagodott, és ma is születnek új versek és mesék.",
+   "takeaways": [
+    "A mese kitalált, a monda valós elemeket is tartalmaz.",
+    "Verselemek: verssor, versszak, rím, ritmus.",
+    "A költői képek a hasonlat és a megszemélyesítés."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "hu4_r90_q1",
+     "question": "Melyik műfaj tartalmaz valós történelmi elemeket is?",
+     "options": [
+      "a mese",
+      "a monda",
+      "a mondóka",
+      "a találós kérdés"
+     ],
+     "answer": 1,
+     "explanation": "A monda valós történelmi elemeket is tartalmaz."
+    },
+    {
+     "id": "hu4_r90_q2",
+     "question": "Hogyan nevezzük a vers egy egységét, amely több sorból áll?",
+     "options": [
+      "versszak",
+      "verssor",
+      "cím",
+      "szerző"
+     ],
+     "answer": 0,
+     "explanation": "A versszak a vers több sorból álló egysége."
+    }
+   ]
+  }
+ ]
+}

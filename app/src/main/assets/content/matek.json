@@ -1,0 +1,3779 @@
+{
+ "category": "MATH_LOGIC",
+ "cards": [
+  {
+   "id": "ma4_b01",
+   "pack": 0,
+   "title": "Számok ezerig – ismétlés",
+   "summary": "Mielőtt továbblépünk a tízezres számkörbe, felfrissítjük, hogyan épülnek fel a számok ezerig.",
+   "everyday": "A boltban egy társasjáték 785 forintba kerül. Ebben a számban 7 százas, 8 tízes és 5 egyes rejtőzik: 7 darab százforintos, 8 darab tízforintos és 5 darab egyforintos érmével pontosan ki lehetne fizetni.",
+   "explanation": "A háromjegyű számok százasokból, tízesekből és egyesekből épülnek fel. 10 egyes = 1 tízes, 10 tízes = 1 százas, 10 százas = 1 ezres. Két szám közül az a nagyobb, amelyikben több a százas; ha a százasok száma egyenlő, a tízeseket, végül az egyeseket hasonlítjuk össze. A számegyenesen a nagyobb szám mindig a kisebbtől jobbra található.",
+   "example": "Melyik a nagyobb: 594 vagy 549? Mindkettőben 5 százas van. A tízesek: 9 és 4. Mivel 9 tízes több, mint 4 tízes, ezért 594 > 549. A 600-hoz közelebb az 594 van, mert csak 6 hiányzik belőle a 600-ig.",
+   "didYouKnow": "A számok írására használt jeleket, a 0, 1, 2 … 9 számjegyeket arab számjegyeknek hívjuk, pedig Indiából származnak, és arab kereskedők közvetítésével jutottak el Európába.",
+   "takeaways": [
+    "10 egyes = 1 tízes, 10 tízes = 1 százas, 10 százas = 1 ezres.",
+    "Számok összehasonlításánál a legnagyobb helyi értékkel kezdjük.",
+    "A számegyenesen jobbra haladva nőnek a számok."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b01_q1",
+     "question": "Hány tízes van a 785 számban a százasokon kívül?",
+     "options": [
+      "7",
+      "8",
+      "5",
+      "78"
+     ],
+     "answer": 1,
+     "explanation": "A 785 = 7 százas + 8 tízes + 5 egyes. A tízesek helyén a 8 áll."
+    },
+    {
+     "id": "ma4_b01_q2",
+     "question": "Melyik reláció igaz?",
+     "options": [
+      "549 > 594",
+      "594 < 549",
+      "594 > 549",
+      "594 = 549"
+     ],
+     "answer": 2,
+     "explanation": "Mindkét számban 5 százas van, de az 594-ben 9 tízes, az 549-ben csak 4, ezért az 594 a nagyobb."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b02",
+   "pack": 0,
+   "title": "Az összeadás és a kivonás",
+   "summary": "Az összeadás és a kivonás szorosan összetartozik: az egyik a másik ellenőrzésére is jó.",
+   "everyday": "Panni gyűjteményében 245 matrica van, a születésnapjára kap még 130-at. Hány lesz összesen? És ha utána 75-öt elcserél, mennyi marad? Ezek a mindennapi kérdések mind összeadással és kivonással oldhatók meg.",
+   "explanation": "Az összeadásban a számok neve: tag + tag = összeg. A tagok felcserélhetők és csoportosíthatók, az összeg nem változik. A kivonásban: kisebbítendő − kivonandó = különbség. A kivonás az összeadás ellentéte, ezért a kivonást összeadással ellenőrizhetjük: különbség + kivonandó = kisebbítendő.",
+   "example": "245 + 130 = 375, mert 2 százas + 1 százas = 3 százas, 4 tízes + 3 tízes = 7 tízes, és marad az 5 egyes. Utána 375 − 75 = 300. Ellenőrzés összeadással: 300 + 75 = 375. Stimmel!",
+   "didYouKnow": "Ügyes trükk a csoportosítás: 37 + 48 + 63 helyett számold így: (37 + 63) + 48 = 100 + 48 = 148. A kerek százas sokkal könnyebben megy fejben.",
+   "takeaways": [
+    "Tag + tag = összeg; kisebbítendő − kivonandó = különbség.",
+    "Az összeadásban a tagok felcserélhetők és csoportosíthatók.",
+    "A kivonást összeadással ellenőrizzük."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b02_q1",
+     "question": "Hogyan nevezzük a kivonás eredményét?",
+     "options": [
+      "összeg",
+      "különbség",
+      "szorzat",
+      "hányados"
+     ],
+     "answer": 1,
+     "explanation": "Kisebbítendő − kivonandó = különbség. Az összeg az összeadás eredménye."
+    },
+    {
+     "id": "ma4_b02_q2",
+     "question": "Melyik művelettel ellenőrizheted, hogy 520 − 180 = 340 helyes?",
+     "options": [
+      "520 + 180 = 700",
+      "340 + 180 = 520",
+      "340 − 180 = 160",
+      "520 + 340 = 860"
+     ],
+     "answer": 1,
+     "explanation": "A különbséghez hozzáadjuk a kivonandót: 340 + 180 = 520, ez éppen a kisebbítendő, tehát jó volt a kivonás."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b03",
+   "pack": 0,
+   "title": "A szorzás és az osztás",
+   "summary": "A szorzás egyenlő tagok gyors összeadása, az osztás pedig egyenlő részekre bontás vagy bennfoglalás.",
+   "everyday": "Egy dobozban 6 tojás van. Ha 4 dobozt veszel, nem kell hatszor egymás után összeadni: 4 · 6 = 24 tojásod lesz. Ha pedig 24 szem cukrot igazságosan osztotok el négyen, mindenki 24 : 4 = 6 szemet kap.",
+   "explanation": "A szorzásban: tényező · tényező = szorzat. A tényezők felcserélhetők. Az osztásban: osztandó : osztó = hányados. Kétféle osztás van: az egyenlő részekre osztás (24 cukor 4 gyereknek, mennyi jut egynek?) és a bennfoglalás (24 cukor, 6-osával csomagolva, hány csomag lesz?). Ha az osztás nem végződik pontosan, maradék keletkezik, ami mindig kisebb az osztónál.",
+   "example": "29 : 4 = ? A 4-es szorzótáblában a 28 van a legközelebb a 29-hez, mert 7 · 4 = 28. Tehát 29 : 4 = 7, és a maradék 1. Ellenőrzés: 7 · 4 + 1 = 29.",
+   "didYouKnow": "Bármely szám nullával szorozva nullát ad, de nullával osztani nem lehet. Hiszen hogyan osztanál szét 5 almát nulla gyerek között?",
+   "takeaways": [
+    "Tényező · tényező = szorzat; osztandó : osztó = hányados.",
+    "A szorzást és az osztást egymással ellenőrizhetjük.",
+    "A maradék mindig kisebb, mint az osztó."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b03_q1",
+     "question": "Hogyan nevezzük az osztás eredményét?",
+     "options": [
+      "hányados",
+      "szorzat",
+      "különbség",
+      "tényező"
+     ],
+     "answer": 0,
+     "explanation": "Osztandó : osztó = hányados. A szorzat a szorzás eredménye."
+    },
+    {
+     "id": "ma4_b03_q2",
+     "question": "30 szem szőlőt 4 gyerek között egyenlően osztunk el. Mennyit kap egy gyerek, és mennyi marad?",
+     "options": [
+      "8-at kap, 2 marad",
+      "7-et kap, nem marad semmi",
+      "6-ot kap, 6 marad",
+      "7-et kap, 2 marad"
+     ],
+     "answer": 3,
+     "explanation": "7 · 4 = 28, és 30 − 28 = 2. Tehát mindenki 7 szemet kap, 2 szem marad. A 6 maradék nem lehet jó, mert a maradék kisebb az osztónál."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b04",
+   "pack": 0,
+   "title": "Törtek: az egész egyenlő részei",
+   "summary": "Ha egy egészet egyenlő részekre osztunk, az egyes részeket törtekkel nevezzük meg.",
+   "everyday": "Egy pizzát négy egyforma szeletre vágtok. Egy szelet a pizza negyede. Ha nyolc szeletre vágnátok, egy szelet csak a nyolcada lenne, vagyis kisebb.",
+   "explanation": "A törtek az egész egyenlő részeit jelölik. Ha 2 egyenlő részre osztunk, az egy rész a fél (1/2), ha 3-ra, akkor harmad (1/3), ha 4-re, negyed (1/4), ha 8-ra, nyolcad (1/8). A tört alsó száma, a nevező azt mutatja, hány egyenlő részre osztottuk az egészet. Minél több részre osztunk, annál kisebb lesz egy rész. A részeknek mindig egyenlőnek kell lenniük!",
+   "example": "Melyik a nagyobb: egy tábla csoki harmada vagy hatoda? A harmadnál 3 részre, a hatodnál 6 részre osztjuk ugyanazt a csokit. A hatod darabok kisebbek, ezért a harmad a nagyobb. Két hatod pont annyi, mint egy harmad.",
+   "didYouKnow": "A törtvonal fölött álló szám a számláló: azt mutatja, hány részt vettünk el. A 3/4 azt jelenti, hogy négy egyenlő részből hármat veszünk, például egy pizza négy szeletéből hármat.",
+   "takeaways": [
+    "A tört az egész egyenlő részeit jelöli.",
+    "Minél több részre osztunk, annál kisebb egy rész.",
+    "Két negyed annyi, mint egy fél."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b04_q1",
+     "question": "Hány egyenlő részre kell osztani az egészet, hogy egy rész a nyolcada legyen?",
+     "options": [
+      "8",
+      "4",
+      "6",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "A nyolcad azt jelenti, hogy az egészet 8 egyenlő részre osztottuk, és ebből egy részt nézünk."
+    },
+    {
+     "id": "ma4_b04_q2",
+     "question": "Melyik a legnagyobb ugyanabból a tortából?",
+     "options": [
+      "a harmada",
+      "a negyede",
+      "a nyolcada",
+      "a fele"
+     ],
+     "answer": 3,
+     "explanation": "A fele a legnagyobb, mert csak 2 részre osztottuk. Minél több részre osztunk, annál kisebb egy rész."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b05",
+   "pack": 0,
+   "title": "Törtrészek a mértékegységekben",
+   "summary": "A fél liter, a negyed kiló vagy a fél méter kisebb mértékegységekkel pontosan kifejezhető.",
+   "everyday": "A receptben ez áll: fél liter tej és negyed kiló liszt. De a mérőpoháron deciliterek vannak, a konyhai mérleg pedig dekagrammokat mutat. Mennyit kell kimérni?",
+   "explanation": "1 liter = 10 deciliter, ezért fél liter = 5 dl, és negyed liter = 25 cl. 1 kg = 100 dkg, így fél kilogramm = 50 dkg, negyed kilogramm = 25 dkg. 1 méter = 10 dm = 100 cm, tehát fél méter = 50 cm, negyed méter = 25 cm. Mindig azt kérdezzük: hány kisebb egység van az egészben, és annak mennyi a fele vagy a negyede?",
+   "example": "Mennyi a negyed kilogramm dekagrammban? 1 kg = 100 dkg. Ennek negyede: 100 : 4 = 25. Vagyis negyed kiló liszt = 25 dkg. Fél liter tej pedig 10 dl fele, azaz 5 dl.",
+   "didYouKnow": "A boltban kapható kis üveg ásványvíz gyakran fél literes, vagyis 5 deciliteres. A nagy palack 1,5 literes, ami 15 dl.",
+   "takeaways": [
+    "Fél liter = 5 dl; fél kilogramm = 50 dkg; fél méter = 50 cm.",
+    "Negyed kilogramm = 25 dkg; negyed méter = 25 cm.",
+    "A törtrészt az egészben lévő kisebb egységekből számoljuk ki."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b05_q1",
+     "question": "Hány deciliter a fél liter?",
+     "options": [
+      "5 dl",
+      "2 dl",
+      "50 dl",
+      "10 dl"
+     ],
+     "answer": 0,
+     "explanation": "1 liter = 10 dl, ennek fele 5 dl."
+    },
+    {
+     "id": "ma4_b05_q2",
+     "question": "A sütihez negyed kilogramm cukor kell. Mennyit mérj ki dekagrammban?",
+     "options": [
+      "4 dkg",
+      "40 dkg",
+      "50 dkg",
+      "25 dkg"
+     ],
+     "answer": 3,
+     "explanation": "1 kg = 100 dkg, és 100 : 4 = 25. Az 50 dkg a fél kilogramm lenne."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b06",
+   "pack": 0,
+   "title": "Nézetek, alaprajz, nagyítás és kicsinyítés",
+   "summary": "Egy építményt különböző irányokból nézve mást látunk, a térkép és a makett pedig kicsinyített mása a valóságnak.",
+   "everyday": "Ha egy kockaépítményt felülről nézel, csak a teteje látszik, mintha madár lennél. Ha szemből nézed, a homlokzatot látod, oldalról pedig egészen más formát. A lakások tervrajza is felülnézetből készül: ez az alaprajz.",
+   "explanation": "A nézet azt mutatja meg, mit látunk egy testből egy adott irányból: elölnézet, oldalnézet, felülnézet. Az alaprajz a felülnézet, amelybe beírhatjuk, hány kocka áll egymáson az egyes helyeken. Nagyításnál és kicsinyítésnél az alak nem változik, csak a mérete: minden hossz ugyanannyiszor lesz nagyobb vagy kisebb. Ha csak az egyik irányban nyújtjuk meg, az már torzítás, nem nagyítás.",
+   "example": "Egy 2 cm hosszú és 1 cm széles téglalapot kétszeresére nagyítunk. Minden oldalát kétszerezzük: 4 cm hosszú és 2 cm széles lesz. Ha csak a hosszát duplázzuk meg (4 cm és 1 cm), az nyújtás, mert az alakja megváltozott.",
+   "didYouKnow": "A játékautók és vonatmodellek a valódi járművek kicsinyített másai. Egy 1:43 arányú kisautó minden mérete 43-szor kisebb, mint az igazié.",
+   "takeaways": [
+    "Felülnézet, elölnézet, oldalnézet: más irányból más látszik.",
+    "Az alaprajz felülnézeti rajz.",
+    "Nagyításnál minden hossz ugyanannyiszor nő, az alak nem változik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b06_q1",
+     "question": "Hogyan nevezzük a felülről látott képet, amelyre a lakások tervrajza is készül?",
+     "options": [
+      "alaprajz",
+      "oldalnézet",
+      "elölnézet",
+      "árnyékkép"
+     ],
+     "answer": 0,
+     "explanation": "Az alaprajz a felülnézeti rajz. Ezt használják a lakások és házak tervezésénél."
+    },
+    {
+     "id": "ma4_b06_q2",
+     "question": "Egy 3 cm-es és 2 cm-es oldalú téglalapot kétszeresére nagyítunk. Mekkorák lesznek az oldalai?",
+     "options": [
+      "6 cm és 2 cm",
+      "5 cm és 4 cm",
+      "3 cm és 4 cm",
+      "6 cm és 4 cm"
+     ],
+     "answer": 3,
+     "explanation": "Nagyításnál minden oldal ugyanannyiszor nő: 3 · 2 = 6 cm és 2 · 2 = 4 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b07",
+   "pack": 0,
+   "title": "Mennyi a tízezer?",
+   "summary": "Ebben a félévben a számkör tízezerig bővül; a tízezer tíz darab ezresből áll.",
+   "everyday": "Egy nagy sportcsarnokban körülbelül 10 000 néző fér el. Ha egy iskolában 1000 gyerek tanul, akkor tíz ilyen iskola diákjai töltenék meg a csarnokot.",
+   "explanation": "10 ezres = 1 tízezres, vagyis 10 000. A négyjegyű számokat ezresekből, százasokból, tízesekből és egyesekből építjük fel, például 4527 = 4 ezres + 5 százas + 2 tízes + 7 egyes. A négyjegyű számokat egybeírjuk (4527), az ötjegyűeket hármas csoportokra tagoljuk (10 000). Betűvel kétezerig egybeírjuk a számot, kétezer fölött az ezres után kötőjelet teszünk: négyezer-ötszázhuszonhét.",
+   "example": "Olvassuk ki és írjuk le betűvel: 3608. Ebben 3 ezres, 6 százas, 0 tízes és 8 egyes van. Betűvel: háromezer-hatszáznyolc. A 0 jelzi, hogy a tízesek helye üres, de nem hagyhatjuk ki, különben 368 lenne belőle.",
+   "didYouKnow": "A pénzünk is mutatja a számkört: a legnagyobb forintbankjegy a húszezres, a tízezres bankjegy pedig pontosan tíz darab ezresnek felel meg.",
+   "takeaways": [
+    "10 ezres = 1 tízezres = 10 000.",
+    "A négyjegyű számot egybeírjuk, az ötjegyűt tagoljuk.",
+    "Kétezer fölött kötőjel kerül az ezres után: háromezer-hatszáznyolc."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b07_q1",
+     "question": "Hány ezresből áll a tízezer?",
+     "options": [
+      "100",
+      "1000",
+      "10",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "10 · 1000 = 10 000, tehát a tízezer tíz darab ezresből áll."
+    },
+    {
+     "id": "ma4_b07_q2",
+     "question": "Hogyan írjuk le helyesen betűvel a 3608-at?",
+     "options": [
+      "háromezerhatszáznyolc",
+      "három-ezer-hatszáz-nyolc",
+      "háromezer-hatszáznyolc",
+      "háromezer-hatszáz-nyolc"
+     ],
+     "answer": 2,
+     "explanation": "Kétezer fölött az ezres után kötőjelet teszünk, a többit egybeírjuk: háromezer-hatszáznyolc."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b08",
+   "pack": 0,
+   "title": "Számszomszédok a számegyenesen",
+   "summary": "Minden számnak vannak szomszédai: egyes, tízes, százas és ezres szomszédok is.",
+   "everyday": "Az utcátokban a házszámok sorban követik egymást. A 47-es ház szomszédja a 46-os és a 48-as. A számegyenesen is ugyanígy van, csak ott sokkal nagyobb ugrásokat is tehetünk.",
+   "explanation": "Egy szám egyes szomszédai eggyel kisebb és eggyel nagyobb számok. A tízes szomszédok a legközelebbi kerek tízesek alatta és fölötte, a százas szomszédok a legközelebbi kerek százasok, az ezres szomszédok a legközelebbi kerek ezresek. Ha a szám maga is kerek, például 3500, akkor a százas szomszédai 3400 és 3600.",
+   "example": "Nézzük a 4527-et! Egyes szomszédai: 4526 és 4528. Tízes szomszédai: 4520 és 4530. Százas szomszédai: 4500 és 4600. Ezres szomszédai: 4000 és 5000.",
+   "didYouKnow": "A számegyenest bármilyen beosztással megrajzolhatjuk. Ha egy lépés 1000-et ér, akkor tíz lépéssel már 10 000-ig jutunk el.",
+   "takeaways": [
+    "Egyes szomszédok: eggyel kisebb és nagyobb szám.",
+    "Tízes, százas, ezres szomszédok: a legközelebbi kerek számok alatta és fölötte."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b08_q1",
+     "question": "Melyek a 4527 százas szomszédai?",
+     "options": [
+      "4500 és 4600",
+      "4520 és 4530",
+      "4000 és 5000",
+      "4526 és 4528"
+     ],
+     "answer": 0,
+     "explanation": "A 4527 a 4500 és a 4600 kerek százasok között van, ezek a százas szomszédai."
+    },
+    {
+     "id": "ma4_b08_q2",
+     "question": "Melyik szám ezres szomszédai a 7000 és a 8000?",
+     "options": [
+      "6950",
+      "8100",
+      "7350",
+      "6999"
+     ],
+     "answer": 2,
+     "explanation": "A 7350 a 7000 és a 8000 között van. A 6950 és a 6999 a 6000 és 7000 között, a 8100 a 8000 és 9000 között található."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b09",
+   "pack": 0,
+   "title": "Kerekítés tízesre, százasra, ezresre",
+   "summary": "Kerekítéskor a számot a hozzá legközelebbi kerek számmal helyettesítjük.",
+   "everyday": "Ha valaki megkérdezi, hányan voltak a koncerten, nem mondod, hogy 2483 ember, hanem azt, hogy körülbelül 2500. Ilyenkor kerekítettél, mert a pontos szám helyett egy könnyen megjegyezhető, közeli számot használtál.",
+   "explanation": "Megnézzük, melyik szomszédhoz van közelebb a szám. Tízesre kerekítéskor az egyesek döntenek: 0, 1, 2, 3, 4 esetén lefelé, 5, 6, 7, 8, 9 esetén felfelé kerekítünk. Százasra kerekítéskor a tízesek, ezresre kerekítéskor a százasok helyén álló számjegy dönt ugyanígy. Ha pont középen van a szám (például 45), megállapodás szerint felfelé kerekítünk.",
+   "example": "Kerekítsük a 2483-at! Tízesre: az egyes 3, ezért lefelé, 2480. Százasra: a tízes 8, ezért felfelé, 2500. Ezresre: a százas 4, ezért lefelé, 2000. A ≈ jel azt jelenti: körülbelül egyenlő. Például 2483 ≈ 2500.",
+   "didYouKnow": "A boltban gyakran látsz 999 vagy 1990 forintos árakat. Kerekítve ezek 1000 és 2000 forint, de a kereskedők azt remélik, hogy a vásárló kisebbnek érzi az árat.",
+   "takeaways": [
+    "A kerekítésnél a kerekítendő hely utáni számjegy dönt.",
+    "0–4: lefelé; 5–9: felfelé.",
+    "A ≈ jel jelentése: körülbelül egyenlő."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b09_q1",
+     "question": "Ha tízesre kerekítünk, és az egyesek helyén 5 áll, merre kerekítünk?",
+     "options": [
+      "felfelé",
+      "lefelé",
+      "sehova, a szám marad",
+      "mindig nullára"
+     ],
+     "answer": 0,
+     "explanation": "5, 6, 7, 8, 9 esetén felfelé kerekítünk, így a 45 tízesre kerekítve 50."
+    },
+    {
+     "id": "ma4_b09_q2",
+     "question": "Mennyi a 3649 százasra kerekítve?",
+     "options": [
+      "3700",
+      "3650",
+      "3600",
+      "4000"
+     ],
+     "answer": 2,
+     "explanation": "Százasra kerekítéskor a tízesek döntenek. A tízes helyén 4 áll, ezért lefelé kerekítünk: 3600."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b10",
+   "pack": 0,
+   "title": "Római számok",
+   "summary": "A rómaiak betűkkel írták a számokat; ma is találkozunk velük órákon, könyvfejezeteknél és épületeken.",
+   "everyday": "Nagyi faliórájának számlapján nem 1, 2, 3 áll, hanem I, II, III. A könyvek fejezeteit is gyakran római számokkal jelölik, és sok régi épületen az építés éve is így szerepel.",
+   "explanation": "A római számjegyek: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000. A jeleket összeadjuk, ha a nagyobb áll elöl: VI = 6, XX = 20. Ha egy kisebb jel egy nagyobb elé kerül, akkor kivonjuk: IV = 4, IX = 9, XL = 40, XC = 90. Ugyanaz a jel legfeljebb háromszor állhat egymás mellett. A római számírásban nincs nulla, és nincs helyi érték sem.",
+   "example": "Fejtsük meg az MMXXIV számot! MM = 2000, XX = 20, IV = 4. Összesen 2024. És hogyan írjuk a 49-et? 40 = XL, 9 = IX, vagyis XLIX.",
+   "didYouKnow": "Sok régi órán a 4-es helyén IIII áll IV helyett. Az egyik magyarázat szerint így a számlap kiegyensúlyozottabbnak tűnik, mert a bal oldalon is sok vonal van.",
+   "takeaways": [
+    "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.",
+    "Kisebb jel a nagyobb előtt: kivonjuk (IV = 4); utána: hozzáadjuk (VI = 6).",
+    "Nincs nulla, és egy jel legfeljebb háromszor ismétlődhet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ma4_b10_q1",
+     "question": "Mennyit ér a római C?",
+     "options": [
+      "50",
+      "500",
+      "1000",
+      "100"
+     ],
+     "answer": 3,
+     "explanation": "C = 100, L = 50, D = 500, M = 1000."
+    },
+    {
+     "id": "ma4_b10_q2",
+     "question": "Melyik római szám jelenti a 14-et?",
+     "options": [
+      "XIV",
+      "XVI",
+      "IVX",
+      "XIIII"
+     ],
+     "answer": 0,
+     "explanation": "14 = 10 + 4 = X + IV, vagyis XIV. A XVI 16 lenne, a XIIII pedig szabálytalan, mert négy egyforma jel nem állhat egymás mellett."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b11",
+   "pack": 0,
+   "title": "Alaki, helyi és valódi érték",
+   "summary": "Egy számjegynek háromféle értéke van: amit látunk, ahol áll, és amennyit ténylegesen ér.",
+   "everyday": "Ha a pénztárcádban egy 5 forintos, egy 50 forintos és egy 500 forintos van, mindegyiken ott az 5-ös, mégsem érnek ugyanannyit. A számokban is számít, hová kerül a számjegy.",
+   "explanation": "Az alaki érték maga a számjegy, ahogy leírjuk. A helyi érték megmutatja, melyik helyen áll: egyesek, tízesek, százasok vagy ezresek helyén. A valódi érték az, amennyit a számjegy ténylegesen ér: az alaki érték szorozva a helyi értékkel. A 0 nagyon fontos: jelzi, hogy egy helyi érték üres.",
+   "example": "Nézzük meg a 7375 két hetesét! Az első 7-es az ezresek helyén áll, valódi értéke 7000. A második 7-es a tízesek helyén áll, valódi értéke 70. Az alaki értékük ugyanaz, mégis óriási a különbség: 7000 és 70.",
+   "didYouKnow": "A tízes számrendszerben mindössze tíz számjeggyel bármekkora számot leírhatunk, mert a helyi érték mindent elvégez helyettünk. Ez az emberiség egyik legnagyszerűbb ötlete.",
+   "takeaways": [
+    "Alaki érték: maga a számjegy.",
+    "Helyi érték: ahol áll (egyes, tízes, százas, ezres).",
+    "Valódi érték = alaki érték · helyi érték."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b11_q1",
+     "question": "Mi a 6 valódi értéke a 2649 számban?",
+     "options": [
+      "6",
+      "60",
+      "6000",
+      "600"
+     ],
+     "answer": 3,
+     "explanation": "A 6 a százasok helyén áll, ezért valódi értéke 6 · 100 = 600."
+    },
+    {
+     "id": "ma4_b11_q2",
+     "question": "Melyik számban ér a 3-as éppen 30-at?",
+     "options": [
+      "3542",
+      "5432",
+      "5324",
+      "5243"
+     ],
+     "answer": 1,
+     "explanation": "Az 5432-ben a 3 a tízesek helyén áll, így 3 · 10 = 30-at ér."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b12",
+   "pack": 0,
+   "title": "Tízszerezés és százszorozás",
+   "summary": "Ha egy számot 10-zel szorzunk, minden számjegye egy hellyel balra lép a helyiérték-táblázatban.",
+   "everyday": "Egy füzet ára 200 forint. Ha az egész osztálynak, 10 gyereknek veszünk egyet-egyet, akkor 10 · 200 = 2000 forintot fizetünk. Ezt fejben egy szempillantás alatt kiszámolhatod, ha ismered a tízszerezés trükkjét.",
+   "explanation": "10-zel szorzáskor a szám minden számjegye egy helyi értékkel feljebb lép, ezért a szám végére egy 0 kerül: 34 · 10 = 340. 100-zal szorzáskor két helyet lép, így két 0 kerül a végére: 34 · 100 = 3400. Osztásnál fordítva: 10-zel osztva egy hellyel jobbra lépnek a számjegyek, ezért egy 0 eltűnik a végéről: 3400 : 10 = 340.",
+   "example": "Mennyi 56 · 100? Az 56 mögé két 0-t írunk: 5600. Mennyi 7200 : 100? Két 0-t elhagyunk: 72. Ellenőrzés: 72 · 100 = 7200.",
+   "didYouKnow": "A metrikus mértékegységek is erre épülnek: 1 méter = 10 dm = 100 cm = 1000 mm. Ezért olyan könnyű átváltani őket.",
+   "takeaways": [
+    "· 10: egy 0 kerül a szám végére; · 100: két 0.",
+    ": 10: egy 0 eltűnik; : 100: két 0 tűnik el.",
+    "A számjegyek a helyiérték-táblázatban lépnek balra vagy jobbra."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b12_q1",
+     "question": "Mennyi 48 · 100?",
+     "options": [
+      "4800",
+      "480",
+      "48 000",
+      "148"
+     ],
+     "answer": 0,
+     "explanation": "100-zal szorozva két 0 kerül a szám végére: 48 · 100 = 4800."
+    },
+    {
+     "id": "ma4_b12_q2",
+     "question": "Egy csomag keksz 650 forint. Az osztálykirándulásra 10 csomag kell. Mennyit fizetünk?",
+     "options": [
+      "650 forintot",
+      "660 forintot",
+      "6500 forintot",
+      "65 000 forintot"
+     ],
+     "answer": 2,
+     "explanation": "650 · 10 = 6500. Tízszerezéskor egy 0 kerül a szám végére."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b13",
+   "pack": 0,
+   "title": "Hosszúság mérése",
+   "summary": "A hosszúságot milliméterben, centiméterben, deciméterben, méterben és kilométerben mérjük.",
+   "everyday": "A ceruzád hossza centiméterben mérhető, az osztályterem hossza méterben, az iskola és a nagymamád háza közötti távolság pedig kilométerben. Egy hangya lába vagy a vonalzó legkisebb osztásai milliméterben.",
+   "explanation": "A hosszúság mértékegységei: 1 cm = 10 mm, 1 dm = 10 cm, 1 m = 10 dm = 100 cm, 1 km = 1000 m. Hosszúsággal mérjük a magasságot, szélességet, mélységet, távolságot és a vastagságot is. Mérésnél mindig a 0 jelnél kezdjük a vonalzót, és mindig írjuk ki a mértékegységet, mert a 15 önmagában semmit nem jelent: lehet 15 cm vagy 15 km is.",
+   "example": "Váltsuk át: 3 m 25 cm = hány cm? 3 m = 300 cm, ehhez hozzáadjuk a 25 cm-t: 325 cm. És 2 km = 2000 m, mert 1 km = 1000 m.",
+   "didYouKnow": "A méter hosszát régen egy fémrúd őrizte Párizsban. Ma már a fény sebességével határozzák meg, így a világon mindenhol pontosan ugyanakkora.",
+   "takeaways": [
+    "1 cm = 10 mm; 1 m = 100 cm; 1 km = 1000 m.",
+    "A vonalzót a 0 jelnél kezdjük.",
+    "A mértékegységet mindig kiírjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b13_q1",
+     "question": "Hány méter 1 kilométer?",
+     "options": [
+      "1000 m",
+      "100 m",
+      "10 m",
+      "10 000 m"
+     ],
+     "answer": 0,
+     "explanation": "A kilo- előtag ezret jelent: 1 km = 1000 m."
+    },
+    {
+     "id": "ma4_b13_q2",
+     "question": "Hány centiméter 4 m 8 cm?",
+     "options": [
+      "48 cm",
+      "408 cm",
+      "480 cm",
+      "4008 cm"
+     ],
+     "answer": 1,
+     "explanation": "4 m = 400 cm, plusz 8 cm = 408 cm. Vigyázz, a 480 cm 4 m 80 cm lenne."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b14",
+   "pack": 0,
+   "title": "Űrtartalom mérése",
+   "summary": "Azt, hogy mennyi folyadék fér egy edénybe, literben, deciliterben, centiliterben és milliliterben mérjük.",
+   "everyday": "A tejet literes dobozban veszitek, a pohárba 2-3 deciliter fér, a gyógyszer mellé adott kis mérőpohárban milliliter beosztás látható. A fürdőkádba pedig több mint 100 liter víz is belefér.",
+   "explanation": "Az űrtartalom mértékegységei: 1 l = 10 dl, 1 dl = 10 cl, 1 cl = 10 ml, tehát 1 l = 100 cl = 1000 ml. A nagyobb mennyiségekhez a hektolitert használjuk: 1 hl = 100 l. Kisebb mértékegységre váltáskor a mérőszám nő, nagyobbra váltáskor csökken, hiszen kisebb egységből több kell ugyanahhoz a mennyiséghez.",
+   "example": "Hány deciliter 2 liter? 1 l = 10 dl, így 2 l = 20 dl. Egy 2 literes üdítőből tehát 10 darab 2 deciliteres pohár tölthető meg, mert 20 : 2 = 10.",
+   "didYouKnow": "Egy evőkanálba körülbelül 15 ml folyadék fér, egy teáskanálba körülbelül 5 ml. Ezért a gyógyszeres üvegeken gyakran kanalakban adják meg az adagot.",
+   "takeaways": [
+    "1 l = 10 dl = 100 cl = 1000 ml.",
+    "1 hl = 100 l.",
+    "Kisebb egységre váltva a mérőszám nő."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b14_q1",
+     "question": "Hány milliliter 1 liter?",
+     "options": [
+      "1000 ml",
+      "100 ml",
+      "10 ml",
+      "10 000 ml"
+     ],
+     "answer": 0,
+     "explanation": "1 l = 10 dl = 100 cl = 1000 ml."
+    },
+    {
+     "id": "ma4_b14_q2",
+     "question": "Hány 2 dl-es pohárba elég egy 1 literes üveg szörp?",
+     "options": [
+      "2 pohárba",
+      "5 pohárba",
+      "10 pohárba",
+      "20 pohárba"
+     ],
+     "answer": 1,
+     "explanation": "1 l = 10 dl, és 10 : 2 = 5. Tehát öt pohár telik meg."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b15",
+   "pack": 0,
+   "title": "Tömeg mérése",
+   "summary": "A dolgok tömegét grammban, dekagrammban, kilogrammban és tonnában mérjük.",
+   "everyday": "A boltban a felvágottat dekagrammra kérjük, a krumplit kilogrammra. A gyógyszertárban grammokban mérnek, a teherautók rakományát pedig tonnában adják meg.",
+   "explanation": "A tömeg mértékegységei: 1 dkg = 10 g, 1 kg = 100 dkg = 1000 g, 1 t = 1000 kg. A tömeget mérleggel mérjük; minden mérlegnek van méréshatára, vagyis egy legnagyobb tömeg, amit még meg tud mérni. A konyhai mérleg néhány kilogrammig, a fürdőszobai mérleg körülbelül 150 kg-ig mér.",
+   "example": "Egy csomag liszt 1 kg, egy csomag vaj 25 dkg. Mennyi a kettő együtt dekagrammban? 1 kg = 100 dkg, és 100 dkg + 25 dkg = 125 dkg. Grammban: 1250 g.",
+   "didYouKnow": "1 liter víz tömege körülbelül 1 kilogramm. Ezért egy literes ásványvizes palack kezedben nagyjából egy kilónak érződik.",
+   "takeaways": [
+    "1 dkg = 10 g; 1 kg = 100 dkg = 1000 g.",
+    "1 t = 1000 kg.",
+    "Minden mérlegnek van méréshatára."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b15_q1",
+     "question": "Hány dekagramm 1 kilogramm?",
+     "options": [
+      "10 dkg",
+      "1000 dkg",
+      "100 dkg",
+      "50 dkg"
+     ],
+     "answer": 2,
+     "explanation": "1 kg = 100 dkg = 1000 g."
+    },
+    {
+     "id": "ma4_b15_q2",
+     "question": "Nagyi 30 dkg sajtot és 70 dkg sonkát vett. Mennyi ez összesen?",
+     "options": [
+      "100 g",
+      "1 kg",
+      "10 kg",
+      "1 t"
+     ],
+     "answer": 1,
+     "explanation": "30 dkg + 70 dkg = 100 dkg, ami pontosan 1 kg."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b16",
+   "pack": 0,
+   "title": "Fejben számolás és becslés a tízezres körben",
+   "summary": "Kerek számokkal fejben is gyorsan számolhatunk, becsléssel pedig előre megsejthetjük az eredményt.",
+   "everyday": "A boltban egy játék 2950 forint, egy könyv 3100 forint. Elég-e a 6000 forintod? Ha kerekítesz, 3000 + 3000 = 6000, tehát nagyjából elég. Pontosan számolva 2950 + 3100 = 6050, vagyis 50 forint hiányzik!",
+   "explanation": "Kerek ezresekkel úgy számolunk, mint egyesekkel, csak a három 0 ott marad a végén: 3000 + 4000 = 7000, mert 3 + 4 = 7. Kerek százasoknál a két 0 marad: 2300 + 500 = 2800, mert 23 + 5 = 28. Becsléskor először kerekítjük a számokat, és a kerekített értékekkel számolunk. A becslés megmutatja, nagyjából mekkora eredmény várható, így könnyen észrevesszük, ha elszámoltunk valamit.",
+   "example": "Becsüljük meg: 4890 + 2120. Kerekítve százasra: 4900 + 2100 = 7000. Pontosan: 4890 + 2120 = 7010. A becslés és a pontos eredmény közel van egymáshoz, tehát valószínűleg jól számoltunk.",
+   "didYouKnow": "A becslés a tudósok, mérnökök és szakácsok titkos fegyvere. Mielőtt bármit pontosan kiszámolnának, megbecsülik, hogy a végeredmény reális-e.",
+   "takeaways": [
+    "Kerek számokkal úgy számolunk, mintha a nullák nem lennének ott, aztán visszaírjuk őket.",
+    "Becsléskor kerekített számokkal számolunk.",
+    "A becslés segít észrevenni a hibát."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b16_q1",
+     "question": "Mennyi 6000 + 3000?",
+     "options": [
+      "900",
+      "90 000",
+      "9000",
+      "6300"
+     ],
+     "answer": 2,
+     "explanation": "6 + 3 = 9, a kerek ezresek mögé visszaírjuk a három nullát: 9000."
+    },
+    {
+     "id": "ma4_b16_q2",
+     "question": "Melyik a legjobb becslés a 3980 + 2010 összegre?",
+     "options": [
+      "körülbelül 5000",
+      "körülbelül 6000",
+      "körülbelül 7000",
+      "körülbelül 600"
+     ],
+     "answer": 1,
+     "explanation": "Kerekítve 4000 + 2000 = 6000. A pontos eredmény 5990, ami nagyon közel van ehhez."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b17",
+   "pack": 0,
+   "title": "Kerület és terület",
+   "summary": "A kerület a síkidom körüli út hossza, a terület pedig azt mutatja meg, mekkora részt fed le a síkidom.",
+   "everyday": "Ha a kertet bekeríted, a kerítés hossza a kert kerülete. Ha füvet vetsz bele, a bevetett rész nagysága a kert területe. A kettő nem ugyanaz: más kérdésre ad választ.",
+   "explanation": "A kerület a síkidom oldalainak összege, hosszúságegységgel mérjük (cm, m). A terület azt mutatja meg, hány egységnyi négyzet fér el a síkidomban; ha 1 cm-es oldalú négyzetekkel fedjük le, négyzetcentiméterben kapjuk meg. Egy téglalap területét soronként számolhatjuk: hány négyzet van egy sorban, és hány sor van. Két síkidomnak lehet ugyanakkora a kerülete, de különböző a területe.",
+   "example": "Egy téglalap 5 cm hosszú és 3 cm széles. Kerülete: 5 + 3 + 5 + 3 = 16 cm. Területe: 3 sorban 5-5 kis négyzet van, 3 · 5 = 15 négyzet, vagyis 15 négyzetcentiméter.",
+   "didYouKnow": "A futballpálya kerületét körbefutni nagyjából 350 méter, a területén pedig körülbelül tíz kisebb családi ház kertje is elférne.",
+   "takeaways": [
+    "Kerület: a körbejárás hossza (oldalak összege).",
+    "Terület: hány egységnégyzet fedi le a síkidomot.",
+    "Ugyanakkora kerülethez különböző terület tartozhat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b17_q1",
+     "question": "Mit mutat meg a kerület?",
+     "options": [
+      "hány négyzet fér bele",
+      "a síkidom körüli út hosszát",
+      "milyen nehéz a síkidom",
+      "hány csúcsa van"
+     ],
+     "answer": 1,
+     "explanation": "A kerület a körbejárás hossza, vagyis az oldalak összege."
+    },
+    {
+     "id": "ma4_b17_q2",
+     "question": "Egy négyzet minden oldala 4 cm. Mennyi a kerülete?",
+     "options": [
+      "8 cm",
+      "12 cm",
+      "16 cm",
+      "4 cm"
+     ],
+     "answer": 2,
+     "explanation": "A négyzetnek 4 egyenlő oldala van: 4 + 4 + 4 + 4 = 16 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b18",
+   "pack": 0,
+   "title": "Szorzás és osztás kerek tízesekkel",
+   "summary": "A kisegyszeregy segítségével kerek tízesekkel is könnyen szorzunk és osztunk.",
+   "everyday": "Egy busz 40 utast szállít. Ha 6 busz indul kirándulni, hány gyerek fér el bennük? Nem kell hosszan számolni: ha tudod, hogy 6 · 4 = 24, akkor 6 · 40 = 240.",
+   "explanation": "Kerek tízes szorzásánál a tízeseket szorozzuk, aztán a végére írjuk a 0-t: 6 · 40 = 6 · 4 tízes = 24 tízes = 240. Két kerek tízes szorzásánál két 0 kerül a végére: 30 · 20 = 600, mert 3 · 2 = 6. Osztásnál is a szorzótáblát hívjuk segítségül: 240 : 6 = 40, mert 24 tízes : 6 = 4 tízes. Az osztást mindig szorzással ellenőrizzük.",
+   "example": "Mennyi 80 · 7? 8 · 7 = 56, tehát 80 · 7 = 560. Mennyi 560 : 80? Hányszor van meg a 80 az 560-ban? 7-szer, mert 7 · 80 = 560.",
+   "didYouKnow": "Az ókori egyiptomiak a szorzást duplázással végezték: egy számot többször megkétszereztek, és a megfelelő részeket összeadták. Ez a módszer ma is működik!",
+   "takeaways": [
+    "Kerek tízes szorzása: szorzótábla, aztán egy 0 a végére.",
+    "Két kerek tízes szorzásakor két 0 kerül a végére.",
+    "Az osztást szorzással ellenőrizzük."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_b18_q1",
+     "question": "Mennyi 7 · 30?",
+     "options": [
+      "210",
+      "21",
+      "2100",
+      "37"
+     ],
+     "answer": 0,
+     "explanation": "7 · 3 = 21, majd a végére írjuk a 0-t: 210."
+    },
+    {
+     "id": "ma4_b18_q2",
+     "question": "6 dobozban összesen 240 ceruza van, mindegyikben ugyanannyi. Hány ceruza van egy dobozban?",
+     "options": [
+      "4",
+      "40",
+      "400",
+      "24"
+     ],
+     "answer": 1,
+     "explanation": "240 : 6 = 40, mert 24 tízes : 6 = 4 tízes. Ellenőrzés: 6 · 40 = 240."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b19",
+   "pack": 0,
+   "title": "Műveletek sorrendje és a zárójel",
+   "summary": "A zárójel megmutatja, melyik műveletet kell elsőként elvégezni.",
+   "everyday": "Ha valaki azt mondja: három meg kettő szorozva néggyel, nem egyértelmű, mit gondol. Előbb összeadjunk, és az ötöt szorozzuk néggyel? Vagy csak a kettőt szorozzuk? A matematikában a zárójel dönti el, mi tartozik össze.",
+   "explanation": "A zárójelben lévő műveletet mindig elsőként végezzük el. Ha egy zárójelen belül újabb zárójel kell, a külsőt szögletes zárójellel jelöljük: [ ]. Ilyenkor belülről kifelé haladunk: előbb a kerek zárójel, aztán a szögletes. Ugyanazok a számok különböző zárójelezéssel egészen más eredményt adhatnak! Ha nincs zárójel, a szorzást és osztást az összeadás és kivonás előtt végezzük el. Erről a megállapodásról később még többet tanultok.",
+   "example": "Hasonlítsuk össze! (3 + 2) · 4 = 5 · 4 = 20, de 3 + (2 · 4) = 3 + 8 = 11. És egy szögletes zárójeles példa: [20 − (4 + 6)] · 3 = [20 − 10] · 3 = 10 · 3 = 30.",
+   "didYouKnow": "A zárójel és a műveleti jelek jóval később születtek, mint a számok. Régen a matematikusok szavakkal írták le a feladatokat, ami nagyon hosszú és nehezen átlátható volt.",
+   "takeaways": [
+    "A zárójelben lévő műveletet végezzük el először.",
+    "Több zárójelnél belülről kifelé haladunk: ( ), majd [ ].",
+    "Más zárójelezés más eredményt adhat."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ma4_b19_q1",
+     "question": "Melyik zárójellel jelöljük a külső zárójelet, ha zárójelen belül újabb zárójel kell?",
+     "options": [
+      "kerek zárójellel: ( )",
+      "szögletes zárójellel: [ ]",
+      "idézőjellel",
+      "ugyanazzal a kerek zárójellel még egyszer"
+     ],
+     "answer": 1,
+     "explanation": "A külső zárójel szögletes, a belső kerek: [ ( ) ]. Belülről kifelé haladva számolunk."
+    },
+    {
+     "id": "ma4_b19_q2",
+     "question": "Mennyi (8 − 3) · 2?",
+     "options": [
+      "2",
+      "13",
+      "10",
+      "16"
+     ],
+     "answer": 2,
+     "explanation": "Először a zárójel: 8 − 3 = 5. Utána 5 · 2 = 10."
+    }
+   ]
+  },
+  {
+   "id": "ma4_b20",
+   "pack": 0,
+   "title": "Szöveges feladatok lépésről lépésre",
+   "summary": "A szöveges feladatokat könnyebb megoldani, ha mindig ugyanazokat a lépéseket követjük.",
+   "everyday": "Az állatkerti kirándulásra 18 gyerek és 2 tanító megy. A belépő fejenként 300 forint, a busz 9 órakor indul. Mennyibe kerülnek összesen a belépők? Figyeld meg: az indulás időpontja nem kell a válaszhoz, ez fölösleges adat.",
+   "explanation": "A megoldás lépései: 1. Olvasd el figyelmesen, és mondd el saját szavaiddal, miről szól a feladat! 2. Gyűjtsd ki az adatokat és a kérdést! Szűrd ki a fölösleges adatokat! 3. Készíts rajzot, táblázatot vagy szakaszos ábrát! 4. Írd fel a műveletet, számolj! 5. Ellenőrizd a szöveg alapján, hogy valóságos-e az eredmény! 6. Válaszolj egész mondattal!",
+   "example": "Adatok: 18 gyerek, 2 tanító, fejenként 300 Ft. Kérdés: mennyibe kerülnek összesen a belépők? Először: hányan mennek? 18 + 2 = 20 fő. Utána: 20 · 300 = 6000, mert 2 · 3 = 6, és a végére három 0 kerül. Ellenőrzés: 6000 : 20 = 300. Válasz: A belépők összesen 6000 forintba kerülnek.",
+   "didYouKnow": "Sok matematikus szerint a feladat megoldásának legfontosabb része nem a számolás, hanem a megértés. Pólya György, a világhírű magyar matematikus egy egész könyvet írt arról, hogyan oldjunk meg feladatokat.",
+   "takeaways": [
+    "Olvasd el, gyűjtsd ki az adatokat és a kérdést.",
+    "Szűrd ki a fölösleges adatokat, készíts ábrát.",
+    "Ellenőrizz, és válaszolj egész mondattal."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ma4_b20_q1",
+     "question": "Mit csinálsz egy fölösleges adattal a szöveges feladatban?",
+     "options": [
+      "mindenképpen beleszámolom",
+      "kiszűröm, mert nem kell a válaszhoz",
+      "megszorzom vele az eredményt",
+      "ez alapján válaszolok"
+     ],
+     "answer": 1,
+     "explanation": "A fölösleges adat nem kell a kérdés megválaszolásához, ezért nem számolunk vele."
+    },
+    {
+     "id": "ma4_b20_q2",
+     "question": "Lili 3 csomag matricát vett, mindegyikben 12 matrica van. A boltban 15 percet töltött. Hány matricát vett? Melyik adat fölösleges?",
+     "options": [
+      "a 3 csomag",
+      "a 15 perc",
+      "a 12 matrica",
+      "egyik adat sem fölösleges, mindegyik kell"
+     ],
+     "answer": 1,
+     "explanation": "A matricák száma 3 · 12 = 36. Ehhez nem kell tudni, mennyi időt töltött a boltban, így a 15 perc fölösleges adat."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r01",
+   "pack": 1,
+   "title": "Páros és páratlan számok",
+   "summary": "Minden egész szám vagy páros, vagy páratlan, és ezt az utolsó számjegyéről azonnal felismerheted.",
+   "everyday": "Figyeld meg egy utcában a házszámokat! Az egyik oldalon 2, 4, 6, 8 áll, a másikon 1, 3, 5, 7. A postás így tudja, melyik oldalon keresse a címet.",
+   "explanation": "Páros az a szám, amely 2-vel maradék nélkül osztható. Páros számok utolsó jegye 0, 2, 4, 6 vagy 8. Páratlan az a szám, amelynek az utolsó jegye 1, 3, 5, 7 vagy 9. Egy szám párosságát mindig az egyesek helyén álló számjegy dönti el, bármekkora is a szám. A számokat tulajdonságaik szerint szétválogathatjuk, például párosakra és páratlanokra.",
+   "example": "Válogassuk szét: 135, 240, 999, 1002, 4527, 3608. Páros: 240, 1002, 3608, mert 0-ra, 2-re, 8-ra végződnek. Páratlan: 135, 999, 4527, mert 5-re, 9-re, 7-re végződnek.",
+   "didYouKnow": "A 0 is páros szám, hiszen 2-vel osztva 0 az eredmény, és nem marad semmi.",
+   "takeaways": [
+    "Páros: az utolsó jegy 0, 2, 4, 6, 8.",
+    "Páratlan: az utolsó jegy 1, 3, 5, 7, 9.",
+    "Csak az egyesek helyét kell megnézni."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r01_q1",
+     "question": "Melyik szám páros?",
+     "options": [
+      "4527",
+      "3608",
+      "999",
+      "1351"
+     ],
+     "answer": 1,
+     "explanation": "A 3608 utolsó jegye 8, ezért páros. A többi szám páratlan jegyre végződik."
+    },
+    {
+     "id": "ma4_r01_q2",
+     "question": "Milyen lesz két páratlan szám összege?",
+     "options": [
+      "mindig páros",
+      "mindig páratlan",
+      "mindig 10",
+      "mindig nagyobb 100-nál"
+     ],
+     "answer": 0,
+     "explanation": "Például 3 + 5 = 8 és 7 + 9 = 16. Két páratlan szám összege mindig páros."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r02",
+   "pack": 1,
+   "title": "Számsorozatok szabálya",
+   "summary": "A számsorozatban a tagok egy szabály szerint követik egymást; ha megtalálod a szabályt, folytatni is tudod.",
+   "everyday": "A buszmegállóban ez áll a menetrenden: 7:10, 7:25, 7:40. Rögtön látod, hogy a busz 15 percenként jár, és a következő 7:55-kor jön. Ezt a szabályt ismerted fel.",
+   "explanation": "A sorozat tagjai szabály szerint követik egymást. A szabály lehet összeadás (+50), kivonás (−100) vagy szorzás (·2). Úgy találjuk meg, hogy két szomszédos tagot összehasonlítunk: mennyivel lett több vagy kevesebb, illetve hányszorosára nőtt. A szabályt mindig ellenőrizzük a többi tagon is, mielőtt folytatjuk a sorozatot.",
+   "example": "120, 240, 360, 480, … Minden tag 120-szal nagyobb az előzőnél, ezért a következő 600. Másik példa: 3, 6, 12, 24, … Itt minden tag az előző kétszerese, így a következő 48.",
+   "didYouKnow": "Van egy híres sorozat: 1, 1, 2, 3, 5, 8, 13, … Itt minden tag az előző kettő összege. A napraforgó tányérjában a magok spiráljainak száma gyakran ennek a sorozatnak egy tagja.",
+   "takeaways": [
+    "A szabályt a szomszédos tagok összehasonlításával keresd.",
+    "A szabály lehet +, −, vagy szorzás.",
+    "Ellenőrizd a szabályt minden tagon."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r02_q1",
+     "question": "Mi a szabálya ennek a sorozatnak: 950, 900, 850, 800?",
+     "options": [
+      "mindig 50-nel nagyobb",
+      "mindig a felére csökken",
+      "mindig 50-nel kisebb",
+      "mindig 100-zal kisebb"
+     ],
+     "answer": 2,
+     "explanation": "Minden tag 50-nel kisebb az előzőnél: 950 − 50 = 900, 900 − 50 = 850."
+    },
+    {
+     "id": "ma4_r02_q2",
+     "question": "Melyik szám következik: 5, 10, 20, 40, …?",
+     "options": [
+      "50",
+      "80",
+      "60",
+      "45"
+     ],
+     "answer": 1,
+     "explanation": "Minden tag az előző kétszerese, ezért 40 · 2 = 80."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r03",
+   "pack": 1,
+   "title": "Hiányos műveletek",
+   "summary": "Ha egy műveletben egy szám hiányzik, a műveletek kapcsolatával megtalálhatjuk.",
+   "everyday": "Lilinek 350 forintja van, a kiszemelt könyv 900 forint. Mennyit kell még összegyűjtenie? Ezt felírhatjuk így: 350 + □ = 900. A □ a keresett szám.",
+   "explanation": "Hiányzó tagot kivonással keresünk: összeg − ismert tag. Hiányzó kivonandót így kapunk: kisebbítendő − különbség. Hiányzó kisebbítendőt összeadással: különbség + kivonandó. A szorzásnál és osztásnál ugyanígy a fordított művelet segít. A megtalált számot mindig írd vissza a helyére, és ellenőrizd!",
+   "example": "350 + □ = 900. A hiányzó tag: 900 − 350 = 550. Ellenőrzés: 350 + 550 = 900. Másik példa: □ − 270 = 430. A hiányzó kisebbítendő: 430 + 270 = 700. Ellenőrzés: 700 − 270 = 430.",
+   "didYouKnow": "A felső tagozatban a □ helyett betűt írnak, például x-et. Ezt hívják egyenletnek, és a mérnökök, tudósok nap mint nap ilyeneket oldanak meg.",
+   "takeaways": [
+    "Hiányzó tag: összeg − ismert tag.",
+    "Hiányzó kisebbítendő: különbség + kivonandó.",
+    "Mindig ellenőrizz visszaírással!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r03_q1",
+     "question": "Hogyan találod meg a hiányzó tagot: 480 + □ = 1000?",
+     "options": [
+      "1000 − 480",
+      "1000 + 480",
+      "480 − 1000",
+      "1000 : 480"
+     ],
+     "answer": 0,
+     "explanation": "A hiányzó tag az összeg és az ismert tag különbsége: 1000 − 480 = 520."
+    },
+    {
+     "id": "ma4_r03_q2",
+     "question": "□ − 250 = 600. Mennyi a □?",
+     "options": [
+      "350",
+      "600",
+      "850",
+      "250"
+     ],
+     "answer": 2,
+     "explanation": "A hiányzó kisebbítendő: 600 + 250 = 850. Ellenőrzés: 850 − 250 = 600."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r04",
+   "pack": 1,
+   "title": "Írásbeli összeadás és kivonás",
+   "summary": "Nagyobb számokat írásban, helyi érték szerint egymás alá írva adunk össze és vonunk ki.",
+   "everyday": "Ha a boltban három dolgot veszel, és a pénztárgép elromlik, papíron is ki tudod számolni a végösszeget. Az írásbeli művelet biztos módszer, ha a fejszámolás már túl nehéz.",
+   "explanation": "A számokat egymás alá írjuk úgy, hogy az egyesek az egyesek alá, a tízesek a tízesek alá kerüljenek. Jobbról, az egyesektől kezdünk. Összeadásnál, ha egy helyi értéken 10 vagy több jön ki, leírjuk az egyeseket, a tízest pedig átvisszük a következő helyre. Kivonásnál pótlással számolunk: mennyit kell a kivonandóhoz adni, hogy a kisebbítendőt kapjuk.",
+   "example": "456 + 378: 6 + 8 = 14, leírom a 4-et, maradt 1. 5 + 7 + 1 = 13, leírom a 3-at, maradt 1. 4 + 3 + 1 = 8. Az eredmény 834. Kivonás pótlással: 702 − 368. 8-hoz 4 kell, hogy 12 legyen: leírom a 4-et, maradt 1. 6 + 1 = 7, 7-hez 3 kell, hogy 10 legyen: leírom a 3-at, maradt 1. 3 + 1 = 4, 4-hez 3 kell, hogy 7 legyen. Az eredmény 334.",
+   "didYouKnow": "Az írásbeli műveleteket a pénztárgépek és a számológépek is helyi értékenként végzik, csak villámgyorsan.",
+   "takeaways": [
+    "Helyi érték szerint egymás alá írjuk a számokat.",
+    "Az egyesektől, jobbról kezdünk.",
+    "A kivonást összeadással ellenőrizzük."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "ma4_r04_q1",
+     "question": "Hogyan írjuk egymás alá a számokat írásbeli összeadásnál?",
+     "options": [
+      "helyi érték szerint, egyest egyes alá",
+      "egymás mellé, egy sorba",
+      "a nagyobbat mindig balra tolva",
+      "össze-vissza, ahogy kifér"
+     ],
+     "answer": 0,
+     "explanation": "Az egyesek az egyesek alá, a tízesek a tízesek alá kerülnek, így a helyi értékek egymás alatt vannak."
+    },
+    {
+     "id": "ma4_r04_q2",
+     "question": "Mennyi 456 + 378?",
+     "options": [
+      "834",
+      "724",
+      "824",
+      "734"
+     ],
+     "answer": 0,
+     "explanation": "6 + 8 = 14, 5 + 7 + 1 = 13, 4 + 3 + 1 = 8, vagyis 834."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r05",
+   "pack": 1,
+   "title": "A szorzás tulajdonságai",
+   "summary": "A szorzásban a tényezők felcserélhetők és csoportosíthatók, ezzel sok számolást megspórolhatunk.",
+   "everyday": "Ha 4 sorban 7 szék van, ugyanannyi szék van, mintha 7 sorban 4 lenne. Ugyanazokat a székeket csak másképp rendezted el.",
+   "explanation": "Felcserélhetőség: a tényezők sorrendje nem változtat a szorzaton: 4 · 7 = 7 · 4. Csoportosíthatóság: több tényező szorzásánál bármelyik kettőt összeszorozhatjuk először: 2 · 7 · 5 = (2 · 5) · 7. Érdemes úgy csoportosítani, hogy kerek számot kapjunk, mert azzal könnyű tovább számolni.",
+   "example": "5 · 8 · 2 = (5 · 2) · 8 = 10 · 8 = 80. Másik példa: 25 · 3 · 4 = (25 · 4) · 3 = 100 · 3 = 300. Sokkal könnyebb, mint balról jobbra számolni!",
+   "didYouKnow": "A felcserélhetőség miatt a szorzótáblának majdnem csak a felét kell megtanulni: aki tudja, hogy 6 · 8 = 48, az azt is tudja, hogy 8 · 6 = 48.",
+   "takeaways": [
+    "A tényezők felcserélhetők: 4 · 7 = 7 · 4.",
+    "A tényezők csoportosíthatók.",
+    "Úgy csoportosíts, hogy kerek szám jöjjön ki."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r05_q1",
+     "question": "Melyik egyenlő a 6 · 9 szorzattal?",
+     "options": [
+      "6 + 9",
+      "9 · 6",
+      "69",
+      "9 − 6"
+     ],
+     "answer": 1,
+     "explanation": "A tényezők felcserélhetők, ezért 6 · 9 = 9 · 6 = 54."
+    },
+    {
+     "id": "ma4_r05_q2",
+     "question": "Melyik a legügyesebb számolás: 2 · 17 · 5?",
+     "options": [
+      "(2 · 17) · 5 = 160",
+      "2 · (17 · 5) = 150",
+      "(2 · 5) · 17 = 170",
+      "2 + 17 + 5 = 24"
+     ],
+     "answer": 2,
+     "explanation": "Ha előbb a 2-t és az 5-öt szorozzuk, 10 lesz, és 10 · 17 = 170. A többi sorban hibás az eredmény vagy a művelet."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r06",
+   "pack": 2,
+   "title": "Maradékos osztás a mindennapokban",
+   "summary": "Ha egy osztás nem megy maradék nélkül, a szöveg dönti el, mit kezdünk a maradékkal.",
+   "everyday": "Az osztálykiránduláson 23 gyerek csónakázni szeretne, egy csónakba 4 gyerek fér. Hány csónak kell? Ha csak 5-öt bérelnek, 3 gyerek a parton marad!",
+   "explanation": "Az osztásnál a maradék mindig kisebb az osztónál. Ellenőrzés: hányados · osztó + maradék = osztandó. A szöveges feladatban gondold végig, mit jelent a maradék! Ha mindenkinek helyet kell találni, a maradék miatt még egy csónak, autó vagy doboz kell. Ha pedig azt kérdezik, hány darabot vehetsz, a maradék pénz visszajár.",
+   "example": "23 : 4 = 5, maradék 3. Csónakoknál: 5 csónak megtelik, a 3 gyereknek kell még egy, tehát 6 csónak kell. Matricánál: 50 forintod van, egy matrica 8 forint. 50 : 8 = 6, maradék 2. Tehát 6 matricát veszel, és 2 forint marad.",
+   "didYouKnow": "Ha a maradék nagyobb vagy egyenlő lenne az osztóval, az azt jelenti, hogy az osztó még egyszer belefér, vagyis elszámoltuk a hányadost.",
+   "takeaways": [
+    "A maradék mindig kisebb az osztónál.",
+    "Ellenőrzés: hányados · osztó + maradék = osztandó.",
+    "A szöveg dönti el, mit jelent a maradék."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r06_q1",
+     "question": "Melyik ellenőrzés jó ehhez: 38 : 5 = 7, maradék 3?",
+     "options": [
+      "7 · 3 + 5 = 26",
+      "7 · 5 + 3 = 38",
+      "7 + 5 + 3 = 15",
+      "38 · 5 = 190"
+     ],
+     "answer": 1,
+     "explanation": "Hányados · osztó + maradék = osztandó: 7 · 5 + 3 = 35 + 3 = 38."
+    },
+    {
+     "id": "ma4_r06_q2",
+     "question": "26 gyerek kirándul, egy autóba 4 gyerek fér. Hány autó kell?",
+     "options": [
+      "6",
+      "5",
+      "8",
+      "7"
+     ],
+     "answer": 3,
+     "explanation": "26 : 4 = 6, maradék 2. A 2 gyereknek is kell hely, ezért 7 autó kell."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r07",
+   "pack": 2,
+   "title": "Melyik tört a nagyobb?",
+   "summary": "Ugyanannak az egésznek a törtrészeit összehasonlíthatjuk: a nevező és a számláló is segít.",
+   "everyday": "Megkérdezik tőled: a torta felét kéred, vagy a harmadát? Ha éhes vagy, a felét választod, mert az a nagyobb szelet.",
+   "explanation": "Ha ugyanazt az egészet osztjuk fel, akkor minél több részre osztjuk, annál kisebb egy rész: 1/2 nagyobb, mint 1/3, az 1/3 nagyobb, mint 1/4. Ha a nevező ugyanaz, akkor az a nagyobb, amelyikből több részt veszünk: 3/4 nagyobb, mint 1/4. Vigyázz: csak ugyanakkora egészek törtrészeit hasonlíthatjuk össze így!",
+   "example": "Melyik nagyobb: 2/8 vagy 1/2 ugyanabból a pizzából? A 2/8 két nyolcad szelet, ami annyi, mint egy negyed. Az 1/2 négy nyolcad szelet. Tehát az 1/2 a nagyobb. De egy kis pizza fele lehet kisebb, mint egy óriáspizza harmada!",
+   "didYouKnow": "A tört szó a törni igéből ered: amikor egy egészet, például egy kenyeret darabokra törünk.",
+   "takeaways": [
+    "Minél nagyobb a nevező, annál kisebb az egységtört.",
+    "Azonos nevezőnél a több rész a nagyobb.",
+    "Csak ugyanakkora egészeket hasonlíts össze!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r07_q1",
+     "question": "Melyik a legkisebb ugyanabból az egészből?",
+     "options": [
+      "1/10",
+      "1/2",
+      "1/4",
+      "1/5"
+     ],
+     "answer": 0,
+     "explanation": "Az 1/10-nél tíz részre osztottuk az egészet, ezért egy rész a legkisebb."
+    },
+    {
+     "id": "ma4_r07_q2",
+     "question": "Melyik nagyobb ugyanabból a tortából: 2/8 vagy 1/2?",
+     "options": [
+      "1/2",
+      "2/8",
+      "egyenlők",
+      "nem lehet eldönteni"
+     ],
+     "answer": 0,
+     "explanation": "A 2/8 annyi, mint 1/4. Az 1/2 négy nyolcad, vagyis kétszer akkora."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r08",
+   "pack": 2,
+   "title": "A törtrész kiszámítása",
+   "summary": "Egy mennyiség felét, harmadát, negyedét osztással számoljuk ki.",
+   "everyday": "A tálban 24 szem cseresznye van, és a harmadát megeheted. Hány szemet ehetsz meg? Ha három egyenlő kupacba osztod, egy kupac lesz a tiéd.",
+   "explanation": "Egy szám fele: osztás 2-vel. Harmada: osztás 3-mal. Negyede: osztás 4-gyel. Általában: az egész n-ed részét n-nel osztva kapjuk meg. Ha több részt kérnek, például a háromnegyedét, először kiszámoljuk az egy negyedet, majd megszorozzuk 3-mal.",
+   "example": "Mennyi 20 negyede? 20 : 4 = 5. És a háromnegyede? 5 · 3 = 15. Ellenőrzés rajzzal: 20 golyót négy egyenlő csoportba rakunk, mindegyikben 5 van; három csoportban 15.",
+   "didYouKnow": "A negyedóra is törtrész: egy óra 60 perc, ennek negyede 60 : 4 = 15 perc. A félóra 30 perc.",
+   "takeaways": [
+    "A szám n-ed része: osztás n-nel.",
+    "Háromnegyed: előbb a negyed, aztán · 3.",
+    "Negyedóra = 15 perc, félóra = 30 perc."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r08_q1",
+     "question": "Mennyi 36 negyede?",
+     "options": [
+      "9",
+      "12",
+      "18",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "36 : 4 = 9. A 18 a fele, a 12 a harmada lenne."
+    },
+    {
+     "id": "ma4_r08_q2",
+     "question": "Az osztályban 28 gyerek van, a negyedük szemüveges. Hányan hordanak szemüveget?",
+     "options": [
+      "4",
+      "14",
+      "24",
+      "7"
+     ],
+     "answer": 3,
+     "explanation": "28 negyede 28 : 4 = 7 gyerek."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r09",
+   "pack": 2,
+   "title": "Lépegetés a hálón: nagyítás és kicsinyítés",
+   "summary": "Négyzethálón az alakzatot lépésekkel írhatjuk le, és a lépéseket ugyanannyiszor változtatva nagyítjuk vagy kicsinyítjük.",
+   "everyday": "Kockás füzetben rajzolsz egy házikót. Ha a padtársad ugyanezt kétszer akkorában szeretné, nem kell találgatnia: minden vonalat kétszer annyi kockányira húz.",
+   "explanation": "Négyzethálón egy vonal hosszát kockákban, lépésekben mérjük, például 3 lépés jobbra, 2 lépés fel. Kétszeres nagyításnál minden lépésszám a kétszeresére nő, háromszorosnál a háromszorosára. Felére kicsinyítésnél minden lépésszám a felére csökken. Az alak ugyanaz marad, csak a mérete változik.",
+   "example": "Egy L betű lépései: 4 le, 2 jobbra. Kétszeres nagyítás: 8 le, 4 jobbra. Felére kicsinyítés: 2 le, 1 jobbra. Ha csak a lefelé lépést dupláznánk meg (8 le, 2 jobbra), az L megnyúlna, ez már torzítás.",
+   "didYouKnow": "A számítógépes képek is apró négyzetekből, pixelekből állnak. Ha egy képet túlságosan felnagyítasz, láthatóvá válnak a kis négyzetek.",
+   "takeaways": [
+    "Nagyításnál minden lépés ugyanannyiszor nő.",
+    "Kicsinyítésnél minden lépés ugyanannyiszor csökken.",
+    "Ha nem minden lépés változik egyformán, az torzítás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r09_q1",
+     "question": "Egy rajzot háromszorosára nagyítunk. Mekkora lesz a 2 egység hosszú oldal?",
+     "options": [
+      "6 egység",
+      "5 egység",
+      "2 egység",
+      "9 egység"
+     ],
+     "answer": 0,
+     "explanation": "Háromszoros nagyításnál minden hossz háromszorosa lesz: 2 · 3 = 6."
+    },
+    {
+     "id": "ma4_r09_q2",
+     "question": "Egy útvonal: 6 lépés jobbra, 4 lépés fel. Milyen lesz a felére kicsinyítve?",
+     "options": [
+      "6 jobbra, 2 fel",
+      "3 jobbra, 2 fel",
+      "3 jobbra, 4 fel",
+      "12 jobbra, 8 fel"
+     ],
+     "answer": 1,
+     "explanation": "Felére kicsinyítésnél minden lépésszám a felére csökken: 6 : 2 = 3 és 4 : 2 = 2."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r10",
+   "pack": 2,
+   "title": "Építés alaprajz alapján",
+   "summary": "Ha az alaprajz négyzeteibe számokat írunk, pontosan leírhatunk egy kockaépítményt.",
+   "everyday": "Építettél már kockákból tornyokat? Ha valakinek el akarod magyarázni, mit építettél, elég lerajzolni felülről, és mindegyik helyre beírni, milyen magas ott a torony.",
+   "explanation": "Az alaprajz felülnézeti rajz. Minden négyzetébe beírjuk, hány kocka áll egymáson azon a helyen. A beírt számok összege megadja, hány kockából áll az egész építmény. Elölnézetben oszloponként a legmagasabb torony látszik, a mögötte lévő alacsonyabbak eltakarva maradnak.",
+   "example": "Egy alaprajz számai: első sor 3 és 1, második sor 2 és 0. A 0 azt jelenti, hogy ott nincs kocka. Az építmény kockáinak száma: 3 + 1 + 2 = 6.",
+   "didYouKnow": "Az építészek is így terveznek: az alaprajzon minden helyiség mérete látszik, a metszetrajzon pedig az emeletek magassága.",
+   "takeaways": [
+    "Az alaprajzba írt szám a torony magassága.",
+    "A számok összege a kockák száma.",
+    "A 0 üres helyet jelent."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r10_q1",
+     "question": "Mit mutat az alaprajz négyzetébe írt szám?",
+     "options": [
+      "a kocka színét",
+      "a kocka tömegét",
+      "hány perc alatt építettük",
+      "hány kocka áll egymáson azon a helyen"
+     ],
+     "answer": 3,
+     "explanation": "A szám azt jelzi, milyen magas a torony azon a helyen, vagyis hány kocka áll egymáson."
+    },
+    {
+     "id": "ma4_r10_q2",
+     "question": "Egy alaprajz négyzeteiben ez áll: 2, 3, 1, 4. Hány kockából épült az építmény?",
+     "options": [
+      "4",
+      "24",
+      "9",
+      "10"
+     ],
+     "answer": 3,
+     "explanation": "A beírt számok összege a kockák száma: 2 + 3 + 1 + 4 = 10."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r11",
+   "pack": 3,
+   "title": "Számlálás tízesével, százasával, ezresével",
+   "summary": "Ha egyenlő lépésekben számolunk, a helyi értékek szabályosan változnak, és a váltásoknál kell figyelni.",
+   "everyday": "Gyűjtöd a tízforintosokat egy perselyben, és számolod: 10, 20, 30… Amikor eléred a 100-at, egy újabb számjegy kezd el változni. Ugyanez történik nagyobb számoknál is.",
+   "explanation": "Tízesével számolva minden lépésnél a tízesek helyén álló számjegy nő eggyel. Amikor eléri a 9-et, a következő lépésnél nulla lesz, és a százas nő eggyel: 4590, 4600. Százasával számolva a százasok jegye változik, ezresével az ezreseké. Visszafelé ugyanígy, csak csökken a számjegy.",
+   "example": "2980-tól tízesével előre: 2990, 3000, 3010, 3020. Figyeld meg a 2990 után a váltást! 9500-tól ezresével visszafelé: 8500, 7500, 6500.",
+   "didYouKnow": "Régen a pásztorok rovásokkal, a kereskedők pedig gombolyagokon kötött csomókkal számolták a nagy mennyiségeket, tízesével csoportosítva.",
+   "takeaways": [
+    "Tízesével: a tízesek jegye változik.",
+    "A 9 után nulla jön, és a nagyobb helyi érték nő.",
+    "Visszafelé számolva csökkennek a jegyek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r11_q1",
+     "question": "Melyik szám jön 4990 után, ha tízesével számolunk?",
+     "options": [
+      "4991",
+      "5000",
+      "5990",
+      "4900"
+     ],
+     "answer": 1,
+     "explanation": "4990 + 10 = 5000. A tízesek után a százasok és az ezresek is váltanak."
+    },
+    {
+     "id": "ma4_r11_q2",
+     "question": "7300-tól százasával számolunk visszafelé. Melyik a harmadik szám 7300 után?",
+     "options": [
+      "7200",
+      "7100",
+      "6900",
+      "7000"
+     ],
+     "answer": 3,
+     "explanation": "7300 után jön 7200, aztán 7100, majd harmadikként 7000."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r12",
+   "pack": 3,
+   "title": "Pénzszámolás tízezerig",
+   "summary": "A forint érmék és bankjegyek összeszámolása jó gyakorlás a helyi értékekhez.",
+   "everyday": "A születésnapodra kaptál egy kétezrest, egy ezrest és néhány érmét. Mennyi pénzed van összesen? Ha ügyesen csoportosítasz, gyorsan kiszámolod.",
+   "explanation": "Forintérmék: 5, 10, 20, 50, 100 és 200 forintos. Bankjegyek: 500, 1000, 2000, 5000, 10 000 és 20 000 forintos. Számoláskor előbb a nagy címleteket adjuk össze, aztán a kisebbeket. Mivel 1 és 2 forintos érme nincs, készpénzes fizetéskor a végösszeget kerekítik: 1 és 2 végződésnél lefelé 0-ra, 3, 4, 6, 7 végződésnél 5-re, 8 és 9 végződésnél felfelé 0-ra.",
+   "example": "3 darab 1000-es, 2 darab 200-as és 1 darab 50-es: 3000 + 400 + 50 = 3450 forint. Egy 1238 forintos vásárlásnál a végződés 8, ezért készpénzzel 1240 forintot fizetünk.",
+   "didYouKnow": "Bankkártyás fizetésnél nincs kerekítés, ott forintra pontosan vonják le az összeget.",
+   "takeaways": [
+    "Előbb a nagy címleteket add össze.",
+    "Nincs 1 és 2 forintos érme.",
+    "Készpénznél 0-ra vagy 5-re kerekítenek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r12_q1",
+     "question": "Mennyi pénz: 2 darab 2000-es, 1 darab 500-as és 3 darab 100-as?",
+     "options": [
+      "4500 Ft",
+      "2600 Ft",
+      "4800 Ft",
+      "5800 Ft"
+     ],
+     "answer": 2,
+     "explanation": "4000 + 500 + 300 = 4800 forint."
+    },
+    {
+     "id": "ma4_r12_q2",
+     "question": "Készpénzzel fizetsz egy 1238 forintos vásárlást. Mennyit kell fizetni a kerekítés után?",
+     "options": [
+      "1240 Ft",
+      "1235 Ft",
+      "1230 Ft",
+      "1238 Ft"
+     ],
+     "answer": 0,
+     "explanation": "A 8-as végződést felfelé, 0-ra kerekítik, így 1240 forintot fizetsz."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r13",
+   "pack": 3,
+   "title": "Számok helye különböző beosztású számegyenesen",
+   "summary": "A számegyenes beosztása sokféle lehet, ezért először mindig azt nézzük meg, mennyit ér egy lépés.",
+   "everyday": "A hőmérőn egy kis vonás 1 fokot jelent, a vonalzón 1 millimétert, a kirándulás térképén talán 1 kilométert. Mielőtt leolvasol valamit, tudnod kell, mennyit ér egy vonás.",
+   "explanation": "Egy beosztás értékét így kapjuk meg: két számozott vonás különbségét elosztjuk a köztük lévő részek számával. Ha 0 és 1000 között 10 egyenlő rész van, egy rész 100. Ha 2000 és 3000 között 10 rész van, egy rész szintén 100. Ezután megszámoljuk, hányadik vonásnál van a keresett szám. Ami két vonás közé esik, annak a helyét becsüljük.",
+   "example": "2000 és 3000 között 10 egyenlő rész van, egy rész 100. A 2700 a hetedik vonásnál van. A 2650 a hatodik és a hetedik vonás között félúton található.",
+   "didYouKnow": "A vonalzó is egy kis számegyenes: a hosszú vonások a centimétereket, a rövidek a millimétereket jelölik.",
+   "takeaways": [
+    "Először nézd meg, mennyit ér egy beosztás.",
+    "Két számozott vonás különbsége osztva a részek számával.",
+    "Ami két vonás közé esik, annak a helyét becsüld."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r13_q1",
+     "question": "A számegyenesen 0 és 1000 között 10 egyenlő rész van. Mennyit ér egy rész?",
+     "options": [
+      "10",
+      "1000",
+      "100",
+      "50"
+     ],
+     "answer": 2,
+     "explanation": "1000 : 10 = 100, tehát egy rész 100-at ér."
+    },
+    {
+     "id": "ma4_r13_q2",
+     "question": "4000 és 5000 között 10 egyenlő rész van. Hányadik vonásnál van a 4300?",
+     "options": [
+      "a 30. vonásnál",
+      "a 4. vonásnál",
+      "a 3. vonásnál",
+      "a 43. vonásnál"
+     ],
+     "answer": 2,
+     "explanation": "Egy rész 100, és 4300 − 4000 = 300, ez 3 rész. Tehát a 4000 után a harmadik vonásnál van."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r14",
+   "pack": 3,
+   "title": "Kerekítés és mérés a mindennapokban",
+   "summary": "A mérés sosem tökéletesen pontos, és sok esetben egy kerekített érték is bőven elég.",
+   "everyday": "Az út szélén ez áll a táblán: Debrecen 230 km. Ez nem méterre pontos távolság, de autózás előtt pontosan elég ennyit tudni.",
+   "explanation": "Minden mérésnél megmondjuk, milyen pontossággal mértünk: centiméterre, milliméterre vagy méterre. Kerekítést akkor használunk, amikor nem kell a pontos érték: távolságoknál, lakosságszámnál, becsült áraknál. Ahol fontos a pontosság, például gyógyszer adagolásánál, nem kerekítünk.",
+   "example": "A tornaterem hossza 2386 cm, vagyis 23 m 86 cm. Méterre kerekítve 24 m, mert a 86 cm több mint fél méter. Egy kötél 347 cm, vagyis 3 m 47 cm: méterre kerekítve 3 m, mert a 47 cm kevesebb, mint fél méter.",
+   "didYouKnow": "Az időjárás-jelentésben a hőmérsékletet egész fokra kerekítve mondják be. Senki sem kíváncsi arra, hogy éppen 23,4 fok van.",
+   "takeaways": [
+    "Minden mérés valamekkora pontossággal készül.",
+    "Kerekítünk, ha elég a közelítő érték.",
+    "Ahol fontos a pontosság, nem kerekítünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r14_q1",
+     "question": "Mikor elég egy kerekített érték?",
+     "options": [
+      "amikor egy széf kódját ütöd be",
+      "amikor egy telefonszámot írsz le",
+      "amikor csak nagyjából kell tudni, például egy város lakóinak számát",
+      "amikor gyógyszert adagolsz"
+     ],
+     "answer": 2,
+     "explanation": "Egy város lakóinak számánál elég a közelítés. A kódoknál, telefonszámnál és a gyógyszernél pontosnak kell lenni."
+    },
+    {
+     "id": "ma4_r14_q2",
+     "question": "Egy kötél 347 cm hosszú. Mennyi ez méterre kerekítve?",
+     "options": [
+      "3 m",
+      "4 m",
+      "35 m",
+      "34 m"
+     ],
+     "answer": 0,
+     "explanation": "347 cm = 3 m 47 cm. A 47 cm kevesebb fél méternél, ezért lefelé kerekítünk: 3 m."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r15",
+   "pack": 3,
+   "title": "Római számok a gyakorlatban",
+   "summary": "A római számokat évszámokban, királyok neve mellett és a budapesti kerületek jelölésében ma is használjuk.",
+   "everyday": "Egy szobor talapzatán ez áll: MDCCCXLVIII. Talán elsőre ijesztőnek tűnik, de ha darabokra bontod, kiderül, hogy egy jól ismert évszám rejtőzik benne.",
+   "explanation": "A hosszú római számot balról jobbra, helyi értékek szerint bontjuk részekre: ezresek (M), százasok (C, D), tízesek (X, L), egyesek (I, V). Minden részt külön kiszámolunk, a végén összeadjuk. A kisebb jel a nagyobb előtt kivonást jelent: XL = 40, XC = 90, CD = 400, CM = 900.",
+   "example": "MDCCCXLVIII: M = 1000, DCCC = 800, XL = 40, VIII = 8. Összesen 1848. Másik példa: IV. Béla király a negyedik Béla nevű király, a XIII. kerület pedig a tizenharmadik kerület Budapesten.",
+   "didYouKnow": "Budapest 23 kerületét római számokkal jelölik, az I. kerülettől a XXIII. kerületig.",
+   "takeaways": [
+    "Bontsd részekre: ezresek, százasok, tízesek, egyesek.",
+    "XL = 40, XC = 90, CD = 400, CM = 900.",
+    "Királyok és kerületek számozása is rómaival történik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r15_q1",
+     "question": "Hogyan írjuk római számmal a 90-et?",
+     "options": [
+      "LXL",
+      "XC",
+      "LXXXX",
+      "IC"
+     ],
+     "answer": 1,
+     "explanation": "A 90 = 100 − 10, vagyis XC. Az LXXXX szabálytalan, mert négy X nem állhat egymás mellett."
+    },
+    {
+     "id": "ma4_r15_q2",
+     "question": "Melyik évet jelenti: MDCCCXLVIII?",
+     "options": [
+      "1648",
+      "1858",
+      "2048",
+      "1848"
+     ],
+     "answer": 3,
+     "explanation": "M = 1000, DCCC = 800, XL = 40, VIII = 8, összesen 1848."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r16",
+   "pack": 4,
+   "title": "A helyiérték-táblázat és a nulla",
+   "summary": "A helyiérték-táblázat segít a számok felépítésében, és megmutatja, miért fontos a nulla.",
+   "everyday": "Képzeld el, hogy egy pénztárgépen a 3050 forint helyett 35 forintot ütnek be, csak mert kihagyták a nullákat. Óriási különbség lenne!",
+   "explanation": "A helyiérték-táblázat oszlopai balról jobbra: ezresek (E), százasok (Sz), tízesek (T), egyesek (E). Minden oszlopba egy számjegy kerül. Ha egy helyi értéken nincs semmi, oda 0-t írunk. A 0 tehát helyet foglal, és megtartja a többi számjegyet a saját helyén. A szám végén és a közepén álló nullát sem hagyhatjuk el.",
+   "example": "3 ezres, 0 százas, 5 tízes, 0 egyes: 3050, betűvel háromezer-ötven. Ha a nullákat elhagynánk, csak 35 maradna. Másik példa: kilencezer-hét = 9 ezres, 0 százas, 0 tízes, 7 egyes, vagyis 9007.",
+   "didYouKnow": "A nulla jelét Indiában használták először számjegyként. Előtte sok nép üresen hagyta a helyét, ami rengeteg félreértést okozott.",
+   "takeaways": [
+    "Oszlopok: ezres, százas, tízes, egyes.",
+    "Az üres helyi értékre 0 kerül.",
+    "A nulla megtartja a többi jegyet a helyén."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r16_q1",
+     "question": "Melyik szám ez: 6 ezres, 0 százas, 4 tízes, 2 egyes?",
+     "options": [
+      "642",
+      "6420",
+      "6402",
+      "6042"
+     ],
+     "answer": 3,
+     "explanation": "A százasok helyén 0 áll: 6042."
+    },
+    {
+     "id": "ma4_r16_q2",
+     "question": "Hogyan írjuk számjegyekkel: kilencezer-hét?",
+     "options": [
+      "9700",
+      "9070",
+      "97",
+      "9007"
+     ],
+     "answer": 3,
+     "explanation": "9 ezres, 0 százas, 0 tízes és 7 egyes: 9007."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r17",
+   "pack": 4,
+   "title": "Számok alkotása adott számjegyekből",
+   "summary": "Adott számjegyekből rendszerezett módon az összes lehetséges számot megtalálhatjuk.",
+   "everyday": "A széf kódja a 3, a 7 és a 0 számjegyekből áll, de nem emlékszel a sorrendre. Ha rendszerezetten próbálgatsz, egyik lehetőséget sem hagyod ki.",
+   "explanation": "Ha minden lehetőséget meg akarunk keresni, rendszert követünk: először rögzítjük az első jegyet, és a többit sorra cseréljük, aztán jön a következő kezdőjegy. A 0 nem állhat a szám elején, mert akkor a szám rövidebb lenne. A legnagyobb számot úgy kapjuk, hogy a jegyeket csökkenő sorrendbe rakjuk, a legkisebbet növekvőbe, ügyelve a 0-ra.",
+   "example": "A 1, 5, 8 jegyekből, mindegyiket egyszer használva: 158, 185, 518, 581, 815, 851. Ez 6 szám. A legnagyobb 851, a legkisebb 158.",
+   "didYouKnow": "Négy különböző számjegyből már 24 különböző négyjegyű számot rakhatunk ki, ha egyik sem nulla. A lehetőségek száma gyorsan nő!",
+   "takeaways": [
+    "Rögzítsd az első jegyet, és cseréld a többit.",
+    "A 0 nem állhat a szám elején.",
+    "Legnagyobb szám: jegyek csökkenő sorrendben."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r17_q1",
+     "question": "Mi a legnagyobb négyjegyű szám a 3, 7, 0, 5 jegyekből, ha mindegyiket egyszer használod?",
+     "options": [
+      "7503",
+      "3057",
+      "5730",
+      "7530"
+     ],
+     "answer": 3,
+     "explanation": "A jegyeket csökkenő sorrendbe rakjuk: 7, 5, 3, 0, így 7530."
+    },
+    {
+     "id": "ma4_r17_q2",
+     "question": "Hány háromjegyű szám alkotható a 2, 4, 6 jegyekből, ha mindegyiket egyszer használod?",
+     "options": [
+      "6",
+      "3",
+      "9",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "246, 264, 426, 462, 624, 642, vagyis 6 szám."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r18",
+   "pack": 4,
+   "title": "Számok összehasonlítása és rendezése",
+   "summary": "A számokat a jegyeik száma, majd balról jobbra a helyi értékek alapján rendezzük sorba.",
+   "everyday": "Egy versenyen a pontszámok: 987, 4580, 4508 és 1001. Ki nyert? Ha ügyesen hasonlítasz, néhány másodperc alatt kiderül.",
+   "explanation": "Először nézd meg, hány jegyű a szám: a több jegyű szám a nagyobb, ha nincs az elején 0. Ha két szám ugyanannyi jegyű, balról jobbra hasonlítsd össze a jegyeket: ezresek, aztán százasok, tízesek, végül egyesek. Az első eltérő jegy dönt. Növekvő sorrend: a legkisebbtől a legnagyobbig; csökkenő: fordítva.",
+   "example": "987 kisebb, mint 1001, mert háromjegyű. 4580 és 4508: az ezresek (4) és a százasok (5) egyeznek, de a tízeseknél 8 nagyobb, mint 0, ezért 4580 a nagyobb. Növekvő sorrend: 987, 1001, 4508, 4580.",
+   "didYouKnow": "A sportversenyek eredménytábláin is így rendezik a pontszámokat, csak ott a számítógép végzi a sorba rendezést.",
+   "takeaways": [
+    "Előbb a jegyek számát nézd.",
+    "Azonos jegyszámnál balról jobbra hasonlíts.",
+    "Az első eltérő jegy dönt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r18_q1",
+     "question": "Melyik a legnagyobb szám?",
+     "options": [
+      "9000",
+      "8990",
+      "9008",
+      "999"
+     ],
+     "answer": 2,
+     "explanation": "A 9008 és a 9000 közül a 9008 a nagyobb, mert az egyesek helyén 8 áll."
+    },
+    {
+     "id": "ma4_r18_q2",
+     "question": "Melyik a helyes növekvő sorrend?",
+     "options": [
+      "1990, 1909, 1099",
+      "1099, 1909, 1990",
+      "1909, 1099, 1990",
+      "1099, 1990, 1909"
+     ],
+     "answer": 1,
+     "explanation": "Mindhárom szám 1 ezresből indul, a százasoknál a 0 a legkisebb. 1909 és 1990 között a tízesek döntenek: 0 kisebb, mint 9."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r19",
+   "pack": 4,
+   "title": "Átváltás a hosszúság egységei között",
+   "summary": "A hosszúság egységei között tízes, százas és ezres váltások vannak; ha ismered a lépcsőt, könnyű átváltani.",
+   "everyday": "A térképen 3 km-es túra van jelölve, a lépésszámlálód viszont métert mutat. Ha tudod, hogy 1 km = 1000 m, rögtön kiszámolod, hogy 3000 métert kell gyalogolnod.",
+   "explanation": "A váltószámok: 1 km = 1000 m, 1 m = 10 dm, 1 dm = 10 cm, 1 cm = 10 mm. Ha nagyobb egységről kisebbre váltunk, szorzunk (a mérőszám nő): 4 m = 400 cm. Ha kisebbről nagyobbra, osztunk (a mérőszám csökken): 70 mm = 7 cm. Vegyes alakot is írhatunk: 3500 m = 3 km 500 m.",
+   "example": "Hány cm 4 m? 4 · 100 = 400 cm. Hány km és m a 3500 m? 3500 : 1000 = 3, maradt 500, vagyis 3 km 500 m. Hány cm 70 mm? 70 : 10 = 7 cm.",
+   "didYouKnow": "Régen minden városnak saját mértékegységei voltak, ezért nagy volt a zűrzavar. A méter a 18. század végén született meg Franciaországban, hogy mindenki ugyanazt használja.",
+   "takeaways": [
+    "km → m: · 1000; m → cm: · 100; cm → mm: · 10.",
+    "Kisebb egységre váltva szorzunk, nagyobbra váltva osztunk.",
+    "Vegyes alak: 3500 m = 3 km 500 m."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r19_q1",
+     "question": "Hány milliméter 1 méter?",
+     "options": [
+      "100 mm",
+      "10 mm",
+      "1000 mm",
+      "10 000 mm"
+     ],
+     "answer": 2,
+     "explanation": "1 m = 100 cm, és 1 cm = 10 mm, így 1 m = 1000 mm."
+    },
+    {
+     "id": "ma4_r19_q2",
+     "question": "Hány méter 6 km?",
+     "options": [
+      "600 m",
+      "6000 m",
+      "60 m",
+      "60 000 m"
+     ],
+     "answer": 1,
+     "explanation": "1 km = 1000 m, így 6 km = 6000 m."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r20",
+   "pack": 4,
+   "title": "Mértéktáblázat",
+   "summary": "A mértéktáblázat oszlopai a mértékegységek, és segítségükkel könnyen átválthatjuk a mérési eredményeket.",
+   "everyday": "Megmérted a magasságodat: 1 m 4 dm 2 cm. Az orvosnál viszont azt kérdezik: hány centiméter vagy? A mértéktáblázat segít gyorsan válaszolni.",
+   "explanation": "A hosszúság mértéktáblázatának oszlopai: km, m, dm, cm, mm. A mérési eredmény számjegyeit a megfelelő oszlopba írjuk. Mivel a szomszédos oszlopok között tízes váltás van (az m és a km között kivétel van!), a számjegyeket egymás mellé olvasva megkapjuk a kisebb egységben mért értéket. Ugyanígy készíthetünk táblázatot az űrtartalomhoz (l, dl, cl, ml) és a tömeghez (kg, dkg, g) is.",
+   "example": "1 m 4 dm 2 cm: az m oszlopba 1, a dm oszlopba 4, a cm oszlopba 2 kerül. Egymás mellett olvasva: 142 cm. Ha mm-ben kérdezik, a mm oszlopba 0-t írunk: 1420 mm.",
+   "didYouKnow": "A pékségekben és laborokban is mértéktáblázatokat használnak, hogy pontosan és gyorsan átváltsák az anyagok mennyiségét.",
+   "takeaways": [
+    "Oszlopok: km, m, dm, cm, mm.",
+    "A szomszédos oszlopok között tízes váltás van (m és km között ezres).",
+    "Az oszlopokból egymás mellé olvasva kapod az értéket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r20_q1",
+     "question": "Hány centiméter 2 m 4 dm 6 cm?",
+     "options": [
+      "24 cm",
+      "2460 cm",
+      "642 cm",
+      "246 cm"
+     ],
+     "answer": 3,
+     "explanation": "2 m = 200 cm, 4 dm = 40 cm, és még 6 cm: összesen 246 cm."
+    },
+    {
+     "id": "ma4_r20_q2",
+     "question": "Hány centiméter 3 dm?",
+     "options": [
+      "30 cm",
+      "3 cm",
+      "300 cm",
+      "13 cm"
+     ],
+     "answer": 0,
+     "explanation": "1 dm = 10 cm, így 3 dm = 30 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r21",
+   "pack": 5,
+   "title": "A víz különleges: űrtartalom és tömeg",
+   "summary": "A víznél az űrtartalom és a tömeg között egyszerű kapcsolat van: 1 liter víz körülbelül 1 kilogramm.",
+   "everyday": "Ha egy literes palack vizet emelsz fel, körülbelül 1 kilogrammot tartasz a kezedben. Egy vödör vízzel teli locsolókanna ezért olyan nehéz!",
+   "explanation": "A víz esetében: 1 l víz tömege körülbelül 1 kg, 1 dl víz körülbelül 10 dkg, 1 ml víz körülbelül 1 g. Más folyadékoknál ez eltér: az étolaj könnyebb a víznél, ezért úszik a tetején, a méz pedig nehezebb. A tömegbe az edény tömege is beleszámít, ha együtt mérjük őket.",
+   "example": "Egy 5 literes vödörben lévő víz tömege körülbelül 5 kg, a vödörrel együtt még egy kicsit több. 3 dl víz tömege körülbelül 30 dkg, mert 1 dl víz kb. 10 dkg.",
+   "didYouKnow": "Ha olajat öntesz egy pohár vízbe, az olaj a tetején marad. Ezért úsznak a levesben a zsírkarikák.",
+   "takeaways": [
+    "1 l víz ≈ 1 kg.",
+    "1 dl víz ≈ 10 dkg; 1 ml víz ≈ 1 g.",
+    "Más folyadékoknál eltérhet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r21_q1",
+     "question": "Körülbelül mennyi 1 liter víz tömege?",
+     "options": [
+      "1 g",
+      "10 kg",
+      "1 kg",
+      "100 g"
+     ],
+     "answer": 2,
+     "explanation": "1 liter víz tömege körülbelül 1 kilogramm."
+    },
+    {
+     "id": "ma4_r21_q2",
+     "question": "Körülbelül mennyi 3 dl víz tömege?",
+     "options": [
+      "3 dkg",
+      "30 dkg",
+      "300 dkg",
+      "3 kg"
+     ],
+     "answer": 1,
+     "explanation": "1 dl víz körülbelül 10 dkg, így 3 dl körülbelül 30 dkg."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r22",
+   "pack": 5,
+   "title": "Becslés méréskor",
+   "summary": "Saját testünk is lehet mérőeszköz, ha tudjuk, mekkora például egy arasz vagy egy lépés.",
+   "everyday": "Vonalzó nélkül szeretnéd tudni, belefér-e az új polc a szobád sarkába. Kiméred araszokkal, és máris tudod, nagyjából mekkora a hely.",
+   "explanation": "Ismerd meg a saját mértékegységeidet! Egy gyerek arasza körülbelül 15–18 cm, egy lépése körülbelül 50–60 cm, az ujja szélessége körülbelül 1 cm. Egy pohárba kb. 2 dl fér, egy alma kb. 15–20 dkg. Először becsülj, aztán mérj, és hasonlítsd össze! Minél többet gyakorolsz, annál pontosabb lesz a becslésed.",
+   "example": "A pad hossza 7 arasz. Ha egy arasz kb. 17 cm, akkor a pad hossza kb. 7 · 17 = 119 cm, vagyis kb. 120 cm. Mérőszalaggal megmérve 118 cm. Ez nagyon jó becslés volt!",
+   "didYouKnow": "Régen a testrészek adták a mértékegységeket: a hüvelyk egy hüvelykujj szélessége, a láb egy talp hossza, az öl pedig a kitárt karok közötti távolság volt.",
+   "takeaways": [
+    "Arasz ≈ 15–18 cm, lépés ≈ 50–60 cm.",
+    "Előbb becsülj, aztán mérj!",
+    "Gyakorlással pontosabb lesz a becslés."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r22_q1",
+     "question": "Melyik a legjobb becslés egy felnőtt ember magasságára?",
+     "options": [
+      "170 cm",
+      "17 cm",
+      "17 m",
+      "1700 m"
+     ],
+     "answer": 0,
+     "explanation": "Egy felnőtt magassága általában 150 és 200 cm között van, így a 170 cm a reális becslés."
+    },
+    {
+     "id": "ma4_r22_q2",
+     "question": "Melyik a legjobb becslés egy tyúktojás tömegére?",
+     "options": [
+      "6 kg",
+      "6 dkg",
+      "60 kg",
+      "6 t"
+     ],
+     "answer": 1,
+     "explanation": "Egy tojás körülbelül 60 gramm, vagyis 6 dkg."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r23",
+   "pack": 5,
+   "title": "Többtagú összeadás ügyesen",
+   "summary": "Ha sok számot kell összeadni, érdemes úgy csoportosítani őket, hogy kerek számok jöjjenek ki.",
+   "everyday": "A bolti blokkon ez áll: 250, 375, 750 és 125 forint. Ha ügyesen párosítod a számokat, fejben is kiszámolod a végösszeget.",
+   "explanation": "Az összeadásban a tagok felcserélhetők és csoportosíthatók. Keresd meg azokat a párokat, amelyek kerek számot adnak: 250 + 750 = 1000, 375 + 125 = 500. Ezeket add össze először, a végén pedig a kerek részösszegeket. Ellenőrzéshez számolhatsz más sorrendben is: az eredménynek ugyanannak kell lennie.",
+   "example": "250 + 375 + 750 + 125 = (250 + 750) + (375 + 125) = 1000 + 500 = 1500. Másik példa: 180 + 470 + 820 = (180 + 820) + 470 = 1000 + 470 = 1470.",
+   "didYouKnow": "Egy legenda szerint a híres német matematikus, Gauss gyerekként pillanatok alatt összeadta a számokat 1-től 100-ig, mert rájött, hogy az 1 + 100, a 2 + 99 és a többi pár mind 101-et ad.",
+   "takeaways": [
+    "Keress kerek számot adó párokat!",
+    "A tagok felcserélhetők és csoportosíthatók.",
+    "Más sorrendben számolva ellenőrizhetsz."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r23_q1",
+     "question": "Mennyi 180 + 470 + 820? Számolj ügyesen!",
+     "options": [
+      "1370",
+      "1470",
+      "1570",
+      "1480"
+     ],
+     "answer": 1,
+     "explanation": "180 + 820 = 1000, és 1000 + 470 = 1470."
+    },
+    {
+     "id": "ma4_r23_q2",
+     "question": "Melyik pár ad pontosan 1000-et?",
+     "options": [
+      "640 + 460",
+      "650 + 360",
+      "640 + 360",
+      "600 + 360"
+     ],
+     "answer": 2,
+     "explanation": "640 + 360 = 1000. A többi pár 1100, 1010, illetve 960."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r24",
+   "pack": 5,
+   "title": "Közelítő számítás kerek százasokkal",
+   "summary": "Ha a számokat kerek százasokra kerekítjük, fejben is gyorsan megbecsülhetjük az eredményt.",
+   "everyday": "Kirándulásra gyűjtötök: az egyik szülő 2380 forintot, a másik 4630 forintot adott. Nagyjából mennyi gyűlt össze? Kerek százasokkal fejben is gyorsan megy.",
+   "explanation": "Közelítő számításnál a számokat kerekítjük, például kerek százasokra, és a kerekített számokkal végezzük el a műveletet. Ez a becslés. Utána kiszámoljuk a pontos eredményt is, és összehasonlítjuk a kettőt. Ha nagyon eltérnek, valahol hiba van: érdemes újra számolni.",
+   "example": "2380 + 4630 ≈ 2400 + 4600 = 7000. A pontos összeg 7010, ami közel van a becsléshez. Kivonás: 4890 − 1920 ≈ 4900 − 1900 = 3000. Pontosan: 2970.",
+   "didYouKnow": "Az áruházakban a vásárlók gyakran fejben kerekítik az árakat, hogy tudják, nagyjából mennyit fognak fizetni a pénztárnál.",
+   "takeaways": [
+    "Becsléskor kerekített számokkal számolunk.",
+    "Hasonlítsd össze a becslést a pontos eredménnyel.",
+    "Nagy eltérés esetén keresd a hibát!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r24_q1",
+     "question": "Melyik a legjobb közelítés erre: 4890 − 1920?",
+     "options": [
+      "5000 − 1000 = 4000",
+      "4900 − 1900 = 3000",
+      "4800 − 2000 = 2800",
+      "490 − 192 = 298"
+     ],
+     "answer": 1,
+     "explanation": "Kerek százasokra kerekítve 4900 − 1900 = 3000. A pontos eredmény 2970, ami nagyon közel van."
+    },
+    {
+     "id": "ma4_r24_q2",
+     "question": "A becslésed 3000, de a pontos eredményed 1300 lett. Mit gondolsz?",
+     "options": [
+      "a becslés mindig nagyon eltér, ez így rendben van",
+      "valahol hibáztam, érdemes újra számolni",
+      "a pontos eredmény biztosan jó",
+      "nem számít az eltérés"
+     ],
+     "answer": 1,
+     "explanation": "Ha a becslés és a pontos eredmény nagyon eltér, valószínűleg elszámoltál valamit, ezért ellenőrizd!"
+    }
+   ]
+  },
+  {
+   "id": "ma4_r25",
+   "pack": 5,
+   "title": "Kerület mérése és rajzolása",
+   "summary": "A téglalap kerületét az oldalak összeadásával kapjuk, és ugyanakkora kerülete többféle téglalapnak is lehet.",
+   "everyday": "Szeretnél egy 20 méter hosszú kerítéssel téglalap alakú kiskertet elkeríteni. Hányféle alakú kertet készíthetsz? Kiderül, hogy elég sokfélét!",
+   "explanation": "A kerület a síkidom oldalainak összege. A téglalap szemközti oldalai egyenlők, ezért a kerülete: hosszúság + szélesség + hosszúság + szélesség, vagyis 2 · (hosszúság + szélesség). Ha a kerület adott, akkor a hosszúság és a szélesség összege a kerület fele. Ezt a felét többféleképpen is szétoszthatjuk.",
+   "example": "Egy téglalap oldalai 6 cm és 4 cm. Kerülete: 2 · (6 + 4) = 20 cm. Melyik téglalapok kerülete 20 cm? Az oldalak összege 10 cm legyen: 9 és 1, 8 és 2, 7 és 3, 6 és 4, 5 és 5 cm. Az utolsó egy négyzet!",
+   "didYouKnow": "Ugyanakkora kerítéssel a négyzet alakú kert a legnagyobb területű a téglalapok közül. Ezért a gazdák gyakran négyzethez közeli alakú karámot építenek.",
+   "takeaways": [
+    "Kerület: az oldalak összege.",
+    "Téglalapnál: 2 · (hosszúság + szélesség).",
+    "Ugyanazt a kerületet többféle téglalap is adhatja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r25_q1",
+     "question": "Egy téglalap oldalai 6 cm és 4 cm. Mennyi a kerülete?",
+     "options": [
+      "20 cm",
+      "10 cm",
+      "24 cm",
+      "14 cm"
+     ],
+     "answer": 0,
+     "explanation": "6 + 4 + 6 + 4 = 20 cm."
+    },
+    {
+     "id": "ma4_r25_q2",
+     "question": "Melyik téglalap kerülete 12 cm?",
+     "options": [
+      "6 cm és 2 cm oldalú",
+      "4 cm és 4 cm oldalú",
+      "3 cm és 4 cm oldalú",
+      "4 cm és 2 cm oldalú"
+     ],
+     "answer": 3,
+     "explanation": "2 · (4 + 2) = 12 cm. A többi kerülete 16 cm, 16 cm, illetve 14 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r26",
+   "pack": 6,
+   "title": "Terület: lefedés és parkettázás",
+   "summary": "A területet úgy mérjük, hogy hézag és átfedés nélkül lefedjük a síkidomot egyforma lapokkal.",
+   "everyday": "A fürdőszoba padlóját csempével rakják ki. A csempék szorosan egymás mellé kerülnek, egyik sem lóg rá a másikra. Ha megszámolod őket, megtudod, mekkora a padló területe csempében mérve.",
+   "explanation": "A terület méréséhez kiválasztunk egy egységet, például egy kis négyzetet, és azzal lefedjük a síkidomot. Fontos, hogy ne maradjon hézag, és a lapok ne fedjék egymást. Más nagyságú egységgel más mérőszámot kapunk: kisebb lapból több kell. A hézagmentes lefedést parkettázásnak is hívjuk; négyzettel, téglalappal, szabályos háromszöggel és hatszöggel is lehet parkettázni.",
+   "example": "Egy asztallapot 6 nagy négyzetlappal fedünk le. Ha feleakkora területű lapokkal fedjük le, 12 lap kell. Egy téglalap 4 sorban, soronként 6 egységnégyzettel fedhető le: 4 · 6 = 24 egységnégyzet.",
+   "didYouKnow": "A méhek a hatszögletű sejtekkel parkettáznak, a régi templomok padlóját pedig gyakran gyönyörű, sokféle alakzatból álló mozaik borítja.",
+   "takeaways": [
+    "Lefedés: hézag és átfedés nélkül.",
+    "Kisebb egységből több kell ugyanahhoz a területhez.",
+    "Téglalapnál: sorok száma · egy sorban lévő négyzetek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r26_q1",
+     "question": "Mire kell figyelni, amikor lefedéssel mérjük a területet?",
+     "options": [
+      "minden lap más színű legyen",
+      "csak kör alakú lapokat használjunk",
+      "a lapok lógjanak ki a síkidomból",
+      "ne maradjon hézag, és a lapok ne fedjék egymást"
+     ],
+     "answer": 3,
+     "explanation": "Csak hézag- és átfedésmentes lefedéssel kapunk pontos területet."
+    },
+    {
+     "id": "ma4_r26_q2",
+     "question": "Egy téglalapot 4 sorban, soronként 6 egységnégyzet fed le. Mekkora a területe?",
+     "options": [
+      "10 egységnégyzet",
+      "20 egységnégyzet",
+      "46 egységnégyzet",
+      "24 egységnégyzet"
+     ],
+     "answer": 3,
+     "explanation": "4 sor · 6 négyzet = 24 egységnégyzet."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r27",
+   "pack": 6,
+   "title": "Szorzás kerek százasokkal és ezresekkel",
+   "summary": "A kerek százasok és ezresek szorzása a szorzótábla és a nullák ügyes kezelésével megy.",
+   "everyday": "Egy állatkerti belépő 800 forint. Ha az egész család, 6 ember megy, mennyit fizettek? Ha tudod a szorzótáblát, fejben is kiszámolod.",
+   "explanation": "Kerek százas szorzásánál a százasokkal számolunk, mintha egyesek lennének, aztán a végére két nullát írunk: 3 · 200 = 3 · 2 száz = 6 száz = 600. Kerek ezresnél három nulla kerül a végére: 4 · 2000 = 8000. Figyelj, ha a szorzótáblás eredmény maga is nullára végződik: 5 · 600 = 30 száz = 3000, itt három nulla lesz a végén!",
+   "example": "7 · 300 = 21 száz = 2100. 6 · 800 = 48 száz = 4800. 5 · 600 = 30 száz = 3000.",
+   "didYouKnow": "A boltokban a pénztárosok is így számolnak fejben, ha valaki több egyforma terméket vesz.",
+   "takeaways": [
+    "Kerek százas: szorzótábla, aztán két nulla.",
+    "Kerek ezres: szorzótábla, aztán három nulla.",
+    "Figyelj, ha a szorzótáblás eredmény is nullára végződik!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r27_q1",
+     "question": "Mennyi 4 · 600?",
+     "options": [
+      "2400",
+      "240",
+      "24 000",
+      "604"
+     ],
+     "answer": 0,
+     "explanation": "4 · 6 = 24, így 4 · 600 = 24 száz = 2400."
+    },
+    {
+     "id": "ma4_r27_q2",
+     "question": "Egy belépő 800 forint. Mennyibe kerül 6 belépő?",
+     "options": [
+      "4600 Ft",
+      "4800 Ft",
+      "1400 Ft",
+      "48 000 Ft"
+     ],
+     "answer": 1,
+     "explanation": "6 · 8 = 48, tehát 6 · 800 = 4800 forint."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r28",
+   "pack": 6,
+   "title": "Osztás kerek tízesekkel két lépésben",
+   "summary": "A kerek tízesekkel való osztást két egyszerű lépésre bonthatjuk: előbb osztunk 10-zel, aztán a maradék számmal.",
+   "everyday": "360 centiméteres szalagot 40 centiméteres darabokra vágsz a karácsonyi díszekhez. Hány darab lesz? A két lépéses osztás segít.",
+   "explanation": "Ha egy számot kerek tízessel osztunk, két lépésben is elvégezhetjük. Például 480 : 60: előbb osztunk 10-zel (480 : 10 = 48), aztán 6-tal (48 : 6 = 8). Másik út: bennfoglalással gondolkodunk, hányszor van meg a 60 a 480-ban? 8-szor, mert 8 · 60 = 480. Az eredményt mindig szorzással ellenőrizzük.",
+   "example": "720 : 80. Előbb 720 : 10 = 72, aztán 72 : 8 = 9. Ellenőrzés: 9 · 80 = 720. A szalagos feladat: 360 : 40 = 36 : 4 = 9 darab.",
+   "didYouKnow": "A szakácsok is így osztják el a nagy mennyiségeket: egy 600 grammos tésztát 50 grammos adagokra osztva 12 adag lesz.",
+   "takeaways": [
+    "Kerek tízessel osztás: előbb 10-zel, aztán a maradék osztóval.",
+    "Vagy: hányszor van meg benne?",
+    "Szorzással ellenőrizz!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r28_q1",
+     "question": "Mennyi 560 : 70?",
+     "options": [
+      "80",
+      "8",
+      "7",
+      "9"
+     ],
+     "answer": 1,
+     "explanation": "560 : 10 = 56, és 56 : 7 = 8. Ellenőrzés: 8 · 70 = 560."
+    },
+    {
+     "id": "ma4_r28_q2",
+     "question": "360 cm szalagot 40 cm-es darabokra vágunk. Hány darab lesz?",
+     "options": [
+      "90",
+      "8",
+      "32",
+      "9"
+     ],
+     "answer": 3,
+     "explanation": "360 : 40 = 36 : 4 = 9 darab."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r29",
+   "pack": 6,
+   "title": "Hogyan változik a szorzat?",
+   "summary": "Ha a szorzás egyik tényezője változik, a szorzat is szabályosan változik vele.",
+   "everyday": "Egy füzet 300 forint. Ha kétszer annyi füzetet veszel, kétszer annyit fizetsz. Ha kétszer annyi füzetet veszel, de mindegyik feleannyiba kerül, ugyanannyit fizetsz, mint eredetileg.",
+   "explanation": "Ha az egyik tényezőt kétszeresére (háromszorosára) növeljük, a szorzat is kétszeresére (háromszorosára) nő. Ha az egyik tényezőt kétszeresére növeljük, a másikat pedig a felére csökkentjük, a szorzat nem változik: 4 · 25 = 2 · 50 = 100. Ezt a fejszámolásban is ki lehet használni.",
+   "example": "6 · 15 = 90. Ha a 6 helyett 12-t írunk: 12 · 15 = 180, ez éppen a 90 kétszerese. Ügyes számolás: 4 · 250: a 4-et felezzük, a 250-et kétszerezzük, így 2 · 500 = 1000.",
+   "didYouKnow": "Ezt a trükköt a régi kereskedők is ismerték: a nehéz szorzásokat felezéssel és kétszerezéssel könnyebbekre alakították át.",
+   "takeaways": [
+    "Egyik tényező kétszeres → szorzat kétszeres.",
+    "Egyik kétszeres, másik feleakkora → szorzat ugyanannyi.",
+    "Ezzel a nehéz szorzás egyszerűbbé tehető."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r29_q1",
+     "question": "Ha a 7 · 8 szorzatban a 8 helyére 16-ot írunk, mi lesz a szorzattal?",
+     "options": [
+      "kétszeresére nő",
+      "felére csökken",
+      "nem változik",
+      "8-cal nő"
+     ],
+     "answer": 0,
+     "explanation": "Az egyik tényező kétszeresére nőtt, ezért a szorzat is kétszeresére nő: 56 helyett 112."
+    },
+    {
+     "id": "ma4_r29_q2",
+     "question": "Mennyi 4 · 250, ha tudod, hogy 2 · 500 = 1000?",
+     "options": [
+      "500",
+      "2000",
+      "1000",
+      "250"
+     ],
+     "answer": 2,
+     "explanation": "A 4 a 2 kétszerese, a 250 az 500 fele, ezért a szorzat ugyanannyi: 1000."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r30",
+   "pack": 6,
+   "title": "Hogyan változik a hányados?",
+   "summary": "Az osztásnál is kiszámítható, mi történik a hányadossal, ha az osztandó vagy az osztó megváltozik.",
+   "everyday": "24 szem cukrot négyen osztotok el, mindenki 6-ot kap. Ha nyolcan vagytok, csak 3 jut egy főre. Ha viszont 48 szem cukrot osztotok el nyolcan, újra 6-ot kap mindenki.",
+   "explanation": "Ha az osztandót kétszeresére növeljük (az osztó változatlan), a hányados is kétszeresére nő. Ha az osztót növeljük kétszeresére, a hányados a felére csökken: több részre osztva kevesebb jut egynek. Ha az osztandót és az osztót is ugyanannyiszor növeljük vagy csökkentjük, a hányados nem változik: 600 : 30 = 60 : 3 = 20.",
+   "example": "24 : 4 = 6. Ha az osztó kétszeres: 24 : 8 = 3, a hányados fele lett. Ha mindkettő kétszeres: 48 : 8 = 6, a hányados nem változott. Ügyes számolás: 800 : 40 helyett 80 : 4 = 20.",
+   "didYouKnow": "Ezt a szabályt használjuk, amikor a kerek tízesekkel való osztásnál mindkét számról elhagyunk egy nullát.",
+   "takeaways": [
+    "Osztó kétszeres → hányados fele.",
+    "Osztandó kétszeres → hányados kétszeres.",
+    "Mindkettő ugyanannyiszor → hányados ugyanaz."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r30_q1",
+     "question": "Ha ugyanannyi cukrot kétszer annyi gyerek között osztunk el, mennyi jut egynek?",
+     "options": [
+      "kétszer annyi",
+      "feleannyi",
+      "ugyanannyi",
+      "semmi"
+     ],
+     "answer": 1,
+     "explanation": "Ha az osztó kétszeresére nő, a hányados a felére csökken."
+    },
+    {
+     "id": "ma4_r30_q2",
+     "question": "Melyik egyenlő a 600 : 30 hányadossal?",
+     "options": [
+      "600 : 3",
+      "60 : 30",
+      "60 : 3",
+      "6 : 30"
+     ],
+     "answer": 2,
+     "explanation": "Mindkét számot 10-zel osztottuk, ezért a hányados nem változik: 60 : 3 = 20."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r31",
+   "pack": 7,
+   "title": "Különbözőképpen zárójelezett műveletek",
+   "summary": "Ugyanazok a számok és műveletek a zárójel helyétől függően más-más eredményt adnak.",
+   "everyday": "Ha valaki azt mondja: húszból vonj ki nyolcat, aztán még kettőt, az mást jelent, mint hogy húszból vonj ki nyolc mínusz kettőt, vagyis hatot. A zárójel teszi egyértelművé, mire gondolunk.",
+   "explanation": "Mindig a zárójelben lévő műveletet végezzük el először. Ha egy műveletsorban több helyre is tehetünk zárójelet, minden zárójelezés más feladatot jelent, és sokszor más eredményt ad. A kivonásnál és az osztásnál különösen fontos a zárójel, mert ott a sorrend megváltoztatása más eredményt adhat.",
+   "example": "(20 − 8) − 2 = 12 − 2 = 10, de 20 − (8 − 2) = 20 − 6 = 14. Szorzással: (3 · 4) + 6 = 12 + 6 = 18, de 3 · (4 + 6) = 3 · 10 = 30.",
+   "didYouKnow": "Az összeadásnál mindegy, hova tesszük a zárójelet: (2 + 3) + 4 ugyanannyi, mint 2 + (3 + 4). A szorzásnál is így van, de a kivonásnál és az osztásnál már nem!",
+   "takeaways": [
+    "A zárójelben lévő műveletet végezzük el először.",
+    "Más zárójelezés más eredményt adhat.",
+    "Kivonásnál és osztásnál különösen figyelj!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r31_q1",
+     "question": "Mennyi 20 − (8 − 2)?",
+     "options": [
+      "14",
+      "10",
+      "6",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "Először a zárójel: 8 − 2 = 6. Utána 20 − 6 = 14."
+    },
+    {
+     "id": "ma4_r31_q2",
+     "question": "Melyik zárójelezés ad 30-at?",
+     "options": [
+      "(3 · 4) + 6",
+      "3 + (4 · 6)",
+      "(3 + 4) · 6",
+      "3 · (4 + 6)"
+     ],
+     "answer": 3,
+     "explanation": "3 · (4 + 6) = 3 · 10 = 30. A többi eredménye 18, 27, illetve 42."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r32",
+   "pack": 7,
+   "title": "A szövegből műveletsor",
+   "summary": "A szöveges feladatból műveletsort, nyitott mondatot írhatunk, és ezzel egy lépésben kiszámolhatjuk az eredményt.",
+   "everyday": "Anna 3 csomag matricát vett, mindegyikben 8 darab volt, aztán 5-öt elajándékozott. Hány matricája maradt? A történet két lépésből áll: előbb szorzunk, aztán kivonunk.",
+   "explanation": "Olvasd el a szöveget, és írd le a műveleteket abban a sorrendben, ahogy a történetben következnek. Ha egy részeredményt előbb kell kiszámolni, tedd zárójelbe. A nyitott mondatban a keresett számot □ jelöli. Végül számolj, ellenőrizz, és válaszolj szöveggel.",
+   "example": "Anna matricái: (3 · 8) − 5 = 24 − 5 = 19. Válasz: 19 matricája maradt. Pékség: 4 tálcán 12-12 kifli van, eladtak 30-at. (4 · 12) − 30 = 48 − 30 = 18. Válasz: 18 kifli maradt.",
+   "didYouKnow": "A programozók is így dolgoznak: egy feladatot apró, sorba rendezett lépésekre bontanak, amelyeket a számítógép egymás után végrehajt.",
+   "takeaways": [
+    "Írd le a műveleteket a történet sorrendjében.",
+    "Az előbb kiszámolandót tedd zárójelbe.",
+    "Válaszolj szöveggel!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r32_q1",
+     "question": "Melyik műveletsor illik ide: 5 doboz, mindegyikben 6 tojás, és 4 eltört?",
+     "options": [
+      "5 · (6 − 4)",
+      "5 + 6 − 4",
+      "(5 − 4) · 6",
+      "(5 · 6) − 4"
+     ],
+     "answer": 3,
+     "explanation": "Először az összes tojás: 5 · 6 = 30, aztán elvesszük a 4 törött tojást: 30 − 4 = 26."
+    },
+    {
+     "id": "ma4_r32_q2",
+     "question": "Peti 100 forintot kapott, és vett 3 cukorkát 20 forintjával. Mennyi pénze maradt?",
+     "options": [
+      "60 Ft",
+      "40 Ft",
+      "80 Ft",
+      "77 Ft"
+     ],
+     "answer": 1,
+     "explanation": "100 − (3 · 20) = 100 − 60 = 40 forint."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r33",
+   "pack": 7,
+   "title": "Szakaszos ábrázolás",
+   "summary": "A szakaszos ábrán a mennyiségeket szakaszokkal rajzoljuk le, így jól látszik, mi hányszorosa a másiknak.",
+   "everyday": "Máténak háromszor annyi üveggolyója van, mint Borinak, és együtt 48 golyójuk van. Hány golyója van Borinak? Fejben nehéz, de egy rajzzal szinte magától megoldódik.",
+   "explanation": "Egy mennyiséget egy szakasszal jelölünk. Ami kétszer annyi, azt kétszer olyan hosszú szakasszal, ami háromszor annyi, azt háromszor olyan hosszúval. Ha egyforma szakaszokra bontjuk az ábrát, megszámolhatjuk, hány egyforma rész van összesen, és a teljes mennyiséget elosztjuk ennyi részre.",
+   "example": "Bori: 1 szakasz. Máté: 3 ugyanolyan szakasz. Összesen 4 egyforma szakasz = 48 golyó. Egy szakasz: 48 : 4 = 12. Bori golyói: 12, Máté golyói: 3 · 12 = 36. Ellenőrzés: 12 + 36 = 48.",
+   "didYouKnow": "A szakaszos ábrázolás olyan, mint egy térkép a feladathoz: megmutatja, merre kell haladni a megoldásban.",
+   "takeaways": [
+    "Egy mennyiség = egy szakasz.",
+    "Háromszor annyi = háromszor olyan hosszú szakasz.",
+    "Számold meg az egyforma részeket, és ossz!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r33_q1",
+     "question": "Mit jelöl a szakaszos ábrán egy háromszor hosszabb szakasz?",
+     "options": [
+      "háromszor akkora mennyiséget",
+      "három gyereket",
+      "három napot",
+      "egy hibát"
+     ],
+     "answer": 0,
+     "explanation": "A szakasz hossza a mennyiség nagyságát mutatja, így a háromszor hosszabb szakasz háromszor akkora mennyiség."
+    },
+    {
+     "id": "ma4_r33_q2",
+     "question": "Két szám összege 40, és az egyik háromszorosa a másiknak. Mennyi a kisebbik?",
+     "options": [
+      "20",
+      "13",
+      "10",
+      "30"
+     ],
+     "answer": 2,
+     "explanation": "Összesen 4 egyforma rész van, 40 : 4 = 10. A kisebbik 10, a nagyobbik 30."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r34",
+   "pack": 7,
+   "title": "Táblázat a szöveges feladathoz",
+   "summary": "Ha egy mennyiség lépésről lépésre változik, a táblázat segít átlátni és kiszámolni a választ.",
+   "everyday": "Minden héten 200 forintot teszel félre a zsebpénzedből. Hány hét alatt gyűlik össze 1000 forint? Ha táblázatba írod, hétről hétre látod, hogyan nő a megtakarításod.",
+   "explanation": "Készíts táblázatot két sorral vagy oszloppal: az egyikbe a lépések (napok, hetek), a másikba a hozzájuk tartozó mennyiség kerüljön. Töltsd ki lépésről lépésre a szabály szerint, és figyeld, mikor éred el a keresett értéket. A táblázatból a szabály is jól látszik.",
+   "example": "1. hét: 200 Ft, 2. hét: 400 Ft, 3. hét: 600 Ft, 4. hét: 800 Ft, 5. hét: 1000 Ft. Válasz: 5 hét alatt gyűlik össze 1000 forint.",
+   "didYouKnow": "Az időjárás-jelentés, a vonatok menetrendje és a sportolók edzésnaplója is táblázat. A táblázat az egyik leggyakoribb módja annak, hogy rendezzük az adatokat.",
+   "takeaways": [
+    "Az egyik sorba a lépések, a másikba a mennyiségek.",
+    "Töltsd ki a szabály szerint.",
+    "A táblázatból a szabály is leolvasható."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r34_q1",
+     "question": "Miért jó táblázatot készíteni egy ilyen feladathoz?",
+     "options": [
+      "mert átláthatóan mutatja, hogyan változnak az adatok",
+      "mert így hosszabb a megoldás",
+      "mert a táblázat mindig színes",
+      "mert így nem kell gondolkodni"
+     ],
+     "answer": 0,
+     "explanation": "A táblázatból lépésről lépésre látszik az adatok változása és a szabály is."
+    },
+    {
+     "id": "ma4_r34_q2",
+     "question": "Egy csiga naponta 30 cm-t halad előre. Hány nap alatt tesz meg 150 cm-t?",
+     "options": [
+      "4 nap",
+      "5 nap",
+      "6 nap",
+      "3 nap"
+     ],
+     "answer": 1,
+     "explanation": "30, 60, 90, 120, 150: az 5. napon éri el a 150 cm-t."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r35",
+   "pack": 7,
+   "title": "Ha hiányzik egy adat",
+   "summary": "Előfordul, hogy egy kérdésre nem lehet válaszolni, mert hiányzik egy fontos adat; ezt is fel kell tudni ismerni.",
+   "everyday": "Megkérdezik tőled: egy füzet 250 forint, mennyibe kerülnek az összes füzetek? Hamar rájössz, hogy nem tudod megmondani, hiszen nem tudod, hány füzetről van szó.",
+   "explanation": "A feladat megoldása előtt nézd meg, megvan-e minden szükséges adat. Ha hiányzik valami, nevezd meg pontosan, mi hiányzik, és ha lehet, nézz utána vagy kérdezz rá. Ne találj ki számot! Ez éppolyan fontos képesség, mint a fölösleges adatok kiszűrése.",
+   "example": "Lili bicikliútja 4 km volt. Mennyi ideig tartott? Nem tudjuk, mert hiányzik, milyen gyorsan haladt, vagy mikor indult és érkezett. Ha megtudjuk, hogy 10 órakor indult és 10 óra 20 perckor ért célba, már válaszolhatunk: 20 percig tartott.",
+   "didYouKnow": "A tudósok munkájának nagy része is abból áll, hogy felismerik, milyen adat hiányzik, és kitalálják, hogyan mérjék meg.",
+   "takeaways": [
+    "Ellenőrizd, megvan-e minden szükséges adat.",
+    "Nevezd meg, mi hiányzik!",
+    "Ne találj ki adatot!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r35_q1",
+     "question": "Lili bicikliútja 4 km volt. Mennyi ideig tartott? Melyik adat hiányzik?",
+     "options": [
+      "a bicikli színe",
+      "az indulás és az érkezés ideje",
+      "Lili életkora",
+      "a hét napja"
+     ],
+     "answer": 1,
+     "explanation": "Az út időtartamához az indulás és az érkezés ideje kellene. A többi adat nem segít."
+    },
+    {
+     "id": "ma4_r35_q2",
+     "question": "Mit teszel, ha hiányzik egy adat a feladatból?",
+     "options": [
+      "kitalálok egy számot",
+      "megnevezem, mi hiányzik, vagy utánanézek",
+      "nullát írok válasznak",
+      "kihagyom a kérdést szó nélkül"
+     ],
+     "answer": 1,
+     "explanation": "Ha hiányzik egy adat, meg kell nevezni, és pótolni, nem pedig kitalálni."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r36",
+   "pack": 8,
+   "title": "Valóságos-e az eredmény?",
+   "summary": "A számolás végén mindig érdemes megnézni, hogy az eredmény elképzelhető-e a valóságban.",
+   "everyday": "Kiszámoltad, hogy a macskátok 45 kilogramm. Gyanús, igaz? Egy macska legfeljebb néhány kilogramm, tehát valahol hiba csúszott a számolásba.",
+   "explanation": "Az eredményt vesd össze a tapasztalataiddal: elképzelhető-e egy ilyen ár, tömeg, távolság vagy darabszám? Ha nem, keresd meg a hibát: lehet, hogy rossz műveletet választottál, elírtál egy számot, vagy rossz helyre tettél egy nullát. Ez a valóságtartalom vizsgálata, a szöveges feladatok fontos lépése.",
+   "example": "Egy kirándulás fejenként 2500 forint, 10 gyerek megy. Ha 250 000 forint jön ki, egy nullával több került az eredménybe, mert 10 · 2500 = 25 000. Ha 250 forint jön ki, akkor szorzás helyett osztottunk.",
+   "didYouKnow": "A mérnökök a nagy számításaik mellé mindig készítenek egy gyors becslést is, hogy azonnal észrevegyék, ha valami nagyon eltér.",
+   "takeaways": [
+    "Vesd össze az eredményt a tapasztalataiddal!",
+    "Gyanús eredménynél keresd a hibát.",
+    "Gyakori hiba: egy nullával több vagy kevesebb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r36_q1",
+     "question": "Melyik eredmény biztosan hibás?",
+     "options": [
+      "egy kifli ára 60 Ft",
+      "egy osztályban 26 gyerek van",
+      "egy szoba hossza 4 m",
+      "egy macska tömege 45 kg"
+     ],
+     "answer": 3,
+     "explanation": "Egy macska általában 3–6 kg, ezért a 45 kg biztosan hibás eredmény."
+    },
+    {
+     "id": "ma4_r36_q2",
+     "question": "Kiszámoltad, hogy a kirándulás egy főre 25 000 Ft, pedig fejenként 2500 Ft-ot szedtek. Mit gyanítasz?",
+     "options": [
+      "minden rendben van",
+      "a busz drágább lett",
+      "a becslés felesleges",
+      "egy nullával többet írtam"
+     ],
+     "answer": 3,
+     "explanation": "Az eredmény pont tízszer akkora, mint kellene, ami egy fölösleges nullára utal."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r37",
+   "pack": 8,
+   "title": "Hányféleképpen?",
+   "summary": "Ha meg akarjuk tudni, hányféle lehetőség van, rendszerezve kell összeszámolni őket.",
+   "everyday": "Reggel öltözködsz: van 3 pólód és 2 nadrágod. Hányféleképpen öltözhetsz fel? Ha rendszerezetten párosítod őket, egyik lehetőséget sem hagyod ki.",
+   "explanation": "A lehetőségeket rendszerezve soroljuk fel: rögzítünk egy dolgot, és mellé sorra minden lehetséges párt felírunk. Segíthet egy táblázat vagy egy fa alakú rajz is. Ha minden pólóhoz minden nadrág illik, a lehetőségek száma: pólók száma · nadrágok száma.",
+   "example": "Pólók: piros, kék, zöld. Nadrágok: farmer, melegítő. Piros + farmer, piros + melegítő, kék + farmer, kék + melegítő, zöld + farmer, zöld + melegítő: 6 lehetőség, vagyis 3 · 2 = 6. Három gyerek sorba állása: ABC, ACB, BAC, BCA, CAB, CBA: 6 sorrend.",
+   "didYouKnow": "Egy étteremben, ahol 4 leves, 5 főétel és 3 desszert közül lehet választani, 4 · 5 · 3 = 60 különböző menü állítható össze!",
+   "takeaways": [
+    "Rendszerezve sorold fel a lehetőségeket.",
+    "Segít a táblázat vagy a fa ábra.",
+    "Párosításnál: az egyik száma · a másik száma."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r37_q1",
+     "question": "3 pólód és 2 nadrágod van. Hányféleképpen öltözhetsz fel?",
+     "options": [
+      "5",
+      "3",
+      "6",
+      "9"
+     ],
+     "answer": 2,
+     "explanation": "Minden pólóhoz 2 nadrág illik: 3 · 2 = 6 lehetőség."
+    },
+    {
+     "id": "ma4_r37_q2",
+     "question": "Hányféle sorrendben állhat be 3 gyerek egy sorba?",
+     "options": [
+      "6",
+      "3",
+      "9",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Az első helyre 3 gyerek közül választhatunk, a másodikra 2-ből, a harmadikra 1 marad: 3 · 2 · 1 = 6."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r38",
+   "pack": 8,
+   "title": "Halmazábra",
+   "summary": "A halmazábra körökkel mutatja meg, mi milyen tulajdonsággal rendelkezik, és mi tartozik egyszerre két csoportba.",
+   "everyday": "Az osztályban kérdőívet töltöttetek ki: ki focizik, ki úszik? Van, aki mindkettőt csinálja! Hogyan rajzolnád le, hogy mindenki látsszon, és senkit ne számolj kétszer?",
+   "explanation": "A halmazábrán minden tulajdonságot egy kör jelöl. Ami az egyik tulajdonsággal rendelkezik, az a kör belsejébe kerül. Ami mindkét tulajdonsággal, az a két kör közös részébe. Ami egyikkel sem, az a körökön kívülre. Összeszámoláskor a közös részt csak egyszer szabad számolni.",
+   "example": "Az 1-től 20-ig terjedő számok közül a páros számok egy körbe, a 3-mal oszthatók a másikba kerülnek. A közös részbe: 6, 12, 18. Sport: 12 gyerek focizik, 8 úszik, 3 mindkettőt. Összesen 12 + 8 − 3 = 17 gyerek sportol.",
+   "didYouKnow": "A halmazábrát Venn-diagramnak is nevezik egy angol matematikus, John Venn után, aki több mint száz éve gyakran használta.",
+   "takeaways": [
+    "Egy tulajdonság = egy kör.",
+    "A közös részben az van, ami mindkét tulajdonságú.",
+    "A közös részt csak egyszer számold!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r38_q1",
+     "question": "A halmazábra egyik köre a páros számok, a másik a 3-mal oszthatók. Hova kerül a 12?",
+     "options": [
+      "csak a páros számok körébe",
+      "csak a 3-mal oszthatók körébe",
+      "a két kör közös részébe",
+      "a körökön kívülre"
+     ],
+     "answer": 2,
+     "explanation": "A 12 páros és 3-mal is osztható, ezért a két kör közös részébe kerül."
+    },
+    {
+     "id": "ma4_r38_q2",
+     "question": "Az osztályban 12 gyerek focizik, 8 úszik, 3 pedig mindkettőt csinálja. Hányan sportolnak összesen?",
+     "options": [
+      "20",
+      "23",
+      "17",
+      "15"
+     ],
+     "answer": 2,
+     "explanation": "12 + 8 = 20, de a 3 gyereket kétszer számoltuk, ezért 20 − 3 = 17."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r39",
+   "pack": 8,
+   "title": "Diagramok olvasása",
+   "summary": "Az oszlopdiagram és a grafikon egy pillantással megmutatja, melyik érték nagyobb vagy kisebb.",
+   "everyday": "Az osztályban felmérték, ki hogyan jár iskolába: gyalog, biciklivel, busszal vagy autóval. Az eredményt oszlopdiagramon tették ki a faliújságra, és első ránézésre látszik, melyik a leggyakoribb.",
+   "explanation": "Az oszlopdiagramon minden adathoz tartozik egy oszlop. Minél magasabb az oszlop, annál nagyobb az érték. Az oszlop magasságát a függőleges tengely beosztásáról olvassuk le. Leolvasás előtt mindig nézd meg a tengelyek feliratait: mit jelölnek, és mennyit ér egy beosztás!",
+   "example": "Egy diagram beosztása 0, 10, 20, 30. Az egyik oszlop teteje pontosan a 20-nál van, a másiké félúton 20 és 30 között, vagyis 25-nél. A második oszlop 5-tel nagyobb értéket jelöl.",
+   "didYouKnow": "Az első ismert oszlopdiagramot egy skót tudós, William Playfair rajzolta több mint 200 éve, hogy a kereskedelem adatait szemléletesen bemutassa.",
+   "takeaways": [
+    "Magasabb oszlop = nagyobb érték.",
+    "Először olvasd el a tengelyek feliratait!",
+    "Nézd meg, mennyit ér egy beosztás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r39_q1",
+     "question": "Mit mutat az oszlopdiagram legmagasabb oszlopa?",
+     "options": [
+      "a legkisebb értéket",
+      "mindig az első napot",
+      "egy hibát",
+      "a legnagyobb értéket"
+     ],
+     "answer": 3,
+     "explanation": "Az oszlop magassága az érték nagyságát jelzi, így a legmagasabb a legnagyobb értéket mutatja."
+    },
+    {
+     "id": "ma4_r39_q2",
+     "question": "Egy diagram beosztása 0, 10, 20, 30. Egy oszlop teteje félúton van 20 és 30 között. Mekkora értéket jelöl?",
+     "options": [
+      "20",
+      "30",
+      "50",
+      "25"
+     ],
+     "answer": 3,
+     "explanation": "A 20 és a 30 között félúton a 25 van."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r40",
+   "pack": 8,
+   "title": "Fejszámolási fogások",
+   "summary": "Néhány ügyes trükkel a nehéznek tűnő számolások is fejben, gyorsan elvégezhetők.",
+   "everyday": "A boltban egy 398 forintos és egy 250 forintos dolgot veszel. Mennyit fizetsz? Ha a 398-at 400-nak veszed, és a végén levonsz 2-t, villámgyorsan megvan.",
+   "explanation": "Kiegészítés kerek számra: ha egy szám közel van egy kerek számhoz, számolj a kerekkel, és a végén igazítsd ki az eltérést: 398 + 250 = 400 + 250 − 2 = 648. Bontás: a szorzásnál a számot tízesekre és egyesekre bonthatod: 6 · 34 = 6 · 30 + 6 · 4 = 180 + 24 = 204. Szorzás 5-tel: szorozz 10-zel, aztán felezz: 5 · 64 = 640 : 2 = 320.",
+   "example": "99 + 47 = 100 + 47 − 1 = 146. 7 · 23 = 7 · 20 + 7 · 3 = 140 + 21 = 161. 5 · 48 = 480 : 2 = 240.",
+   "didYouKnow": "A fejszámolás bajnokai sokszor nem gyorsabban számolnak, hanem ügyesebb utat választanak: a nehéz feladatot könnyebbekre bontják.",
+   "takeaways": [
+    "Kerekíts, számolj, aztán igazítsd ki az eltérést.",
+    "Szorzásnál bonts tízesekre és egyesekre.",
+    "Szorzás 5-tel: · 10, aztán felezés."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r40_q1",
+     "question": "Mennyi 398 + 250?",
+     "options": [
+      "652",
+      "638",
+      "648",
+      "658"
+     ],
+     "answer": 2,
+     "explanation": "400 + 250 = 650, és mivel 2-vel többet adtunk hozzá, 650 − 2 = 648."
+    },
+    {
+     "id": "ma4_r40_q2",
+     "question": "Mennyi 5 · 64, ha előbb 10-zel szorzol, aztán felezel?",
+     "options": [
+      "320",
+      "640",
+      "32",
+      "300"
+     ],
+     "answer": 0,
+     "explanation": "64 · 10 = 640, ennek fele 320."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm01",
+   "pack": 9,
+   "title": "A négyjegyû számok világa (1000-tõl 10 000-ig)",
+   "summary": "Negyedik osztályban a számolási birodalmunk 10 000-ig bõvül: ezresek, százasok, tízesek és egyesek alkotják a számokat.",
+   "everyday": "Egy mozijegy ára 2500 forint, Magyarország legmagasabb hegye 1014 méter – mindennap négyjegyû számokkal találkozunk.",
+   "explanation": "A négyjegyû számok négy helyi értéket tartalmaznak balról jobbra haladva: ezresek (E), százasok (Sz), tízesek (T) és egyesek (E). A legkisebb négyjegyû szám az 1000 (ezer), a legnagyobb pedig a 9999 (kilencezer-kilencszázkilencvenkilenc). A 9999 után a legkisebb ötjegyû szám következik: a 10 000 (tízezer). Az áttekinthetõség kedvéért az ezresek után gyakran egy kis szóközt hagyunk (pl. 4 520).",
+   "example": "A 3 482 számban van 3 ezres (3000), 4 százas (400), 8 tízes (80) és 2 egyes (2).",
+   "didYouKnow": "A magyar nyelvben a kétezerig a számokat egybeírjuk (pl. ezerötszáz), de kétezer felett az ezres után kötõjelet teszünk (pl. háromezer-ötszáz)!",
+   "takeaways": [
+    "A négyjegyû számok helyi értékei: ezres, százas, tízes, egyes.",
+    "A legkisebb négyjegyû szám: 1000, a legnagyobb: 9999.",
+    "10 darab százas éppen egy ezrest ér (10 x 100 = 1000)."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm01_q1",
+     "question": "Melyik a legnagyobb négyjegyû szám?",
+     "options": [
+      "1000",
+      "9990",
+      "9999",
+      "10 000"
+     ],
+     "answer": 2,
+     "explanation": "A 9999 a legnagyobb négyjegyû szám, mert ha hozzáadunk egyet, már az ötjegyû 10 000-et kapjuk."
+    },
+    {
+     "id": "mat4_tm01_q2",
+     "question": "Hány darab százas ér fel egy ezressel?",
+     "options": [
+      "5 darab",
+      "10 darab",
+      "100 darab",
+      "20 darab"
+     ],
+     "answer": 1,
+     "explanation": "10 x 100 = 1000, tehát tíz darab százas tesz ki egy ezrest."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm02",
+   "pack": 9,
+   "title": "Alaki érték, helyi érték, valódi érték",
+   "summary": "Egy számjegy értéke attól függ, hogy hol áll a számban: ezt nevezzük a számjegy helyi és valódi értékének.",
+   "everyday": "Ugyanaz a '7'-es számjegy állhat a 7 forintos cukorkában és a 7000 forintos társasjátékban is – a helye határozza meg az értékét!",
+   "explanation": "Három fontos fogalmat tanulunk meg: 1. Alaki érték: magának a leírt számjegynek a képe (pl. a 7 alaki értéke 7). 2. Helyi érték: az a pozíció, ahol a számjegy áll a táblázatban (egyes, tízes, százas vagy ezres oszlop). 3. Valódi érték: az alaki érték és a helyi érték szorzata (mennyit ér a valóságban).",
+   "example": "A 6 742 számban a 7-es számjegy: alaki értéke: 7, helyi értéke: százas (Sz), valódi értéke: 700.",
+   "didYouKnow": "A helyi értékes számrendszert az indiai matematikusok találták fel, és a nulla (0) felfedezése tette lehetõvé, hogy bármekkora számot le tudjunk írni mindössze 10 számjeggyel!",
+   "takeaways": [
+    "Alaki érték: maga a rajzolt számjegy (0-9).",
+    "Helyi érték: az oszlop helye (E, T, Sz, E).",
+    "Valódi érték: amennyit a számjegy a valóságban ér a helye alapján."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm02_q1",
+     "question": "Mennyi a 4-es számjegy valódi értéke az 5420 számban?",
+     "options": [
+      "4",
+      "40",
+      "400",
+      "4000"
+     ],
+     "answer": 2,
+     "explanation": "A 4-es a százasok helyén áll, így a valódi értéke 4 x 100 = 400."
+    },
+    {
+     "id": "mat4_tm02_q2",
+     "question": "Mennyi az alaki értéke a 8-as számjegynek a 8391 számban?",
+     "options": [
+      "8",
+      "80",
+      "800",
+      "8000"
+     ],
+     "answer": 0,
+     "explanation": "Az alaki érték mindig maga a számjegy, tehát függetlenül a helyétõl: 8."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm03",
+   "pack": 9,
+   "title": "Számszomszédok és a kerekítés szabálya",
+   "summary": "A kerekítés segít a gyors becslésben a mindennapi életben: a következõ számjegy dönti el, hogy felfelé vagy lefelé kerekítünk.",
+   "everyday": "Ha egy könyv 3990 forintba kerül a boltban, fejben rögtön 4000-re kerekíted az árát.",
+   "explanation": "Minden számnak vannak szomszédai: egyes szomszédok (egy-egy lépésre elõtte és utána), tízes szomszédok (a legközelebbi kerek tízesek), százas és ezres szomszédok. A kerekítés szabálya aranyat ér: ha a kerekítendõ hely után 0, 1, 2, 3 vagy 4 áll, akkor LEFELÉ kerekítünk. Ha 5, 6, 7, 8 vagy 9 áll, akkor FELFELE kerekítünk!",
+   "example": "A 4 372 tízesre kerekítve: 4 370 (mert a 2 miatt lefelé kerekítünk). Százasra kerekítve: 4 400 (mert a 7 miatt felfelé kerekítünk). Ezresre kerekítve: 4 000 (mert a 3 miatt lefelé kerekítünk).",
+   "didYouKnow": "Az 5-ös számjegy pontosan félúton van a 0 és a 10 között, de a világ összes matematikai szabályában megegyeztek: az 5-öst mindig felfelé kerekítjük!",
+   "takeaways": [
+    "0, 1, 2, 3, 4 $\\rightarrow$ lefelé kerekítés.",
+    "5, 6, 7, 8, 9 $\\rightarrow$ felfelé kerekítés.",
+    "A kerekítés után a hátralévõ helyi értékekre nullák kerülnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm03_q1",
+     "question": "Mennyi a 2650 százasokra kerekített értéke?",
+     "options": [
+      "2600",
+      "2700",
+      "3000",
+      "2650"
+     ],
+     "answer": 1,
+     "explanation": "A százas helye után az 5-ös áll, így felfelé kerekítünk: 2700 lesz."
+    },
+    {
+     "id": "mat4_tm03_q2",
+     "question": "Melyik számjegy esetén kerekítünk lefelé?",
+     "options": [
+      "7",
+      "9",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "explanation": "A 0, 1, 2, 3 és 4 számjegyeknél lefelé kerekítünk."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm04",
+   "pack": 9,
+   "title": "Szorzás és osztás 10-zel, 100-zal, 1000-rel",
+   "summary": "Amikor 10-zel, 100-zal vagy 1000-rel szorzunk vagy osztunk kerek számokat, a nullák száma mutatja az utat.",
+   "everyday": "Egy dobozban 10 színes ceruza van. Hány ceruza van 35 ilyen dobozban? Csak írj egy nullát a 35 mögé: 350!",
+   "explanation": "A nullák szabálya: 1. Szorzásnál: annyi nullát írunk a szám végére, ahány nulla a szorzóban van (10-nél egyet, 100-nál kettõt, 1000-nél hármat). 2. Osztásnál: kerek számoknál annyi nullát vágunk le a szám végérõl, ahány nulla az osztóban van.",
+   "example": "Szorzás: $48 \\times 10 = 480$, $7 \\times 1000 = 7000$. Osztás: $6300 : 100 = 63$, $8000 : 10 = 800$.",
+   "didYouKnow": "Amikor egy szám végére egy nullát írsz, minden számjegyét egy helyi értékkel balra lépteted: az egyesekbõl tízesek, a tízesekbõl százasok lesznek!",
+   "takeaways": [
+    "10-zel szorzás: +1 nulla a végére.",
+    "100-zal szorzás: +2 nulla a végére.",
+    "10-zel osztás: levágunk 1 nullát a végérõl."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm04_q1",
+     "question": "Mennyi $56 \\times 100$ értéke?",
+     "options": [
+      "560",
+      "5600",
+      "56 000",
+      "506"
+     ],
+     "answer": 1,
+     "explanation": "A 100-ban két nulla van, így a számnak a végére két nullát írunk: 5600."
+    },
+    {
+     "id": "mat4_tm04_q2",
+     "question": "Mennyi $9000 : 100$ eredménye?",
+     "options": [
+      "9",
+      "90",
+      "900",
+      "9000"
+     ],
+     "answer": 1,
+     "explanation": "A 100-zal való osztáskor levágunk két nullát a 9000-bõl, így 90 marad."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm05",
+   "pack": 9,
+   "title": "A mûveletek sorrendje és a zárójelek",
+   "summary": "A matematikában szigorú KRESZ-szabályok védik a helyes számolást: a zárójel, a szorzás és osztás mindig elsõbbséget élvez!",
+   "everyday": "Ha van 3 zacskó 5 szemes cukorkád, és kapsz még 2 szemet: elõször a szorzást végzed el ($3 \\times 5 = 15$), majd hozzáadod a kettõt ($15 + 2 = 17$).",
+   "explanation": "A mûveleti sorrend három fõ lépése balról jobbra: 1. Legelsõ a zárójelben lévõ mûvelet elvégzése. 2. Második lépés a szorzás és osztás (azonos rangúak, a leírás sorrendjében számoljuk õket). 3. Legutolsó az összeadás és kivonás.",
+   "example": "Nézzük: $20 + 5 \\times 4$. Helytelen: $25 \\times 4 = 100$. HELYES: elõbb $5 \\times 4 = 20$, majd $20 + 20 = 40$. Ha viszont van zárójel: $(20 + 5) \\times 4 = 25 \\times 4 = 100$.",
+   "didYouKnow": "A zárójel olyan, mint egy védõburok: bármi van benne, azt kötelezõ azonnal kiszámolni legelõször!",
+   "takeaways": [
+    "1. Elsõ a zárójel.",
+    "2. Második a szorzás és osztás.",
+    "3. Harmadik az összeadás és kivonás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm05_q1",
+     "question": "Mennyi $10 + 2 \\times 5$ eredménye?",
+     "options": [
+      "60",
+      "20",
+      "25",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "A szorzás élvez elsõbbséget: 2 x 5 = 10, majd 10 + 10 = 20."
+    },
+    {
+     "id": "mat4_tm05_q2",
+     "question": "Melyik mûveletet kell legelõször elvégezni egy összetett kifejezésben?",
+     "options": [
+      "Összeadás",
+      "Ami a zárójelben van",
+      "Kivonás",
+      "Mindig a legelsõt balról"
+     ],
+     "answer": 1,
+     "explanation": "A zárójel felülírja a többi szabályt, mindig a zárójelben lévõ résszel kezdünk."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm06",
+   "pack": 9,
+   "title": "Írásbeli összeadás négyjegyû számokkal",
+   "summary": "Írásbeli összeadáskor az azonos helyi értékeket egymás alá írjuk, és mindig jobbról, az egyesek felõl haladunk balra.",
+   "everyday": "Ha összeadod a család havi kiadásait vagy a megtakarított pénzedet, az írásbeli forma a legbiztonságosabb módja a számolásnak.",
+   "explanation": "Lépések: 1. Helyi értékek szerint pontosan egymás alá írjuk a számokat (egyes alá egyes, tízes alá tízes, stb.). 2. Jobbról kezdjük az összeadást. 3. Ha az összeg 10 vagy annál több, az egyeseket leírjuk, a tízeseket pedig átvisszük a következõ oszlopba ('maradék 1'). 4. A maradékot soha nem felejtjük el hozzáadni a következõ oszlophoz!",
+   "example": "Számoljuk ki: $3478 + 2154$: Egyesek: $8 + 4 = 12$, leírom a 2-t, marad 1. Tízesek: $7 + 5 + 1 = 13$, leírom a 3-at, marad 1. Százasok: $4 + 1 + 1 = 6$. Ezresek: $3 + 2 = 5$. Eredmény: 5632.",
+   "didYouKnow": "Az írásbeli összeadásnál az összeadandó tagok felcserélhetõk (a + b = b + a), az eredmény sosem változik!",
+   "takeaways": [
+    "Mindig jobbról balra (egyesektõl az ezresek felé) adunk össze.",
+    "A tízesátlépésnél a 'maradékot' feljegyezzük a következõ oszlophoz.",
+    "Becsléssel mindig ellenõrizzük az eredmény nagyságrendjét!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm06_q1",
+     "question": "Melyik helyi értéknél kezdjük el az írásbeli összeadást?",
+     "options": [
+      "Ezresek (balról)",
+      "Százasok",
+      "Egyesek (jobbról)",
+      "Tetszõlegesen"
+     ],
+     "answer": 2,
+     "explanation": "Mindig a legkisebb helyi értéknél, az egyeseknél (jobbról) indítjuk a számolást."
+    },
+    {
+     "id": "mat4_tm06_q2",
+     "question": "Mennyi $1250 + 750$ összege?",
+     "options": [
+      "1900",
+      "2000",
+      "2100",
+      "1950"
+     ],
+     "answer": 1,
+     "explanation": "1250 + 750 = 2000 (0+0=0, 5+5=10 leírom 0 marad 1, 2+7+1=10 leírom 0 marad 1, 1+1=2)."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm07",
+   "pack": 9,
+   "title": "Írásbeli kivonás és a beváltás",
+   "summary": "Írásbeli kivonásnál levonással vagy pótlással számolunk: ha a felsõ számjegy kisebb, az elõzõ helyi értéktõl 'kölcsönkérünk' tízet.",
+   "everyday": "Ha a malacperselyedben lévõ 5000 forintból megveszel egy 2350 forintos könyvet, kivonással kapod meg, mennyi pénzed maradt.",
+   "explanation": "A kivonás tagjai: kisebbítendõ (felsõ szám), kivonandó (alsó szám) és a különbség (eredmény). Jobbról indulunk. Ha a felsõ számjegybõl nem tudjuk kivonni az alsót (mert kisebb), beváltunk 1 tízest (ami 10 egyes lesz), elvégezzük a mûveletet, a következõ oszlopból pedig levonjuk az 1-et. Ellenõrzés: a kapott különbséget összeadjuk a kivonandóval – vissza kell kapnunk a kisebbítendõt!",
+   "example": "Kivonás: $5420 - 1280$. Egyesek: $0 - 0 = 0$. Tízesek: 2-bõl nem lehet 8-at, beváltunk: $12 - 8 = 4$. Százasok: $3 - 2 = 1$. Ezresek: $5 - 1 = 4$. Eredmény: 4140. Ellenõrzés: $4140 + 1280 = 5420$.",
+   "didYouKnow": "A kivonás nem felcserélhetõ: $10 - 4$ nem ugyanaz, mint $4 - 10$!",
+   "takeaways": [
+    "Tagok: kisebbítendõ - kivonandó = különbség.",
+    "Ha nem elég a számjegy, a szomszédos oszlopból váltunk be 10-et.",
+    "A kivonást mindig ellenõrizzük összeadással!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm07_q1",
+     "question": "Milyen mûvelettel ellenõrizzük a kivonás helyességét?",
+     "options": [
+      "Szorzással",
+      "Összeadással (különbség + kivonandó)",
+      "Osztással",
+      "Kerekítéssel"
+     ],
+     "answer": 1,
+     "explanation": "Ha a különbséghez hozzáadjuk a kivonandót, pontosan a kiindulási kisebbítendõt kell kapnunk."
+    },
+    {
+     "id": "mat4_tm07_q2",
+     "question": "Mennyi $4000 - 1500$ különbsége?",
+     "options": [
+      "3500",
+      "2500",
+      "1500",
+      "2000"
+     ],
+     "answer": 1,
+     "explanation": "4000 - 1500 = 2500 (2500 + 1500 = 4000)."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm08",
+   "pack": 9,
+   "title": "Írásbeli szorzás egyjegyû szorzóval",
+   "summary": "Írásbeli szorzásnál az egyjegyû számmal a többjegyû szám minden egyes számjegyét megszorozzuk jobbról indulva.",
+   "everyday": "Ha egy osztálykiránduláson 24 gyerek mindegyikének 3 szelet müzliszeletet vesznek, szorzással számolják ki az összeset: $24 \\times 3 = 72$.",
+   "explanation": "Lépések: 1. Leírjuk a feladatot: pl. $436 \\times 4$. 2. A szorzóval (4) megszorozzuk az egyeseket ($4 \\times 6 = 24$), leírjuk a 4-et a vonal alá, a 2 maradékot észben tartjuk. 3. Megszorozzuk a tízeseket ($4 \\times 3 = 12$), hozzáadjuk a 2 maradékot ($12 + 2 = 14$), leírjuk a 4-et, marad az 1. 4. Megszorozzuk a százasokat ($4 \\times 4 = 16$), hozzáadjuk az 1-et ($16 + 1 = 17$), leírjuk a 17-et. Eredmény: 1744.",
+   "example": "$321 \\times 3 = 963$ (3 x 1 = 3, 3 x 2 = 6, 3 x 3 = 9).",
+   "didYouKnow": "A szorzást gyors összeadásnak is nevezhetjük: a $320 \\times 3$ ugyanaz, mintha a 320-at háromszor adnád össze: $320 + 320 + 320$!",
+   "takeaways": [
+    "A szorzóval az egyesektõl balra haladva minden jegyet megszorzunk.",
+    "A maradékot hozzáadjuk a következõ szorzathoz.",
+    "Elõtte érdemes kerekítéssel becsülni a szorzatot."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm08_q1",
+     "question": "Mennyi $214 \\times 2$ szorzata?",
+     "options": [
+      "428",
+      "216",
+      "418",
+      "400"
+     ],
+     "answer": 0,
+     "explanation": "2 x 4 = 8, 2 x 1 = 2, 2 x 2 = 4, az eredmény: 428."
+    },
+    {
+     "id": "mat4_tm08_q2",
+     "question": "Mit csinálunk a szorzás során keletkezõ 'maradékkal'?",
+     "options": [
+      "Elfelejtjük",
+      "Hozzáadjuk a következõ helyi érték szorzatához",
+      "Levonjuk",
+      "Nullára cseréljük"
+     ],
+     "answer": 1,
+     "explanation": "A keletkezõ maradékot (pl. 24-nél a 2 tízest) hozzáadjuk a következõ helyi értéken kapott szorzathoz."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm09",
+   "pack": 9,
+   "title": "Írásbeli osztás egyjegyû osztóval",
+   "summary": "Az írásbeli osztásnál balról jobbra haladunk: kijelölünk, bennfoglalunk, visszaszorzunk, kivonunk, majd lehozzuk a következõ számjegyet.",
+   "everyday": "Ha 480 forintot kell 4 testvér között egyenlõen elosztani, osztással számoljuk ki: mindenkinek 120 forint jut.",
+   "explanation": "Az írásbeli osztás 5 ritmusos lépése: 1. Kijelölés: balról bejelöljük az elsõ akkora részt, amiben megvan az osztó. 2. Bennfoglalás: megkérdezzük, hányszor van meg benne (leírjuk a hányadosba). 3. Visszaszorzás: visszaszorzunk és kiszámoljuk a maradékot. 4. Kivonás: leírjuk a maradékot. 5. Lehozás: mellé írjuk a következõ számjegyet, és elölrõl kezdjük a kört.",
+   "example": "Osszuk el: $732 : 3$. Kijelöljük a 7-et. 7-ben a 3 megvan 2-szer, $2 \\times 3 = 6$, $7 - 6 = 1$ a maradék. Lehozzuk a 3-at: 13. 13-ban a 3 megvan 4-szer, $4 \\times 3 = 12$, $13 - 12 = 1$. Lehozzuk a 2-t: 12. 12-ben a 3 megvan 4-szer, maradék a 0. Eredmény: 244.",
+   "didYouKnow": "Az osztás ellenõrzése nagyon egyszerû: ha a hányadost (244) visszaszorzod az osztóval (3), és hozzáadod az esetleges maradékot, visszakapod az eredeti számot (732)!",
+   "takeaways": [
+    "Öt lépés: kijelölés, bennfoglalás, visszaszorzás, kivonás, lehozás.",
+    "Az osztást mindig a bal oldali legnagyobb helyi értéknél kezdjük.",
+    "A maradék mindig kisebb kell legyen, mint az osztó!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm09_q1",
+     "question": "Lehet-e a maradék nagyobb, mint az osztó egy helyes osztásban?",
+     "options": [
+      "Igen, bármekkora lehet",
+      "Nem, a maradéknak mindig kisebbnek kell lennie az osztónál",
+      "Csak páros számnál",
+      "Csak 10 felett"
+     ],
+     "answer": 1,
+     "explanation": "Ha a maradék eléri vagy meghaladja az osztót, az azt jelenti, hogy még egyszer belefért volna az osztó."
+    },
+    {
+     "id": "mat4_tm09_q2",
+     "question": "Mennyi $648 : 2$ hányadosa?",
+     "options": [
+      "324",
+      "314",
+      "342",
+      "224"
+     ],
+     "answer": 0,
+     "explanation": "6:2 = 3, 4:2 = 2, 8:2 = 4, tehát a hányados pontosan 324."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm10",
+   "pack": 9,
+   "title": "A római számok titka (I, V, X, L, C, D, M)",
+   "summary": "Az ókori rómaiak betûkkel írták a számokat: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 és M = 1000.",
+   "everyday": "Óralapokon, könyvek fejezeteinél és királyok neve után (pl. IV. Béla, Mátyás I.) ma is római számokat használunk.",
+   "explanation": "Alapszámok: I (1), V (5), X (10), L (50), C (100 - centum), D (500), M (1000 - mille). Szabályok: 1. Ha a kisebb értékû betû a nagyobb UTÁN áll, akkor HOZZÁADJUK (pl. VI = $5 + 1 = 6$, XII = $10 + 2 = 12$). 2. Ha a kisebb betû a nagyobb ELÕTT áll, akkor KIVONJUK belõle (pl. IV = $5 - 1 = 4$, IX = $10 - 1 = 9$, XL = $50 - 10 = 40$). 3. Egymás után legfeljebb 3 azonos betût írhatunk (pl. III = 3, de a 4 már IV)!",
+   "example": "Írjuk fel a 24-et: $20 + 4 = \\text{XX} + \\text{IV} = \\text{XXIV}$. Írjuk fel az 1900-at: $1000 + 900 = \\text{M} + \\text{CM} = \\text{MCM}$.",
+   "didYouKnow": "A római számrendszerben nem volt nulla! Ha nem volt semmijük, egyszerûen nem írtak semmit, vagy a latin 'nulla' (semmi) szót használták.",
+   "takeaways": [
+    "Fõ jelek: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.",
+    "Nagyobb után kisebb $\\rightarrow$ összeadás (VI = 6).",
+    "Nagyobb elõtt kisebb $\\rightarrow$ kivonás (IV = 4, IX = 9)."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm10_q1",
+     "question": "Melyik arab számnak felel meg az 'L' római számjegy?",
+     "options": [
+      "10",
+      "50",
+      "100",
+      "500"
+     ],
+     "answer": 1,
+     "explanation": "Az L betû a római számírásban az 50-et jelöli."
+    },
+    {
+     "id": "mat4_tm10_q2",
+     "question": "Hogyan írjuk le római számmal a 9-es számot?",
+     "options": [
+      "VIIII",
+      "IX",
+      "VIV",
+      "XI"
+     ],
+     "answer": 1,
+     "explanation": "A 9-et úgy kapjuk, hogy a 10-bõl (X) kivonunk egyet (I), és elé írjuk: IX."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm11",
+   "pack": 9,
+   "title": "Hosszúságmérés és mértékváltás (mm-tõl km-ig)",
+   "summary": "A hosszúság alapmértékegysége a méter: a váltószámok (10, 100, 1000) megmutatják a kapcsolatot a kicsi és nagy méretek között.",
+   "everyday": "A vonalzódon a pici rovátkák milliméterek (mm), a számok centiméterek (cm), a szobád hossza méter (m), a nagyszülõk faluja pedig kilométerre (km) van.",
+   "explanation": "A hosszúság mértékegységei növekvõ sorban: milliméter (mm), centiméter (cm), deciméter (dm), méter (m), kilométer (km). Váltószámok: $1\\text{ cm} = 10\\text{ mm}$, $1\\text{ dm} = 10\\text{ cm} = 100\\text{ mm}$, $1\\text{ m} = 10\\text{ dm} = 100\\text{ cm} = 1000\\text{ mm}$. A kilométernél a váltószám 1000: $1\\text{ km} = 1000\\text{ m}$. Nagyobb mértékegységbõl kisebbe szorzással, kisebbõl nagyobba osztással váltunk.",
+   "example": "Váltsuk át: $4\\text{ m } 25\\text{ cm} = 400\\text{ cm} + 25\\text{ cm} = 425\\text{ cm}$. $3\\text{ km} = 3000\\text{ m}$.",
+   "didYouKnow": "A méter hosszát eredetileg a Föld kerületébõl határozták meg: az Északi-sarktól az Egyenlítõig tartó távolság tízmilliomod része volt az 1 méter!",
+   "takeaways": [
+    "$1\\text{ m} = 10\\text{ dm} = 100\\text{ cm} = 1000\\text{ mm}$.",
+    "$1\\text{ km} = 1000\\text{ m}$.",
+    "Mértékváltáskor mindig figyelj a megfelelõ váltószámra!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm11_q1",
+     "question": "Hány centiméter van 1 méterben?",
+     "options": [
+      "10 cm",
+      "100 cm",
+      "1000 cm",
+      "50 cm"
+     ],
+     "answer": 1,
+     "explanation": "1 méter pontosan 100 centiméterrel egyenlõ."
+    },
+    {
+     "id": "mat4_tm11_q2",
+     "question": "Hány méter a távolság, ha egy futó 2 kilométert tesz meg?",
+     "options": [
+      "200 m",
+      "2000 m",
+      "20 m",
+      "20 000 m"
+     ],
+     "answer": 1,
+     "explanation": "Mivel 1 km = 1000 m, így 2 km = 2 x 1000 m = 2000 m."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm12",
+   "pack": 9,
+   "title": "Tömegmérés és a váltószámok (g, dkg, kg, t)",
+   "summary": "A testek súlyát, tömegét mérjük: egy tollpihe gramm, a sajt dekagramm, a testsúlyunk kilogramm, egy elefánt pedig tonna.",
+   "everyday": "Amikor anyukád a piacon 25 dkg szalámit kér vagy a konyhamérlegen 500 g lisztet mér a süteményhez, tömeget mér.",
+   "explanation": "A tömeg mértékegységei: gramm (g), dekagramm (dkg), kilogramm (kg), tonna (t). Váltószámok: $1\\text{ dkg} = 10\\text{ g}$, $1\\text{ kg} = 100\\text{ dkg} = 1000\\text{ g}$. A tonna a nagyon nehéz dolgokra való: $1\\text{ t} = 1000\\text{ kg}$. A bolti mérlegek és a mérõsúlyok a kétkarú vagy digitális mérlegen ennek alapján mûködnek.",
+   "example": "Ha a táskád $3\\text{ kg } 50\\text{ dkg}$, az dekagrammban: $300\\text{ dkg} + 50\\text{ dkg} = 350\\text{ dkg}$.",
+   "didYouKnow": "Egy felnõtt afrikai elefánt súlya akár 6 tonna is lehet, ami 6000 kilogrammnak vagy 600 000 dekagrammnak felel meg!",
+   "takeaways": [
+    "$1\\text{ dkg} = 10\\text{ g}$.",
+    "$1\\text{ kg} = 100\\text{ dkg} = 1000\\text{ g}$.",
+    "$1\\text{ t} = 1000\\text{ kg}$."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm12_q1",
+     "question": "Hány dekagramm tesz ki 1 kilogrammot?",
+     "options": [
+      "10 dkg",
+      "50 dkg",
+      "100 dkg",
+      "1000 dkg"
+     ],
+     "answer": 2,
+     "explanation": "1 kg pontosan 100 dekagramm (és 1000 gramm)."
+    },
+    {
+     "id": "mat4_tm12_q2",
+     "question": "Hány kilogramm van 2 tonnában?",
+     "options": [
+      "200 kg",
+      "2000 kg",
+      "20 kg",
+      "20 000 kg"
+     ],
+     "answer": 1,
+     "explanation": "1 tonna = 1000 kg, tehát 2 tonna = 2000 kg."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm13",
+   "pack": 9,
+   "title": "Ûrtartalom és folyadékmérés (ml, cl, dl, l, hl)",
+   "summary": "Folyadékok térfogatát mérjük: a cseppentõ milliliter, a pohár deciliter, a tejesdoboz liter, a boroshordó hektoliter.",
+   "everyday": "Egy bögre meleg tea kb. 2-3 dl, a tejesdoboz 1 literes, egy nagy kerti medencébe pedig sok hektoliter víz fér.",
+   "explanation": "Az ûrtartalom alapmértékegysége a liter (l). Kisebb egységei: milliliter (ml), centiliter (cl), deciliter (dl). Nagyobb egysége a hektoliter (hl). Váltószámok: $1\\text{ cl} = 10\\text{ ml}$, $1\\text{ dl} = 10\\text{ cl} = 100\\text{ ml}$, $1\\text{ l} = 10\\text{ dl} = 100\\text{ cl} = 1000\\text{ ml}$. A hektoliter 100 litert jelent: $1\\text{ hl} = 100\\text{ l}$.",
+   "example": "Két darab fél literes vizes palackban összesen: $5\\text{ dl} + 5\\text{ dl} = 10\\text{ dl} = 1\\text{ liter}$ víz van.",
+   "didYouKnow": "Egy felnõtt ember testének körülbelül 60%-a víz, és egy nap átlagosan legalább 2-2,5 liter folyadékot kell meginni az egészséghez!",
+   "takeaways": [
+    "$1\\text{ l} = 10\\text{ dl} = 100\\text{ cl} = 1000\\text{ ml}$.",
+    "$1\\text{ hl} = 100\\text{ l}$.",
+    "Fél liter = 5 deciliter = 500 milliliter."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm13_q1",
+     "question": "Hány deciliter folyadék van 1 literben?",
+     "options": [
+      "5 dl",
+      "10 dl",
+      "100 dl",
+      "20 dl"
+     ],
+     "answer": 1,
+     "explanation": "1 liter pontosan 10 deciliter folyadéknak felel meg."
+    },
+    {
+     "id": "mat4_tm13_q2",
+     "question": "Hány liter víz fér el egy 1 hektoliteres (hl) hordóban?",
+     "options": [
+      "10 liter",
+      "50 liter",
+      "100 liter",
+      "1000 liter"
+     ],
+     "answer": 2,
+     "explanation": "A hekto- elõtag százat jelent, így 1 hl = 100 liter."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm14",
+   "pack": 9,
+   "title": "Az idõ mérése és a naptár",
+   "summary": "Az idõ sosem áll meg: másodpercekbõl percek, órákból napok, hetekbõl hónapok és évszázadok születnek.",
+   "everyday": "A csengõ megszólalásáig 45 perc telik el a tanórán, egy nap pedig 24 órából áll nappallal és éjszakával.",
+   "explanation": "Az idõ váltószámai nem tízesek, hanem 60-asok (az ókori babiloniaktól örököltük): $1\\text{ perc} = 60\\text{ másodperc (mp)}$, $1\\text{ óra} = 60\\text{ perc} = 3600\\text{ mp}$. Egy nap 24 óra. Egy hét 7 nap. Egy év 12 hónap, ami rendes évben 365 nap, szökõévben (amikor február 29 napos) 366 nap. Egy évszázad = 100 év, egy évezred = 1000 év.",
+   "example": "Háromnegyed óra az $45\\text{ perc}$, a fél óra $30\\text{ perc}$, a negyed óra $15\\text{ perc}$.",
+   "didYouKnow": "Mivel a Föld 365 nap és körülbelül 6 óra alatt kerüli meg a Napot, ez a 6 óra négy év alatt kitesz egy egész napot (4 x 6 = 24 óra) – ezért van négyévente szökõév!",
+   "takeaways": [
+    "$1\\text{ perc} = 60\\text{ mp}$, $1\\text{ óra} = 60\\text{ perc}$.",
+    "1 nap = 24 óra, 1 év = 365 nap (szökõévben 366).",
+    "1 évszázad = 100 év."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm14_q1",
+     "question": "Hány percig tart a fél óra?",
+     "options": [
+      "15 perc",
+      "30 perc",
+      "45 perc",
+      "50 perc"
+     ],
+     "answer": 1,
+     "explanation": "Az 1 óra 60 perc, ennek a fele pontosan 30 perc."
+    },
+    {
+     "id": "mat4_tm14_q2",
+     "question": "Hány napos a február hónap egy szökõévben?",
+     "options": [
+      "28 napos",
+      "29 napos",
+      "30 napos",
+      "31 napos"
+     ],
+     "answer": 1,
+     "explanation": "Szökõévekben a február egy plusz toldaléknapot kap, így 29 napos lesz."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm15",
+   "pack": 9,
+   "title": "Síkidomok kerülete (négyzet és téglalap)",
+   "summary": "A kerület a síkidomot határoló vonal, az 'oldalak kerítése': kiszámításához egyszerûen összeadjuk az oldalainak hosszát.",
+   "everyday": "Ha körbe akarod keríteni a kertet drótkerítéssel, vagy körbe akarod futni a focipályát, a kerületét méred meg.",
+   "explanation": "A kerület jele a nagy K. 1. Négyzet kerülete: mivel a négyzetnek 4 egyenlõ hosszú oldala van ($a$), a kerülete: $K = 4 \\times a$. 2. Téglalap kerülete: a téglalapnak 2 darab '$a$' oldala és 2 darab '$b$' oldala van, ezért a kerülete: $K = (a + b) \\times 2$ vagy $K = 2 \\times a + 2 \\times b$. Mindig figyeljünk arra, hogy az oldalak azonos mértékegységben legyenek megadva!",
+   "example": "Egy téglalap oldalai $a = 6\\text{ cm}$ és $b = 4\\text{ cm}$. Kerülete: $K = (6 + 4) \\times 2 = 10 \\times 2 = 20\\text{ cm}$.",
+   "didYouKnow": "A 'kerület' szó a magyar 'kerül' szóból ered: amennyi lépéssel körbe tudsz kerülni egy telket vagy szobát!",
+   "takeaways": [
+    "Kerület = a határoló oldalak összege.",
+    "Négyzet: $K = 4 \\times a$.",
+    "Téglalap: $K = 2 \\times (a + b)$."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm15_q1",
+     "question": "Mennyi egy 5 cm oldalú négyzet kerülete?",
+     "options": [
+      "10 cm",
+      "20 cm",
+      "25 cm",
+      "15 cm"
+     ],
+     "answer": 1,
+     "explanation": "A négyzetnek 4 egyforma oldala van: 4 x 5 cm = 20 cm."
+    },
+    {
+     "id": "mat4_tm15_q2",
+     "question": "Mennyi a téglalap kerülete, ha oldalai 3 cm és 7 cm hosszúak?",
+     "options": [
+      "10 cm",
+      "20 cm",
+      "21 cm",
+      "14 cm"
+     ],
+     "answer": 1,
+     "explanation": "K = (3 + 7) x 2 = 10 x 2 = 20 cm."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm16",
+   "pack": 9,
+   "title": "A terület mérése négyzethálóval",
+   "summary": "A terület azt mutatja meg, mekkora felületet takar be a síkidom: hány darab egységnégyzet fér el a belsejében.",
+   "everyday": "Amikor szõnyeget vesztek a szobába vagy csempézik a fürdõszobát, a burkolandó felület területét számolják ki.",
+   "explanation": "A terület jele a nagy T. Mértékegységei négyzetesek: négyzetcentiméter ($cm^2$), négyzetdeciméter ($dm^2$), négyzetméter ($m^2$). Egy $1\\text{ cm}^2$ akkora terület, mint egy $1\\text{ cm} \\times 1\\text{ cm}$-es kis kocka a füzetedben. A téglalap területét úgy számoljuk ki, hogy összeszorozzuk a két szomszédos oldalát: $T = a \\times b$. A négyzet területe: $T = a \\times a$.",
+   "example": "Egy téglalap alakú könyv $a = 5\\text{ cm}$ széles és $b = 8\\text{ cm}$ magas. Területe: $T = 5 \\times 8 = 40\\text{ cm}^2$.",
+   "didYouKnow": "Ne keverd össze: a kerület (K) a síkidom körvonala (mint a kerítés, méterben), a terület (T) pedig a belseje (mint a füves udvar, négyzetméterben)!",
+   "takeaways": [
+    "Terület = a síkidom belsejének kiterjedése.",
+    "Téglalap területe: $T = a \\times b$.",
+    "Négyzet területe: $T = a \\times a$."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm16_q1",
+     "question": "Mennyi a területe egy 4 cm és 6 cm oldalú téglalapnak?",
+     "options": [
+      "20 cm²",
+      "24 cm²",
+      "10 cm²",
+      "12 cm²"
+     ],
+     "answer": 1,
+     "explanation": "T = a x b = 4 x 6 = 24 cm²."
+    },
+    {
+     "id": "mat4_tm16_q2",
+     "question": "Mennyi a területe egy 5 cm oldalú négyzetnek?",
+     "options": [
+      "20 cm²",
+      "25 cm²",
+      "10 cm²",
+      "15 cm²"
+     ],
+     "answer": 1,
+     "explanation": "T = a x a = 5 x 5 = 25 cm²."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm17",
+   "pack": 9,
+   "title": "A törtszámok bevezetése (fél, negyed, harmad)",
+   "summary": "Amikor egy egész dolgot egyenlõ részekre osztunk, törteket kapunk: a nevezõ mutatja az osztást, a számláló a részek számát.",
+   "everyday": "Ha egy pizzát 4 egyenlõ szeletre vágtok, és megeszel belõle 1 szeletet, a pizza 1/4 (egynegyed) részét etted meg.",
+   "explanation": "Egy tört három részbõl áll: 1. Nevezõ (a vonal alatt): megnevezi, hány egyenlõ részre osztottuk az egészet (pl. 4). 2. Törtvonal: az osztás mûveletét jelenti. 3. Számláló (a vonal felett): megszámlálja, hány ilyen részt vettünk (pl. 3). Így a 3/4 azt jelenti: háromnegyed. Ha a számláló és a nevezõ megegyezik, az pontosan egy egész ($4/4 = 1$, $2/2 = 1$).",
+   "example": "Egy tábla csoki 8 kockából áll. Ha a felét megeszed, az 4 kocka, azaz $4/8 = 1/2$ tábla csoki.",
+   "didYouKnow": "Az ókori egyiptomiak csak olyan törteket használtak a piramisok építésénél, amelyeknek a számlálója 1 volt (pl. 1/2, 1/3, 1/4)!",
+   "takeaways": [
+    "A nevezõ (alul) mutatja, hány egyenlõ részre osztottunk.",
+    "A számláló (felül) mutatja, hány részt vettünk belõle.",
+    "A törtvonal az osztást jelenti."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm17_q1",
+     "question": "Mit mutat meg a törtben az alul álló szám, a nevezõ?",
+     "options": [
+      "Hogy hány részt vettünk",
+      "Hány egyenlõ részre osztottuk az egészet",
+      "A számok összegét",
+      "Hogy mennyit kell kivonni"
+     ],
+     "answer": 1,
+     "explanation": "A nevezõ 'nevezi meg' a törtet azzal, hogy megadja, hány egyenlõ szeletre vágtuk az egészet."
+    },
+    {
+     "id": "mat4_tm17_q2",
+     "question": "Mennyi csokit kapsz, ha egy 12 kockás tábla csokinak az egyharmadát (1/3) kapod meg?",
+     "options": [
+      "3 kockát",
+      "4 kockát",
+      "6 kockát",
+      "2 kockát"
+     ],
+     "answer": 1,
+     "explanation": "12 : 3 = 4, tehát a 12 kocka harmada pontosan 4 kocka."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm18",
+   "pack": 9,
+   "title": "A negatív számok és a hõmérõ",
+   "summary": "A nullánál kisebb számok a negatív számok: mínusz jellel (-) jelöljük õket, télen fagyot, a pénznél adósságot jelentenek.",
+   "everyday": "Télen bemondják a híradóban: éjszaka -5 fok várható, befagynak a tavak, sapkát és sálat kell venni.",
+   "explanation": "A számegyenesen a 0 a határpont. A 0-tól jobbra (felfelé) találhatók a pozitív számok (+1, +2, +3...), a 0-tól balra (lefelé) pedig a negatív számok (-1, -2, -3...). Minél jobbra haladunk a számegyenesen, annál nagyobb a szám. Ezért vigyázat: a -2 nagyobb, mint a -5 (mert a -2 fok melegebb, mint a -5 fok, közelebb van a nullához)!",
+   "example": "Ha nappal +3 °C volt, és éjszakára 5 fokot hûl a levegõ: $3 - 5 = -2\\text{ }^\\circ\\text{C}$ lesz a hõmérséklet.",
+   "didYouKnow": "A negatív számokat Kínában már 2000 éve ismerték: a pozitív számokat piros pálcikákkal, a negatív adósságokat fekete pálcikákkal jelölték a kereskedõk!",
+   "takeaways": [
+    "A negatív számok a 0-nál kisebb számok, mínusz elõjellel.",
+    "A számegyenesen a 0-tól balra helyezkednek el.",
+    "A -1 nagyobb szám, mint a -10!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm18_q1",
+     "question": "Melyik szám a nagyobb: a -2 vagy a -8?",
+     "options": [
+      "A -8",
+      "A -2",
+      "Egyformák",
+      "Egyik sem létezik"
+     ],
+     "answer": 1,
+     "explanation": "A számegyenesen a -2 van jobbra, közelebb a nullához, tehát a -2 a nagyobb (melegebb) érték."
+    },
+    {
+     "id": "mat4_tm18_q2",
+     "question": "Hány fok lesz, ha a 0 °C-os levegõ 4 fokot lehûl?",
+     "options": [
+      "+4 °C",
+      "-4 °C",
+      "0 °C",
+      "-40 °C"
+     ],
+     "answer": 1,
+     "explanation": "0 - 4 = -4 °C, azaz 4 fokos fagy keletkezik."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm19",
+   "pack": 9,
+   "title": "Szöveges feladatok megoldása lépésrõl lépésre",
+   "summary": "A szöveges feladat nem varázslat, hanem egy nyomozás: olvasás, adatlejegyzés, tervkészítés, számolás és válaszadás.",
+   "everyday": "Lili 45 matricát gyûjtött, Tomi kétszer annyit. Hány matricájuk van együtt? A lépésekkel azonnal kiderül!",
+   "explanation": "A sikeres megoldás 5 aranyszabálya: 1. Értõ olvasás: olvasd el legalább kétszer a szöveget, képzeld el a történetet! 2. Adatok lejegyzése vázlatosan (pl. Lili: 45, Tomi: $45 \\times 2$). 3. Kérdés megkeresése: mi a feladat pontos célja? 4. Terv és számolás: írd le a nyitott mondatot, becsülj, és végezd el a mûveletet. 5. Válaszadás teljes mondatban és ellenõrzés, hogy reális-e az eredmény.",
+   "example": "Tomi matricái: $45 \\times 2 = 90$. Együtt: $45 + 90 = 135$. Válasz: Liliéknek együtt 135 matricájuk van.",
+   "didYouKnow": "A legtöbb hibát a szöveges feladatokban nem a számolás, hanem a feladat felületes elolvasása okozza – ezért a figyelem a fõ fegyver!",
+   "takeaways": [
+    "1. Olvasd el alaposan!",
+    "2. Írd ki a fontos adatokat!",
+    "3. Készíts tervet, számolj, és írj szöveges választ!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm19_q1",
+     "question": "Mi az elsõ és legfontosabb lépés egy szöveges feladat megoldásakor?",
+     "options": [
+      "Azonnal elkezdeni számolni",
+      "Az értõ, alapos elolvasás és az adatok kiírása",
+      "Megnézni a megoldókulcsot",
+      "Becsukni a könyvet"
+     ],
+     "answer": 1,
+     "explanation": "Csak akkor tudunk helyes tervet készíteni, ha pontosan megértettük a történetet és az adatokat."
+    },
+    {
+     "id": "mat4_tm19_q2",
+     "question": "Anna 12 éves, anyukája 3-szor annyi idõs, mint Anna. Hány éves az édesanya?",
+     "options": [
+      "15 éves",
+      "36 éves",
+      "40 éves",
+      "24 éves"
+     ],
+     "answer": 1,
+     "explanation": "A háromszor annyi szorzást jelent: 12 x 3 = 36 éves."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm20",
+   "pack": 9,
+   "title": "Nyitott mondatok és egyenlõtlenségek",
+   "summary": "A nyitott mondat egy matematikai rejtvény, ahol egy doboz ($\\square$) vagy betû helyére keressük a megfelelõ számokat.",
+   "everyday": "Képzeld el, hogy a perselyedben van valamennyi pénz, hozzáadsz 300 forintot, és éppen 1000 forintod lesz: vajon mennyi volt benne elõtte?",
+   "explanation": "Ha a nyitott mondatban egyenlõségjel van (pl. $\\square + 300 = 1000$), akkor ellentétes mûvelettel számolunk: $\\square = 1000 - 300 = 700$. Ha relációs jel ($<, >, \\le, \\ge$) szerepel, akkor egyenlõtlenségrõl beszélünk, aminek több helyes megoldása is lehet. Pl. $\\square < 5$ a természetes számok halmazán a 0, 1, 2, 3 és 4 számokat jelenti.",
+   "example": "Keressük azokat a számokat, amelyekre igaz: $20 + \\square < 24$. Megoldások: 0, 1, 2, 3 (mert $20+0=20, 20+1=21, 20+2=22, 20+3=23$, és mindegyik kisebb 24-nél).",
+   "didYouKnow": "A nyitott mondatok az algebra elõszobái: felsõ tagozatban a dobozok helyett 'x' és 'y' betûkkel írjuk majd az egyenleteket!",
+   "takeaways": [
+    "Egyenlõségnél ellentétes mûvelettel találjuk meg az ismeretlent.",
+    "Egyenlõtlenségnek gyakran több helyes megoldása van.",
+    "Mindig helyettesíts vissza ellenõrzésként!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm20_q1",
+     "question": "Melyik szám illik a dobozba: $450 - \\square = 400$?",
+     "options": [
+      "50",
+      "100",
+      "500",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": "450 - 50 = 400, tehát a keresett szám pontosan az 50."
+    },
+    {
+     "id": "mat4_tm20_q2",
+     "question": "Mely természetes számok teszik igazzá a $\\square < 3$ egyenlõtlenséget?",
+     "options": [
+      "0, 1, 2",
+      "1, 2, 3",
+      "3, 4, 5",
+      "Csak a 0"
+     ],
+     "answer": 0,
+     "explanation": "A 3-nál szigorúan kisebb természetes számok a 0, 1 és 2."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm21",
+   "pack": 9,
+   "title": "Síkidomok és geometriai testek",
+   "summary": "A síkidomok laposak és síkban rajzolhatók, a testek viszont térbeliek, kiterjedésük és térfogatuk van.",
+   "everyday": "Egy rajzlapra rajzolt négyzet síkidom, míg a kézbe vehetõ dobókocka egy térbeli geometriai test.",
+   "explanation": "1. Síkidomok (kétdimenziós alakzatok): háromszög, négyzet (minden oldala és szöge egyenlõ), téglalap, kör, sokszögek. Csak hosszuk és szélességük van. 2. Geometriai testek (háromdimenziós alakzatok): kocka (6 négyzetlap határolja), téglatest (6 téglalaplap határolja), gömb (mint a labda), henger (mint a ceruzatartó vagy konzerv), kúp és gúla (piramis).",
+   "example": "A téglatestnek 6 lapja, 8 csúcsa és 12 éle van.",
+   "didYouKnow": "A Rubik-kocka valójában 26 apró kis mûanyag testbõl áll, amelyek egy belsõ háromtengelyes gömbmag körül forognak!",
+   "takeaways": [
+    "Síkidom = síkban van (négyzet, kör, háromszög).",
+    "Geometriai test = térben van (kocka, téglatest, gömb, henger).",
+    "A testeknek lapjaik, éleik és csúcsaik vannak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm21_q1",
+     "question": "Hány lapja van egy kockának?",
+     "options": [
+      "4 lapja",
+      "6 lapja",
+      "8 lapja",
+      "12 lapja"
+     ],
+     "answer": 1,
+     "explanation": "A kockát 6 darab egybevágó négyzetlap határolja (mint a dobókocka 1-tõl 6-ig számozott oldalai)."
+    },
+    {
+     "id": "mat4_tm21_q2",
+     "question": "Melyik geometriai alakzat számít síkidomnak a következõk közül?",
+     "options": [
+      "Gömb",
+      "Kocka",
+      "Téglalap",
+      "Henger"
+     ],
+     "answer": 2,
+     "explanation": "A téglalap síkbeli alakzat, míg a gömb, kocka és henger térbeli testek."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm22",
+   "pack": 9,
+   "title": "Szögek és vonalfajták (egyenes, derékszög)",
+   "summary": "A geometria alapjai az egyenesek és a szögek: a derékszög olyan, mint egy tankönyv sarka.",
+   "everyday": "Nézd meg az asztalod sarkát vagy az ajtófélfát: az egymásra merõleges vonalak pontosan derékszöget zárnak be.",
+   "explanation": "Vonalfajták: egyenes (mindkét irányban végtelen), félegyenes (egyik irányban pont határolja, másikban végtelen), szakasz (két pont határolja, megmérhetõ a hossza). Két metszõ egyenes szöget zár be. Szögtípusok: 1. Derékszög: pontosan 90 fokos szög (mint a négyzet sarokszöge). 2. Hegyesszög: kisebb a derékszögnél (szûk, hegyes). 3. Tompaszög: nagyobb a derékszögnél (tág, lapos). 4. Egyenesszög: 180 fokos kiterült szög.",
+   "example": "A vonalzód sarkát beleillesztheted a derékszögbe: ha pont beleillik, derékszög; ha szûkebb, hegyesszög; ha tágabb, tompaszög.",
+   "didYouKnow": "A kõmûvesek és ácsok évezredek óta derékszöget használnak az építkezéseken, hogy a házak falai egyenesen álljanak és ne dõljenek össze!",
+   "takeaways": [
+    "Vonalak: egyenes (végtelen), félegyenes, szakasz (mérhetõ).",
+    "Derékszög = 90 fok (könyvsarok).",
+    "Hegyesszög < derékszög, tompaszög > derékszög."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm22_q1",
+     "question": "Milyen szög található a négyzet és a téglalap minden egyes sarkában?",
+     "options": [
+      "Hegyesszög",
+      "Derékszög",
+      "Tompaszög",
+      "Körszög"
+     ],
+     "answer": 1,
+     "explanation": "A négyzet és a téglalap mind a 4 belsõ szöge pontosan derékszög (90°)."
+    },
+    {
+     "id": "mat4_tm22_q2",
+     "question": "Milyen a hegyesszög a derékszöghöz képest?",
+     "options": [
+      "Kisebb a derékszögnél",
+      "Nagyobb a derékszögnél",
+      "Pontosan kétszerese",
+      "Egyenlõ vele"
+     ],
+     "answer": 0,
+     "explanation": "A hegyesszög szûkebb, zártabb, vagyis kisebb, mint a 90 fokos derékszög."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm23",
+   "pack": 9,
+   "title": "Gyakorlati fejszámolási trükkök",
+   "summary": "Néhány ügyes matematikai trükkel villámgyorsan tudsz fejben számolni barátaid és a tanító néni elõtt.",
+   "everyday": "Gyorsan össze kell adnod: 37 + 59. Trükk: adj hozzá 60-at (97), majd vonj le 1-et = 96!",
+   "explanation": "Népszerû fejszámolási stratégiák: 1. Kerekítéses trükk: ha 9-re vagy 8-ra végzõdõ számot adsz hozzá, adj hozzá kerek tizest, majd vond le a felesleget ($46 + 19 = 46 + 20 - 1 = 65$). 2. Szorzás 5-tel: szorozd meg 10-zel a számot (írj mögé egy nullát), majd vedd a felét ($24 \\times 5 = 240 : 2 = 120$). 3. Tagok felbontása: $64 + 28 = 64 + 20 + 8 = 84 + 8 = 92$.",
+   "example": "$36 \\times 5$: Fejben $36 \\times 10 = 360$, ennek a fele pontosan 180!",
+   "didYouKnow": "Carl Friedrich Gauss, a világ egyik leghíresebb matematikusa 7 éves korában másodpercek alatt adta össze a számokat 1-tõl 100-ig egy zseniális trükkel: párba állította õket (1+100=101, 2+99=101...)!",
+   "takeaways": [
+    "9 hozzáadása = +10, majd -1.",
+    "5-tel szorzás = 10-zel szorzás, majd felezés.",
+    "Bontsd a számokat tízesekre és egyesekre a könnyebb számoláshoz!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm23_q1",
+     "question": "Hogyan számolhatod ki a leggyorsabban fejben a $18 \\times 5$ szorzatot?",
+     "options": [
+      "18 x 10 = 180, és ennek a fele 90",
+      "18-szor összeadod az 5-öt",
+      "Kivonsz 5-öt",
+      "Számológéppel"
+     ],
+     "answer": 0,
+     "explanation": "5-tel szorozni olyan, mintha tízzel szoroznánk (180), majd elfeleznénk (90)."
+    },
+    {
+     "id": "mat4_tm23_q2",
+     "question": "Mennyi $53 + 29$ fejben elvégezve a kerekítéses trükkel?",
+     "options": [
+      "72",
+      "82",
+      "92",
+      "81"
+     ],
+     "answer": 1,
+     "explanation": "53 + 30 = 83, majd levonunk 1-et: 82."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm24",
+   "pack": 9,
+   "title": "Kombinatorika és a logikai lehetõségek",
+   "summary": "Hányféleképpen öltözhetsz fel, hányféle sorrendben állhattok sorba? A kombinatorika a lehetõségek számbavételének tudománya.",
+   "everyday": "Van 2 különbözõ szoknyád és 3 különbözõ pólód. Hányféle különbözõ szettben indulhatsz el reggel az iskolába?",
+   "explanation": "A lehetõségek kiszámításakor fa-diagramot vagy szorzást használunk: ha van 2 szoknya és 3 póló, mindkét szoknyához választhatsz 3 pólót, azaz $2 \\times 3 = 6$ különbözõ összeállítás lehetséges. Ha három barátnõ (Anna, Bea, Cili) sorba áll: az elsõ helyre 3-an állhatnak, a másodikra már csak 2-en, a harmadikra 1 ember marad: $3 \\times 2 \\times 1 = 6$ különbözõ sorrend van.",
+   "example": "Hány kétjegyû szám rakható ki az 1-es és 2-es számjegyekbõl, ha a jegyek ismétlõdhetnek? 11, 12, 21, 22 $\\rightarrow$ pontosan 4 szám.",
+   "didYouKnow": "Egy 3 számjegyû biciklizárnak pontosan 1000 különbözõ kódja van (000-tól 999-ig) – ezért olyan nehéz kitalálni próbálgatással!",
+   "takeaways": [
+    "A lehetõségeket szorzással vagy fa-diagrammal számolhatjuk meg.",
+    "Mindig módszeresen, sorrendben írjuk fel az eseteket, hogy ne felejtsünk ki egyet sem.",
+    "2 szoknya x 3 póló = 6 különbözõ szett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm24_q1",
+     "question": "Hányféle különbözõ fagylaltot állíthatsz össze, ha 2-féle tölcsérbõl és 4-féle gombócból választhatsz egyet-egyet?",
+     "options": [
+      "6-félét",
+      "8-félét",
+      "10-félét",
+      "4-félét"
+     ],
+     "answer": 1,
+     "explanation": "2 tölcsér x 4 íz = 8 különbözõ párosítás lehetséges."
+    },
+    {
+     "id": "mat4_tm24_q2",
+     "question": "Hány kétjegyû szám képezhetõ a 3-as és 5-ös számjegyekbõl, ha a számjegyek nem ismétlõdhetnek?",
+     "options": [
+      "Kettõ (35 és 53)",
+      "Négy",
+      "Egy",
+      "Három"
+     ],
+     "answer": 0,
+     "explanation": "Ismétlés nélkül csak a 35 és az 53 hozható létre."
+    }
+   ]
+  },
+  {
+   "id": "mat4_tm25",
+   "pack": 9,
+   "title": "Adatok, grafikonok és diagramok olvasása",
+   "summary": "Az oszlopdiagramok és táblázatok képi formában mutatják be az adatokat, így egyetlen pillantással leolvasható az eredmény.",
+   "everyday": "Megszámoljátok az osztályban, kinek mi a kedvenc gyümölcse, és rajzoltok egy színes oszlopdiagramot a füzetbe.",
+   "explanation": "A táblázat sorokból és oszlopokból áll. Az oszlopdiagramon vízszintes és függõleges tengely van: a vízszintes mutatja a kategóriákat (pl. alma, banán, eper), a függõleges pedig a darabszámot (1, 2, 3...). Minél magasabb egy oszlop, annál több szavazatot kapott az adott dolog. A kördiagram egy egész tortát ábrázol, amit arányos szeletekre osztanak.",
+   "example": "Ha az alma oszlopa 8-ig ér, a banáné 12-ig, azonnal látjuk, hogy 4-gyel több gyerek szereti a banánt.",
+   "didYouKnow": "Az idõjárás-jelentésekben látható hõmérsékleti grafikon is egy vonaldiagram: ha a vonal felfelé tart, melegszik az idõ, ha lefelé görbül, hidegfront érkezik!",
+   "takeaways": [
+    "Az oszlopdiagram magassága mutatja a mennyiséget.",
+    "Segít a gyors összehasonlításban (melyikbõl van több vagy kevesebb).",
+    "Mindig olvasd el a tengelyek feliratát és a léptéket!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "mat4_tm25_q1",
+     "question": "Hogyan látjuk meg a leggyorsabban egy oszlopdiagramon, melyik dologból van a legtöbb?",
+     "options": [
+      "A legszélsõ oszlopot nézzük",
+      "A legmagasabb oszlopot keressük",
+      "Megszámoljuk a betûket",
+      "Összeadjuk a színeket"
+     ],
+     "answer": 1,
+     "explanation": "A legmagasabbra nyúló oszlop képviseli a legnagyobb mennyiséget vagy értéket."
+    },
+    {
+     "id": "mat4_tm25_q2",
+     "question": "Mire jó a kördiagram?",
+     "options": [
+      "Egy egésznek a részeire való felosztását szemlélteti (mint a tortaszeletek)",
+      "Hosszúságot mér",
+      "Kivonást végez",
+      "Kiszámolja a kerületet"
+     ],
+     "answer": 0,
+     "explanation": "A kördiagram a tortához hasonlóan az arányokat és a részeket mutatja meg az egészhez képest."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "3 · 40",
+   "b": "120"
+  },
+  {
+   "a": "1 km",
+   "b": "1000 m"
+  },
+  {
+   "a": "1 kg",
+   "b": "100 dkg"
+  },
+  {
+   "a": "1 l",
+   "b": "10 dl"
+  },
+  {
+   "a": "fél liter",
+   "b": "5 dl"
+  },
+  {
+   "a": "negyed kg",
+   "b": "25 dkg"
+  },
+  {
+   "a": "XIV",
+   "b": "14"
+  },
+  {
+   "a": "XC",
+   "b": "90"
+  },
+  {
+   "a": "XL",
+   "b": "40"
+  },
+  {
+   "a": "osztandó : osztó",
+   "b": "hányados"
+  },
+  {
+   "a": "tag + tag",
+   "b": "összeg"
+  },
+  {
+   "a": "72 · 100",
+   "b": "7200"
+  },
+  {
+   "a": "4800 : 10",
+   "b": "480"
+  },
+  {
+   "a": "1 m",
+   "b": "100 cm"
+  },
+  {
+   "a": "L",
+   "b": "50"
+  },
+  {
+   "a": "1 t",
+   "b": "1000 kg"
+  },
+  {
+   "a": "MDCCCXLVIII",
+   "b": "1848"
+  },
+  {
+   "a": "36 negyede",
+   "b": "9"
+  },
+  {
+   "a": "1 l víz",
+   "b": "kb. 1 kg"
+  },
+  {
+   "a": "3 · (4 + 6)",
+   "b": "30"
+  },
+  {
+   "a": "560 : 70",
+   "b": "8"
+  },
+  {
+   "a": "4 · 600",
+   "b": "2400"
+  },
+  {
+   "a": "6 km",
+   "b": "6000 m"
+  },
+  {
+   "a": "1 dm",
+   "b": "10 cm"
+  }
+ ],
+ "words": [
+  {
+   "word": "SZORZAT",
+   "hint": "A szorzás eredménye",
+   "lang": "hu"
+  },
+  {
+   "word": "HÁNYADOS",
+   "hint": "Az osztás eredménye",
+   "lang": "hu"
+  },
+  {
+   "word": "KÜLÖNBSÉG",
+   "hint": "A kivonás eredménye",
+   "lang": "hu"
+  },
+  {
+   "word": "ÖSSZEG",
+   "hint": "Az összeadás eredménye",
+   "lang": "hu"
+  },
+  {
+   "word": "TÉNYEZŐ",
+   "hint": "A szorzásban összeszorzott számok neve",
+   "lang": "hu"
+  },
+  {
+   "word": "MARADÉK",
+   "hint": "Ami az osztás végén megmarad",
+   "lang": "hu"
+  },
+  {
+   "word": "KERÜLET",
+   "hint": "A síkidom körüli út hossza",
+   "lang": "hu"
+  },
+  {
+   "word": "TERÜLET",
+   "hint": "Ennyi helyet fed le a síkidom",
+   "lang": "hu"
+  },
+  {
+   "word": "KEREKÍTÉS",
+   "hint": "Helyettesítés a legközelebbi kerek számmal",
+   "lang": "hu"
+  },
+  {
+   "word": "TÍZEZER",
+   "hint": "Tíz darab ezres",
+   "lang": "hu"
+  },
+  {
+   "word": "ALAPRAJZ",
+   "hint": "Felülnézeti rajz",
+   "lang": "hu"
+  },
+  {
+   "word": "DEKAGRAMM",
+   "hint": "Tíz gramm",
+   "lang": "hu"
+  },
+  {
+   "word": "MÉRLEG",
+   "hint": "Ezzel mérjük a tömeget",
+   "lang": "hu"
+  },
+  {
+   "word": "BECSLÉS",
+   "hint": "Körülbelüli előrejelzés",
+   "lang": "hu"
+  },
+  {
+   "word": "ZÁRÓJEL",
+   "hint": "Azt jelzi, mit számolunk először",
+   "lang": "hu"
+  },
+  {
+   "word": "PÁROS",
+   "hint": "2-vel maradék nélkül osztható szám",
+   "lang": "hu"
+  },
+  {
+   "word": "SOROZAT",
+   "hint": "Szabály szerint követik egymást a tagjai",
+   "lang": "hu"
+  },
+  {
+   "word": "HALMAZ",
+   "hint": "Közös tulajdonságú dolgok csoportja",
+   "lang": "hu"
+  },
+  {
+   "word": "NEVEZŐ",
+   "hint": "Megmutatja, hány részre osztottuk az egészet",
+   "lang": "hu"
+  },
+  {
+   "word": "SZÁMLÁLÓ",
+   "hint": "Megmutatja, hány részt vettünk",
+   "lang": "hu"
+  },
+  {
+   "word": "BEOSZTÁS",
+   "hint": "Vonások a számegyenesen vagy a vonalzón",
+   "lang": "hu"
+  }
+ ]
+}

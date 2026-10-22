@@ -1,0 +1,2107 @@
+{
+ "category": "MATH_LOGIC",
+ "availableFrom": "2026-12-20",
+ "cards": [
+  {
+   "id": "ma4_r41",
+   "pack": 9,
+   "title": "Pont, egyenes és szakasz",
+   "summary": "A pont, az egyenes, a félegyenes és a szakasz a geometria legegyszerűbb építőkövei.",
+   "everyday": "Ha a rajzlapra ceruzával egyetlen bökést teszel, pontot rajzolsz. Ha vonalzóval két pontot összekötsz, szakaszt húztál. A vasúti sín viszont szinte a végtelenségig elnyúlik, ezért olyan, mint egy egyenes.",
+   "explanation": "A pontokat nagybetűvel jelöljük (A, B). Az egyenes mindkét irányban végtelenül hosszú, ezért csak egy darabját tudjuk lerajzolni. A félegyenes az egyik végén egy ponttal kezdődik, a másik irányban végtelen. A szakasznak két végpontja van, ezért mérhető a hossza. Két különböző ponton át pontosan egy egyenes húzható.",
+   "example": "Az A és B pontot összekötő szakasz neve AB szakasz. Ha az AB szakaszt mindkét irányba meghosszabbítjuk, egyenest kapunk. Ha csak B irányában hosszabbítjuk tovább, az A pontból induló félegyenest kapjuk. Mérni csak a szakaszt tudjuk: az AB szakasz például 6 cm hosszú.",
+   "didYouKnow": "A lézeres távolságmérők is szakaszok hosszát mérik: a fény elindul az egyik végpontból, és a másikról visszaverődik.",
+   "takeaways": [
+    "A szakasznak két végpontja van, a hossza mérhető.",
+    "A félegyenes az egyik végén ponttal kezdődik, a másik irányban végtelen.",
+    "Az egyenes mindkét irányban végtelen.",
+    "Két ponton át pontosan egy egyenes húzható."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r41_q1",
+     "question": "Melyiknek mérhető meg a hossza?",
+     "options": [
+      "az egyenesnek",
+      "a szakasznak",
+      "a félegyenesnek",
+      "a pontnak"
+     ],
+     "answer": 1,
+     "explanation": "Csak a szakasznak van két végpontja, ezért van meghatározott hossza. Az egyenes és a félegyenes végtelen hosszú."
+    },
+    {
+     "id": "ma4_r41_q2",
+     "question": "Hány egyenest húzhatsz két különböző ponton át?",
+     "options": [
+      "pontosan egyet",
+      "kettőt",
+      "végtelen sokat",
+      "egyet sem"
+     ],
+     "answer": 0,
+     "explanation": "Két pontot a vonalzó egyetlen egyenes mentén köt össze, ezért két különböző ponton át pontosan egy egyenes húzható."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r42",
+   "pack": 9,
+   "title": "A kör és a körvonal",
+   "summary": "A körvonal azokból a pontokból áll, amelyek egy adott ponttól ugyanolyan messze vannak.",
+   "everyday": "Ha egy póznához kötött kötéllel megfeszítve körbejársz, minden lépésednél ugyanolyan messze vagy a póznától. A nyomod körvonalat rajzol a földre.",
+   "explanation": "A körvonal és a kör nem ugyanaz: a körvonal csak a vonal, a kör a körvonal és a belseje együtt. A körvonal minden pontja ugyanolyan távol van a középponttól. Ez a távolság a sugár. Az átmérő a körvonal két pontját köti össze a középponton át, ezért kétszer olyan hosszú, mint a sugár. A kört körzővel rajzoljuk: a hegyét a középpontba szúrjuk, a másik szárat a sugárnyira nyitjuk.",
+   "example": "Ha a körző két szára 3 cm-re van nyitva, 3 cm sugarú kört rajzolunk. Az átmérője 2 · 3 = 6 cm. Ha egy kör átmérője 10 cm, a sugara 10 : 2 = 5 cm.",
+   "didYouKnow": "A kerék azért gurul egyenletesen, mert a körvonal minden pontja ugyanolyan messze van a kerék tengelyétől.",
+   "takeaways": [
+    "A körvonal minden pontja egyforma távol van a középponttól.",
+    "Az átmérő a sugár kétszerese.",
+    "Körzővel rajzolunk kört."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r42_q1",
+     "question": "Mit nevezünk a kör sugarának?",
+     "options": [
+      "a körvonal teljes hosszát",
+      "a kör belsejében lévő terület nagyságát",
+      "két szomszédos körvonalpont távolságát",
+      "a középpont és a körvonal egy pontjának távolságát"
+     ],
+     "answer": 3,
+     "explanation": "A sugár a középpontból a körvonal bármelyik pontjába húzott szakasz hossza. Minden sugár ugyanolyan hosszú."
+    },
+    {
+     "id": "ma4_r42_q2",
+     "question": "A kör átmérője 14 cm. Mekkora a sugara?",
+     "options": [
+      "28 cm",
+      "14 cm",
+      "7 cm",
+      "12 cm"
+     ],
+     "answer": 2,
+     "explanation": "A sugár az átmérő fele: 14 : 2 = 7 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r43",
+   "pack": 9,
+   "title": "Szakasz mérése és rajzolása",
+   "summary": "A szakaszt vonalzóval mérjük és rajzoljuk, a nullától kezdve.",
+   "everyday": "Ha egy farúdból pontosan 15 cm hosszú darabot kell levágnod, először megméred, és csak utána vágsz. A rajzolásnál ugyanígy pontosan kell dolgozni.",
+   "explanation": "A vonalzón a 0 jelhez illesztjük a szakasz egyik végpontját, a másik végpontnál leolvassuk a hosszát. A cm-beosztások között kisebb vonások a milliméterek: 1 cm = 10 mm. Szakaszt úgy rajzolunk, hogy a kezdőpontot a 0 jelhez tesszük, megkeressük a kívánt hossznál a végpontot, a két pontot pedig a vonalzó mentén összekötjük. Mérés előtt mindig nézd meg, hol van a vonalzó nulla jele, mert nem mindegyik a szélén kezdődik.",
+   "example": "Egy szakasz a vonalzón a 0-tól a 4 cm után a 3. kis vonásig tart. Ez 4 cm és 3 mm, vagyis 43 mm. Ha 7 cm 5 mm hosszú szakaszt kell rajzolnod, a 7 cm utáni 5. vonásnál jelölöd a végpontot. Ez 75 mm.",
+   "didYouKnow": "A mérnökök sokszor a milliméternél is pontosabban dolgoznak: egy gépalkatrésznél akár a milliméter század része is számít.",
+   "takeaways": [
+    "A szakasz egyik végpontját a vonalzó 0 jeléhez illesztjük.",
+    "1 cm = 10 mm.",
+    "Rajzolásnál is pontosan a kívánt hossznál jelöljük a végpontot."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r43_q1",
+     "question": "Hány milliméter 1 centiméter?",
+     "options": [
+      "100 mm",
+      "1 mm",
+      "5 mm",
+      "10 mm"
+     ],
+     "answer": 3,
+     "explanation": "1 cm hosszát tíz egyenlő részre osztják a vonalzón, egy rész 1 mm."
+    },
+    {
+     "id": "ma4_r43_q2",
+     "question": "Hány milliméter hosszú egy 6 cm 2 mm-es szakasz?",
+     "options": [
+      "8 mm",
+      "602 mm",
+      "620 mm",
+      "62 mm"
+     ],
+     "answer": 3,
+     "explanation": "6 cm = 60 mm, ehhez jön a 2 mm, vagyis 62 mm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r44",
+   "pack": 9,
+   "title": "Sokszögek",
+   "summary": "A sokszög olyan síkidom, amelyet csak egyenes szakaszok határolnak, és zárt vonalat alkotnak.",
+   "everyday": "Egy tégla alakú ablak, egy háromszög alakú zászló és egy hatszög alakú méhsejtlyuk mind sokszög. A kör alakú tányér viszont nem az, mert a széle nem szakaszokból áll.",
+   "explanation": "A sokszög oldalai szakaszok, ahol két oldal találkozik, ott van a csúcs. A sokszög nevét az oldalainak száma adja: a háromszögnek 3 oldala és 3 csúcsa van, a négyszögnek 4, az ötszögnek 5, a hatszögnek 6, a nyolcszögnek 8. Egy sokszögnek mindig ugyanannyi oldala van, mint csúcsa. A kör nem sokszög, mert a körvonal görbe.",
+   "example": "Egy stoptábla nyolcszög alakú, ezért 8 oldala és 8 csúcsa van. Egy futballpálya négyszög, egy sakktábla szintén négyszög. Ha egy sokszögnek 7 csúcsa van, akkor 7 oldala is van, ez a hétszög.",
+   "didYouKnow": "A méhek azért építenek hatszög alakú lépsejteket, mert így szorosan egymás mellé férnek, nem marad köztük üres hely, és kevés viaszt használnak.",
+   "takeaways": [
+    "A sokszög oldalai egyenes szakaszok.",
+    "Az oldalak száma és a csúcsok száma megegyezik.",
+    "A sokszög nevét az oldalszáma adja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r44_q1",
+     "question": "Hány oldala van egy ötszögnek?",
+     "options": [
+      "6",
+      "4",
+      "5",
+      "10"
+     ],
+     "answer": 2,
+     "explanation": "Az ötszög neve is mutatja: öt oldala és öt csúcsa van."
+    },
+    {
+     "id": "ma4_r44_q2",
+     "question": "Melyik síkidom NEM sokszög?",
+     "options": [
+      "a háromszög",
+      "a négyzet",
+      "a hatszög",
+      "a kör"
+     ],
+     "answer": 3,
+     "explanation": "A kör határa görbe vonal, a sokszögek oldalai viszont egyenes szakaszok."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r45",
+   "pack": 9,
+   "title": "Párhuzamos és merőleges egyenesek",
+   "summary": "Két egyenes lehet párhuzamos, merőleges, vagy metszhetik egymást másképp is.",
+   "everyday": "A vasúti sínek két szála mindig ugyanakkora távolságra fut egymástól, ezért sosem találkoznak. A kereszteződésnél viszont a két út derékszögben metszi egymást.",
+   "explanation": "Két egyenes párhuzamos, ha a síkban soha nem metszik egymást, és mindenhol ugyanolyan messze vannak egymástól. Jele: ∥. Két egyenes merőleges, ha derékszögben metszik egymást. Jele: ⊥. A derékszöget egy kis négyzettel jelöljük, és derékszögű vonalzóval, vagy egy papírlap sarkával ellenőrizhetjük. Ha két egyenes metszi egymást, de nem derékszögben, akkor sem párhuzamosak, sem merőlegesek.",
+   "example": "A füzeted vonalai párhuzamosak egymással. A lap szélei a vonalakra merőlegesek. Ha az egyik sor vonalát meghosszabbítod, sosem fogja elmetszeni a másikat. A füzet bal széle és a vonalak között derékszög van.",
+   "didYouKnow": "A zebra csíkjai párhuzamos szakaszok, és az úttest szélére általában merőlegesek.",
+   "takeaways": [
+    "A párhuzamos egyenesek soha nem metszik egymást.",
+    "A merőleges egyenesek derékszögben metszik egymást.",
+    "A derékszöget kis négyzettel jelöljük."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r45_q1",
+     "question": "Melyik állítás igaz a párhuzamos egyenesekre?",
+     "options": [
+      "derékszögben metszik egymást",
+      "mindig egy pontban találkoznak",
+      "soha nem metszik egymást",
+      "egyre közelebb kerülnek egymáshoz"
+     ],
+     "answer": 2,
+     "explanation": "A párhuzamos egyenesek mindenhol ugyanolyan távol vannak egymástól, ezért sosem találkoznak."
+    },
+    {
+     "id": "ma4_r45_q2",
+     "question": "Két egyenes derékszögben metszi egymást. Mi a kapcsolatuk?",
+     "options": [
+      "párhuzamosak",
+      "egyenlők",
+      "nincs kapcsolatuk",
+      "merőlegesek"
+     ],
+     "answer": 3,
+     "explanation": "A derékszögben metsző egyeneseket nevezzük merőlegesnek."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r46",
+   "pack": 10,
+   "title": "Oldalpárok a síkidomokban",
+   "summary": "A síkidomok oldalai között gyakran van párhuzamos vagy merőleges oldalpár, ezt érdemes megkeresni.",
+   "everyday": "Egy ajtókeret két függőleges szára párhuzamos egymással, a fölső vízszintes léc pedig merőleges rájuk. Ugyanígy keresheted a párhuzamos és merőleges oldalakat a síkidomokon.",
+   "explanation": "Egy síkidomban oldalpár két oldal. Az oldalpár párhuzamos, ha az oldalak egyenesei párhuzamosak, és merőleges, ha az oldalak derékszöget zárnak be. A téglalapnak két párhuzamos oldalpárja van, és minden szomszédos oldalpárja merőleges. A háromszögnek nincs párhuzamos oldalpárja, hiszen három oldalának egyenesei összetalálkoznak. Egy derékszögű háromszögben két oldal merőleges egymásra.",
+   "example": "Vegyük a négyzetet. A szemközti oldalak párhuzamosak: két ilyen pár van. A szomszédos oldalak merőlegesek: négy ilyen pár van, mert minden csúcsnál két oldal találkozik derékszögben. Egy derékszögű háromszögben csak egyetlen merőleges oldalpár van.",
+   "didYouKnow": "Az útkereszteződéseken átmenő zebrák és a járdaszegélyek jó példák arra, hogy a mindennapi életben a párhuzamos és a merőleges oldalak mindenütt jelen vannak.",
+   "takeaways": [
+    "Szemközti oldalak lehetnek párhuzamosak.",
+    "A szomszédos oldalak merőlegesek, ha derékszöget zárnak be.",
+    "A háromszögnek nincs párhuzamos oldalpárja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r46_q1",
+     "question": "Hány párhuzamos oldalpárja van a téglalapnak?",
+     "options": [
+      "kettő",
+      "egy",
+      "három",
+      "négy"
+     ],
+     "answer": 0,
+     "explanation": "A téglalapnak a két hosszabb oldala párhuzamos, és a két rövidebb is: ez két oldalpár."
+    },
+    {
+     "id": "ma4_r46_q2",
+     "question": "Melyik síkidomnak nincs párhuzamos oldalpárja?",
+     "options": [
+      "a négyzetnek",
+      "a háromszögnek",
+      "a téglalapnak",
+      "a szabályos hatszögnek"
+     ],
+     "answer": 1,
+     "explanation": "A háromszög három oldala közül bármelyik kettő metszi egymást, ezért nincs köztük párhuzamos pár."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r47",
+   "pack": 10,
+   "title": "Négyzet és téglalap",
+   "summary": "A négyzet és a téglalap olyan négyszögek, amelyeknek mind a négy szöge derékszög.",
+   "everyday": "A füzeted lapja téglalap, a sakktábla négyzet. Mindkettőnek derékszögű a négy sarka, ezért simulnak jól egymás mellé.",
+   "explanation": "A téglalapnak 4 derékszöge van, és a szemközti oldalai egyenlő hosszúak. A négyzetnek ugyanígy 4 derékszöge van, de mind a négy oldala egyforma hosszú. Ezért a négyzet is téglalap, csak különleges: minden oldala egyenlő. A téglalap kerülete: két szomszédos oldal összegének kétszerese. A négyzeté: az oldal négyszerese.",
+   "example": "Egy téglalap oldalai 6 cm és 4 cm. A kerülete 2 · (6 + 4) = 20 cm. Egy 5 cm oldalú négyzet kerülete 4 · 5 = 20 cm. Mindkettő kerülete 20 cm, de nem ugyanolyan alakúak.",
+   "didYouKnow": "A sakktábla 64 négyzet alakú mezőből áll, és maga a tábla is négyzet.",
+   "takeaways": [
+    "A négyzetnek és a téglalapnak négy derékszöge van.",
+    "A négyzet mind a négy oldala egyenlő.",
+    "A téglalap szemközti oldalai egyenlők."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r47_q1",
+     "question": "Mi a különbség a négyzet és a (nem négyzet alakú) téglalap között?",
+     "options": [
+      "a négyzetnek nincs derékszöge",
+      "a téglalapnak csak három oldala van",
+      "a négyzetnek hat csúcsa van",
+      "a négyzet minden oldala egyenlő"
+     ],
+     "answer": 3,
+     "explanation": "Mindkettőnek négy derékszöge van, de csak a négyzetnek egyenlő mind a négy oldala."
+    },
+    {
+     "id": "ma4_r47_q2",
+     "question": "Egy négyzet oldala 9 cm. Mekkora a kerülete?",
+     "options": [
+      "36 cm",
+      "18 cm",
+      "81 cm",
+      "27 cm"
+     ],
+     "answer": 0,
+     "explanation": "A négyzetnek négy egyenlő oldala van: 4 · 9 = 36 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r48",
+   "pack": 10,
+   "title": "Paralelogramma és rombusz",
+   "summary": "A paralelogrammának és a rombusznak szemközti oldalai párhuzamosak, de a szögeik nem derékszögek.",
+   "everyday": "Ha egy téglalapot négy pálcikából csuklósan összeállítasz, és a sarkait megdöntöd, a téglalapból ferde alakzat lesz. Ez a paralelogramma.",
+   "explanation": "A paralelogrammának a szemközti oldalai párhuzamosak és egyenlő hosszúak, a szögei általában nem derékszögek. A rombusz olyan paralelogramma, amelynek mind a négy oldala egyenlő hosszú. Egy kinyújtott, rombusz alakú tábla olyan, mint egy megdöntött négyzet. Egy négyzet különleges rombusz is, mert oldalai egyenlők, szögei pedig derékszögek.",
+   "example": "Egy paralelogramma két szomszédos oldala 8 cm és 5 cm. Szemközti oldalai ugyanekkorák, a kerülete 8 + 5 + 8 + 5 = 26 cm. Egy rombusz oldala 7 cm, a kerülete 4 · 7 = 28 cm.",
+   "didYouKnow": "A drótkerítések fonata gyakran rombuszokból áll, ezért láthatsz benne ismétlődő rombuszmintát.",
+   "takeaways": [
+    "A paralelogramma szemközti oldalai párhuzamosak és egyenlők.",
+    "A rombusz mind a négy oldala egyenlő hosszú.",
+    "A négyzet különleges rombusz."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r48_q1",
+     "question": "Melyik négyszögnek van négy egyenlő oldala, de nincs szükségszerűen derékszöge?",
+     "options": [
+      "a téglalapnak",
+      "a trapéznak",
+      "a deltoidnak",
+      "a rombusznak"
+     ],
+     "answer": 3,
+     "explanation": "A rombusz négy oldala egyenlő, de a szögei lehetnek ferdék."
+    },
+    {
+     "id": "ma4_r48_q2",
+     "question": "Egy rombusz oldala 6 cm. Mekkora a kerülete?",
+     "options": [
+      "12 cm",
+      "24 cm",
+      "36 cm",
+      "18 cm"
+     ],
+     "answer": 1,
+     "explanation": "A rombusznak négy egyenlő oldala van: 4 · 6 = 24 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r49",
+   "pack": 10,
+   "title": "Trapéz és deltoid",
+   "summary": "A trapéznak két párhuzamos oldala, a deltoidnak két-két szomszédos egyenlő oldala van.",
+   "everyday": "Egy lejtős oldalú vödör oldalnézete trapéz, a papírsárkány alakja pedig deltoid. Ezek a négyszögek sem téglalapok, mégis a mindennapokban gyakran találkozol velük.",
+   "explanation": "A trapéz olyan négyszög, amelynek van egy párhuzamos oldalpárja. A párhuzamos oldalakat alapoknak, a másik kettőt száraknak nevezzük. A deltoid olyan négyszög, amelyben két-két szomszédos oldal egyenlő hosszú, és a négyszög szimmetrikus egy átlója mentén. A papírsárkány a deltoid legismertebb példája.",
+   "example": "Egy trapéz alapjai 10 cm és 6 cm, szárai 4 cm és 4 cm. Kerülete: 10 + 6 + 4 + 4 = 24 cm. Egy deltoid két oldala 5 cm, másik kettő 8 cm. Kerülete 5 + 5 + 8 + 8 = 26 cm.",
+   "didYouKnow": "A sárkányrepülés már több ezer éve ismert Kínában, és sok papírsárkány deltoid alakú.",
+   "takeaways": [
+    "A trapéznak van párhuzamos oldalpárja (az alapok).",
+    "A deltoidban két-két szomszédos oldal egyenlő.",
+    "A deltoid szimmetrikus alakzat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r49_q1",
+     "question": "Melyik négyszögnek a legismertebb példája a papírsárkány?",
+     "options": [
+      "a deltoid",
+      "a trapéz",
+      "a négyzet",
+      "a paralelogramma"
+     ],
+     "answer": 0,
+     "explanation": "A papírsárkány két-két szomszédos oldala egyenlő, ez a deltoid jellemzője."
+    },
+    {
+     "id": "ma4_r49_q2",
+     "question": "Hogyan nevezzük a trapéz két párhuzamos oldalát?",
+     "options": [
+      "száraknak",
+      "átlóknak",
+      "csúcsoknak",
+      "alapoknak"
+     ],
+     "answer": 3,
+     "explanation": "A trapéz párhuzamos oldalai az alapok, a másik két oldal a szárak."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r50",
+   "pack": 10,
+   "title": "Tengelyes tükrösség",
+   "summary": "Egy alakzat tengelyesen tükrös, ha egy egyenes mentén kettéhajtva a két fele pontosan fedi egymást.",
+   "everyday": "Ha egy pillangót lerajzolsz, és kettéhajtod a papírt a test mentén, a két szárnya pontosan ráfekszik egymásra. A pillangó alakja tükrös.",
+   "explanation": "A tükörtengely az az egyenes, amely mentén az alakzat két fele egymás tükörképe. A tengelyes tükrözésnél a tengelytől egyforma távolságra vannak az egymásnak megfelelő pontok, a tengely pedig merőleges az őket összekötő szakaszra. Egy alakzatnak lehet egy, több, vagy akár egy sem tükörtengelye. A négyzet például 4 tengely mentén tükrös.",
+   "example": "A nagy T betűnek egy függőleges tükörtengelye van: a bal és a jobb fele egyforma. Az R betűnek nincs tükörtengelye, mert bármelyik egyenes mentén hajtanád, a két fele nem fedné egymást.",
+   "didYouKnow": "A legtöbb állat teste tükrös, ezért is tűnnek szimmetrikusnak: a két szemük, két fülük, két lábuk a test két oldalán található.",
+   "takeaways": [
+    "A tükörtengely mentén az alakzat két fele fedi egymást.",
+    "Egy alakzatnak több tükörtengelye is lehet.",
+    "Van olyan alakzat, amelynek nincs tükörtengelye."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r50_q1",
+     "question": "Mit nevezünk tükörtengelynek?",
+     "options": [
+      "az alakzat leghosszabb oldalát",
+      "azt az egyenest, amely mentén az alakzat két fele egymás tükörképe",
+      "azt a pontot, amely az alakzat közepén van",
+      "az alakzat kerületét"
+     ],
+     "answer": 1,
+     "explanation": "A tükörtengely egyenes: ha ennél hajtjuk össze az alakzatot, a két fele fedi egymást."
+    },
+    {
+     "id": "ma4_r50_q2",
+     "question": "Melyik betűnek van függőleges tükörtengelye?",
+     "options": [
+      "F",
+      "R",
+      "A",
+      "P"
+     ],
+     "answer": 2,
+     "explanation": "Az A betű bal és jobb fele egymás tükörképe, az F, R és P betűké nem."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r51",
+   "pack": 11,
+   "title": "Hány tükörtengelye van?",
+   "summary": "Különböző síkidomoknak más-más számú tükörtengelyük van.",
+   "everyday": "Ha papírból kivágott négyzetet kettéhajtasz, többféleképpen is sikerülhet úgy, hogy a két fele fedje egymást. A téglalapnál viszont kevesebb ilyen hajtás van.",
+   "explanation": "A négyzetnek 4 tükörtengelye van: 2 az oldalfelező merőlegesek, és 2 az átlók. A téglalapnak (ha nem négyzet) 2 tengelye van, a két oldalfelező egyenes. A rombusznak (ha nem négyzet) 2 tengelye van: az átlók. A paralelogrammának (ha nem rombusz és nem téglalap) nincs tükörtengelye. A szabályos háromszögnek 3, a körnek végtelen sok tükörtengelye van, mert minden átmérője az.",
+   "example": "Hány tükörtengelye van egy egyenlő szárú háromszögnek? Ennek a két szára egyenlő, ezért az alap felezőmerőlegese tükörtengely. Más tengelye nincs, tehát egy tükörtengelye van. Egy A4-es lap téglalap, ezért kétféleképpen hajthatod félbe úgy, hogy a két fele fedje egymást.",
+   "didYouKnow": "A hópelyhek többségének hat tükörtengelye van, ezért néznek ki szabályos hatágú csillagnak.",
+   "takeaways": [
+    "Négyzet: 4 tükörtengely.",
+    "Téglalap és rombusz (nem négyzet): 2 tükörtengely.",
+    "A kör tükörtengelyeinek száma végtelen."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r51_q1",
+     "question": "Hány tükörtengelye van a négyzetnek?",
+     "options": [
+      "4",
+      "2",
+      "1",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": "A négyzet két oldalfelező és két átlóegyenes mentén is tükrös, ez összesen 4 tengely."
+    },
+    {
+     "id": "ma4_r51_q2",
+     "question": "Melyik síkidomnak nincs tükörtengelye?",
+     "options": [
+      "a négyzetnek",
+      "az egyenlő szárú háromszögnek",
+      "a ferde, általános paralelogrammának",
+      "a körnek"
+     ],
+     "answer": 2,
+     "explanation": "Az általános paralelogramma alakja ferde, ezért nincs olyan egyenes, amely mentén a két fele fedné egymást."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r52",
+   "pack": 11,
+   "title": "Tükörkép rajzolása négyzethálón",
+   "summary": "A négyzethálón könnyű a tükörképet megrajzolni: minden pont ugyanolyan messze lesz a tükörtengelytől, mint az eredeti, csak a másik oldalon.",
+   "everyday": "Ha egy tó vizében visszatükröződik egy fa, a tükörkép pontosan olyan messze van a víz szélétől lefelé, mint a fa csúcsa fölfelé.",
+   "explanation": "Tükrözéskor minden pontot ugyanolyan messze kell lerajzolni a tengely másik oldalán, mint amilyen messze az eredeti van. A négyzethálón a pont és a tükörképe közötti szakasz merőleges a tengelyre. Először a tükrözendő alakzat csúcsait tükrözzük, aztán összekötjük őket. Ha a pont a tengelyen van, a tükörképe önmaga.",
+   "example": "Egy pont 3 négyzetnyire van a függőleges tükörtengelytől balra. A tükörképe 3 négyzetnyire lesz a tengelytől jobbra, ugyanabban a sorban. Ha egy háromszög egyik csúcsa a tengelyen van, az a csúcs a tükörképen is ugyanott marad.",
+   "didYouKnow": "A tükörírás az, amikor valaki úgy ír, hogy a szöveg csak tükörben olvasható helyesen. Leonardo da Vinci jegyzetei nagyrészt tükörírással készültek.",
+   "takeaways": [
+    "A tükörkép pontjai a tengelytől ugyanolyan távol vannak, mint az eredeti pontok.",
+    "A pont és a tükörképe közötti szakasz merőleges a tengelyre.",
+    "A tengelyen lévő pont önmaga tükörképe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r52_q1",
+     "question": "Egy pont a tükörtengelytől 4 négyzetnyire van. Milyen messze lesz a tükörképe a tengelytől?",
+     "options": [
+      "8 négyzetnyire, ugyanazon az oldalon",
+      "2 négyzetnyire, a másik oldalon",
+      "4 négyzetnyire, a másik oldalon",
+      "4 négyzetnyire, ugyanazon az oldalon"
+     ],
+     "answer": 2,
+     "explanation": "A tükörkép a tengelytől ugyanolyan messze van, mint az eredeti, de a tengely másik oldalán."
+    },
+    {
+     "id": "ma4_r52_q2",
+     "question": "Hol van annak a pontnak a tükörképe, amelyik rajta van a tengelyen?",
+     "options": [
+      "a tengelytől 1 négyzetnyire",
+      "ugyanott, a ponttal azonos helyen",
+      "a tengely másik oldalán, távol",
+      "sehol sincs"
+     ],
+     "answer": 1,
+     "explanation": "A tengelytől mért távolsága 0, ezért a tükörképe is ott van, ahol az eredeti."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r53",
+   "pack": 11,
+   "title": "Test vagy síkidom?",
+   "summary": "A síkidom lapos, a test térben van, és minden irányban kiterjedése van.",
+   "everyday": "A papírlap majdnem lapos, a kocka alakú építőkocka viszont a kezedben van, és minden oldalról megfoghatod. Az egyik síkidom, a másik test.",
+   "explanation": "A síkidomnak két kiterjedése van (hosszúság és szélesség), ezért rá lehet rajzolni egy papírra. A testnek három kiterjedése van: hosszúság, szélesség és magasság. A testek lehetnek lapokkal határoltak (kocka, téglatest), vagy görbe felületűek (gömb, henger). A testeknek térfogata van, a síkidomnak nincs.",
+   "example": "A négyzet síkidom, a kocka test. A kör síkidom, a gömb test. A hűtőszekrény téglatest, az ablaküveg lapja pedig téglalap alakú. Ha egy dobozt kinyitsz és kiterítesz, síkidomokat kapsz.",
+   "didYouKnow": "A Föld alakja közel gömb, ezért a földgömböt is gömb alakúra készítik, a térképet viszont síkba kell kiteríteni.",
+   "takeaways": [
+    "A síkidomnak két kiterjedése van.",
+    "A testnek három kiterjedése van.",
+    "A test felületét síkidomok vagy görbe felület alkotják."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r53_q1",
+     "question": "Melyik test?",
+     "options": [
+      "a kocka",
+      "a négyzet",
+      "a kör",
+      "a háromszög"
+     ],
+     "answer": 0,
+     "explanation": "A kocka háromdimenziós, vagyis test. A többi síkidom."
+    },
+    {
+     "id": "ma4_r53_q2",
+     "question": "Melyik síkidom?",
+     "options": [
+      "a téglatest",
+      "a gömb",
+      "a téglalap",
+      "a henger"
+     ],
+     "answer": 2,
+     "explanation": "A téglalap lapos alakzat, síkidom. A téglatest, a gömb és a henger testek."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r54",
+   "pack": 11,
+   "title": "Lap, él, csúcs",
+   "summary": "A testeknek lapjai, élei és csúcsai vannak, ezeket megszámolva meg lehet különböztetni őket.",
+   "everyday": "Ha megfogsz egy dobókockát, a lapjain a pöttyöket látod, az éleken lehet végigsimítani az ujjad, a sarkaiban pedig a csúcsokat érzed.",
+   "explanation": "A lap a test határoló síkidoma. Az él az a szakasz, ahol két lap találkozik. A csúcs az a pont, ahol az élek találkoznak. A kockának 6 lapja, 12 éle és 8 csúcsa van. A gúlák és hasábok lapjait, éleit és csúcsait is megszámolhatjuk. A gömbnek nincs éle és csúcsa, és nincs sík lapja sem.",
+   "example": "Számoljunk meg egy négyzet alapú gúlát. Az alap 1 lap, az oldalán 4 háromszög, ez összesen 5 lap. Éle 4 az alapon és 4 az oldalán, ez 8 él. Csúcsa 4 az alapon és 1 a hegyén, ez összesen 5 csúcs.",
+   "didYouKnow": "A természetben is előfordulnak lapok, élek és csúcsok: a kősó kristályai szinte tökéletes kockák.",
+   "takeaways": [
+    "A kockának 6 lapja, 12 éle, 8 csúcsa van.",
+    "Az él két lap találkozása, a csúcs az élek találkozása.",
+    "A gömbnek nincs éle és csúcsa."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r54_q1",
+     "question": "Hány éle van a kockának?",
+     "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+     ],
+     "answer": 3,
+     "explanation": "A kockának 4 éle van fent, 4 lent, és 4 összeköti a kettőt: összesen 12."
+    },
+    {
+     "id": "ma4_r54_q2",
+     "question": "Hány csúcsa van egy téglatestnek?",
+     "options": [
+      "6",
+      "12",
+      "8",
+      "4"
+     ],
+     "answer": 2,
+     "explanation": "A téglatestnek az alapon 4 csúcsa van, a tetején is 4: összesen 8."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r55",
+   "pack": 11,
+   "title": "Kocka és téglatest",
+   "summary": "A kocka és a téglatest hasonló testek: mindkettőnek 6 lapja, 12 éle és 8 csúcsa van.",
+   "everyday": "A dobókocka kocka, a tojásdoboz vagy a tégla téglatest. Mindkettő sarkos, lapos oldalú test, amit stabilan le lehet tenni az asztalra.",
+   "explanation": "A kocka mind a hat lapja egybevágó négyzet, és mind a 12 éle egyenlő hosszú. A téglatest lapjai téglalapok, ahol a szemközti lapok egyformák. A téglatestnek háromféle élhossza van: hosszúság, szélesség és magasság. A kocka ezek közül egyet sem különböztet meg, mert mind egyenlő. Ezért a kocka különleges téglatest.",
+   "example": "Egy téglatest élei 5 cm, 3 cm és 2 cm. Mindegyikből négy van: 4 · 5 + 4 · 3 + 4 · 2 = 20 + 12 + 8 = 40, ennyi cm az összes éle. Egy 4 cm élű kocka összes éle 12 · 4 = 48 cm.",
+   "didYouKnow": "A Rubik-kocka mind a 6 lapján 9 kis színes négyzet van, vagyis összesen 54 kis négyzetet látsz rajta.",
+   "takeaways": [
+    "A kocka minden lapja négyzet, minden éle egyenlő.",
+    "A téglatest lapjai téglalapok, a szemközti lapok egyformák.",
+    "A kocka különleges téglatest."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r55_q1",
+     "question": "Milyen síkidomok a kocka lapjai?",
+     "options": [
+      "háromszögek",
+      "egyforma négyzetek",
+      "körök",
+      "különböző téglalapok"
+     ],
+     "answer": 1,
+     "explanation": "A kocka mind a hat lapja ugyanakkora négyzet."
+    },
+    {
+     "id": "ma4_r55_q2",
+     "question": "Egy kocka éle 3 cm. Mennyi az összes élének hossza?",
+     "options": [
+      "18 cm",
+      "24 cm",
+      "12 cm",
+      "36 cm"
+     ],
+     "answer": 3,
+     "explanation": "A kockának 12 éle van, mindegyik 3 cm: 12 · 3 = 36 cm."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r56",
+   "pack": 12,
+   "title": "Testhálók",
+   "summary": "A testháló a test felületének kiterített, síkba rajzolt képe, amelyből a test összehajtható.",
+   "everyday": "A tejesdoboz vagy a cipősdoboz kinyitva lapos papírdarab, amelyet újra össze lehet hajtani. Ez a dobozok hálója.",
+   "explanation": "A testháló olyan síkidom, amelyből a testet össze lehet hajtani, és a lapjai az éleknél kapcsolódnak. A kocka hálója 6 négyzetből áll, a téglatesté 6 téglalapból. A hálóban az összekapcsolódó lapoknak az élek mentén kell érintkezniük. A kockának többféle hálója lehet, de nem minden hat négyzetből álló alakzat hajtható kockává. A hálót próbáld ki papír hajtogatásával, és gondold végig, hogy melyik lap hová kerül.",
+   "example": "A kocka egyik hálója kereszt alakú: középen négy négyzet áll egy sorban, és az egyik négyzet fölé, illetve alá még 1-1 négyzet kerül. Összehajtva a középső sor adja az oldalfalakat, a fölötte és alatta lévő négyzet a tetőt és az alapot. Egy 6 négyzetből álló egyenes sor viszont nem hajtható kockává, mert a lapok átfednék egymást.",
+   "didYouKnow": "A kockának összesen 11 különböző hálója van, ha az elforgatott és tükrözött változatokat nem számoljuk különbözőnek.",
+   "takeaways": [
+    "A testháló a test lapjait kiterítve mutatja.",
+    "A kocka hálója 6 egybevágó négyzet.",
+    "Nem minden 6 négyzetből álló alakzat kockaháló."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r56_q1",
+     "question": "Hány négyzetből áll a kocka hálója?",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "explanation": "A kockának 6 lapja van, ezért a hálója is 6 négyzet."
+    },
+    {
+     "id": "ma4_r56_q2",
+     "question": "Kockává hajtható-e 6 négyzet egyenes sorban egymás mellé téve?",
+     "options": [
+      "igen, mert 6 négyzet van",
+      "igen, ha a négyzetek egyformák",
+      "csak ha a sorban a négyzetek különböző színűek",
+      "nem, mert a lapok átfednék egymást"
+     ],
+     "answer": 3,
+     "explanation": "A hat négyzetes egyenes sort a végein összehajtva a sor két vége ugyanarra a helyre kerülne, a tető és az alap pedig hiányozna."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r57",
+   "pack": 12,
+   "title": "Gömb, henger és kúp",
+   "summary": "A gömb, a henger és a kúp olyan testek, amelyeknek görbe felületük is van.",
+   "everyday": "A foci és a földgömb gömb alakú, a konzervdoboz henger, a fagylalttölcsér pedig kúp alakú. Ezek mind gurulhatnak, a kocka vagy a téglatest viszont nem.",
+   "explanation": "A gömb felülete mindenhol görbe, nincs éle, csúcsa és sík lapja. A henger két lapja egybevágó kör, a palástja pedig hajlított felület. A kúpnak egy kör alakú alaplapja és egy csúcsa van, a palástja hajlított. A gömb bármelyik irányban elgurul, a henger az oldalán gurul, de két sík körlapján meg tud állni. A kúp egy körben guruló pályát ír le.",
+   "example": "Egy konzervdobozt hengernek nevezünk. Fent és lent a lapja kör, a kettő között hajlított felület van. Ha a kört lerajzolod, egy kört kapsz, ez a henger lapja. A tölcsér egy kúp: egy lapja kör alakú, felül pedig egy csúcsban végződik.",
+   "didYouKnow": "A Nap és a Hold nagyjából gömb alakú, mert a nagy égitestek saját súlyuk miatt az idők során gömb alakúra formálódnak.",
+   "takeaways": [
+    "A gömbnek nincs éle, csúcsa, és sík lapja sem.",
+    "A henger két lapja kör, a közte lévő felület hajlított.",
+    "A kúpnak egy körlapja és egy csúcsa van."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r57_q1",
+     "question": "Melyik testnek nincs sík lapja?",
+     "options": [
+      "a hengernek",
+      "a gömbnek",
+      "a kúpnak",
+      "a kockának"
+     ],
+     "answer": 1,
+     "explanation": "A gömb teljes felülete görbe. A hengernek és a kúpnak van kör alakú sík lapja."
+    },
+    {
+     "id": "ma4_r57_q2",
+     "question": "Milyen test a konzervdoboz?",
+     "options": [
+      "henger",
+      "gömb",
+      "kúp",
+      "kocka"
+     ],
+     "answer": 0,
+     "explanation": "A konzervdoboz két kör alakú lapja és hajlított oldala hengert alkot."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r58",
+   "pack": 12,
+   "title": "Kockaépítmények",
+   "summary": "Kockákból épített testek térfogatát meg lehet számolni, ha rétegenként vagy oszloponként számolunk.",
+   "everyday": "Ha egy építőkockákból felépített tornyot kell megszámolnod, nem kell mindet egyesével ujjal érintened: számold meg, hány kocka van egy rétegben, és hány réteg van.",
+   "explanation": "A térfogat azt mutatja meg, hány egységkocka kell egy test kitöltéséhez. Egy téglatest alakú építményt rétegekre bonthatunk: egy réteg kockáinak száma = a hosszúság · a szélesség, és ezt szorozzuk a rétegek számával. Hiányos építményeknél oszloponként számolunk: minden oszlopban megszámoljuk a kockákat, és összeadjuk.",
+   "example": "Egy téglatest alapja 4 kocka hosszú és 3 kocka széles, magassága 2 kocka. Egy rétegben 4 · 3 = 12 kocka van, két rétegben 2 · 12 = 24 kocka. Ha egy 3 oszlopból álló építményben az oszlopok magassága 1, 2 és 3 kocka, összesen 1 + 2 + 3 = 6 kocka van benne.",
+   "didYouKnow": "A számítógépes játékokban a világot gyakran kis kockákból építik fel: a térfogat számolásának ugyanez a módszere.",
+   "takeaways": [
+    "A térfogat az egységkockák száma.",
+    "Téglatestnél: egy réteg kockái · a rétegek száma.",
+    "Hiányos építménynél oszloponként számolunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r58_q1",
+     "question": "Egy téglatest 5 kocka hosszú, 2 széles, 3 magas. Hány kockából áll?",
+     "options": [
+      "30",
+      "10",
+      "15",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": "Egy rétegben 5 · 2 = 10 kocka van, 3 rétegben 3 · 10 = 30."
+    },
+    {
+     "id": "ma4_r58_q2",
+     "question": "Egy építményben három oszlop magassága 2, 2 és 4 kocka. Hány kocka van benne?",
+     "options": [
+      "8",
+      "4",
+      "16",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "Az oszlopok kockái összeadva: 2 + 2 + 4 = 8."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r59",
+   "pack": 12,
+   "title": "A természetes számok",
+   "summary": "A természetes számok a nullától kezdve egyesével növekvő, számlálásra használt számok.",
+   "everyday": "Ha megszámolod a padodban a ceruzákat, a 0, 1, 2, 3... számok valamelyikét kapod. Ha semmi nincs a tolltartódban, akkor a 0 a válasz.",
+   "explanation": "A természetes számok: 0, 1, 2, 3, 4, ... és így tovább. Nincs legnagyobb természetes szám, mert bármelyikhez hozzáadhatunk 1-et. Minden természetes számnak van rákövetkezője, de a 0 előtt már nincs természetes szám. A törtek (például fél, harmad) és a nullánál kisebb számok nem természetes számok. A természetes számokat a számegyenesen a 0-tól jobbra, egyenlő távolságokban ábrázoljuk.",
+   "example": "A 17 természetes szám, mert megszámolhatod vele a tárgyakat. Az 1/2 viszont nem természetes szám, mert nem lehet vele egész dolgokat megszámolni. A 100 000 is természetes szám, és a rákövetkezője a 100 001.",
+   "didYouKnow": "A nulla szám használata az emberiség egyik legnagyobb találmánya. Indiában vált számmá, és az arab kereskedők révén jutott el Európába.",
+   "takeaways": [
+    "A természetes számok: 0, 1, 2, 3, ...",
+    "Nincs legnagyobb természetes szám.",
+    "A törtek és a negatív számok nem természetes számok."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r59_q1",
+     "question": "Melyik NEM természetes szám?",
+     "options": [
+      "0",
+      "25",
+      "1000",
+      "1/2"
+     ],
+     "answer": 3,
+     "explanation": "A fél (1/2) tört, nem természetes szám. A 0, a 25 és az 1000 természetes számok."
+    },
+    {
+     "id": "ma4_r59_q2",
+     "question": "Melyik a legnagyobb természetes szám?",
+     "options": [
+      "a millió",
+      "a milliárd",
+      "nincs legnagyobb, mert mindig hozzáadhatunk 1-et",
+      "a 9 999 999"
+     ],
+     "answer": 2,
+     "explanation": "Bármelyik természetes számnál van nagyobb, a következője, ezért nincs legnagyobb."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r60",
+   "pack": 12,
+   "title": "Mikor osztható egy szám?",
+   "summary": "Egy szám akkor osztható egy másikkal, ha az osztás maradék nélkül elvégezhető.",
+   "everyday": "12 almát szét tudsz osztani 3 gyerek között úgy, hogy mindenki 4-et kap, és nem marad egy sem. Ezért a 12 osztható 3-mal. Ha viszont 13 almád lenne, maradna egy.",
+   "explanation": "Az a szám osztható b-vel, ha a : b maradék nélkül elvégezhető. Ekkor b osztója a-nak. Például a 12 osztható 3-mal, és a 3 osztója a 12-nek. A számnak mindig osztója az 1 és saját maga. A 12 osztói: 1, 2, 3, 4, 6 és 12. A nulla minden (nullától különböző) számmal osztható.",
+   "example": "Osztható-e 28 7-tel? 28 : 7 = 4 maradék nélkül, tehát igen. Osztható-e 28 5-tel? 28 : 5 = 5, maradék 3, tehát nem. A 18 osztói: 1, 2, 3, 6, 9, 18, mert ezekkel osztható maradék nélkül.",
+   "didYouKnow": "A 6 az első olyan szám, amely egyenlő az osztóinak (saját magán kívüli) összegével: 1 + 2 + 3 = 6. Az ilyen számokat tökéletes számnak hívják.",
+   "takeaways": [
+    "Osztható: a maradék 0.",
+    "Ha a osztható b-vel, akkor b osztója a-nak.",
+    "Minden számnak osztója az 1 és saját maga."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r60_q1",
+     "question": "Melyik szám osztója a 20-nak?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "4"
+     ],
+     "answer": 3,
+     "explanation": "20 : 4 = 5, tehát maradék nélkül osztható. A 6-tal, 7-tel és 8-cal nem."
+    },
+    {
+     "id": "ma4_r60_q2",
+     "question": "Hány osztója van a 12-nek?",
+     "options": [
+      "4",
+      "3",
+      "6",
+      "12"
+     ],
+     "answer": 2,
+     "explanation": "A 12 osztói: 1, 2, 3, 4, 6, 12. Ez 6 osztó."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r61",
+   "pack": 13,
+   "title": "Többszörösök",
+   "summary": "Egy szám többszörösei azok a számok, amelyeket a szám szorzótáblájában találunk.",
+   "everyday": "Ha minden nap 5 oldalt olvasol egy könyvből, az elolvasott oldalak száma 5, 10, 15, 20... Ezek az 5 többszörösei.",
+   "explanation": "Egy szám többszöröse a szám egész számú szorzata. A 6 többszörösei: 6, 12, 18, 24, 30, ... Ha a b többszöröse a-nak, akkor a osztója b-nek. Egy számnak végtelen sok többszöröse van, de csak véges sok osztója. Két szám közös többszöröse olyan szám, amely mindkettőnek többszöröse. A 3 és a 4 közös többszöröse például a 12.",
+   "example": "A 4 többszörösei: 4, 8, 12, 16, 20, 24. A 6 többszörösei: 6, 12, 18, 24. A közös többszörösük a 12 és a 24. A legkisebb közös többszörösük a 12. Ha egy megállóból egy busz 4 percenként, egy másik 6 percenként indul, akkor 12 perc múlva indulnak újra egyszerre.",
+   "didYouKnow": "A 60-nak 12 osztója van, ezért osztották az órát 60 percre: így könnyen egyenlő részekre lehet bontani.",
+   "takeaways": [
+    "Egy szám többszörösei a szorzótáblájában vannak.",
+    "A számnak végtelen sok többszöröse van.",
+    "A közös többszörös mindkét számnak többszöröse."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r61_q1",
+     "question": "Melyik szám többszöröse a 7-nek?",
+     "options": [
+      "27",
+      "35",
+      "45",
+      "52"
+     ],
+     "answer": 1,
+     "explanation": "35 = 5 · 7, ezért a 7 többszöröse."
+    },
+    {
+     "id": "ma4_r61_q2",
+     "question": "Melyik szám közös többszöröse a 3-nak és a 4-nek?",
+     "options": [
+      "14",
+      "24",
+      "18",
+      "28"
+     ],
+     "answer": 1,
+     "explanation": "24 = 8 · 3 = 6 · 4, tehát mindkettőnek többszöröse."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r62",
+   "pack": 13,
+   "title": "Oszthatóság 2-vel, 5-tel és 10-zel",
+   "summary": "Az utolsó számjegyből megállapítható, hogy egy szám osztható-e 2-vel, 5-tel vagy 10-zel.",
+   "everyday": "Ha egy szám végén 0 áll, például 340 Ft, akkor tízforintosokkal pontosan ki tudod fizetni. Ha 5-re végződik, ötforintosokkal tudod.",
+   "explanation": "Egy szám osztható 2-vel, ha az utolsó számjegye 0, 2, 4, 6 vagy 8. Osztható 5-tel, ha az utolsó számjegye 0 vagy 5. Osztható 10-zel, ha az utolsó számjegye 0. Ha egy szám osztható 10-zel, akkor 2-vel és 5-tel is osztható. Nagy számoknál sem kell végigosztani: csak az utolsó számjegyet kell megnézni.",
+   "example": "A 3475 utolsó számjegye 5, ezért osztható 5-tel, de nem osztható 2-vel és 10-zel. Az 1860 utolsó számjegye 0, ezért osztható 2-vel, 5-tel és 10-zel is. A 7218 utolsó számjegye 8, ezért osztható 2-vel, de nem osztható 5-tel.",
+   "didYouKnow": "A tízes számrendszer miatt működik az utolsó számjegy szabálya: a 10, a 100 és az ezer is osztható 2-vel és 5-tel, ezért csak az egyesek számítanak.",
+   "takeaways": [
+    "2-vel osztható: az utolsó számjegy páros.",
+    "5-tel osztható: az utolsó számjegy 0 vagy 5.",
+    "10-zel osztható: az utolsó számjegy 0."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r62_q1",
+     "question": "Melyik szám osztható 5-tel?",
+     "options": [
+      "3147",
+      "3142",
+      "3145",
+      "3148"
+     ],
+     "answer": 2,
+     "explanation": "Az 5-tel osztható számok az 5-re vagy 0-ra végződnek, így a 3145 az."
+    },
+    {
+     "id": "ma4_r62_q2",
+     "question": "Melyik szám osztható 10-zel?",
+     "options": [
+      "2595",
+      "2590",
+      "2592",
+      "2599"
+     ],
+     "answer": 1,
+     "explanation": "Csak a 0-ra végződő szám osztható 10-zel, ez a 2590."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r63",
+   "pack": 13,
+   "title": "Maradék 3-mal, 4-gyel és 5-tel osztva",
+   "summary": "Osztáskor a maradék mindig kisebb az osztónál, ezért csak néhány maradék lehetséges.",
+   "everyday": "Ha 14 gyerek 4 fős csapatokba áll, 3 teljes csapat lesz, és 2 gyerek marad. A maradék kevesebb, mint a csapatlétszám, különben még egy csapatot alkotnának.",
+   "explanation": "Ha 3-mal osztunk, a maradék 0, 1 vagy 2 lehet. 4-gyel osztva 0, 1, 2 vagy 3. 5-tel osztva 0, 1, 2, 3 vagy 4. Általában az osztónál mindig kisebb a maradék. Ha a maradék 0, akkor a szám osztható az osztóval. A maradékos osztás ellenőrzése: hányados · osztó + maradék = osztandó.",
+   "example": "23 : 5 = 4, maradék 3, mert 4 · 5 = 20, és 20 + 3 = 23. 23 : 4 = 5, maradék 3. 23 : 3 = 7, maradék 2. A 23 egyiknek sem többszöröse, ezért egyikkel sem osztható.",
+   "didYouKnow": "A hét napjainak ismétlődése is maradékos osztás: ha 10 nap múlva keresed a napot, a 10-et elosztod 7-tel, a maradék 3 mutatja, hány nappal lépsz előre.",
+   "takeaways": [
+    "A maradék mindig kisebb az osztónál.",
+    "5-tel osztva 0-tól 4-ig lehet a maradék.",
+    "Ellenőrzés: hányados · osztó + maradék = osztandó."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r63_q1",
+     "question": "Mi lehet a maradék, ha 4-gyel osztunk?",
+     "options": [
+      "0, 1, 2, 3 vagy 4",
+      "csak 1, 2, 3 vagy 4",
+      "0, 1, 2 vagy 3",
+      "bármekkora szám"
+     ],
+     "answer": 2,
+     "explanation": "A maradék kisebb az osztónál, így 4-gyel osztva legfeljebb 3 lehet."
+    },
+    {
+     "id": "ma4_r63_q2",
+     "question": "Mennyi a maradék, ha 47-et 5-tel osztjuk?",
+     "options": [
+      "3",
+      "7",
+      "2",
+      "9"
+     ],
+     "answer": 2,
+     "explanation": "47 : 5 = 9, maradék 2, mert 9 · 5 = 45, és 47 − 45 = 2."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r64",
+   "pack": 13,
+   "title": "Számok válogatása: nem és és",
+   "summary": "A számokat tulajdonságaik szerint csoportokba válogathatjuk, és a nem és az és szavakkal pontosan meg lehet adni a feltételeket.",
+   "everyday": "Ha a játékboltban azt mondod: azokat a játékokat kérem, amelyek NEM piros színűek ÉS kisebbek egy tenyérnél, két feltételt adtál meg egyszerre. Ugyanígy válogatunk számok között.",
+   "explanation": "A nem tagadja a tulajdonságot: a nem páros szám a páratlan. Az és azt jelenti, hogy mindkét feltételnek egyszerre kell teljesülnie. Például az 1 és 20 közötti páros és 5-tel osztható számok: 10 és 20. A szavak segítenek pontosan meghatározni egy csoportot, és halmazábrára is rajzolhatjuk.",
+   "example": "Az 1-től 12-ig terjedő számok között keressük azokat, amelyek NEM párosak ÉS oszthatók 3-mal. A nem párosak: 1, 3, 5, 7, 9, 11. Ezek közül 3-mal oszthatók: 3 és 9. Tehát a megoldás: 3 és 9.",
+   "didYouKnow": "A számítógépek logikai alapja is ez az és, a nem és a vagy: a gép minden döntését ilyen egyszerű kapcsolatokból építi fel.",
+   "takeaways": [
+    "A nem megfordítja a tulajdonságot.",
+    "Az és azt jelenti: mindkét feltétel igaz.",
+    "A számokat feltételek szerint csoportokba válogathatjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r64_q1",
+     "question": "Melyik szám páros ÉS osztható 5-tel is?",
+     "options": [
+      "30",
+      "25",
+      "12",
+      "35"
+     ],
+     "answer": 0,
+     "explanation": "A 30 páros és 5-tel is osztható. A 25 és 35 páratlan, a 12 nem osztható 5-tel."
+    },
+    {
+     "id": "ma4_r64_q2",
+     "question": "Az 1-től 10-ig terjedő számok közül melyek NEM páros számok?",
+     "options": [
+      "2, 4, 6, 8, 10",
+      "1, 2, 3, 4, 5",
+      "3, 6, 9",
+      "1, 3, 5, 7, 9"
+     ],
+     "answer": 3,
+     "explanation": "A nem páros szám páratlan, ezek az 1, 3, 5, 7 és 9."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r65",
+   "pack": 13,
+   "title": "Kisebb vagy egyenlő, nagyobb vagy egyenlő",
+   "summary": "A ≤ és a ≥ jel azt mondja meg, hogy az egyik szám kisebb vagy egyenlő, illetve nagyobb vagy egyenlő a másiknál.",
+   "everyday": "Egy hullámvasútra felülhet az, aki legalább 120 cm magas. Ez azt jelenti, hogy a magassága 120 cm vagy több. Ha egy lift legfeljebb 8 embert bír el, akkor 8 vagy kevesebb utas szállhat be.",
+   "explanation": "A ≤ jelentése: kisebb vagy egyenlő. A ≥ jelentése: nagyobb vagy egyenlő. A legalább szót a ≥ jellel, a legfeljebb szót a ≤ jellel fejezzük ki. Az 5 ≤ 5 igaz, mert az 5 egyenlő az 5-tel. Az 5 ≤ 7 is igaz. A 8 ≤ 7 viszont hamis.",
+   "example": "Melyik egész számok igazak: x ≤ 4 és x ≥ 2? Ezek 2, 3 és 4, mert a 2-nél nem lehet kisebb, a 4-nél pedig nem lehet nagyobb. A legalább 3 és legfeljebb 5 közötti egész számok: 3, 4, 5.",
+   "didYouKnow": "A buszokon és liftekben kiírt maximális létszám mindig egy ≤ jelet jelent: az utasok száma kisebb vagy egyenlő lehet, mint a megengedett.",
+   "takeaways": [
+    "≤ : kisebb vagy egyenlő.",
+    "≥ : nagyobb vagy egyenlő.",
+    "Legalább: ≥, legfeljebb: ≤."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r65_q1",
+     "question": "Melyik állítás igaz a 7-re és a 7-re?",
+     "options": [
+      "7 > 7",
+      "7 < 7",
+      "7 ≥ 7",
+      "6 ≥ 7"
+     ],
+     "answer": 2,
+     "explanation": "A 7 egyenlő a 7-tel, ezért a nagyobb vagy egyenlő reláció igaz."
+    },
+    {
+     "id": "ma4_r65_q2",
+     "question": "Melyik egész szám felel meg: x ≥ 6 és x ≤ 8?",
+     "options": [
+      "5",
+      "9",
+      "4",
+      "7"
+     ],
+     "answer": 3,
+     "explanation": "A 6 és 8 között, a határokat is beleértve: 6, 7, 8 felel meg. Az 5 kisebb, a 9 nagyobb."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r66",
+   "pack": 14,
+   "title": "Írásbeli szorzás egyjegyűvel",
+   "summary": "Többjegyű számot egyjegyűvel úgy szorzunk írásban, hogy jobbról balra, helyi értékenként szorzunk, és az átvitelt hozzáadjuk.",
+   "everyday": "Egy kirándulás fejenként 1250 forintba kerül. Négy főre ez 4 · 1250 = 5000 forint. Nagyobb számokkal papíron, lépésenként érdemes számolni.",
+   "explanation": "Az egyesektől kezdjük, és jobbról balra haladunk. Minden számjegyet megszorzunk az egyjegyű szorzóval. Ha a szorzat 10 vagy több, leírjuk az egyesek helyén álló számjegyet, a tízeseket pedig átvisszük a következő helyi értékre, és ott hozzáadjuk. Ellenőrzésnek jó a becslés: kerekítsük a számot, és szorozzuk meg.",
+   "example": "2436 · 3: 6 · 3 = 18, leírom a 8-at, átviszek 1-et. 3 · 3 = 9, és 9 + 1 = 10, leírom a 0-t, átviszek 1-et. 4 · 3 = 12, és 12 + 1 = 13, leírom a 3-at, átviszek 1-et. 2 · 3 = 6, és 6 + 1 = 7. Az eredmény 7308. Becslés: 2400 · 3 = 7200, a 7308 ehhez közel van.",
+   "didYouKnow": "A hindu-arab számírás elterjedése előtt Európában római számokkal számoltak, azzal pedig nagyon nehéz volt az írásbeli szorzás.",
+   "takeaways": [
+    "Jobbról balra, helyi értékenként szorzunk.",
+    "A tízeseket átvisszük a következő helyi értékre.",
+    "Becsléssel ellenőrizhetjük az eredményt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r66_q1",
+     "question": "Merre haladunk az írásbeli szorzásnál?",
+     "options": [
+      "balról jobbra, a legnagyobb helyi értéktől",
+      "jobbról balra, az egyesektől",
+      "középről kifelé",
+      "mindegy, bárhonnan"
+     ],
+     "answer": 1,
+     "explanation": "Az egyesekkel kezdünk, mert az átvitel mindig a nagyobb helyi érték felé megy."
+    },
+    {
+     "id": "ma4_r66_q2",
+     "question": "Mennyi 1234 · 4?",
+     "options": [
+      "4836",
+      "4926",
+      "4936",
+      "4946"
+     ],
+     "answer": 2,
+     "explanation": "4 · 4 = 16 (6, átvitel 1), 3 · 4 + 1 = 13 (3, átvitel 1), 2 · 4 + 1 = 9, 1 · 4 = 4. Az eredmény 4936."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r67",
+   "pack": 14,
+   "title": "Írásbeli szorzás kétjegyűvel",
+   "summary": "Kétjegyű szorzónál két részletszorzatot készítünk, és összeadjuk őket.",
+   "everyday": "Ha egy osztály 24 gyereke mindegyike 15 matricát kap, a szükséges matricákat így számolhatod ki: 24 · 15 = 360. Nagyobb számoknál ezt írásban célszerű elvégezni.",
+   "explanation": "Kétjegyű szorzónál az egyesek és a tízesek számjegyével külön szorzunk. Először megszorozzuk a szorzandót az egyesek számjegyével, ez az első részletszorzat. Aztán a tízesek számjegyével szorzunk, de ez a szorzat valójában tízszer nagyobb, ezért egy hellyel balra kezdjük, vagy a végére nullát írunk. A két részletszorzatot összeadjuk.",
+   "example": "346 · 23: 346 · 3 = 1038, és 346 · 20 = 6920. Összeadva: 1038 + 6920 = 7958. Becslés: 350 · 23 nagyjából 8000, és a 7958 ehhez közel van.",
+   "didYouKnow": "Régen a kereskedők abakusszal, golyós számolóval szoroztak. Ma ugyanezt a lépéssort végzik a számítógépek, csak ezerszer gyorsabban.",
+   "takeaways": [
+    "Két részletszorzatot készítünk: egyesekkel és tízesekkel.",
+    "A tízesek szorzata eggyel balrább kezdődik.",
+    "A részletszorzatokat összeadjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r67_q1",
+     "question": "Hány részletszorzatot készítünk kétjegyű szorzónál?",
+     "options": [
+      "kettőt",
+      "egyet",
+      "hármat",
+      "tízet"
+     ],
+     "answer": 0,
+     "explanation": "Egyet az egyesek, egyet a tízesek számjegyével, aztán összeadjuk őket."
+    },
+    {
+     "id": "ma4_r67_q2",
+     "question": "Mennyi 48 · 35?",
+     "options": [
+      "1680",
+      "1580",
+      "1780",
+      "1640"
+     ],
+     "answer": 0,
+     "explanation": "48 · 5 = 240, 48 · 30 = 1440, és 240 + 1440 = 1680."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r68",
+   "pack": 14,
+   "title": "Szorzás szétbontással",
+   "summary": "Szorzásnál az egyik tényezőt két könnyebb számra bonthatjuk, külön szorzunk, és a szorzatokat összeadjuk.",
+   "everyday": "Egy teremben 6 sorban és egy másikban 4 sorban áll 12-12 szék. Összesen (6 + 4) · 12 = 120 szék van, de számolhatsz úgy is, hogy 6 · 12 + 4 · 12 = 72 + 48 = 120.",
+   "explanation": "Ha az egyik tényezőt összeg alakban írjuk fel, a másik tényezővel külön szorozhatjuk mindkét tagot, és a szorzatokat összeadjuk. Például 14 · 23 = 14 · 20 + 14 · 3. Ezt hívjuk a szorzás szétosztásának. Kivonással is működik: 19 · 6 = 20 · 6 − 1 · 6. Fejben is nagyon hasznos trükk.",
+   "example": "27 · 12 = 27 · 10 + 27 · 2 = 270 + 54 = 324. 19 · 6 = 20 · 6 − 6 = 120 − 6 = 114. 99 · 7 = 100 · 7 − 7 = 700 − 7 = 693.",
+   "didYouKnow": "A szétbontás miatt működik az írásbeli szorzás is: a részletszorzatok éppen a szétbontott tagok szorzatai.",
+   "takeaways": [
+    "Bontsd a tényezőt könnyebb számokra, például 23 = 20 + 3.",
+    "Szorozz külön, majd add össze a részeket.",
+    "Kerek számmal könnyebb szorozni, aztán lehet kivonni is."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r68_q1",
+     "question": "Melyik egyenlő 12 · 15-tel?",
+     "options": [
+      "12 · 10 + 5",
+      "12 · 5 + 10",
+      "12 · 10 + 12 · 5",
+      "10 · 15 + 5 · 12"
+     ],
+     "answer": 2,
+     "explanation": "A 15-öt 10 + 5-re bontva a 12 · 15 = 12 · 10 + 12 · 5 = 120 + 60 = 180."
+    },
+    {
+     "id": "ma4_r68_q2",
+     "question": "Mennyi 19 · 4, ha 20 · 4 − 4 módon számolsz?",
+     "options": [
+      "84",
+      "76",
+      "72",
+      "94"
+     ],
+     "answer": 1,
+     "explanation": "20 · 4 = 80, és 80 − 4 = 76."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r69",
+   "pack": 14,
+   "title": "Írásbeli osztás egyjegyűvel",
+   "summary": "Írásbeli osztásnál az osztandót balról jobbra, helyi értékenként osztjuk el.",
+   "everyday": "Ha 756 matricát kell 3 gyerek között igazságosan szétosztani, nem kell fejben számolnod: lépésenként is kiszámolhatod, mennyi jut mindenkinek.",
+   "explanation": "A legnagyobb helyi értékű számjegynél kezdünk (balról). Megnézzük, hányszor van meg benne az osztó, a hányadost leírjuk, a maradékot lejegyezzük, és mellé lehozzuk a következő számjegyet. Így folytatjuk a végéig. Ha egy lépésben az osztó nem fér bele, a hányadosba nullát írunk, és hozzuk le a következő számjegyet. Ellenőrzés: hányados · osztó = osztandó.",
+   "example": "756 : 3: 7 : 3 = 2, maradék 1. Mellé lehozom az 5-öt: 15 : 3 = 5, nincs maradék. Lehozom a 6-ot: 6 : 3 = 2. A hányados 252. Ellenőrzés: 252 · 3 = 756.",
+   "didYouKnow": "Az írásbeli osztás hosszú, de lépésenként egyszerű: csak a szorzótáblára és a kivonásra van szükséged.",
+   "takeaways": [
+    "Balról jobbra haladunk, a legnagyobb helyi értéktől.",
+    "Mellé hozzuk a következő számjegyet.",
+    "Ellenőrzés: hányados · osztó = osztandó."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r69_q1",
+     "question": "Melyik számjegytől kezdjük az írásbeli osztást?",
+     "options": [
+      "a legnagyobb helyi értékűtől, balról",
+      "az egyesektől",
+      "a tízesektől",
+      "a középső számjegytől"
+     ],
+     "answer": 0,
+     "explanation": "Az osztást a legnagyobb helyi értéknél kezdjük, és balról jobbra haladunk."
+    },
+    {
+     "id": "ma4_r69_q2",
+     "question": "Mennyi 4728 : 4?",
+     "options": [
+      "1128",
+      "1282",
+      "1182",
+      "1812"
+     ],
+     "answer": 2,
+     "explanation": "4 : 4 = 1, 7 : 4 = 1 (maradék 3), 32 : 4 = 8, 8 : 4 = 2. A hányados 1182."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r70",
+   "pack": 14,
+   "title": "Maradékos osztás írásban",
+   "summary": "Ha az írásbeli osztás nem megy fel pontosan, maradék marad, és szöveges feladatnál a maradék jelentését is meg kell értened.",
+   "everyday": "45 gyerek kirándulni megy, és egy busz 20 embert visz. 45 : 20 = 2, maradék 5. Az az 5 gyerek is utazni szeretne, ezért 3 buszra van szükség.",
+   "explanation": "A maradékot az utolsó lépés után a hányados mellé írjuk. A maradék mindig kisebb az osztónál. Ellenőrzés: hányados · osztó + maradék = osztandó. Szöveges feladatnál a kérdés dönti el, mit kezdünk a maradékkal: néha el kell dobni (hány egész csomag lesz?), néha még egy csomag kell (hány buszra van szükség?).",
+   "example": "857 : 4: 8 : 4 = 2. Lehozom az 5-öt: 5 : 4 = 1, maradék 1. Lehozom a 7-et: 17 : 4 = 4, maradék 1. A hányados 214, a maradék 1. Ellenőrzés: 214 · 4 + 1 = 857.",
+   "didYouKnow": "Az óra is maradékos osztással működik: ha 22 órakor elindulsz, és 5 óra múlva érsz oda, 27 : 24 = 1 maradék 3, vagyis hajnali 3 órakor érkezel.",
+   "takeaways": [
+    "A maradék mindig kisebb az osztónál.",
+    "Ellenőrzés: hányados · osztó + maradék = osztandó.",
+    "Szöveges feladatnál a kérdés dönti el, mit jelent a maradék."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r70_q1",
+     "question": "Hogyan ellenőrizzük a maradékos osztást?",
+     "options": [
+      "hányados + osztó + maradék = osztandó",
+      "hányados · osztó + maradék = osztandó",
+      "osztandó : hányados = maradék",
+      "osztó · maradék = hányados"
+     ],
+     "answer": 1,
+     "explanation": "Ha a hányadost megszorozzuk az osztóval, és hozzáadjuk a maradékot, az osztandót kell kapnunk."
+    },
+    {
+     "id": "ma4_r70_q2",
+     "question": "45 gyerek utazik, egy busz 20 főt visz. Legalább hány buszra van szükség?",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "45 : 20 = 2, maradék 5. A maradék 5 gyereknek is kell hely, ezért harmadik busz is kell."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r71",
+   "pack": 15,
+   "title": "Kapcsolatok és relációk",
+   "summary": "A reláció két dolog közötti kapcsolat, amelyről el tudjuk dönteni, hogy fennáll-e.",
+   "everyday": "Anna és Bence testvérek, ez egy kapcsolat köztük. A számok között is vannak kapcsolatok: a 10 nagyobb, mint a 6, és a 12 a 3 négyszerese.",
+   "explanation": "A reláció két elem közötti kapcsolat egy megadott szabály szerint. A számok között ilyen kapcsolat például: nagyobb, kisebb, egyenlő, többszöröse, osztója, kettővel több. Két adott elemre a kapcsolat vagy igaz, vagy hamis. A kapcsolat szabályát mindig pontosan meg kell adni, és mindig két elemet vizsgálunk.",
+   "example": "A szabály: kettővel több. Az 5 és a 7 között fennáll ez a kapcsolat (7 = 5 + 2), a 6 és a 9 között viszont nem. A 20 és az 5 között a négyszerese kapcsolat igaz, mert 20 = 4 · 5.",
+   "didYouKnow": "Az internetes oldalak között is relációk vannak: az egyik oldal hivatkozik a másikra, és így alakul ki a világháló.",
+   "takeaways": [
+    "A reláció két elem közötti kapcsolat.",
+    "Meg kell adni a szabályt.",
+    "Adott két elemre a kapcsolat igaz vagy hamis."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r71_q1",
+     "question": "Melyik szám a 4 háromszorosa?",
+     "options": [
+      "7",
+      "12",
+      "1",
+      "8"
+     ],
+     "answer": 1,
+     "explanation": "A 4 háromszorosa 3 · 4 = 12."
+    },
+    {
+     "id": "ma4_r71_q2",
+     "question": "Melyik számpárra igaz: az első szám 3-mal nagyobb a másodiknál?",
+     "options": [
+      "7 és 10",
+      "10 és 13",
+      "3 és 6",
+      "10 és 7"
+     ],
+     "answer": 3,
+     "explanation": "A 10 éppen 3-mal nagyobb a 7-nél: 7 + 3 = 10."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r72",
+   "pack": 15,
+   "title": "Nyíldiagram",
+   "summary": "A nyíldiagram nyilakkal mutatja, hogy a kapcsolat szabálya szerint melyik elemhez melyik tartozik.",
+   "everyday": "Ha a tornaórán minden gyerekhez odarajzolod, melyik labdát kapta, nyilakkal kötheted össze a gyerekeket és a labdákat. Ez már majdnem nyíldiagram.",
+   "explanation": "A nyíldiagramban két halmazt rajzolunk, és a nyíl az egyik halmaz elemét a hozzá tartozó elemmel köti össze. A szabályt a nyíl mellé írjuk. Egy elemből több nyíl is indulhat, ha több elem áll vele kapcsolatban. Ha minden elemből pontosan egy nyíl indul, az megfelel egy függvénygépnek.",
+   "example": "A szabály: kettővel több. Nyilak: 1 → 3, 4 → 6, 7 → 9. A szabály: osztója. A 2 és a 3 is osztója a 6-nak, ezért a 2 → 6 és a 3 → 6 nyilak is léteznek. A 4 a 4-nek, a 8-nak és a 12-nek osztója a 12-ig terjedő számok közül.",
+   "didYouKnow": "A metróhálózat térképe is olyan, mint egy nagy nyíldiagram: a vonalak az állomásokat kötik össze egymással.",
+   "takeaways": [
+    "A nyíl a kapcsolatban álló elemeket köti össze.",
+    "A szabályt a nyíl mellé írjuk.",
+    "Ha minden elemből egy nyíl indul, az függvénygépnek felel meg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r72_q1",
+     "question": "Mit mutat a nyíl a nyíldiagramban?",
+     "options": [
+      "mindig a nagyobb számot",
+      "melyik elemhez melyik tartozik a szabály szerint",
+      "mindig a kisebb számot",
+      "a műveletet helyettesíti"
+     ],
+     "answer": 1,
+     "explanation": "A nyíl a szabály szerint egymáshoz tartozó két elemet köti össze."
+    },
+    {
+     "id": "ma4_r72_q2",
+     "question": "A szabály: a kétszerese. Hova mutat a nyíl a 6-ról?",
+     "options": [
+      "12-re",
+      "3-ra",
+      "8-ra",
+      "36-ra"
+     ],
+     "answer": 0,
+     "explanation": "A 6 kétszerese 2 · 6 = 12."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r73",
+   "pack": 15,
+   "title": "Függvénygép",
+   "summary": "A függvénygép minden bemenő számból egy szabály szerint kimenő számot készít.",
+   "everyday": "Képzelj el egy gépet, amelybe mindig 2 szelet kenyeret teszel, és kijön belőle 2 pirítós. Ha 5 szeletet teszel be, 5 pirítóst kapsz. A gép szabálya mindig ugyanaz.",
+   "explanation": "A függvénygépen a bemenő szám (be) a szabály szerint kimenő számmá (ki) változik. Ugyanarra a bemenő számra mindig ugyanaz a kimenő szám tartozik. A szabály lehet egyszerű művelet: +7, −3, ·4, :2. Ha tudjuk a kimenő számot, az ellentétes művelettel visszafelé is kiszámíthatjuk a bemenőt: a +7 ellentéte a −7, a ·4 ellentéte a :4.",
+   "example": "A gép szabálya ·4. Be: 5, ki: 20. Be: 8, ki: 32. Ha kijött 28, akkor 28 : 4 = 7 ment be. A táblázat: be 1, 2, 3 → ki 4, 8, 12.",
+   "didYouKnow": "A számítógépes programok is függvénygépek: a bemenet (például egy billentyű) szabály szerint kimenetté (kép a képernyőn) változik.",
+   "takeaways": [
+    "Be → szabály → ki.",
+    "Ugyanarra a bemenetre mindig ugyanaz a kimenet jön.",
+    "Visszafelé az ellentétes művelettel számolunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r73_q1",
+     "question": "Mi a gép szabálya, ha 2 → 9, 5 → 12 és 10 → 17?",
+     "options": [
+      "·4",
+      "+7",
+      "+9",
+      "−7"
+     ],
+     "answer": 1,
+     "explanation": "2 + 7 = 9, 5 + 7 = 12 és 10 + 7 = 17, tehát a szabály +7."
+    },
+    {
+     "id": "ma4_r73_q2",
+     "question": "A gép szabálya ·5. Mi ment be, ha 45 jött ki?",
+     "options": [
+      "40",
+      "225",
+      "9",
+      "50"
+     ],
+     "answer": 2,
+     "explanation": "Visszafelé a ·5 ellentéte az :5: 45 : 5 = 9."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r74",
+   "pack": 15,
+   "title": "Összekapcsolt gépek",
+   "summary": "Ha két gépet egymás után kapcsolunk, az első kimenete a második bemenete lesz.",
+   "everyday": "A gyárban az egyik gép szalagot vág, a következő összeragasztja. Ahhoz, hogy a második gép dolgozhasson, az elsőnek előbb be kell fejeznie a munkát.",
+   "explanation": "Összekapcsolt gépeknél az első gép kimenő száma a második gép bemenő száma. A két gép együtt egy új szabályt ad. A sorrend számít: a +5 majd ·2 nem ugyanazt adja, mint a ·2 majd +5. Visszafelé a gépsort fordított sorrendben, ellentétes műveletekkel járjuk be.",
+   "example": "Első gép: +5, második: ·2. Be: 3 → 3 + 5 = 8 → 8 · 2 = 16. Fordított sorrendben (·2, majd +5): 3 → 6 → 11. Visszafelé: ha a +5, ·2 gépsoron 30 jött ki, akkor 30 : 2 = 15, aztán 15 − 5 = 10 volt a bemenet.",
+   "didYouKnow": "A számítógép feldolgozó egysége is így működik: az egyik lépés eredménye a következő lépés kiindulópontja.",
+   "takeaways": [
+    "Az első gép kimenete a második bemenete.",
+    "A sorrend számít.",
+    "Visszafelé fordított sorrendben, ellentétes műveletekkel számolunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r74_q1",
+     "question": "Az első gép szabálya +4, a második ·3. Mi a kimenet, ha a bemenet 2?",
+     "options": [
+      "18",
+      "10",
+      "9",
+      "24"
+     ],
+     "answer": 0,
+     "explanation": "2 + 4 = 6, majd 6 · 3 = 18."
+    },
+    {
+     "id": "ma4_r74_q2",
+     "question": "Két gép: ·2, majd −3. A kimenet 17. Mi volt a bemenet?",
+     "options": [
+      "14",
+      "20",
+      "37",
+      "10"
+     ],
+     "answer": 3,
+     "explanation": "Visszafelé: 17 + 3 = 20, majd 20 : 2 = 10. Ellenőrzés: 10 · 2 = 20, 20 − 3 = 17."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r75",
+   "pack": 15,
+   "title": "Nyitott mondatok",
+   "summary": "A nyitott mondatban hiányzik egy szám, és azt keressük, melyik teszi igazzá a mondatot.",
+   "everyday": "Van egy zacskó cukorkád, de nem tudod, hány darab van benne. Ha még 5-öt beleteszel, 17 lesz. Hány volt benne? Ez egy nyitott mondat: x + 5 = 17.",
+   "explanation": "A nyitott mondatban egy betű (például x) jelöli a hiányzó számot. Megoldása az a szám, amelytől a mondat igaz lesz. Megoldhatjuk próbálgatással, visszafelé számolással, vagy a mérleg elvével: mindkét oldalon ugyanazt csináljuk. Mindig ellenőrizzünk behelyettesítéssel.",
+   "example": "x + 5 = 17: x = 17 − 5 = 12. 3 · x = 21: x = 21 : 3 = 7. 30 − x = 12: x = 30 − 12 = 18. Ellenőrzés: 12 + 5 = 17, 3 · 7 = 21, 30 − 18 = 12. Mind igaz.",
+   "didYouKnow": "A mérleg elve nagyon régi: ha mindkét serpenyőből ugyanannyit veszel el, az egyensúly megmarad.",
+   "takeaways": [
+    "A betű a hiányzó számot jelöli.",
+    "Az ellentétes művelettel visszafelé számolunk.",
+    "Mindig ellenőrzünk behelyettesítéssel."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r75_q1",
+     "question": "Mennyi x, ha x + 9 = 25?",
+     "options": [
+      "34",
+      "14",
+      "17",
+      "16"
+     ],
+     "answer": 3,
+     "explanation": "Az összeadás ellentéte a kivonás: x = 25 − 9 = 16."
+    },
+    {
+     "id": "ma4_r75_q2",
+     "question": "Melyik szám teszi igazzá: 4 · x = 36?",
+     "options": [
+      "32",
+      "40",
+      "12",
+      "9"
+     ],
+     "answer": 3,
+     "explanation": "A szorzás ellentéte az osztás: x = 36 : 4 = 9. Ellenőrzés: 4 · 9 = 36."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r76",
+   "pack": 16,
+   "title": "Az egységtört",
+   "summary": "Az egységtört az egész egyik egyenlő része: a számlálója 1.",
+   "everyday": "Egy pizzát 4 egyenlő részre vágsz. Egy szelet az egész pizza negyedrésze, vagyis 1/4.",
+   "explanation": "Az egységtörtek: 1/2, 1/3, 1/4, 1/5, 1/6 és így tovább. A nevező mutatja, hány egyenlő részre osztottuk az egészet. Minél nagyobb a nevező, annál kisebb a rész: 1/2 > 1/3 > 1/4 > 1/5. Az egységtörtekből annyi darab kell az egészhez, amennyi a nevező: 4 darab 1/4 éppen egy egész.",
+   "example": "Ha egy csokit 6 egyenlő részre töröd, egy rész az egész 1/6-a. Hat ilyen rész egy egész, vagyis 6 · 1/6 = 1. Az 1/8 kisebb, mint az 1/5, mert ha nyolc részre osztjuk, kisebb darabokat kapunk.",
+   "didYouKnow": "A zenében a hangjegyek hosszát is törtek jelölik: a negyedhangjegy az egészhangjegy negyedéig tart.",
+   "takeaways": [
+    "Az egységtört számlálója 1.",
+    "Minél nagyobb a nevező, annál kisebb a rész.",
+    "A nevezővel megegyező számú egységtört egy egész."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r76_q1",
+     "question": "Melyik a legnagyobb?",
+     "options": [
+      "1/2",
+      "1/3",
+      "1/5",
+      "1/10"
+     ],
+     "answer": 0,
+     "explanation": "Minél kevesebb részre osztjuk az egészet, annál nagyobbak a részek. A fél a legnagyobb."
+    },
+    {
+     "id": "ma4_r76_q2",
+     "question": "Hány 1/5 rész kell az egész kitöltéséhez?",
+     "options": [
+      "1",
+      "10",
+      "5",
+      "4"
+     ],
+     "answer": 2,
+     "explanation": "Az egészet 5 egyenlő részre osztottuk, ezért 5 darab 1/5 az egész."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r77",
+   "pack": 16,
+   "title": "Számláló és nevező",
+   "summary": "A törtnek két száma van: a nevező megmondja, hány egyenlő részre osztottuk az egészet, a számláló pedig azt, hányat veszünk belőle.",
+   "everyday": "A tortát 8 egyenlő szeletre vágtátok. Te megettél 3 szeletet, ez az egész torta 3/8 része.",
+   "explanation": "A tört felső száma a számláló, az alsó a nevező. A 3/8 három darab 1/8-ot jelent. Ha a számláló és a nevező egyenlő (például 8/8), akkor egy egészet kapunk. Ha a számláló kisebb a nevezőnél, a tört kisebb az egésznél. Ha két törtnek azonos a nevezője, az a nagyobb, amelyiknek nagyobb a számlálója.",
+   "example": "5/6: az egészet 6 egyenlő részre osztottuk (nevező), és 5 részt vettünk (számláló). Még 1/6 hiányzik az egészhez. 3/7 és 5/7 közül az 5/7 a nagyobb, mert 5 hetedrész több, mint 3 hetedrész.",
+   "didYouKnow": "A tört szó azért tört, mert az egészet eltörjük, vagyis több részre osztjuk.",
+   "takeaways": [
+    "A nevező azt mutatja, hány egyenlő részre osztottuk az egészet.",
+    "A számláló azt mutatja, hány részt veszünk.",
+    "Azonos nevezőnél a nagyobb számlálójú tört a nagyobb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r77_q1",
+     "question": "Mit mutat a nevező?",
+     "options": [
+      "hány részt veszünk",
+      "hány egyenlő részre osztottuk az egészet",
+      "az egész nagyságát",
+      "melyik a legnagyobb rész"
+     ],
+     "answer": 1,
+     "explanation": "A nevező a részek számát adja meg, a számláló pedig azt, hányat vettünk belőlük."
+    },
+    {
+     "id": "ma4_r77_q2",
+     "question": "Egy pizza 8 szeletes. Megettél 3 szeletet. Hányad részét ettél meg?",
+     "options": [
+      "8/3",
+      "3/8",
+      "5/8",
+      "3/5"
+     ],
+     "answer": 1,
+     "explanation": "Az egészet 8 egyenlő részre osztották, és 3 részt ettél meg, ez 3/8."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r78",
+   "pack": 16,
+   "title": "Törtek a számegyenesen",
+   "summary": "A törteket a számegyenesen ábrázolhatjuk: a 0 és az 1 közötti szakaszt egyenlő részekre osztjuk.",
+   "everyday": "Egy 1 méteres mérőszalagon az 50 cm az egész fele, a 25 cm pedig az egész negyede. A mérőszalag olyan, mint egy törtekkel beosztott számegyenes.",
+   "explanation": "A 0 és az 1 közötti szakaszt a nevező szerint egyenlő részekre osztjuk. A számláló azt mutatja, hányadik osztópontra írjuk a törtet. Ha a szakaszt 4 részre osztjuk, az osztópontok: 1/4, 2/4, 3/4 és 4/4, ami éppen 1. A 2/4 ugyanott van, mint az 1/2: ezek egyenlő törtek. A számegyenesen jobbra haladva nőnek a törtek.",
+   "example": "A 0 és 1 közötti, 5 egyenlő részre osztott szakaszon az osztópontok: 1/5, 2/5, 3/5, 4/5 és 5/5 = 1. A 3/5 a harmadik osztópont. A 3/5 kisebb a 4/5-nél, mert a számegyenesen balrább van.",
+   "didYouKnow": "A húros hangszereken a húr felénél megszólaltatott hang egy oktávval magasabb, mint az egész húrral keltett hang.",
+   "takeaways": [
+    "A 0 és 1 közötti szakaszt a nevező szerint osztjuk egyenlő részekre.",
+    "A számláló az osztópont sorszáma.",
+    "Jobbra haladva nőnek a törtek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r78_q1",
+     "question": "Hova kerül az 1/2 a 0 és az 1 közötti számegyenesen?",
+     "options": [
+      "a szakasz felezőpontjába",
+      "az 1-hez legközelebb",
+      "a 0-hoz legközelebb",
+      "az 1-nél jobbra"
+     ],
+     "answer": 0,
+     "explanation": "Az 1/2 a 0 és az 1 között pontosan félúton van."
+    },
+    {
+     "id": "ma4_r78_q2",
+     "question": "A 0 és az 1 közötti szakaszt 6 egyenlő részre osztottuk. Hányadik osztópont a 4/6?",
+     "options": [
+      "a hatodik",
+      "a második",
+      "a negyedik",
+      "az ötödik"
+     ],
+     "answer": 2,
+     "explanation": "A számláló 4, ezért a 4/6 a negyedik osztópont."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r79",
+   "pack": 16,
+   "title": "Az egész a törtrészéből",
+   "summary": "Ha tudjuk, mekkora egy törtrész, az egészet úgy kapjuk meg, hogy visszafelé számolunk.",
+   "everyday": "Ha egy csokoládé negyede 6 kocka, tudod, hogy az egész csokoládé 4 · 6 = 24 kockából áll.",
+   "explanation": "Ha az egész 1/n részét ismerjük, az egész ennek az n-szerese. Ha egy tört többszörösét ismerjük (például a 3/5-ét), előbb kiszámoljuk az egységtört nagyságát: elosztjuk a számlálóval, aztán szorozzuk a nevezővel. Ellenőrzés: az egész adott törtrészét kiszámoljuk, és az eredeti számot kell kapnunk.",
+   "example": "Az egész 3/5-e 12. Az 1/5-e 12 : 3 = 4. Az egész 5 · 4 = 20. Ellenőrzés: a 20 ötöde 4, a háromötöde 3 · 4 = 12. Stimmel.",
+   "didYouKnow": "A Föld felszínének nagyjából háromnegyed részét víz borítja, a maradék negyedet szárazföld.",
+   "takeaways": [
+    "Az egész 1/n része ismert: az egész ennek n-szerese.",
+    "Több törtrésznél előbb az egységtörtet számoljuk ki.",
+    "Ellenőrzés: kiszámoljuk az egész törtrészét."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r79_q1",
+     "question": "Az egész negyede 7. Mennyi az egész?",
+     "options": [
+      "11",
+      "21",
+      "3",
+      "28"
+     ],
+     "answer": 3,
+     "explanation": "Negyed rész 7, ezért az egész 4 · 7 = 28."
+    },
+    {
+     "id": "ma4_r79_q2",
+     "question": "Egy könyv 2/5-ét, 40 oldalt olvastad el. Hány oldalas a könyv?",
+     "options": [
+      "80",
+      "100",
+      "20",
+      "200"
+     ],
+     "answer": 1,
+     "explanation": "A 2/5 40 oldal, ezért az 1/5 20 oldal, az egész 5 · 20 = 100 oldal."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r80",
+   "pack": 16,
+   "title": "Különbségsorozat",
+   "summary": "A különbségsorozat az egymás utáni számok különbségeiből áll, és segít megtalálni a szabályt.",
+   "everyday": "Egy növény magassága hétről hétre 2, 5, 9, 14 cm. A növekedés is változik: 3, 4, 5 cm. Ezek a szomszédos számok különbségei.",
+   "explanation": "Két szomszédos szám különbsége a változás nagyságát mutatja. Ha a különbségek egyformák, a sorozat egyenletesen változik. Ha a különbségek maguk is szabályt követnek (például 3, 4, 5, ...), a különbségekből meg tudjuk mondani a sorozat következő számát.",
+   "example": "2, 5, 9, 14, 20, ?: A különbségek 3, 4, 5, 6. A következő különbség 7, tehát a következő szám 20 + 7 = 27. Az 1, 4, 9, 16, ? sorozat különbségei 3, 5, 7. A következő különbség 9, így a következő szám 16 + 9 = 25.",
+   "didYouKnow": "Az 1, 4, 9, 16, 25 számok négyzetszámok: ennyi apró négyzetből éppen négyzet alakú mintát lehet kirakni.",
+   "takeaways": [
+    "A különbségek a szomszédos számok távolságát mutatják.",
+    "Ha a különbségek szabályt követnek, a sorozat folytatható.",
+    "A következő szám: az utolsó szám + a következő különbség."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r80_q1",
+     "question": "Melyik a különbségsorozata a 3, 7, 11, 15 számoknak?",
+     "options": [
+      "3, 7, 11",
+      "4, 4, 4",
+      "4, 8, 12",
+      "7, 11, 15"
+     ],
+     "answer": 1,
+     "explanation": "7 − 3 = 4, 11 − 7 = 4, 15 − 11 = 4."
+    },
+    {
+     "id": "ma4_r80_q2",
+     "question": "Mi a következő szám: 5, 6, 8, 11, 15, ?",
+     "options": [
+      "19",
+      "21",
+      "20",
+      "18"
+     ],
+     "answer": 2,
+     "explanation": "A különbségek: 1, 2, 3, 4. A következő különbség 5, így 15 + 5 = 20."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r81",
+   "pack": 17,
+   "title": "A változás iránya és sebessége",
+   "summary": "Egy sorozat vagy mérés nőhet vagy csökkenhet, és gyorsabban vagy lassabban változhat.",
+   "everyday": "Ha a tó vízszintjét naponta megmérik, látszik, hogy emelkedik vagy süllyed, és az is, hogy gyorsan vagy lassan változik.",
+   "explanation": "A változás iránya: nő, csökken vagy nem változik. A változás sebességét a szomszédos különbségek mutatják. Ha a különbségek nőnek, a változás gyorsul. Ha csökkennek, lassul. Ha mindig ugyanakkorák, a változás egyenletes.",
+   "example": "A 10, 13, 15, 16 sorozat nő, de a különbségek 3, 2, 1: egyre lassabban nő. A 100, 80, 50, 10 sorozat csökken, a különbségek 20, 30, 40: egyre gyorsabban csökken.",
+   "didYouKnow": "Az autó sebességmérője azt mutatja, mennyire gyors a haladás. Ha a mutató egyre feljebb kúszik, akkor az autó gyorsul.",
+   "takeaways": [
+    "Az irány: nő, csökken vagy marad.",
+    "A sebességet a különbségek nagysága mutatja.",
+    "Nagyobbodó különbségek: gyorsuló változás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r81_q1",
+     "question": "A 4, 7, 9, 10 sorozat milyen változást mutat?",
+     "options": [
+      "csökken",
+      "nő, de egyre lassabban",
+      "egyre gyorsabban nő",
+      "nem változik"
+     ],
+     "answer": 1,
+     "explanation": "A különbségek 3, 2, 1: a sorozat nő, de egyre kisebbet."
+    },
+    {
+     "id": "ma4_r81_q2",
+     "question": "Az 50, 45, 35, 20 sorozat különbségei 5, 10, 15. Mit mutat ez?",
+     "options": [
+      "egyre gyorsabban csökken",
+      "egyre lassabban csökken",
+      "egyre gyorsabban nő",
+      "egyenletesen csökken"
+     ],
+     "answer": 0,
+     "explanation": "A számok csökkennek, és minden lépésben nagyobbat csökkennek, ezért a csökkenés gyorsul."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r82",
+   "pack": 17,
+   "title": "Biztos, lehetetlen, lehetséges",
+   "summary": "Egy esemény lehet biztos, lehetetlen, vagy lehetséges, de nem biztos.",
+   "everyday": "Ha a zsákban csak piros golyók vannak, biztos, hogy pirosat húzol. Kéket húzni lehetetlen. Ha piros és kék golyó is van benne, mindkét szín húzása lehetséges.",
+   "explanation": "Biztos az az esemény, amely mindig bekövetkezik. Lehetetlen az, amely soha nem következik be. Lehetséges, de nem biztos az az esemény, amely bekövetkezhet, de nem kötelező, hogy bekövetkezzen. A biztos és a lehetetlen események szélsőségek, a kettő között vannak a lehetséges események.",
+   "example": "Egy dobókockával dobva: hatnál nem nagyobb számot dobni biztos. Hetest dobni lehetetlen. Hatost dobni lehetséges, de nem biztos. Ha holnap kedd van, akkor holnapután biztosan szerda lesz.",
+   "didYouKnow": "A valószínűségszámítás több száz évvel ezelőtt, a kockajátékok vizsgálatából született.",
+   "takeaways": [
+    "Biztos: mindig bekövetkezik.",
+    "Lehetetlen: soha nem következik be.",
+    "Lehetséges, de nem biztos: bekövetkezhet, de nem kötelező."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r82_q1",
+     "question": "Dobókockával dobsz. Melyik esemény biztos?",
+     "options": [
+      "hatost dobsz",
+      "párosat dobsz",
+      "hetest dobsz",
+      "hatnál nem nagyobbat dobsz"
+     ],
+     "answer": 3,
+     "explanation": "A dobókockán csak 1-től 6-ig vannak számok, ezért biztos, hogy hatnál nem nagyobbat dobsz."
+    },
+    {
+     "id": "ma4_r82_q2",
+     "question": "Egy zsákban csak sárga golyók vannak. Melyik esemény lehetetlen?",
+     "options": [
+      "sárga golyót húzni",
+      "golyót húzni",
+      "nem zöld golyót húzni",
+      "zöld golyót húzni"
+     ],
+     "answer": 3,
+     "explanation": "A zsákban nincs zöld golyó, ezért zöldet húzni lehetetlen."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r83",
+   "pack": 17,
+   "title": "Esély: több, kevesebb, ugyanannyi",
+   "summary": "Az esély azt mutatja, mennyire valószínű egy esemény: az fordul elő inkább, amelyikből több van.",
+   "everyday": "Egy zsákban 5 piros és 1 kék golyó van. Pirosat sokkal valószínűbb húzni, mint kéket, mert több a piros golyó.",
+   "explanation": "Ha minden kimenetel egyformán esélyes, akkor annak az eseménynek nagyobb az esélye, amelyiknek több kedvező kimenetele van. A zsákban 5 piros és 1 kék golyó van: a piros esélye nagyobb. Ha 3 piros és 3 kék van, az esély egyforma. Az esélyt törttel is megadhatjuk: 5/6 az esély pirosra, mert 6 golyóból 5 piros.",
+   "example": "Egy kerékben 8 mező van: 4 piros, 3 sárga és 1 zöld. Pirosra a legnagyobb az esély (4/8), sárgára kisebb (3/8), zöldre a legkisebb (1/8). Mégsem biztos, hogy pirosat pörgetsz, mert a véletlen bármelyik színt hozhatja.",
+   "didYouKnow": "Az ötös lottó főnyereményének esélye 1 a több mint 43 millióhoz, vagyis rendkívül kicsi.",
+   "takeaways": [
+    "Több kedvező kimenetel: nagyobb esély.",
+    "Egyforma számú kimenetelnél egyforma az esély.",
+    "Az esélyt törttel is megadhatjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r83_q1",
+     "question": "Egy zsákban 7 piros és 2 kék golyó van. Melyik húzására nagyobb az esély?",
+     "options": [
+      "a kékre",
+      "egyformák",
+      "egyikre sincs esély",
+      "a pirosra"
+     ],
+     "answer": 3,
+     "explanation": "A pirosból több van, ezért nagyobb az esély pirosat húzni."
+    },
+    {
+     "id": "ma4_r83_q2",
+     "question": "Egy kerékben 6 egyforma mező van: 2 piros, 2 kék és 2 zöld. Mit mondhatunk?",
+     "options": [
+      "mindhárom színre egyforma az esély",
+      "pirosra a legnagyobb az esély",
+      "zöldre a legkisebb az esély",
+      "kékre nincs esély"
+     ],
+     "answer": 0,
+     "explanation": "Mindhárom színből ugyanannyi mező van, ezért egyforma az esély."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r84",
+   "pack": 17,
+   "title": "Dobókockás kísérlet",
+   "summary": "Ha egy kísérletet sokszor ismétlünk, a gyakoriságok közelítenek ahhoz, amit az esély alapján várunk.",
+   "everyday": "Ha 6-szor dobsz egy kockával, nem biztos, hogy minden szám pontosan egyszer jön ki. De ha 600-szor dobsz, mindegyik szám nagyjából 100-szor fog előfordulni.",
+   "explanation": "A dobókockán 6 szám van, és mindegyik dobására egyforma az esély. A gyakoriság azt mutatja, hányszor történt meg egy esemény. Kevés dobásnál a gyakoriság sokat eltérhet a várttól. Minél többet dobunk, annál közelebb kerülnek a gyakoriságok egymáshoz. Az érme feldobásakor a fej és az írás esélye egyforma.",
+   "example": "60 dobásból a hatos várhatóan nagyjából 10-szer jön ki. Ha Anna 60 dobásból 14-szer dobott hatost, az nem ritka. Egy érmét 100-szor feldobva nagyjából 50 fejre számítunk, de lehet 47 vagy 54 is.",
+   "didYouKnow": "Buffon francia tudós 4040-szer feldobott egy érmét, és 2048-szor lett fej. Ez nagyon közel van a feléhez.",
+   "takeaways": [
+    "A kockán minden szám dobására egyforma az esély.",
+    "Sok ismétlésnél a gyakoriságok kiegyenlítődnek.",
+    "A kísérlet eredménye egy-egy dobásnál nem megjósolható."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r84_q1",
+     "question": "Nagyjából hányszor várható hatos 120 dobásból?",
+     "options": [
+      "6-szor",
+      "60-szor",
+      "20-szor",
+      "120-szor"
+     ],
+     "answer": 2,
+     "explanation": "A hatos esélye a hatodrész, és 120 : 6 = 20."
+    },
+    {
+     "id": "ma4_r84_q2",
+     "question": "Egy érmét nagyon sokszor feldobunk. Mit várunk?",
+     "options": [
+      "nagyjából feleannyiszor fej, mint ahány dobás volt",
+      "mindig váltakozva fej és írás",
+      "mindig többször fej",
+      "pontosan ugyanannyi fej és írás"
+     ],
+     "answer": 0,
+     "explanation": "A fej és az írás esélye egyforma, ezért sok dobásnál nagyjából a dobások fele lesz fej."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r85",
+   "pack": 17,
+   "title": "Nullánál kisebb számok",
+   "summary": "A nullánál kisebb számok a negatív számok, mínuszjellel írjuk őket.",
+   "everyday": "Télen a hőmérő néha −5 fokot mutat. Ez azt jelenti, hogy a hőmérséklet 5 fokkal van a fagypont alatt.",
+   "explanation": "A természetes számokon túl vannak a nullánál kisebb számok is: −1, −2, −3, ... Ezek a negatív számok. A mínuszjel azt mutatja, hogy a szám a nulla alatt van. A hőmérőn, a liftgombokon (−1. szint) és a tengerszint alatti mélységeknél használjuk őket. A nulla sem pozitív, sem negatív.",
+   "example": "A lift gombjai egy épületben: 2, 1, 0 (földszint), −1 (első pince), −2 (második pince). Ha a hőmérő reggel −3 fokot mutat, délre pedig 4 fokot, akkor 7 fokot emelkedett.",
+   "didYouKnow": "A Holt-tenger partja mintegy 430 méterrel van a tengerszint alatt, ez a Föld legmélyebb szárazföldi pontja.",
+   "takeaways": [
+    "A negatív számok a nullánál kisebbek.",
+    "A mínuszjel a nulla alatti értéket jelzi.",
+    "A 0 sem pozitív, sem negatív."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r85_q1",
+     "question": "Mit jelent a −4 °C?",
+     "options": [
+      "4 fokkal a fagypont fölött van",
+      "4 fokkal a fagypont alatt van",
+      "0 fok van",
+      "40 fok van"
+     ],
+     "answer": 1,
+     "explanation": "A mínuszjel azt jelenti, hogy a hőmérséklet a nulla fok alatt van, 4 fokkal."
+    },
+    {
+     "id": "ma4_r85_q2",
+     "question": "Melyik szám kisebb a nullánál?",
+     "options": [
+      "0",
+      "1",
+      "−7",
+      "7"
+     ],
+     "answer": 2,
+     "explanation": "Csak a negatív szám kisebb a nullánál, ez a −7."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r86",
+   "pack": 18,
+   "title": "Negatív számok a számegyenesen",
+   "summary": "A számegyenesen a nulla bal oldalán vannak a negatív számok, és minél balrább van egy szám, annál kisebb.",
+   "everyday": "A hőmérő olyan, mint egy függőleges számegyenes: felfelé nő, lefelé csökken a hőmérséklet, és a 0 fok a középpontja.",
+   "explanation": "A számegyenesen a nullától balra, egyenlő lépésekkel haladva kapjuk a −1-et, a −2-t, a −3-at. A szám és az ellentettje a nullától ugyanolyan messze van, de a másik oldalon: 3 és −3. Ha a számegyenesen jobbra lépünk, a szám nő, ha balra, akkor csökken.",
+   "example": "−3-ról jobbra 5 lépés: −3 + 5 = 2. 2-ről balra 6 lépés: 2 − 6 = −4. −1-ről balra 4 lépés: −1 − 4 = −5.",
+   "didYouKnow": "A hőmérőkön a Celsius-skála 0 pontja a víz fagyáspontja, ezért a negatív hőmérsékletek fagypont alatti értékek.",
+   "takeaways": [
+    "A negatív számok a nullától balra vannak.",
+    "Jobbra lépve nő, balra lépve csökken a szám.",
+    "A szám és az ellentettje a nullától egyforma távol van."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r86_q1",
+     "question": "Hol van a −2 a számegyenesen?",
+     "options": [
+      "a nullától jobbra, 2 lépésre",
+      "a nullától balra, 2 lépésre",
+      "a 2 helyén",
+      "a 0 és az 1 között"
+     ],
+     "answer": 1,
+     "explanation": "A negatív számok a nullától balra vannak, a −2 két lépésre."
+    },
+    {
+     "id": "ma4_r86_q2",
+     "question": "Mennyi −3 + 5?",
+     "options": [
+      "2",
+      "−8",
+      "8",
+      "−2"
+     ],
+     "answer": 0,
+     "explanation": "A −3-ról jobbra 5-öt lépünk: a 0-t a 3. lépésnél érjük el, majd még 2 lépés: 2."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r87",
+   "pack": 18,
+   "title": "Negatív számok összehasonlítása",
+   "summary": "Negatív számoknál az a kisebb, amelyik a nullától messzebb van balra.",
+   "everyday": "A −10 fok hidegebb, mint a −2 fok, pedig a 10 nagyobb, mint a 2. A hidegebb hőmérséklet a kisebb szám.",
+   "explanation": "Minden negatív szám kisebb a nullánál, és kisebb minden pozitív számnál. Két negatív szám közül az a nagyobb, amelyik közelebb van a nullához: −2 > −7. A negatív számoknál tehát fordított a sorrend ahhoz képest, mintha a mínuszjelet elhagynánk. A növekvő sorrend például: −9 < −4 < 0 < 3.",
+   "example": "−5 és −8: a −8 messzebb van a nullától, ezért −8 < −5. Rendezzük növekvő sorrendbe a 4, −3, 0, −6 számokat: −6, −3, 0, 4.",
+   "didYouKnow": "Egy óceánban a víz mélysége a tengerszinttől lefelé mérve negatív szám: a Mariana-árok legmélyebb pontja nagyjából −11 000 méteren van.",
+   "takeaways": [
+    "A negatív szám kisebb a nullánál.",
+    "A nullához közelebbi negatív szám a nagyobb.",
+    "Növekvő sorrend: balról jobbra a számegyenesen."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r87_q1",
+     "question": "Melyik összehasonlítás helyes?",
+     "options": [
+      "−8 > −5",
+      "−8 < −5",
+      "−5 < −8",
+      "−3 > 0"
+     ],
+     "answer": 1,
+     "explanation": "A −8 a számegyenesen balrább van, mint a −5, ezért kisebb."
+    },
+    {
+     "id": "ma4_r87_q2",
+     "question": "Melyik sorrend növekvő?",
+     "options": [
+      "3, 0, −2, −6",
+      "−6, −2, 0, 3",
+      "0, −2, −6, 3",
+      "−2, −6, 0, 3"
+     ],
+     "answer": 1,
+     "explanation": "A növekvő sorrend a számegyenesen balról jobbra halad: −6, −2, 0, 3."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r88",
+   "pack": 18,
+   "title": "Adósság és vagyon",
+   "summary": "A negatív számokkal az adósságot is ki tudjuk fejezni: ami tartozás, az mínusz.",
+   "everyday": "Ha nincs pénzed, de a testvéredtől kölcsönkért 500 forintot elköltöd, tartozol neki: az egyenleged −500 Ft. Ha később visszaadsz neki 200 forintot, már csak −300 Ft a tartozásod.",
+   "explanation": "Az egyenleg lehet pozitív (van pénzünk) vagy negatív (tartozunk). Ha pénzt kapunk, az egyenleg nő. Ha többet költünk, mint amennyink van, az egyenleg negatívvá válik. Az adósságot törlesztéssel csökkentjük, ilyenkor az egyenleg közelebb kerül a nullához.",
+   "example": "Peti egyenlege 300 Ft. Vesz egy 700 Ft-os könyvet: 300 − 700 = −400, tehát 400 Ft-tal tartozik. Ha ezután 100 Ft-ot kap, az egyenlege −400 + 100 = −300.",
+   "didYouKnow": "Amikor a banki számla egyenlege negatív, a számla tulajdonosa tartozik a banknak.",
+   "takeaways": [
+    "Az adósság negatív szám.",
+    "Törlesztéskor az egyenleg nő, közelebb kerül a nullához.",
+    "A pozitív egyenleg: van pénzünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r88_q1",
+     "question": "Zsófinak 400 Ft-ja van, és vesz egy 600 Ft-os dolgot. Mennyi lesz az egyenlege?",
+     "options": [
+      "200 Ft",
+      "−1000 Ft",
+      "−200 Ft",
+      "1000 Ft"
+     ],
+     "answer": 2,
+     "explanation": "400 − 600 = −200, vagyis 200 Ft tartozása lesz."
+    },
+    {
+     "id": "ma4_r88_q2",
+     "question": "A tartozásod 800 Ft. Kapsz 300 Ft-ot, és mindet a tartozásra fordítod. Mennyi az egyenleged?",
+     "options": [
+      "−500 Ft",
+      "−1100 Ft",
+      "500 Ft",
+      "1100 Ft"
+     ],
+     "answer": 0,
+     "explanation": "A tartozás 800 Ft volt, a törlesztés után 800 − 300 = 500 Ft marad, azaz −500 Ft az egyenleg."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r89",
+   "pack": 18,
+   "title": "Év végi ismétlés: számok és műveletek",
+   "summary": "Az év végén átnézzük a legfontosabb szabályokat a számokról és a műveletekről.",
+   "everyday": "Mielőtt a nyári szünet elkezdődik, érdemes még egyszer áttekinteni, mit tanultál. Ez olyan, mint egy kirándulás előtt a térkép átnézése.",
+   "explanation": "Számok tízezerig: helyi érték, kerekítés, összehasonlítás. Írásbeli műveletek: összeadás, kivonás, szorzás egy- és kétjegyűvel, osztás egyjegyűvel. A műveleti sorrend: zárójel, szorzás és osztás, összeadás és kivonás. Oszthatóság: 2, 5 és 10. Törtek: egységtört, törtrész. Negatív számok: a számegyenesen a nullától balra.",
+   "example": "3 · (14 + 6) − 20 : 4 = 3 · 20 − 5 = 60 − 5 = 55. Az 5370 utolsó számjegye 0, ezért osztható 2-vel, 5-tel és 10-zel is. 28 negyed része 28 : 4 = 7.",
+   "didYouKnow": "Számok és műveletek nélkül nem lenne térkép, zene és internet sem, hiszen mindegyik mögött számolás van.",
+   "takeaways": [
+    "Műveleti sorrend: zárójel, szorzás és osztás, összeadás és kivonás.",
+    "Az utolsó számjegy megmutatja a 2-vel, 5-tel, 10-zel való oszthatóságot.",
+    "A negatív számok a nulla bal oldalán vannak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r89_q1",
+     "question": "Mennyi 3 · (14 + 6) − 20 : 4?",
+     "options": [
+      "43",
+      "65",
+      "25",
+      "55"
+     ],
+     "answer": 3,
+     "explanation": "Előbb a zárójel: 14 + 6 = 20. Aztán a szorzás és az osztás: 3 · 20 = 60, 20 : 4 = 5. Végül 60 − 5 = 55."
+    },
+    {
+     "id": "ma4_r89_q2",
+     "question": "Melyik szám osztható 2-vel és 5-tel is?",
+     "options": [
+      "5370",
+      "5375",
+      "5372",
+      "5379"
+     ],
+     "answer": 0,
+     "explanation": "Az 5370 a 0-ra végződik, ezért osztható 2-vel is és 5-tel is."
+    }
+   ]
+  },
+  {
+   "id": "ma4_r90",
+   "pack": 18,
+   "title": "Év végi ismétlés: síkidomok és testek",
+   "summary": "Az év végén összefoglaljuk, mit tanultunk a síkidomokról, a testekről és a tükrösségről.",
+   "everyday": "Egy játékbolt polcán találsz gömböt, kockát, hengert és téglatestet, a dobozaik oldalain pedig négyzeteket, téglalapokat és köröket. Mindent, ami szembejön, már nevén tudsz nevezni.",
+   "explanation": "Síkidomok: a sokszögek oldalai szakaszok. Négyszögek: négyzet, téglalap, rombusz, paralelogramma, trapéz, deltoid. A párhuzamos egyenesek nem metszik egymást, a merőlegesek derékszöget zárnak be. Az alakzat tükrös, ha egy egyenes mentén a két fele fedi egymást. Testek: a kocka és a téglatest 6 lapos, 12 élű, 8 csúcsú; a gömbnek nincs éle és csúcsa. A test hálója a lapjainak kiterített képe.",
+   "example": "A négyzetnek 4 tükörtengelye van. A téglalap oldalai 8 cm és 3 cm: a kerülete 2 · (8 + 3) = 22 cm. A kocka hálója 6 négyzetből áll.",
+   "didYouKnow": "A természetben találsz gömböt (vízcsepp), hengert (fatörzs), kockát (sókristály) és kúpot (vulkán) is, a mérnökök és az építészek pedig mindig ilyen alakzatokat használnak.",
+   "takeaways": [
+    "A négyzetnek 4 tükörtengelye van.",
+    "A kocka: 6 lap, 12 él, 8 csúcs.",
+    "A gömbnek nincs éle és csúcsa."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "ma4_r90_q1",
+     "question": "Melyik testnek nincs éle és nincs csúcsa?",
+     "options": [
+      "a kockának",
+      "a téglatestnek",
+      "a gömbnek",
+      "a négyzet alapú gúlának"
+     ],
+     "answer": 2,
+     "explanation": "A gömb felülete mindenhol görbe, ezért nincs rajta él és csúcs."
+    },
+    {
+     "id": "ma4_r90_q2",
+     "question": "Egy téglalap oldalai 8 cm és 3 cm. Mennyi a kerülete?",
+     "options": [
+      "24 cm",
+      "22 cm",
+      "11 cm",
+      "48 cm"
+     ],
+     "answer": 1,
+     "explanation": "A kerület az oldalak összege: 8 + 3 + 8 + 3 = 22 cm."
+    }
+   ]
+  }
+ ]
+}

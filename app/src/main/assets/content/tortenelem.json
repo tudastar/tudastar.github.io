@@ -1,0 +1,2837 @@
+{
+ "category": "HISTORY",
+ "cards": [
+  {
+   "id": "his_b01",
+   "pack": 0,
+   "title": "Mi a történelem?",
+   "summary": "A történelem a múlt eseményeit kutatja, és forrásokból tudja meg, hogyan éltek az emberek régen.",
+   "everyday": "Ha előveszitek a nagyszüleid régi fényképalbumát, és mesélnek arról, milyen volt gyereknek lenni az ő idejükben, már a történelemmel ismerkedsz. Egy régi fénykép, egy megsárgult levél vagy egy padláson talált játék is elárul valamit a múltról.",
+   "explanation": "A történészek forrásokból dolgoznak. Írásos forrás például egy oklevél, egy krónika, egy levél vagy egy napló. Tárgyi forrás minden, amit az emberek készítettek és használtak: szerszám, edény, ékszer, pénzérme, de egy épület romja is. Képi forrás a festmény, a rajz és a fénykép. Az eseményeket időszalagon ábrázoljuk, amelyen balról jobbra halad az idő. Időszámításunk kezdőpontja Jézus Krisztus születése: ami előtte történt, az Krisztus előtti (Kr. e.), ami utána, az Krisztus utáni (Kr. u.).",
+   "example": "Melyik században történt 1848? Egy évszázad 100 évből áll, és az 1. század az 1. évtől a 100. évig tartott. Ezért az évszám első két számjegyéhez egyet hozzáadunk: 18 + 1 = 19, tehát 1848 a 19. századba esik. A kerek évszám kivétel: 1900 még a 19. század utolsó éve volt.",
+   "didYouKnow": "Nulladik év nincs: Kr. e. 1 után rögtön Kr. u. 1 következett. Ezért a 21. század valójában nem 2000-ben, hanem 2001. január 1-jén kezdődött.",
+   "takeaways": [
+    "Forrásfajták: írásos, tárgyi és képi források.",
+    "Időszámításunk kezdete Krisztus születése: Kr. e. és Kr. u.",
+    "Évszázad: az első két számjegy + 1 (1848 → 19. század)."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b01_q1",
+     "question": "Milyen forrás egy ásatáson előkerült ősi agyagkorsó?",
+     "options": [
+      "írásos forrás",
+      "tárgyi forrás",
+      "képi forrás",
+      "szóbeli forrás"
+     ],
+     "answer": 1,
+     "explanation": "Az agyagkorsót emberek készítették és használták, ezért tárgyi forrás."
+    },
+    {
+     "id": "his_b01_q2",
+     "question": "Mátyást 1458-ban választották királlyá. Melyik században történt ez?",
+     "options": [
+      "a 14. században",
+      "a 16. században",
+      "a 15. században",
+      "a 13. században"
+     ],
+     "answer": 2,
+     "explanation": "Az évszám első két számjegye 14, ehhez egyet adunk: 14 + 1 = 15, tehát a 15. században."
+    }
+   ]
+  },
+  {
+   "id": "his_b02",
+   "pack": 0,
+   "title": "Az őskor emberei",
+   "summary": "Az őskor emberei vadászatból és gyűjtögetésből éltek, kőből készítettek eszközöket, és megtanulták használni a tüzet.",
+   "everyday": "Ha egy erdei kiránduláson szedret vagy diót gyűjtesz, vagy tábortűz mellett melegszel, egy kicsit úgy élsz, mint az ősemberek. Nekik azonban nem volt boltjuk, házuk és gyufájuk: mindent a természetből kellett megszerezniük.",
+   "explanation": "Az őskor az ember megjelenésétől az írás feltalálásáig, vagyis körülbelül 5000 évvel ezelőttig tartott. Az ősemberek kisebb csoportokban vándoroltak, vadásztak, halásztak, és ehető növényeket, gyümölcsöket gyűjtöttek. Eszközeiket kőből pattintották, de csontot és fát is használtak. A tűz meleget és fényt adott, elriasztotta a vadállatokat, és megsüthették rajta a húst. Barlangok falára állatokat festettek; a leghíresebb barlangrajzok a franciaországi Lascaux-ban és a spanyolországi Altamirában vannak. Hazánkban Vértesszőlősön több százezer éves előemberleletekre bukkantak.",
+   "example": "Mennyivel régebbiek a lascaux-i barlangrajzok a gízai nagy piramisnál? A rajzok körülbelül 17 000 évesek, a piramis körülbelül 4500 éves. 17 000 − 4500 = 12 500, vagyis a rajzok több mint tízezer évvel korábban készültek, mint a piramis.",
+   "didYouKnow": "A Lascaux-barlangot 1940-ben négy fiatal fedezte fel. Az eredeti barlangot ma már nem lehet meglátogatni, mert a sok látogató lehelete károsította a festményeket, ezért a turisták egy pontos másolatot nézhetnek meg.",
+   "takeaways": [
+    "Az őskori ember vadászott, halászott és gyűjtögetett.",
+    "Kőeszközöket készített, és használta a tüzet.",
+    "Híres barlangrajzok: Lascaux, Altamira; hazai lelőhely: Vértesszőlős."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b02_q1",
+     "question": "Hol bukkantak hazánkban több százezer éves előemberleletekre?",
+     "options": [
+      "Ópusztaszeren",
+      "Visegrádon",
+      "Hollókőn",
+      "Vértesszőlősön"
+     ],
+     "answer": 3,
+     "explanation": "Vértesszőlősön több százezer éves előemberleleteket tártak fel."
+    },
+    {
+     "id": "his_b02_q2",
+     "question": "Egy őskori csoport vidékén elfogytak a vadak és az ehető gyümölcsök. Mit tesznek a legnagyobb valószínűséggel?",
+     "options": [
+      "felszántják a földet, és búzát vetnek",
+      "élelmet cserélnek a szomszéd városban",
+      "kőből erős várat építenek maguknak",
+      "továbbvándorolnak egy új vadászterületre"
+     ],
+     "answer": 3,
+     "explanation": "A vadászó-gyűjtögető emberek arra vándoroltak, ahol élelmet találtak; földművelés és városok még nem voltak."
+    }
+   ]
+  },
+  {
+   "id": "his_b03",
+   "pack": 0,
+   "title": "A földművelés kezdete",
+   "summary": "Körülbelül 10 000 évvel ezelőtt az emberek elkezdtek növényeket termeszteni és állatokat tartani, és letelepedtek.",
+   "everyday": "Ha a kertben vagy egy virágcserépben elültetsz egy babszemet, és rendszeresen öntözöd, hetek múlva termést szedhetsz róla. Az első földművesek ugyanezt fedezték fel: nem kell mindig vándorolni az élelem után, meg is lehet termelni.",
+   "explanation": "A földművelés kezdetének korát újkőkornak nevezzük. Körülbelül 10 000 évvel ezelőtt a Közel-Keleten, a Termékeny Félhold vidékén kezdtek el az emberek búzát és árpát vetni. Megszelídítették a kecskét, a juhot, a szarvasmarhát és a sertést, így háziállataik lettek. Mivel a földeket egész évben gondozni kellett, az emberek letelepedtek, és házakból álló falvakat építettek. Agyagból edényeket égettek, amelyekben a termést tárolták, és amelyekben főzni is tudtak. Kőeszközeiket már csiszolták, ezért azok élesebbek és tartósabbak lettek.",
+   "example": "Miért érte meg vetni? Tegyük fel, hogy egy búzaszemből egy kalász nő, amelyen 30 szem van. Ha egy család 100 szemet elvet, ősszel 100 · 30 = 3000 szemet arathat. Ebből egy részt megesznek, egy részt pedig agyagedényben eltesznek a következő vetéshez.",
+   "didYouKnow": "Az ember első háziállata a kutya volt: már a vadászó-gyűjtögető emberek mellé szegődött, jóval a földművelés kezdete előtt.",
+   "takeaways": [
+    "Az újkőkorban kezdődött a földművelés és az állattartás.",
+    "A Termékeny Félholdon kezdődött, körülbelül 10 000 éve.",
+    "Letelepedés, falvak, agyagedények, csiszolt kőeszközök."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b03_q1",
+     "question": "Hol kezdtek el először búzát és árpát termeszteni?",
+     "options": [
+      "Észak-Európa erdeiben",
+      "a Termékeny Félhold vidékén",
+      "Amerika füves prériin",
+      "Japán szigetein"
+     ],
+     "answer": 1,
+     "explanation": "A földművelés a Közel-Keleten, a Termékeny Félhold vidékén kezdődött körülbelül 10 000 éve."
+    },
+    {
+     "id": "his_b03_q2",
+     "question": "Egy újkőkori család bő termést aratott. Mire van leginkább szüksége, hogy télen is legyen mit ennie?",
+     "options": [
+      "lándzsákra a mamutvadászathoz",
+      "festékre a barlangrajzokhoz",
+      "csónakra a folyami halászathoz",
+      "agyagedényekre a gabona tárolásához"
+     ],
+     "answer": 3,
+     "explanation": "A termést el kellett tenni télire és a következő vetésre, ezért agyagedényekben tárolták."
+    }
+   ]
+  },
+  {
+   "id": "his_b04",
+   "pack": 0,
+   "title": "Mezopotámia, az első városok",
+   "summary": "A Tigris és az Eufrátesz között épültek fel az emberiség első nagyvárosai, ahol ékírással írtak, és írott törvényeket hoztak.",
+   "everyday": "Ha egy nagy városban sétálsz, láthatod, hogy ott nem mindenki termel élelmet: van, aki tanít, gyógyít, árul vagy épít. Az első ilyen városok több mint 5000 évvel ezelőtt Mezopotámiában születtek.",
+   "explanation": "Mezopotámia neve azt jelenti: folyóköz, mert a Tigris és az Eufrátesz folyó között fekszik, nagyrészt a mai Irak területén. A folyók vizét csatornákkal vezették a földekre, így bő termést arattak. A sumerek itt építették fel első városaikat, például Urt és Urukot. Írásukat ékírásnak nevezzük, mert ék alakú jeleket nyomtak nedves agyagtáblákba. A városok közepén lépcsőzetes toronytemplom, zikkurat állt, a tetején szentéllyel. Hammurapi babiloni király több mint 3700 évvel ezelőtt egy fekete kőoszlopra vésette a törvényeit, hogy mindenki megismerhesse őket.",
+   "example": "Miért éppen itt születtek városok? Kövessük lépésenként: a folyó vizet ad, a csatornák elvezetik a földekre, és a bő termésből több élelem marad, mint amennyi a földműveseknek kell. Így nem kell mindenkinek a földeken dolgoznia: lehetnek fazekasok, kereskedők, papok és írnokok is, akik együtt élnek egy városban.",
+   "didYouKnow": "Az, hogy egy óra 60 percből és egy perc 60 másodpercből áll, a mezopotámiaiak 60-as alapú számolására vezethető vissza. Hammurapi törvényoszlopa ma a párizsi Louvre múzeumban látható.",
+   "takeaways": [
+    "Mezopotámia: folyóköz a Tigris és az Eufrátesz között.",
+    "A sumerek ékírással írtak agyagtáblákra.",
+    "Hammurapi törvényeit kőoszlopra vésték; a toronytemplom a zikkurat."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b04_q1",
+     "question": "Hogyan nevezzük Mezopotámia lépcsőzetes toronytemplomát?",
+     "options": [
+      "piramis",
+      "zikkurat",
+      "akropolisz",
+      "katedrális"
+     ],
+     "answer": 1,
+     "explanation": "A zikkurat lépcsőzetes toronytemplom volt, a tetején szentéllyel."
+    },
+    {
+     "id": "his_b04_q2",
+     "question": "Babilonban egy földműves nem javítja ki a gátját, és a víz elönti a szomszéd földjét. Mi alapján dönt a bíró Hammurapi idejében?",
+     "options": [
+      "a bíró pillanatnyi hangulata szerint",
+      "a gazdagabb szomszéd kívánsága szerint",
+      "a kőbe vésett, ismert törvények szerint",
+      "egy feldobott kavics járása szerint"
+     ],
+     "answer": 2,
+     "explanation": "Hammurapi törvényei kőbe vésve mindenki számára ismertek voltak, a bírák ezek szerint ítéltek."
+    }
+   ]
+  },
+  {
+   "id": "his_b05",
+   "pack": 0,
+   "title": "Az ókori Egyiptom piramisai",
+   "summary": "Az ókori egyiptomiak a Nílus mentén éltek, és uralkodóiknak, a fáraóknak hatalmas piramisokat építettek sírként.",
+   "everyday": "Ha a homokozóban homokkupacot építesz, tudod, hogy a széles alapú, csúcsban végződő forma áll a legstabilabban. Az egyiptomiak ezt a formát választották a fáraók sírjainak, csak kőből és óriási méretben.",
+   "explanation": "Egyiptomban alig esik eső, mégis virágzó ország jött létre a Nílus partján. A folyó régen minden nyáron kiöntött, és amikor a víz visszahúzódott, termékeny fekete iszapot hagyott a földeken. Az ország uralkodója a fáraó volt, akit az egyiptomiak isteni lénynek tartottak. A fáraók sírjául piramisokat emeltek; a leghíresebb a gízai nagy piramis, amelyet Kheopsz fáraónak építettek körülbelül 4500 évvel ezelőtt. Az egyiptomiak hittek a halál utáni életben, ezért az elhunyt testét sóval kiszárították, és vászoncsíkokba tekerték: így lett belőle múmia. A mai kutatások szerint a piramisokat nem rabszolgák, hanem fizetett munkások ezrei építették.",
+   "example": "Mekkora a nagy piramis? Az alapja egy négyzet, amelynek minden oldala körülbelül 230 méter. Ha körbesétálnád, 4 · 230 = 920 métert tennél meg, ez majdnem egy kilométer. Eredetileg körülbelül 146 méter magas volt, ez nagyjából egy 50 emeletes ház magassága.",
+   "didYouKnow": "Az ókori világ hét csodája közül a gízai nagy piramis az egyetlen, amely ma is áll.",
+   "takeaways": [
+    "A Nílus áradása termékeny iszapot hozott.",
+    "A piramisok a fáraók sírjai voltak.",
+    "Kheopsz piramisa körülbelül 4500 éves."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b05_q1",
+     "question": "Kinek a sírjául épült a gízai nagy piramis?",
+     "options": [
+      "Kheopsz fáraónak",
+      "Hammurapi királynak",
+      "Nagy Sándornak",
+      "Julius Caesarnak"
+     ],
+     "answer": 0,
+     "explanation": "A gízai nagy piramist Kheopsz fáraó sírjának építették körülbelül 4500 éve."
+    },
+    {
+     "id": "his_b05_q2",
+     "question": "Egy egyiptomi földműves nyáron azt látja, hogy a Nílus kilép a medréből. Miért örül neki?",
+     "options": [
+      "mert az ár elhordja a köveket a földjéről",
+      "mert a víz termékeny iszapot hagy a földjén",
+      "mert áradáskor nem kell adót fizetnie",
+      "mert a víz sok sót hagy a földjén"
+     ],
+     "answer": 1,
+     "explanation": "Az áradás után visszamaradó fekete iszap nagyon termékeny volt, ezért jó termés lett."
+    }
+   ]
+  },
+  {
+   "id": "his_b06",
+   "pack": 0,
+   "title": "Athén és a demokrácia",
+   "summary": "Az ókori Athénban a polgárok maguk döntöttek a város ügyeiről: itt született meg a demokrácia.",
+   "everyday": "Amikor az osztályotokban kézfeltartással szavaztok arról, hová menjetek kirándulni, mindenki elmondhatja a véleményét, és a többség dönt. Ezt a döntési módot az ókori görögök tették híressé.",
+   "explanation": "Az ókori Görögország sok kisebb városállamból, poliszból állt; mindegyiknek saját törvényei, hadserege és vezetői voltak. Athénban körülbelül 2500 évvel ezelőtt alakult ki a demokrácia, a szó görögül azt jelenti: a nép uralma. A fontos kérdésekről a népgyűlés döntött, ahol minden polgár felszólalhatott és szavazhatott. Szavazati joga azonban csak a felnőtt, szabad férfi polgároknak volt; a nők, a rabszolgák és az idegenek nem szavazhattak. Athén legnagyobb vetélytársa Spárta volt, ahol a fiúkat hétéves koruktól szigorú katonai nevelésben részesítették, és a város élete a hadsereg körül forgott.",
+   "example": "Tegyük fel, hogy egy athéni utcában 100 ember él: 30 rabszolga és idegen, 35 nő és lány, 15 fiúgyerek és 20 felnőtt férfi polgár. Szavazni csak a 20 férfi polgár mehetett, vagyis minden ötödik ember. A mai Magyarországon minden nagykorú állampolgár szavazhat, a nőknek és a férfiaknak egyforma joguk van.",
+   "didYouKnow": "Athénban cserépszavazást is tartottak: a polgárok cserépdarabokra karcolták annak a nevét, akit veszélyesnek tartottak a városra. Akire elég sokan szavaztak, annak 10 évre el kellett hagynia Athént.",
+   "takeaways": [
+    "Polisz = városállam.",
+    "Demokrácia = a nép uralma; Athénban a népgyűlés döntött.",
+    "Csak a felnőtt, szabad férfi polgárok szavazhattak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b06_q1",
+     "question": "Mit jelent a görög eredetű demokrácia szó?",
+     "options": [
+      "a nép uralma",
+      "a király uralma",
+      "a gazdagok uralma",
+      "a papok uralma"
+     ],
+     "answer": 0,
+     "explanation": "A démosz görögül népet jelent, a demokrácia tehát a nép uralma."
+    },
+    {
+     "id": "his_b06_q2",
+     "question": "Egy athéni családban él az apa, az anya, a 15 éves fiuk és egy rabszolga. Ki szavazhatott közülük a népgyűlésen?",
+     "options": [
+      "csak az anya",
+      "az apa és a fiú",
+      "csak az apa",
+      "a család minden tagja"
+     ],
+     "answer": 2,
+     "explanation": "A népgyűlésen csak a felnőtt, szabad férfi polgárok szavazhattak, a nők, a gyerekek és a rabszolgák nem."
+    }
+   ]
+  },
+  {
+   "id": "his_b07",
+   "pack": 0,
+   "title": "A Római Birodalom és Pannónia",
+   "summary": "A Római Birodalom hatalmas területet hódított meg, és a mai Dunántúl is a része volt Pannónia néven.",
+   "everyday": "Ha Szombathelyen, Pécsett vagy Sopronban sétálsz, a belváros alatt közel kétezer éves római falak, utak és sírok rejtőznek. Ezek a városok már a rómaiak idején is léteztek, csak más néven.",
+   "explanation": "A monda szerint Rómát Kr. e. 753-ban Romulus alapította, akit ikertestvérével, Remusszal együtt egy anyafarkas táplált. A kis városból hatalmas birodalom lett, amely a legnagyobb kiterjedésekor Britanniától Észak-Afrikáig és a Közel-Keletig ért. A rómaiak kövezett utakat, hidakat és vízvezetékeket építettek, nyelvük, a latin pedig sok mai nyelv, például az olasz, a francia és a spanyol őse. A mai Dunántúl Pannónia tartomány része lett, amelynek határa a Duna volt. Itt épült Savaria (ma Szombathely), Sopianae (ma Pécs) és Scarbantia (ma Sopron), a Duna partján pedig Aquincum, a mai Óbuda területén.",
+   "example": "A rómaiak az utak mentén mérföldköveket állítottak. Egy római mérföld ezer kettős lépés, körülbelül 1,5 kilométer. Ha egy kőre az volt írva, hogy Savaria 20 mérföldre van, akkor 20 · 1,5 = 30 kilométert kellett gyalogolni, ez egy erős napi menet volt.",
+   "didYouKnow": "Savarián és Scarbantián át vezetett a Borostyánkő út, amelyen a Balti-tenger partjáról borostyánt, vagyis megkövesedett fagyantát szállítottak Itáliába.",
+   "takeaways": [
+    "A monda szerint Rómát Kr. e. 753-ban alapították.",
+    "A rómaiak utakat, vízvezetékeket építettek, latinul beszéltek.",
+    "Pannónia városai: Savaria, Sopianae, Scarbantia, Aquincum."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b07_q1",
+     "question": "Melyik mai magyar város áll a római Savaria helyén?",
+     "options": [
+      "Pécs",
+      "Sopron",
+      "Debrecen",
+      "Szombathely"
+     ],
+     "answer": 3,
+     "explanation": "Savaria a mai Szombathely helyén állt, Pannónia egyik fontos városa volt."
+    },
+    {
+     "id": "his_b07_q2",
+     "question": "Pécsett egy ásatáson kövezett utat, vízvezeték-maradványt és latin feliratos követ találnak. Melyik korból valók nagy valószínűséggel?",
+     "options": [
+      "az őskorból",
+      "a honfoglalás korából",
+      "a római korból",
+      "az ipari forradalom korából"
+     ],
+     "answer": 2,
+     "explanation": "A kövezett utak, a vízvezetékek és a latin feliratok a rómaiakra jellemzők; Pécs a római Sopianae helyén áll."
+    }
+   ]
+  },
+  {
+   "id": "his_b08",
+   "pack": 0,
+   "title": "Lovagok és várak a középkorban",
+   "summary": "A középkorban a lovagok páncélos, lovon harcoló vitézek voltak, az urak pedig erős kővárakban laktak.",
+   "everyday": "Ha egy várlátogatáson átsétálsz a felvonóhídon, és felmászol a toronyba, elképzelheted, milyen lehetett itt élni több száz évvel ezelőtt. Talán lovagi tornát is láttál már egy várjátékon.",
+   "explanation": "A várat sokszor dombra építették, és vizesárok vette körül, amelyen felvonóhíd vezetett át; támadáskor a hidat felhúzták. A vastag várfal tetején a védők a pártázat mögül harcoltak, a falból kiugró bástyákról pedig oldalról is lőhették a támadókat. A vár legerősebb része a lakótorony volt, ide húzódtak vissza a legnagyobb veszélyben. Egy nemesi fiú hosszú tanulás után lett lovag: körülbelül hétévesen apródként egy úr udvarába került, tizennégy évesen fegyverhordozó lett, és felnőttként avatták lovaggá. A lovag páncélt viselt, a pajzsán pedig címer állt, mert a sisak eltakarta az arcát.",
+   "example": "Miért kellett címer? Gondoljuk végig: a csatában a lovag arcát sisak takarta, így nem lehetett felismerni. A pajzson látható jelből, például egy oroszlánból vagy egy hollóból, mindenki tudta, ki az: barát vagy ellenség. A címer később apáról fiúra öröklődött, így egy egész családot jelölt.",
+   "didYouKnow": "Egy teljes lemezpáncél körülbelül 20–25 kilogramm volt, de a súlya az egész testen eloszlott, ezért egy gyakorlott lovag segítség nélkül is fel tudott ülni a lovára.",
+   "takeaways": [
+    "A vár részei: vizesárok, felvonóhíd, várfal, bástya, lakótorony.",
+    "A lovaggá válás útja: apród, fegyverhordozó, lovag.",
+    "A címerről ismerték fel a lovagot."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b08_q1",
+     "question": "Mi volt a lovaggá válás első lépcsője?",
+     "options": [
+      "fegyverhordozó",
+      "íjász",
+      "várnagy",
+      "apród"
+     ],
+     "answer": 3,
+     "explanation": "A nemesi fiú hétévesen apródként kezdte, aztán fegyverhordozó lett, végül lovag."
+    },
+    {
+     "id": "his_b08_q2",
+     "question": "Ellenséges sereg közeledik a vár felé. Mit tesznek a védők elsőként, hogy a támadók ne jussanak át a vizesárkon?",
+     "options": [
+      "leeresztik a felvonóhidat",
+      "felhúzzák a felvonóhidat",
+      "feltöltik földdel az árkot",
+      "kinyitják a vár kapuját"
+     ],
+     "answer": 1,
+     "explanation": "A felhúzott felvonóhídon nem lehet átjutni a vizesárkon, így a kapu is védve van."
+    }
+   ]
+  },
+  {
+   "id": "his_b09",
+   "pack": 0,
+   "title": "Szent István és az államalapítás",
+   "summary": "Szent István lett az első magyar király, aki keresztény állammá szervezte az országot.",
+   "everyday": "Augusztus 20-án sok helyen tűzijáték van, és ünnepségeket tartanak. Ilyenkor államalapító királyunkra, Szent Istvánra emlékezünk.",
+   "explanation": "István Géza fejedelem fia volt, eredeti neve Vajk. 1000 karácsonyán vagy 1001 első napján koronázták királlyá, ezzel Magyarország keresztény királyság lett. Az országot vármegyékre osztotta, ezek élén a király által kinevezett ispán állt, központjuk egy vár volt. Egyházmegyéket is alapított, ezeket püspökök vezették, és sok templom, kolostor épült. Törvényei védték a tulajdont, és előírták a vasárnapi templomba járást. Halála után szentté avatták; augusztus 20-a, szentté avatásának napja ma állami ünnep.",
+   "example": "István egyik törvénye úgy rendelkezett, hogy minden tíz falu építsen egy templomot. Ha egy vidéken 40 falu volt, akkor 40 : 10 = 4 templomnak kellett épülnie. Így a szomszédos falvak közösen gondoskodtak egy-egy templomról.",
+   "didYouKnow": "István Intelmek címmel tanácsokat írt fiának, Imre hercegnek. Ebben arra tanította, hogy fogadja szívesen az idegeneket, mert az egy nyelvű és egy szokású ország gyenge és esendő.",
+   "takeaways": [
+    "István az első magyar király (1000 vagy 1001).",
+    "Vármegyéket és egyházmegyéket szervezett.",
+    "Augusztus 20.: az államalapítás ünnepe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_b09_q1",
+     "question": "Ki vezette a vármegyéket Szent István idején?",
+     "options": [
+      "a püspök",
+      "a fejedelem",
+      "a polgármester",
+      "az ispán"
+     ],
+     "answer": 3,
+     "explanation": "A vármegye élén a király által kinevezett ispán állt; az egyházmegyét a püspök vezette."
+    },
+    {
+     "id": "his_b09_q2",
+     "question": "István korában egy vidéken 30 falu van. A király törvénye szerint hány templomot kell építeniük?",
+     "options": [
+      "30 templomot",
+      "3 templomot",
+      "10 templomot",
+      "1 templomot"
+     ],
+     "answer": 1,
+     "explanation": "Minden tíz falunak kellett egy templomot építenie: 30 : 10 = 3."
+    }
+   ]
+  },
+  {
+   "id": "his_b10",
+   "pack": 0,
+   "title": "A tatárjárás és IV. Béla",
+   "summary": "1241-ben a tatárok, vagyis a mongolok betörtek Magyarországra, IV. Béla király pedig utána újjáépítette az országot.",
+   "everyday": "Ha egy nagy vihar után kidőlt fákat és összetört kerítést látsz a kertben, tudod, hogy sok munka kell, mire minden újra rendben lesz. A tatárjárás után az egész országgal így volt, és IV. Béla király vezette az újjáépítést.",
+   "explanation": "A Mongol Birodalom Ázsia nagy részét meghódította, majd Batu kán vezetésével Európa felé indult. 1241 tavaszán a mongol sereg betört Magyarországra, és a Sajó folyó mellett, a muhi csatában legyőzte IV. Béla seregét. A király elmenekült, a mongolok pedig közel egy évig pusztították az országot, sok falu elnéptelenedett. 1242-ben váratlanul kivonultak. A föld- és favárak nem tudtak ellenállni, de néhány kővár, például Esztergom vára kitartott. Ezért IV. Béla kővárak építésére biztatta a nemeseket, telepeseket hívott az elhagyott vidékekre, és felépíttette a budai várat. Az újjáépítésért második honalapítónak is nevezik.",
+   "example": "Számoljunk! A mongolok 1241 tavaszán érkeztek, és 1242 tavaszán vonultak ki, vagyis körülbelül egy évig voltak az országban. A tatárjárás előtt alig néhány kővár volt hazánkban, IV. Béla uralkodásának végére pedig már sokkal több állt. Ha egy hegytetőn középkori várromot látsz, gondolj arra, hogy sok közülük ebben az időben épült.",
+   "didYouKnow": "IV. Béla és felesége megfogadták, hogy ha az ország megmenekül, Istennek ajánlják születendő gyermeküket. Lányuk, Margit a Nyulak szigetén élt kolostorban, ezt a szigetet ma róla nevezzük Margit-szigetnek.",
+   "takeaways": [
+    "1241: a muhi csata, a tatárjárás kezdete.",
+    "IV. Béla kővárakat építtetett, telepeseket hívott.",
+    "IV. Béla a második honalapító."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b10_q1",
+     "question": "Melyik csatában győzte le a mongol sereg IV. Béla hadát 1241-ben?",
+     "options": [
+      "a mohácsi csatában",
+      "a muhi csatában",
+      "a nándorfehérvári csatában",
+      "a pozsonyi csatában"
+     ],
+     "answer": 1,
+     "explanation": "1241-ben a Sajó folyó mellett, a muhi csatában győzte le a mongol sereg IV. Béla hadát."
+    },
+    {
+     "id": "his_b10_q2",
+     "question": "A tatárjárás után egy nemes új várat akar építeni. Mit tanácsolna neki IV. Béla?",
+     "options": [
+      "fából építse, mert az gyorsabban elkészül",
+      "földsáncot emeljen a nyílt síkságon",
+      "ne építsen várat, mert úgysem védhető",
+      "kőből építse, egy nehezen megközelíthető hegyen"
+     ],
+     "answer": 3,
+     "explanation": "A tatárjárás megmutatta, hogy a kővárak ellenállnak, ezért IV. Béla kővárak építésére biztatott."
+    }
+   ]
+  },
+  {
+   "id": "his_b11",
+   "pack": 0,
+   "title": "Hunyadi János és a déli harangszó",
+   "summary": "1456-ban Hunyadi János Nándorfehérvárnál legyőzte a török sereget, és a déli harangszó azóta ennek a győzelemnek is az emléke.",
+   "everyday": "Ha délben egy templom közelében jársz, hallhatod, ahogy megszólalnak a harangok. Talán nem is gondolnád, hogy ez a szokás egy magyar győzelemhez kapcsolódik.",
+   "explanation": "A 15. században a Török Birodalom egyre nagyobb területeket hódított meg, 1453-ban Konstantinápolyt is elfoglalta. 1456-ban II. Mehmed szultán hatalmas sereggel ostrom alá vette Nándorfehérvárt, Magyarország déli kapuját. III. Callixtus pápa még a csata előtt elrendelte, hogy délben szóljanak a harangok, és az emberek imádkozzanak a védőkért. A várat Szilágyi Mihály védte, a felmentő sereget Hunyadi János és Kapisztrán János szerzetes vezette, és 1456 júliusában fényes győzelmet arattak. Mivel a győzelem híre csak később ért Európába, a déli harangszó a diadal emlékévé is vált. Hunyadi nem sokkal a győzelem után betegségben meghalt; fia volt a későbbi Mátyás király.",
+   "example": "Meddig tartott ki a győzelem hatása? Nándorfehérvárt a törökök csak 1521-ben tudták elfoglalni. 1521 − 1456 = 65, vagyis a vár több mint hat évtizedig védte az ország déli határát.",
+   "didYouKnow": "Nándorfehérvár ma Belgrád néven Szerbia fővárosa. A felmentő seregben sok egyszerű ember, paraszt, kézműves és diák is harcolt, akiket Kapisztrán János lelkes beszédei gyűjtöttek össze.",
+   "takeaways": [
+    "1456: nándorfehérvári diadal.",
+    "Hunyadi János és Kapisztrán János vezette a győztes sereget.",
+    "A déli harangszó a diadal emléke is."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b11_q1",
+     "question": "Mire rendelte el a pápa a déli harangszót még a csata előtt?",
+     "options": [
+      "az ebédidő jelzésére a falvakban",
+      "imádságra a keresztény védőkért",
+      "a szultán seregének üdvözlésére",
+      "a vásárok kezdetének jelzésére"
+     ],
+     "answer": 1,
+     "explanation": "A pápa még a csata előtt elrendelte, hogy délben harangozzanak, és imádkozzanak a védőkért."
+    },
+    {
+     "id": "his_b11_q2",
+     "question": "Egy külföldi barátod megkérdezi, miért szólnak délben a harangok. Melyik eseményt említed neki?",
+     "options": [
+      "az 1241-es muhi csatát",
+      "az 1552-es egri ostromot",
+      "az 1526-os mohácsi csatát",
+      "az 1456-os nándorfehérvári diadalt"
+     ],
+     "answer": 3,
+     "explanation": "A déli harangszó az 1456-os nándorfehérvári győzelem emlékévé vált."
+    }
+   ]
+  },
+  {
+   "id": "his_b12",
+   "pack": 0,
+   "title": "Mátyás király reneszánsz udvara",
+   "summary": "Mátyás király idején a budai udvar a reneszánsz művészet és tudomány egyik európai központja lett.",
+   "everyday": "Ha könyvtárba mész, a polcokon sorakozó könyvek ezrei közül választhatsz. Mátyás király idejében egyetlen díszes, kézzel írt könyv is nagy kincsnek számított, a királynak mégis hatalmas könyvtára volt.",
+   "explanation": "Hunyadi János fiát, Mátyást 1458-ban választották királlyá. Feleségével, a nápolyi Beatrix királynéval együtt itáliai művészeket és tudósokat hívott az udvarába. Így érkezett hazánkba a reneszánsz, amely az ókori görög és római művészet és tudás újjászületését jelentette. Buda és Visegrád királyi palotáit reneszánsz stílusban építették át, Visegrádon díszkutak és teraszos kertek is voltak. Mátyás híres könyvtárának kötetei a corvinák: gyönyörűen díszített, kézzel írt könyvek. Az ország védelmére állandó zsoldos hadsereget tartott fenn, ezt fekete seregnek nevezték, és a fizetésére magas adókat szedett.",
+   "example": "Hány éves volt Mátyás, amikor királlyá választották? 1443. február 23-án született, és 1458. január 24-én választották meg: 1458 − 1443 = 15, de mivel a választás még a születésnapja előtt volt, valójában csak 14 éves volt. 1490-ig uralkodott, vagyis 1490 − 1458 = 32 évig állt az ország élén.",
+   "didYouKnow": "A corvinák nevüket Mátyás címerállatáról, a hollóról kapták, amely latinul corvus. A Hunyadiak címerében a holló gyűrűt tart a csőrében.",
+   "takeaways": [
+    "Mátyást 1458-ban választották királlyá.",
+    "Corvinák: Mátyás könyvtárának díszes, kézzel írt könyvei.",
+    "Reneszánsz paloták Budán és Visegrádon; fekete sereg."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b12_q1",
+     "question": "Hogyan nevezték Mátyás király állandó zsoldos hadseregét?",
+     "options": [
+      "fehér sereg",
+      "kék sereg",
+      "fekete sereg",
+      "ezüst sereg"
+     ],
+     "answer": 2,
+     "explanation": "Mátyás állandó zsoldos hadseregét fekete seregnek nevezték."
+    },
+    {
+     "id": "his_b12_q2",
+     "question": "Egy múzeumban kézzel írt, aranyozott 15. századi könyvet látsz, a díszítésében egy holló gyűrűvel a csőrében. Mi lehet ez?",
+     "options": [
+      "egy agyagtábla Hammurapi korából",
+      "egy papirusztekercs a fáraók korából",
+      "egy corvina Mátyás könyvtárából",
+      "egy nyomtatott tankönyv 1868-ból"
+     ],
+     "answer": 2,
+     "explanation": "A holló Mátyás címerállata, díszes, kézzel írt könyvei pedig a corvinák."
+    }
+   ]
+  },
+  {
+   "id": "his_b13",
+   "pack": 0,
+   "title": "A nagy földrajzi felfedezések",
+   "summary": "A 15–16. században európai hajósok új tengeri utakat kerestek, eljutottak Amerikába és Indiába, majd körülhajózták a Földet.",
+   "everyday": "Ha a konyhában borsot vagy fahéjat szórsz az ételre, ez ma természetes. A középkori Európában viszont a fűszerek a távoli Indiából érkeztek, és nagyon drágák voltak, ezért a hajósok rövidebb, biztonságosabb utat kerestek hozzájuk.",
+   "explanation": "A fűszerek és más keleti kincsek szárazföldi kereskedelmi útjai hosszúak és veszélyesek voltak, ezért Portugália és Spanyolország tengeri utat keresett Indiába. A hosszú utakat az iránytű és a jobb hajók, a karavellák segítették. Kolumbusz Kristóf 1492-ben nyugat felé hajózva Amerikába érkezett, de azt hitte, Indiát érte el, ezért nevezték az ott élőket indiánoknak. Vasco da Gama 1498-ban Afrikát megkerülve tengeren jutott el Indiába. Magellán expedíciója 1519 és 1522 között elsőként hajózta körül a Földet; Magellán maga útközben életét vesztette, és az öt hajóból csak egy tért haza.",
+   "example": "Mennyi ideig tartott Magellán útja? Az expedíció 1519 szeptemberében indult, és 1522 szeptemberében tért vissza, vagyis körülbelül 3 évig tartott. Ma a Nemzetközi Űrállomás körülbelül másfél óra alatt kerüli meg a Földet.",
+   "didYouKnow": "Amerikát nem Kolumbuszról, hanem Amerigo Vespucci itáliai hajósról nevezték el, aki felismerte, hogy egy addig ismeretlen földrészről van szó. A Csendes-óceánt Magellán nevezte el így, mert hosszú heteken át nyugodt időben hajóztak rajta.",
+   "takeaways": [
+    "Kolumbusz 1492-ben érte el Amerikát.",
+    "Vasco da Gama 1498-ban tengeren eljutott Indiába.",
+    "Magellán expedíciója 1519–1522 között körülhajózta a Földet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b13_q1",
+     "question": "Hová akart eljutni Kolumbusz, amikor 1492-ben nyugat felé hajózott?",
+     "options": [
+      "Indiába",
+      "Amerikába",
+      "Ausztráliába",
+      "Grönlandra"
+     ],
+     "answer": 0,
+     "explanation": "Kolumbusz nyugat felől Indiát kereste, de útközben Amerikába érkezett."
+    },
+    {
+     "id": "his_b13_q2",
+     "question": "Egy hajós Európából indul, végig nyugat felé hajózik, és végül keletről érkezik haza. Mit bizonyít az útja?",
+     "options": [
+      "hogy a Föld lapos, mint egy tányér",
+      "hogy Amerika és Ázsia egyetlen sziget",
+      "hogy a Föld körbehajózható gömb",
+      "hogy az óceánnak nincs másik partja"
+     ],
+     "answer": 2,
+     "explanation": "Aki nyugat felé indul, és keletről ér vissza, körbejárta a Földet, ez a gömb alakot bizonyítja."
+    }
+   ]
+  },
+  {
+   "id": "his_b14",
+   "pack": 0,
+   "title": "Eger ostroma",
+   "summary": "1552-ben Dobó István vezetésével Eger kis létszámú védőserege megvédte a várat a sokszoros túlerőben lévő török sereggel szemben.",
+   "everyday": "Ha jártál már az egri várban, láthattad a vastag falakat és a bástyákat, ahonnan az egész város belátható. Itt történt a magyar történelem egyik leghíresebb hőstette.",
+   "explanation": "1541-ben a törökök elfoglalták Budát, és a következő években sok magyar vár elesett. 1552 őszén hatalmas török sereg vette ostrom alá Eger várát. A védők körülbelül kétezren voltak, katonák és a környékről bemenekült lakosok, a török sereg ennek sokszorosa volt. Dobó István várkapitány vezetésével több mint egy hónapig kitartottak, visszaverték a rohamokat, és a török sereg végül elvonult. Az asszonyok is segítettek: köveket hordtak, és forró vízzel, szurokkal védekeztek a falakon. Gárdonyi Géza Egri csillagok című regénye erről az ostromról szól.",
+   "example": "Hogyan lehetett ekkora túlerővel szemben kitartani? Gondoljuk végig: a védők erős falak mögül harcoltak, előre felhalmoztak élelmet és lőport, és ötletes fegyvereket is használtak, például Bornemissza Gergely tűzkerekeit, amelyeket a regényből is ismerhetsz. A legfontosabb mégis az volt, hogy mindenki összefogott, és senki sem adta fel.",
+   "didYouKnow": "Gárdonyi Géza sírja az egri várban van. Sírkövén ez a rövid felirat áll: Csak a teste.",
+   "takeaways": [
+    "1552: Eger sikeres védelme a török ellen.",
+    "Dobó István várkapitány vezette a védőket.",
+    "Gárdonyi Géza regénye: Egri csillagok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b14_q1",
+     "question": "Ki vezette Eger várának védőit 1552-ben?",
+     "options": [
+      "Hunyadi János",
+      "Zrínyi Miklós",
+      "Dobó István",
+      "Szilágyi Mihály"
+     ],
+     "answer": 2,
+     "explanation": "Eger védelmét 1552-ben Dobó István várkapitány irányította."
+    },
+    {
+     "id": "his_b14_q2",
+     "question": "Egy osztálytársad azt mondja, hogy Eger azért maradt meg, mert ott több katona volt, mint a török seregben. Mit válaszolsz neki?",
+     "options": [
+      "Igen, a magyarok kétszer annyian voltak.",
+      "Igen, a törökök harc nélkül hazamentek.",
+      "Nem, a védők sokszoros túlerővel szemben győztek.",
+      "Nem, a várat végül a törökök elfoglalták."
+     ],
+     "answer": 2,
+     "explanation": "Eger körülbelül kétezer védője a sokszoros török túlerővel szemben tartotta meg a várat."
+    }
+   ]
+  },
+  {
+   "id": "his_b15",
+   "pack": 0,
+   "title": "II. Rákóczi Ferenc szabadságharca",
+   "summary": "II. Rákóczi Ferenc 1703 és 1711 között szabadságharcot vezetett a Habsburg uralom ellen.",
+   "everyday": "Ha egy ünnepségen meghallod a pattogó, lelkesítő Rákóczi-indulót, talán neked is kedved támad menetelni. Ez a dallam egy fejedelem és katonái emlékét őrzi.",
+   "explanation": "A török kiűzése után Magyarország a Habsburg uralkodók hatalma alá került, akik súlyos adókat vetettek ki, és nem tartották tiszteletben az ország jogait. 1703-ban a Tisza menti szegény parasztok fellázadtak, és II. Rákóczi Ferencet kérték fel vezetőjüknek, aki a felkelés élére állt. Katonáit kurucoknak, a császár híveit labancoknak nevezték. Rákóczi zászlaján ez a latin jelmondat állt: Istennel a hazáért és a szabadságért. A szabadságharc 1711-ben a szatmári békével ért véget; Rákóczi nem fogadta el, és száműzetésbe ment, élete végén a törökországi Rodostóban élt.",
+   "example": "Számoljunk! A szabadságharc 1703-tól 1711-ig, vagyis 1711 − 1703 = 8 évig tartott. Rákóczi 1735-ben halt meg idegenben, így 1735 − 1711 = 24 évet töltött száműzetésben, és soha többé nem láthatta a hazáját.",
+   "didYouKnow": "Rákóczi hűséges kísérője, Mikes Kelemen Rodostóból leveleket írt egy képzelt nagynénjének; ezek a Törökországi levelek, a magyar irodalom fontos művei. Rákóczi hamvait 1906-ban hazahozták, ma Kassán nyugszik.",
+   "takeaways": [
+    "1703–1711: II. Rákóczi Ferenc szabadságharca.",
+    "Kurucok és labancok harcoltak egymással.",
+    "Rákóczi Rodostóban halt meg, száműzetésben."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_b15_q1",
+     "question": "Hogyan nevezték II. Rákóczi Ferenc katonáit?",
+     "options": [
+      "kurucok",
+      "labancok",
+      "janicsárok",
+      "légiósok"
+     ],
+     "answer": 0,
+     "explanation": "Rákóczi katonái a kurucok voltak, a császár hívei a labancok."
+    },
+    {
+     "id": "his_b15_q2",
+     "question": "Egy törökországi utazáson a Márvány-tenger partján fekvő városba érsz, amelynek régi magyar neve Rodostó. Miért fontos ez a hely a magyar történelemben?",
+     "options": [
+      "itt koronázták királlyá Szent Istvánt",
+      "itt győzte le Hunyadi János a törököket",
+      "itt nyomtatták ki a 12 pontot",
+      "itt élt száműzetésben II. Rákóczi Ferenc"
+     ],
+     "answer": 3,
+     "explanation": "Rákóczi a szabadságharc után száműzetésbe ment, és élete végéig Rodostóban élt."
+    }
+   ]
+  },
+  {
+   "id": "his_b16",
+   "pack": 0,
+   "title": "Hogyan jártak régen iskolába?",
+   "summary": "Magyarországon 1868-ban Eötvös József törvénye tette kötelezővé az iskolába járást a 6–12 éves gyerekek számára.",
+   "everyday": "Reggelente táskával, füzetekkel és tolltartóval indulsz iskolába. Régen sok gyerek ehelyett otthon segített a földeken vagy az állatok körül, és csak télen, vagy egyáltalán nem ült iskolapadba.",
+   "explanation": "1777-ben Mária Terézia királynő kiadta a Ratio Educationis nevű rendeletet, amely egységes rendbe szedte az ország iskoláit a falusi elemi iskoláktól az egyetemig. Iskolába járni azonban még nem volt mindenkinek kötelező. Ezt az 1868-as népiskolai törvény hozta el, amelyet Eötvös József vallás- és közoktatásügyi miniszter terjesztett elő: minden 6–12 éves gyereknek iskolába kellett járnia. A falusi iskolákban gyakran egyetlen teremben tanult együtt több évfolyam, egy tanítóval. Papír helyett palatáblára írtak palavesszővel, és az írást szivaccsal vagy ronggyal le lehetett törölni.",
+   "example": "Hasonlítsuk össze! Eötvös törvénye szerint 6 éves kortól 12 éves korig, vagyis 12 − 6 = 6 évig kellett iskolába járni. Ma Magyarországon 16 éves korig tart a tankötelezettség, ez 6 éves kortól számolva 10 év. Ma tehát majdnem kétszer annyi ideig tanul minden gyerek.",
+   "didYouKnow": "Eötvös József fia, Eötvös Loránd világhírű fizikus lett; róla nevezték el a budapesti Eötvös Loránd Tudományegyetemet.",
+   "takeaways": [
+    "1777: Mária Terézia rendelete, a Ratio Educationis.",
+    "1868: Eötvös József törvénye, kötelező iskola 6–12 éveseknek.",
+    "Régen palatáblára írtak palavesszővel."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b16_q1",
+     "question": "Ki terjesztette elő az 1868-as törvényt, amely kötelezővé tette az iskolába járást?",
+     "options": [
+      "Eötvös József",
+      "Mária Terézia",
+      "Széchenyi István",
+      "Kossuth Lajos"
+     ],
+     "answer": 0,
+     "explanation": "Az 1868-as népiskolai törvényt Eötvös József miniszter terjesztette elő."
+    },
+    {
+     "id": "his_b16_q2",
+     "question": "Egy 19. századi diák elrontott egy szorzást a palatábláján. Mit tesz?",
+     "options": [
+      "kitépi a lapot a füzetéből",
+      "kiradírozza a ceruzás írást",
+      "kidobja a táblát, és újat kér",
+      "letörli, és újraírja ugyanarra a táblára"
+     ],
+     "answer": 3,
+     "explanation": "A palatábláról az írás letörölhető volt, ezért ugyanazt a táblát újra meg újra használták."
+    }
+   ]
+  },
+  {
+   "id": "his_b17",
+   "pack": 0,
+   "title": "Az ipari forradalom",
+   "summary": "A 18–19. században a gépek és a gyárak teljesen megváltoztatták a munkát és az emberek életét.",
+   "everyday": "Gondolj a pólódra: valahol egy gyárban gépek fonták a fonalát, szőtték az anyagát, és varrták össze. Régen mindezt kézzel csinálták otthon, és egy ruha elkészítése sok napig tartott.",
+   "explanation": "Az ipari forradalom a 18. század második felében Angliában kezdődött. Feltalálták a fonógépeket és a gépi szövőszéket, amelyek sokkal gyorsabban dolgoztak, mint az emberi kéz. A gépeket először vízikerék, majd gőzgép hajtotta, és nagy épületekbe, gyárakba helyezték őket. A munkások falvakból költöztek a gyárak közelébe, ezért a városok gyorsan nőttek, de sokan zsúfoltan, rossz körülmények között éltek. A gyárakban és a bányákban gyerekek is dolgoztak napi sok órát; később törvények korlátozták, majd tiltották a gyermekmunkát. Megépültek a vasutak is, amelyek gyorsan szállították a szenet, az árut és az utasokat.",
+   "example": "Mennyit számított egy gép? Az egyik korai fonógépen egy ember egyszerre 8 orsót hajtott, vagyis 8 szálat font, a régi rokkán csak egyet. Egy ilyen gép tehát 8 kézi fonó munkáját végezte el, a későbbi gépek pedig már több száz orsóval dolgoztak.",
+   "didYouKnow": "Angliában 1833-ban törvény tiltotta meg, hogy a textilgyárakban 9 évesnél fiatalabb gyerekek dolgozzanak. Ma Magyarországon a gyermekmunka tilos, a gyerekek dolga a tanulás.",
+   "takeaways": [
+    "Az ipari forradalom Angliában kezdődött a 18. században.",
+    "Gépek, gyárak, gőzgép és vasút.",
+    "A városok gyorsan nőttek; a gyermekmunkát később betiltották."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b17_q1",
+     "question": "Melyik országban kezdődött az ipari forradalom?",
+     "options": [
+      "Angliában",
+      "Franciaországban",
+      "Oroszországban",
+      "Spanyolországban"
+     ],
+     "answer": 0,
+     "explanation": "Az ipari forradalom a 18. század második felében Angliában indult el."
+    },
+    {
+     "id": "his_b17_q2",
+     "question": "Egy 1820-as angol faluban a kézi szövők elveszítik a munkájukat, mert a gyári gépek olcsóbban dolgoznak. Hová költöznek sokan közülük?",
+     "options": [
+      "a hegyekbe, vadászni és gyűjtögetni",
+      "egy távoli szigetre, halászni",
+      "a városokba, gyári munkát keresni",
+      "a várakba, lovagnak állni"
+     ],
+     "answer": 2,
+     "explanation": "A gyárak a városokban voltak, ezért a falusiak tömegesen költöztek oda munkát keresni."
+    }
+   ]
+  },
+  {
+   "id": "his_b18",
+   "pack": 0,
+   "title": "1848. március 15.",
+   "summary": "1848. március 15-én a pesti fiatalok vértelen forradalommal kivívták a sajtószabadságot.",
+   "everyday": "Március 15-én kokárdát tűzöl a ruhádra, és az iskolai ünnepségen talán te is elszavalod a Nemzeti dalt. Az egész egy pesti kávéházban kezdődött, ahol fiatal írók, költők és egyetemisták gyűltek össze.",
+   "explanation": "1848. március 15-én reggel a márciusi ifjak, köztük Petőfi Sándor, Jókai Mór és Vasvári Pál, a Pilvax kávéházban gyűltek össze. Innen indultak el Pest utcáin, és egyre többen csatlakoztak hozzájuk. Követeléseiket 12 pontban foglalták össze Mit kíván a magyar nemzet címmel; az első pont a sajtó szabadsága és a cenzúra eltörlése volt. A Landerer-nyomdában engedély és cenzúra nélkül kinyomtatták a 12 pontot és Petőfi Nemzeti dalát: így vált valóra a sajtószabadság. Délután a Nemzeti Múzeum előtt nagy gyűlést tartottak, este pedig kiszabadították börtönéből Táncsics Mihályt, akit az írásai miatt zártak be. Az emberek piros-fehér-zöld kokárdát tűztek a ruhájukra.",
+   "example": "Kövessük végig a napot! Reggel a Pilvax kávéházban Petőfi elszavalta a Nemzeti dalt, és felolvasták a 12 pontot. Utána a fiatalok az egyetemre, majd a Landerer-nyomdához vonultak, ahol kinyomtatták a szövegeket. Délután a Nemzeti Múzeumnál gyűltek össze, este pedig Budára vonultak, és kiszabadították Táncsicsot.",
+   "didYouKnow": "Petőfi Sándor ekkor 25 éves volt, Jókai Mór pedig 23: a márciusi ifjak valóban fiatalok voltak, sokan közülük egyetemisták.",
+   "takeaways": [
+    "1848. március 15.: a pesti forradalom napja.",
+    "A 12 pont első követelése a sajtószabadság volt.",
+    "A Landerer-nyomdában cenzúra nélkül nyomtatták a Nemzeti dalt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b18_q1",
+     "question": "Mi volt a 12 pont első követelése?",
+     "options": [
+      "a nemzeti bank azonnali megnyitása",
+      "egy új királyi palota felépítése",
+      "a vasúthálózat gyors kiépítése",
+      "a sajtó szabadsága, a cenzúra eltörlése"
+     ],
+     "answer": 3,
+     "explanation": "A 12 pont első pontja így szólt: Kívánjuk a sajtó szabadságát, a cenzúra eltörlését."
+    },
+    {
+     "id": "his_b18_q2",
+     "question": "Egy újság szerkesztője bármit kinyomtathat, és nem kell előre engedélyt kérnie a hatóságoktól. Milyen jogot élvez?",
+     "options": [
+      "sajtószabadságot",
+      "cenzúrát",
+      "királyi kiváltságot",
+      "nyomdai tilalmat"
+     ],
+     "answer": 0,
+     "explanation": "Sajtószabadság az, amikor előzetes engedély és cenzúra nélkül lehet szöveget kinyomtatni."
+    }
+   ]
+  },
+  {
+   "id": "his_b19",
+   "pack": 0,
+   "title": "A kiegyezés és a millennium",
+   "summary": "1867-ben a kiegyezéssel létrejött az Osztrák–Magyar Monarchia, 1896-ban pedig az ország nagy ünnepségekkel köszöntötte a honfoglalás ezredik évfordulóját.",
+   "everyday": "Ha Budapesten a kisföldalattival a Hősök terére utazol, és a Városligetben megnézed a mesebeli Vajdahunyad várát, mindhárom ugyanahhoz a nagy ünnephez kötődik: a millenniumhoz.",
+   "explanation": "Az 1848–49-es szabadságharc leverése után az ország az osztrák császár szigorú uralma alá került. 1867-ben, főként Deák Ferenc munkájának köszönhetően, megkötötték a kiegyezést: Ferenc József osztrák császárt magyar királlyá koronázták, és létrejött az Osztrák–Magyar Monarchia. A két országnak közös volt az uralkodója, a hadserege és a külügye, de a többi ügyükről külön döntöttek. Ezután gyors fejlődés kezdődött: vasutak, gyárak és hidak épültek, 1873-ban pedig Pest, Buda és Óbuda egyesítésével létrejött Budapest. 1896-ban ünnepelték a millenniumot, a honfoglalás ezeréves évfordulóját. Ekkor nyílt meg az európai kontinens első földalatti vasútja, ekkor kezdték építeni a Hősök terén a Millenniumi emlékművet, és ekkor épült fel a Városligetben a Vajdahunyad vára.",
+   "example": "Miért éppen 1896? A honfoglalás pontos évét nem ismerjük, a hagyomány 895 körülre teszi. Az ünnepségek előkészítése sok időt vett igénybe, ezért a honfoglalás hivatalos évének végül 896-ot fogadták el: 896 + 1000 = 1896.",
+   "didYouKnow": "A Vajdahunyad vára eredetileg ideiglenes épület volt fából és kartonból a millenniumi kiállításra. Annyira megszerették, hogy később kőből újraépítették; különböző korok híres magyarországi épületeit idézi.",
+   "takeaways": [
+    "1867: kiegyezés, Osztrák–Magyar Monarchia, Ferenc József.",
+    "1896: millennium, a honfoglalás ezredik évfordulója.",
+    "Millenniumi emlékmű, földalatti, Vajdahunyad vára."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b19_q1",
+     "question": "Ki uralkodott a kiegyezés után létrejött Osztrák–Magyar Monarchiában?",
+     "options": [
+      "Mária Terézia",
+      "Mátyás király",
+      "IV. Béla",
+      "Ferenc József"
+     ],
+     "answer": 3,
+     "explanation": "1867-ben Ferenc József osztrák császárt magyar királlyá koronázták, ő uralkodott a Monarchiában."
+    },
+    {
+     "id": "his_b19_q2",
+     "question": "Egy budapesti épület homlokzatán az 1896-os évszámot látod. Melyik nagy ünnep évében épült?",
+     "options": [
+      "a kiegyezés, az osztrák–magyar megegyezés",
+      "a koronázás, Szent István királlyá avatása",
+      "a millennium, a honfoglalás ezeréves ünnepe",
+      "a forradalom, a pesti fiatalok felkelése"
+     ],
+     "answer": 2,
+     "explanation": "1896-ban ünnepelték a millenniumot, a honfoglalás ezredik évfordulóját."
+    }
+   ]
+  },
+  {
+   "id": "his_b20",
+   "pack": 0,
+   "title": "A 20. század: háborúk és béke",
+   "summary": "A 20. század két világháborút és sok nehézséget hozott, de a végére Magyarország szabad, demokratikus ország lett, és később csatlakozott az Európai Unióhoz.",
+   "everyday": "Talán a nagyszüleid vagy a dédszüleid is meséltek arról, milyen nehéz idők voltak a fiatalkorukban. A 20. század az ő életük története, ezért sok családban ma is élnek az emlékei.",
+   "explanation": "Az első világháború 1914 és 1918 között, a második 1939 és 1945 között zajlott, és mindkettő rengeteg szenvedést hozott. Az első világháború után, 1920-ban kötötték meg a trianoni békeszerződést: Magyarország elveszítette területének körülbelül kétharmadát, ezért azóta sok magyar él a mai határainkon túl. A második világháborúban sok ártatlan embert üldöztek a származása miatt, köztük nagyon sok zsidó magyart, és Budapest is súlyos károkat szenvedett. A háború után az ország a Szovjetunió befolyása alá került, és nem lehetett szabadon választani; 1956-ban forradalom tört ki a szabadságért, de leverték. 1989–1990-ben békés rendszerváltás következett, szabad választásokat tartottak, 2004-ben pedig Magyarország az Európai Unió tagja lett.",
+   "example": "Számoljuk ki! Az első világháború vége és a második kezdete között 1939 − 1918 = 21 év telt el, így aki gyerekként élte át az elsőt, felnőttként a másodikat is átélte. Az Európai Unió tagországai között viszont megalakulása óta nem volt háború, mert az egykori ellenségek ma együttműködnek, és vitáikat tárgyalással rendezik.",
+   "didYouKnow": "Az Európai Unió 2012-ben Nobel-békedíjat kapott, mert hozzájárult ahhoz, hogy az egykor egymással háborúzó európai országok békében éljenek együtt.",
+   "takeaways": [
+    "Két világháború: 1914–1918 és 1939–1945.",
+    "1920: trianoni békeszerződés; 1956: forradalom.",
+    "1989–1990: rendszerváltás; 2004: uniós tagság.",
+    "A béke közös kincsünk, amelyre vigyázni kell."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_b20_q1",
+     "question": "Melyik évben lett Magyarország az Európai Unió tagja?",
+     "options": [
+      "1990-ben",
+      "1956-ban",
+      "2004-ben",
+      "2012-ben"
+     ],
+     "answer": 2,
+     "explanation": "Magyarország 2004. május 1-jén lett az Európai Unió tagja."
+    },
+    {
+     "id": "his_b20_q2",
+     "question": "Egy erdélyi táborban magyarul beszélő gyerekekkel barátkozol, pedig Romániában vagytok. Melyik esemény után került ez a vidék egy másik országhoz?",
+     "options": [
+      "az 1867-es kiegyezés után",
+      "az 1456-os nándorfehérvári diadal után",
+      "az 1920-as trianoni békeszerződés után",
+      "az 1989-es rendszerváltás után"
+     ],
+     "answer": 2,
+     "explanation": "Az 1920-as trianoni békeszerződés után sok, magyarok által is lakott terület más országhoz került."
+    }
+   ]
+  },
+  {
+   "id": "his_r01",
+   "pack": 1,
+   "title": "A régészek munkája",
+   "summary": "A régészek a földbe temetett tárgyakból, épületmaradványokból és csontokból fejtik meg, hogyan éltek az emberek a régmúltban.",
+   "everyday": "Ha a kertben ásás közben egy régi pénzérmét vagy cseréptöredéket találsz, máris egy kicsit régész vagy. A régészek azonban nemcsak a tárgyat nézik, hanem azt is, hol és milyen mélyen feküdt.",
+   "explanation": "Az ásatáson a régészek rétegről rétegre, lassan haladnak lefelé, és mindent lefényképeznek, lerajzolnak, feljegyeznek. A föld rétegei olyanok, mint egy könyv lapjai: általában a mélyebben fekvő réteg a régebbi, a felszínhez közelebbi a fiatalabb. Kis lapáttal, ecsettel, szitával dolgoznak, hogy semmi ne sérüljön meg, és semmi ne vesszen el. Egy tárgy helye legalább olyan fontos, mint maga a tárgy, ezért a leleteket nem szabad engedély nélkül kiásni és elvinni. A leletek korát sokszor természettudományos vizsgálatokkal is meghatározzák.",
+   "example": "Gondoljuk végig! Egy ásatáson felül egy 19. századi pipát, alatta egy középkori cserépedényt, legalul egy római érmét találnak. Mivel a mélyebb réteg általában régebbi, a sorrend alulról felfelé: római kor, középkor, 19. század. A rétegek így egy időrendi létrát rajzolnak ki.",
+   "didYouKnow": "A régészek a régi szemétgödröket is kincsesbányának tartják: az ételmaradékokból és a törött edényekből kiderül, mit ettek és hogyan éltek az emberek.",
+   "takeaways": [
+    "A mélyebb réteg általában régebbi.",
+    "A lelet helye is fontos információ.",
+    "Leletet csak engedéllyel szabad kiásni."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r01_q1",
+     "question": "Egy ásatáson általában melyik réteg a legrégebbi?",
+     "options": [
+      "a legfelső",
+      "a legvastagabb",
+      "a legmélyebben fekvő",
+      "a legszínesebb"
+     ],
+     "answer": 2,
+     "explanation": "A rétegek egymásra rakódnak, ezért általában a legmélyebb a legrégebbi."
+    },
+    {
+     "id": "his_r01_q2",
+     "question": "Kirándulás közben egy szántóföldön régi cserépdarabokat találsz. Mi a helyes teendő?",
+     "options": [
+      "hazaviszed, és eladod az egészet a piacon",
+      "otthagyod, megjegyzed a helyet, és szólsz a múzeumnak",
+      "tovább ásol egyedül, hogy még többet találj",
+      "eldobod, mert úgyis csak értéktelen szemét"
+     ],
+     "answer": 1,
+     "explanation": "A lelet helye is fontos információ, ezért a szakembereknek, például a helyi múzeumnak kell szólni."
+    }
+   ]
+  },
+  {
+   "id": "his_r02",
+   "pack": 1,
+   "title": "A naptár története",
+   "summary": "A ma használt naptárunk Julius Caesar naptárából született, és 1582-ben XIII. Gergely pápa javította ki, ezért Gergely-naptárnak hívjuk.",
+   "everyday": "A naptár minden nap egy dátumot mutat, és ugyanazt a dátumot használják Budapesten, Párizsban vagy Tokióban is. Ez azonban nem volt mindig így: régen az országok különböző naptárakat használtak, és a dátumaik napokkal eltértek egymástól.",
+   "explanation": "A Föld körülbelül 365 és egynegyed nap alatt kerüli meg a Napot. Julius Caesar idején, Kr. e. 45-től a rómaiak olyan naptárt használtak, amelyben minden negyedik év szökőév volt; ezt Julián-naptárnak nevezzük. Ennek az éve azonban néhány perccel hosszabb volt a valódinál, így a naptár évszázadok alatt elcsúszott, és a tavasz kezdete egyre korábbi dátumra esett. 1582-ben XIII. Gergely pápa kijavította: 10 napot kihagytak, és módosították a szökőévek szabályát. A katolikus országok hamar átvették, Magyarországon 1587-ben vezették be, más országok csak jóval később. Ezért a történészeknek a régi iratok olvasásakor figyelniük kell arra, melyik naptár szerint keltezték őket.",
+   "example": "Miért éppen 10 napot hagytak ki? A Julián-naptár körülbelül 128 évenként csúszott el egy napot. A pápa a 325-ös niceai zsinat idejéhez akarta visszaigazítani a naptárt. 1582 − 325 = 1257 év telt el, és 1257 : 128 ≈ 10, vagyis éppen nagyjából 10 napnyi csúszás gyűlt össze.",
+   "didYouKnow": "Oroszország csak 1918-ban tért át az új naptárra, ezért az ott 1917 októberében kitört forradalom évfordulója az új naptár szerint novemberre esett.",
+   "takeaways": [
+    "Julián-naptár: Julius Caesar idejétől, Kr. e. 45-től.",
+    "1582: Gergely-naptár, 10 nap kimaradt.",
+    "Az országok különböző időpontban tértek át."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r02_q1",
+     "question": "Melyik pápáról kapta a nevét a ma használt naptár?",
+     "options": [
+      "II. Orbánról",
+      "XIII. Gergelyről",
+      "XI. Incéről",
+      "II. Szilveszterről"
+     ],
+     "answer": 1,
+     "explanation": "A naptárt 1582-ben XIII. Gergely pápa javíttatta ki, ezért nevezzük Gergely-naptárnak."
+    },
+    {
+     "id": "his_r02_q2",
+     "question": "Nagy-Britanniában 1752-ben tértek át az új naptárra, és szeptember 2. után rögtön 14. következett. Mi a gond egy 1752. szeptember 5-i angol levéllel?",
+     "options": [
+      "hogy 1752-ben még nem volt szeptember hónap",
+      "hogy akkoriban még nem írtak leveleket",
+      "hogy Angliában akkor nem használtak évszámokat",
+      "hogy Angliában ez a nap a naptárváltáskor kimaradt"
+     ],
+     "answer": 3,
+     "explanation": "A naptárváltáskor Angliában szeptember 3. és 13. között egyetlen nap sem létezett, így szeptember 5. sem."
+    }
+   ]
+  },
+  {
+   "id": "his_r03",
+   "pack": 1,
+   "title": "A bronzkor és a vaskor",
+   "summary": "A kőkor után az emberek megtanultak fémet olvasztani: először a rézből és ónból készült bronzot, később a keményebb és olcsóbb vasat használták.",
+   "everyday": "Ha egy múzeumban zöldes színű, régi kardot vagy karperecet látsz, az valószínűleg bronzból készült. Az ilyen tárgyak több ezer évesek, és egy nagy találmányról mesélnek: a fémművességről.",
+   "explanation": "Az emberek először a puha fémekkel, a rézzel és az arannyal ismerkedtek meg. Később rájöttek, hogy ha a rezet kevés ónnal együtt olvasztják, sokkal keményebb fémet kapnak: ez a bronz. A Kárpát-medencében a bronzkor nagyjából Kr. e. 2500-tól Kr. e. 800-ig tartott, ekkor bronzból fegyvereket, szerszámokat, ékszereket öntöttek. A vasat nehezebb előállítani, mert magasabb hőmérséklet kell hozzá, de a vasérc sok helyen megtalálható, ezért a vas olcsóbb és elterjedtebb lett. A vaskorban a vasból készült ekék, sarlók és fegyverek megváltoztatták a földművelést és a hadviselést.",
+   "example": "Miért volt fontos az ón? A bronz nagyjából kilenc rész rézből és egy rész ónból áll. Ha egy kovács 10 kilogramm bronzot akart önteni, körülbelül 9 kilogramm rezet és 1 kilogramm ónt kellett összeolvasztania. Mivel ón csak kevés helyen volt, messzi vidékekről kellett beszerezni, és ez élénk kereskedelmet indított el.",
+   "didYouKnow": "Az újonnan öntött bronz aranyosan csillog; a régi bronztárgyak zöld színét a levegő és a nedvesség hatására kialakult réteg, a patina adja.",
+   "takeaways": [
+    "Bronz: réz és ón keveréke.",
+    "A vas olcsóbb, mert a vasérc gyakoribb.",
+    "A vaseszközök átalakították a földművelést."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r03_q1",
+     "question": "Milyen fémek keverékéből készül a bronz?",
+     "options": [
+      "vasból és aranyból",
+      "ezüstből és ólomból",
+      "rézből és ónból",
+      "alumíniumból és vasból"
+     ],
+     "answer": 2,
+     "explanation": "A bronz réz és kevés ón összeolvasztásával készül."
+    },
+    {
+     "id": "his_r03_q2",
+     "question": "Egy ókori falu kovácsának kevés a pénze, de a környéken sok vasérc található. Milyen eszközöket fog készíteni?",
+     "options": [
+      "vasból készült ekéket és sarlókat",
+      "aranyból készült ekéket és sarlókat",
+      "drága, messziről hozott bronzból készült eszközöket",
+      "ezüstből készült szerszámokat"
+     ],
+     "answer": 0,
+     "explanation": "A vasérc helyben megtalálható és olcsó, ezért vasból érdemes eszközöket készítenie."
+    }
+   ]
+  },
+  {
+   "id": "his_r04",
+   "pack": 1,
+   "title": "A föníciaiak és az ábécé",
+   "summary": "A tengerjáró föníciai kereskedők egyszerű betűírást alkottak, amelyből a görög, majd a latin ábécé, vagyis a mi betűink is származnak.",
+   "everyday": "Ha leírod a nevedet, betűket használsz, amelyek mindegyike egy hangot jelöl. Ez természetesnek tűnik, pedig valakinek egyszer ki kellett találnia, hogy kevés jellel minden szót le lehet írni.",
+   "explanation": "A föníciaiak a Földközi-tenger keleti partján, a mai Libanon területén éltek, és kiváló hajósok, kereskedők voltak. Városaik, például Türosz és Szidón, messzi vidékekkel kereskedtek, és Észak-Afrikában megalapították Karthágót. Körülbelül 3000 évvel ezelőtt olyan írást használtak, amelyben nagyjából 22 jel volt, és mindegyik egy mássalhangzót jelölt. Ezt sokkal könnyebb volt megtanulni, mint a több száz jelből álló ékírást vagy a hieroglifákat. A görögök átvették, és magánhangzókat is hozzáadtak; a görög ábécéből született később a latin ábécé, amellyel ma mi is írunk.",
+   "example": "Honnan ered az ábécé szó? A görög ábécé első két betűje az alfa és a béta, ebből lett az alfabétum szó. A mi ábécé szavunk pedig az első betűink kiejtéséből, az a, bé, cé hangsorból született. Mindkettő azt mutatja, hogy a betűsor eleje adja az egész nevét.",
+   "didYouKnow": "A föníciaiak egy tengeri csigából drága bíborfestéket készítettek, és a bíborszínű ruhát az ókorban főként a királyok és a gazdagok viselték.",
+   "takeaways": [
+    "A föníciaiak hajós kereskedők voltak.",
+    "Betűírásuk nagyjából 22 jelből állt.",
+    "A görögök magánhangzókat adtak hozzá."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r04_q1",
+     "question": "Mi volt a különleges a föníciai írásban?",
+     "options": [
+      "több ezer képjelből állt",
+      "csak számokat lehetett vele leírni",
+      "kevés jelből állt, és egy-egy jel egy hangot jelölt",
+      "agyagtáblára, ék alakú jelekkel írták"
+     ],
+     "answer": 2,
+     "explanation": "A föníciai írás körülbelül 22 jelből állt, mindegyik egy mássalhangzót jelölt, ezért könnyű volt megtanulni."
+    },
+    {
+     "id": "his_r04_q2",
+     "question": "Egy ókori kereskedőnek gyorsan kell feljegyeznie, mit adott el. Miért jobb neki a föníciai betűírás, mint a hieroglifák?",
+     "options": [
+      "mert kevés jelet kell megtanulni, és gyorsan lehet írni",
+      "mert csak papírra lehet írni",
+      "mert a hieroglifákat tilos volt használni",
+      "mert a betűírással nem lehet hibázni"
+     ],
+     "answer": 0,
+     "explanation": "Néhány tucat betűt sokkal könnyebb megtanulni és gyorsabban lehet használni, mint több száz képjelet."
+    }
+   ]
+  },
+  {
+   "id": "his_r05",
+   "pack": 1,
+   "title": "A görög istenek",
+   "summary": "Az ókori görögök sok istenben hittek, akik a mítoszok szerint az Olümposz hegyén laktak, és Zeusz volt a királyuk.",
+   "everyday": "Talán hallottál már Héraklészről, a hős Odüsszeuszról vagy a szárnyas lóról, Pégaszoszról. Ezek a történetek a görög mitológiából, vagyis a görögök isteneiről és hőseiről szóló mondákból származnak.",
+   "explanation": "A görögök úgy hitték, hogy az istenek Görögország legmagasabb hegyén, az Olümposzon élnek, és az emberekhez hasonlóan szeretnek, haragszanak, vitatkoznak. Zeusz volt a főisten, az ég és a villám ura, felesége Héra. Poszeidón a tenger istene volt, háromágú szigonnyal ábrázolták, Athéné pedig a bölcsesség istennője, róla nevezték el Athént. Apollón a fény és a zene istene, Hermész az istenek szárnyas sarujú hírnöke. A mítoszok a természet jelenségeit is magyarázták: a görögök szerint a villámokat Zeusz, a tengeri viharokat Poszeidón küldte.",
+   "example": "A mítoszok ma is körülvesznek minket. Ha valaki pánikba esik, Pán isten nevét mondja ki: a görögök szerint Pán hirtelen rémületet tudott kelteni. Az Achilles-ín pedig Akhilleusz hősről kapta a nevét, akit a monda szerint csak a sarkán lehetett megsebezni.",
+   "didYouKnow": "A rómaiak átvették a görög isteneket, de más nevet adtak nekik: Zeusz náluk Jupiter, Poszeidón pedig Neptunusz lett, és ezekről a római nevekről nevezték el később a bolygókat.",
+   "takeaways": [
+    "Az istenek az Olümposzon laktak.",
+    "Zeusz a főisten, Poszeidón a tenger ura.",
+    "A mítoszok a természetet is magyarázták."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r05_q1",
+     "question": "Ki volt a görög mitológiában a tenger istene?",
+     "options": [
+      "Zeusz",
+      "Poszeidón",
+      "Athéné",
+      "Hermész"
+     ],
+     "answer": 1,
+     "explanation": "A tenger istene Poszeidón volt, háromágú szigonnyal ábrázolták."
+    },
+    {
+     "id": "his_r05_q2",
+     "question": "Egy ókori görög faluban hatalmas villámlás és mennydörgés van. Melyik istenre gondolnak a falusiak?",
+     "options": [
+      "Poszeidónra, a tenger urára",
+      "Athénére, a bölcsesség istennőjére",
+      "Zeuszra, az ég és a villám urára",
+      "Hermészre, az istenek hírnökére"
+     ],
+     "answer": 2,
+     "explanation": "Zeusz volt az ég és a villám ura, a görögök a villámokat neki tulajdonították."
+    }
+   ]
+  },
+  {
+   "id": "his_r06",
+   "pack": 2,
+   "title": "Nagy Sándor",
+   "summary": "Nagy Sándor makedón király alig több mint tíz év alatt hatalmas birodalmat hódított meg Görögországtól Egyiptomon át egészen Indiáig.",
+   "everyday": "Képzeld el, hogy húszévesen király leszel, és harmincéves korodra a fél ismert világ a tiéd. Ez történt Nagy Sándorral, az ókor egyik leghíresebb hadvezérével.",
+   "explanation": "Nagy Sándor Kr. e. 356-ban született Makedóniában, a görög világ északi részén. Tanítója a híres görög tudós, Arisztotelész volt. Húszévesen lett király, és hamarosan legyőzte a hatalmas Perzsa Birodalmat. Seregével eljutott Egyiptomba, ahol megalapította Alexandria városát, majd egészen Indiáig vonult. Hódításai nyomán a görög nyelv és kultúra messzire elterjedt. Kr. e. 323-ban, mindössze 32 évesen halt meg Babilonban, és birodalma halála után szétesett.",
+   "example": "Számoljunk! Nagy Sándor Kr. e. 336-ban lett király, és Kr. e. 323-ban halt meg. Időszámításunk előtt az évszámok az idő múlásával csökkennek, ezért a különbség 336 − 323 = 13 év. Ennyi idő alatt hozta létre óriási birodalmát.",
+   "didYouKnow": "A monda szerint Nagy Sándor lova, Bukephalosz senkit nem tűrt meg a hátán, amíg a fiatal Sándor észre nem vette, hogy a ló a saját árnyékától fél, és szembe nem fordította a nappal.",
+   "takeaways": [
+    "Tanítója Arisztotelész volt.",
+    "Birodalma Görögországtól Indiáig ért.",
+    "Egyiptomban alapította Alexandriát."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r06_q1",
+     "question": "Ki volt Nagy Sándor tanítója?",
+     "options": [
+      "Arisztotelész",
+      "Julius Caesar",
+      "Hammurapi",
+      "Kheopsz"
+     ],
+     "answer": 0,
+     "explanation": "A fiatal Sándort a híres görög tudós, Arisztotelész tanította."
+    },
+    {
+     "id": "his_r06_q2",
+     "question": "Egy ókori egyiptomi kikötővárosban sokan görögül beszélnek. Mivel magyarázható ez a legjobban?",
+     "options": [
+      "Nagy Sándor hódításaival",
+      "a vikingek kalandozásaival",
+      "Kolumbusz felfedezéseivel",
+      "a hunok vándorlásával"
+     ],
+     "answer": 0,
+     "explanation": "Nagy Sándor hódításai után a görög nyelv és kultúra Egyiptomban is elterjedt."
+    }
+   ]
+  },
+  {
+   "id": "his_r07",
+   "pack": 2,
+   "title": "A Selyemút",
+   "summary": "A Selyemút kereskedelmi utak hálózata volt, amely Kínát összekötötte a Földközi-tenger vidékével, és rajta selyem, fűszerek és ötletek is vándoroltak.",
+   "everyday": "A szekrényedben talán van egy puha, fényes selyemsál. A selyem ma is értékes anyag, de régen Európában olyan drága volt, hogy csak a leggazdagabbak engedhették meg maguknak.",
+   "explanation": "A selymet a selyemhernyó gubójának fonalából szövik. A kínaiak évszázadokon át titokban tartották, hogyan készül, és szigorúan tilos volt a selyemhernyót kivinni az országból. A selyemért cserébe nyugatról aranyat, ezüstöt, lovakat, üveget vittek Kínába. Az utak sivatagokon és hegyeken át vezettek, a kereskedők tevekaravánokkal utaztak, és útközben karavánszerájokban, vagyis fogadókban pihentek. Az áruk mellett vallások, találmányok, például a papír, és sok tudás is ezeken az utakon terjedt. A velencei Marco Polo a 13. században jutott el Kínába, és könyvet írt az útjáról.",
+   "example": "Miért volt olyan drága egy selyemkendő Rómában? Az áru Kínából indult, és útközben sok kereskedő kezén ment át. Ha mindegyik a saját vételárának a duplájáért adta tovább, és ez ötször ismétlődött, akkor az ár 2 · 2 · 2 · 2 · 2 = 32-szeresére nőtt, mire a kendő Rómába ért.",
+   "didYouKnow": "A Selyemút nevet csak 1877-ben adta egy német földrajztudós, Ferdinand von Richthofen; maguk a kereskedők nem így hívták.",
+   "takeaways": [
+    "A Selyemút Kínát és a Földközi-tengert kötötte össze.",
+    "A selyem készítését a kínaiak titokban tartották.",
+    "Az utakon áruk és ötletek is vándoroltak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r07_q1",
+     "question": "Miből készül a selyem?",
+     "options": [
+      "a selyemhernyó gubójának fonalából",
+      "a gyapotnövény termésének szálaiból",
+      "a juhok lenyírt gyapjából",
+      "a len növény szárának rostjaiból"
+     ],
+     "answer": 0,
+     "explanation": "A selymet a selyemhernyó gubójából kibontott fonalból szövik."
+    },
+    {
+     "id": "his_r07_q2",
+     "question": "Egy kereskedő Kínából nyugatra indul a Selyemúton. Mire van a legnagyobb szüksége a sivatagi szakaszon?",
+     "options": [
+      "vitorlás hajóra és evezősökre",
+      "szánra és erős kutyákra",
+      "tevékre és bőséges vízkészletre",
+      "gyors lovaskocsira és jó útra"
+     ],
+     "answer": 2,
+     "explanation": "A sivatagon tevekaravánokkal keltek át, és sok vizet kellett magukkal vinniük."
+    }
+   ]
+  },
+  {
+   "id": "his_r08",
+   "pack": 2,
+   "title": "Julius Caesar",
+   "summary": "Julius Caesar római hadvezér és államférfi volt, aki meghódította Galliát, és a római köztársaság utolsó éveinek legerősebb embere lett.",
+   "everyday": "Ha júliusban nyaralsz, Julius Caesar nevét is kimondod, amikor a hónapot említed: a július ugyanis róla kapta a nevét. Ki volt ez a római, akire kétezer év után is emlékszünk?",
+   "explanation": "Julius Caesar Kr. e. 100 körül született Rómában. Ügyes hadvezérként meghódította Galliát, a mai Franciaország területét, és erről könyvet is írt. Kr. e. 49-ben seregével átlépte a Rubicon folyót, amit a törvény tiltott, és ezzel polgárháború kezdődött. Győzelme után Róma egyeduralkodója lett, de Kr. e. 44-ben a szenátorok egy csoportja összeesküvést szőtt ellene, és megölték. Halála után fogadott fia, Octavianus lett az első római császár Augustus néven; róla kapta a nevét az augusztus hónap.",
+   "example": "Mit jelent az a mondás, hogy valaki átlépi a Rubicont? Amikor Caesar átkelt a kis folyón, tudta, hogy nincs visszaút: ezzel háborút indított. Ma akkor mondjuk, hogy valaki átlépte a Rubicont, ha olyan döntést hozott, amelyet már nem lehet visszacsinálni. A hagyomány szerint az átkeléskor ezt mondta: A kocka el van vetve.",
+   "didYouKnow": "A hagyomány szerint Caesar egy gyors győzelem után mindössze három szóval jelentette Rómába a hírt: Jöttem, láttam, győztem.",
+   "takeaways": [
+    "Caesar meghódította Galliát.",
+    "Kr. e. 49: átlépte a Rubicont.",
+    "A július hónap róla kapta a nevét."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r08_q1",
+     "question": "Melyik hónap kapta a nevét Julius Caesarról?",
+     "options": [
+      "a január",
+      "a július",
+      "a március",
+      "az augusztus"
+     ],
+     "answer": 1,
+     "explanation": "A július hónap Julius Caesar nevét viseli, az augusztus pedig Augustus császárét."
+    },
+    {
+     "id": "his_r08_q2",
+     "question": "A barátod azt mondja: Átléptem a Rubicont, beadtam a jelentkezésemet. Mit akar ezzel kifejezni?",
+     "options": [
+      "hogy átúszott egy hideg folyón",
+      "hogy eltévedt egy kirándulás közben",
+      "hogy olyan döntést hozott, amelyen már nem lehet változtatni",
+      "hogy még nem döntötte el, mit tegyen"
+     ],
+     "answer": 2,
+     "explanation": "A Rubicon átlépése Caesar átkelése nyomán a visszafordíthatatlan döntés jelképe lett."
+    }
+   ]
+  },
+  {
+   "id": "his_r09",
+   "pack": 2,
+   "title": "Gladiátorok és a Colosseum",
+   "summary": "A római Colosseumban, az ókor legnagyobb amfiteátrumában tízezrek nézték a gladiátorok küzdelmeit és az állatviadalokat.",
+   "everyday": "Ha ültél már egy nagy stadionban egy meccsen, tudod, milyen, amikor a nézők együtt szurkolnak. A rómaiak is jártak ilyen helyre, de ott nem labdajátékot, hanem gladiátorküzdelmeket néztek.",
+   "explanation": "A Colosseumot Rómában Kr. u. 80-ban adták át, és körülbelül 50 000 néző fért el benne. A gladiátorok többnyire rabszolgák vagy hadifoglyok voltak, de akadtak, akik önként jelentkeztek, mert hírnévre vagy pénzre vágytak. Külön iskolákban edzettek, és különféle fegyverekkel, felszereléssel küzdöttek. Mivel a kiképzésük drága volt, a küzdelmek nem mindig értek tragikusan véget, sok gladiátor számos viadalt túlélt. Ma ezeket a játékokat kegyetlennek tartjuk, a Colosseum pedig a római építészet emlékeként a világ egyik leglátogatottabb műemléke.",
+   "example": "Hogyan jutott be ennyi ember gyorsan? A Colosseumnak 80 bejárata volt, és a nézők a jegyükről tudták, melyik bejáraton kell bemenniük. Ha 50 000 néző 80 bejáraton oszlott el, egy-egy bejáratra 50 000 : 80 = 625 ember jutott, így a hatalmas épület gyorsan megtelt.",
+   "didYouKnow": "Forró napokon a nézőket egy hatalmas vászontető, a velárium védte a napsütéstől, amelyet a hagyomány szerint tengerészek feszítettek ki.",
+   "takeaways": [
+    "A Colosseum Kr. u. 80-ban készült el.",
+    "Körülbelül 50 000 néző fért el benne.",
+    "A gladiátorok többnyire rabszolgák voltak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r09_q1",
+     "question": "Kik voltak a gladiátorok többsége?",
+     "options": [
+      "római szenátorok",
+      "rabszolgák és hadifoglyok",
+      "a császár rokonai",
+      "külföldi kereskedők"
+     ],
+     "answer": 1,
+     "explanation": "A gladiátorok többnyire rabszolgák vagy hadifoglyok voltak, de akadtak önkéntesek is."
+    },
+    {
+     "id": "his_r09_q2",
+     "question": "Egy stadionnak 50 bejárata van, és 20 000 néző érkezik. Átlagosan hány néző megy be egy-egy bejáraton?",
+     "options": [
+      "400",
+      "250",
+      "1000",
+      "40"
+     ],
+     "answer": 0,
+     "explanation": "20 000 : 50 = 400 néző jut egy bejáratra."
+    }
+   ]
+  },
+  {
+   "id": "his_r10",
+   "pack": 2,
+   "title": "Attila, a hunok királya",
+   "summary": "A hunok a 4. század végén érkeztek Európába, és legnagyobb királyuk, Attila idején a Kárpát-medence volt birodalmuk központja.",
+   "everyday": "Az Attila név ma is gyakori Magyarországon, talán az iskoládban is van egy Attila. A név egy híres, másfél ezer évvel ezelőtt élt uralkodóra emlékeztet, a hunok királyára.",
+   "explanation": "A hunok lovas nomád nép voltak, akik Ázsia belsejéből érkeztek Európába a 4. század végén. Kiváló lovasok és íjászok voltak, gyors seregeiktől sok nép tartott. Legnagyobb királyuk, Attila 434 körül került a trónra, és birodalmának központja a Kárpát-medencében, a Tisza vidékén volt. Hadjáratokat vezetett a Római Birodalom ellen, 451-ben azonban a mai Franciaország területén vívott nagy csatában megállították. Attila 453-ban váratlanul meghalt, és birodalma hamarosan felbomlott. A középkori magyar krónikák a hunokat a magyarok rokonainak tartották, erről szól Csaba királyfi mondája is.",
+   "example": "Rakjuk időrendbe! A hunok 375 körül jelentek meg Európában, Attila 453-ban halt meg, a magyarok pedig 895 körül érkeztek a Kárpát-medencébe. Attila halála és a magyarok érkezése között 895 − 453 = 442 év telt el, vagyis jóval több mint négy évszázad.",
+   "didYouKnow": "Attila sírját sosem találták meg. A monda szerint arany, ezüst és vas koporsóba temették, a sír helyét pedig titokban tartották.",
+   "takeaways": [
+    "A hunok a 4. század végén érkeztek Európába.",
+    "Attila birodalmának központja a Kárpát-medence volt.",
+    "Csaba királyfi mondája a hunokról szól."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r10_q1",
+     "question": "Hol volt Attila birodalmának központja?",
+     "options": [
+      "a Kárpát-medencében, a Tisza vidékén",
+      "Rómában, a Tiberis partján",
+      "Egyiptomban, a Nílus partján",
+      "a Brit-szigeteken, a Temze partján"
+     ],
+     "answer": 0,
+     "explanation": "Attila birodalmának központja a Kárpát-medencében, a Tisza vidékén volt."
+    },
+    {
+     "id": "his_r10_q2",
+     "question": "Valaki azt állítja, hogy megtalálta Attila sírját, de semmilyen bizonyítékot nem mutat. Hogyan fogadják ezt a történészek?",
+     "options": [
+      "azonnal elhiszik, mert szép történet",
+      "megtiltják neki, hogy tovább kutasson",
+      "óvatosan, amíg nincs megbízható bizonyíték",
+      "kinevetik, mert szerintük Attila nem létezett"
+     ],
+     "answer": 2,
+     "explanation": "A történészek csak megbízható, ellenőrizhető bizonyítékok alapján fogadnak el egy állítást."
+    }
+   ]
+  },
+  {
+   "id": "his_r11",
+   "pack": 3,
+   "title": "A magyarok vándorlása",
+   "summary": "A magyarok ősei évszázadokon át vándoroltak az Urál vidékétől nyugat felé, mígnem a 9. század végén a Kárpát-medencébe érkeztek.",
+   "everyday": "Ha a családodban előveszitek a régi fényképeket, kiderülhet, hogy a dédszüleid más városban vagy faluban éltek, mint ti. A népek is költöznek: a magyarok ősei hosszú utat tettek meg, mire mai hazájukba értek.",
+   "explanation": "A magyar nyelv a finnugor nyelvcsaládba tartozik, legközelebbi rokonai a manysi és a hanti nyelv, régebbi nevükön a vogul és az osztják. A nyelvészek szerint a magyarok ősei az Urál-hegység környékéről indultak. A vándorlás évszázadokig tartott a füves pusztákon át, és közben a magyarok török nyelvű népekkel is együtt éltek, akiktől állattartási és földművelési tudást és sok szót átvettek. A korabeli írott források két szálláshelyet is említenek: Levédiát és Etelközt. Etelközből indultak a 9. század végén a Kárpát-medence felé.",
+   "example": "Melyik szavaink jöttek messziről? A víz, a kéz, a hal és a vér szavunk finnugor eredetű, ezeket a legrégebbi idők óta használjuk. Az alma, a búza és az árpa viszont török nyelvű népektől került hozzánk a vándorlás idején. A szavak története így a nép vándorlásáról is mesél.",
+   "didYouKnow": "Julianus barát, egy magyar szerzetes 1236-ban a Volga vidékén olyan embereket talált, akik magyarul beszéltek: a keleten maradt magyarok utódait. Ezt a keleti hazát Magna Hungariának nevezték.",
+   "takeaways": [
+    "A magyar nyelv a finnugor nyelvcsalád tagja.",
+    "Az ősök az Urál vidékéről indultak.",
+    "Török nyelvű népektől sok szót átvettünk."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r11_q1",
+     "question": "Melyik két szálláshelyet említik az írott források a magyarok vándorlásának idejéből?",
+     "options": [
+      "Pannóniát és Dáciát",
+      "Galliát és Hispániát",
+      "Levédiát és Etelközt",
+      "Mezopotámiát és Föníciát"
+     ],
+     "answer": 2,
+     "explanation": "A korabeli írott források Levédiát és Etelközt említik a magyarok szálláshelyeként."
+    },
+    {
+     "id": "his_r11_q2",
+     "question": "Az alma és a búza szavunk török nyelvű népektől származik. Mit árul el ez a magyarok múltjáról?",
+     "options": [
+      "hogy a magyarok ősei Törökországban születtek",
+      "hogy a magyarok soha nem ismerték az almát",
+      "hogy a vándorlás során török nyelvű népekkel is együtt éltek",
+      "hogy a magyar nyelvnek nincsenek saját szavai"
+     ],
+     "answer": 2,
+     "explanation": "A jövevényszavak azt mutatják, hogy a magyarok együtt éltek ezekkel a népekkel, és tanultak tőlük."
+    }
+   ]
+  },
+  {
+   "id": "his_r12",
+   "pack": 3,
+   "title": "A kalandozások kora",
+   "summary": "A honfoglalás után a magyar seregek nagyjából 70 éven át hadjáratokat vezettek Európa sok országába; ezt nevezzük a kalandozások korának.",
+   "everyday": "Ha a történelemkönyvben egy európai térképet látsz nyilakkal, amelyek a Kárpát-medencéből Itália, a német földek, sőt Hispánia felé mutatnak, azok a kalandozó magyar seregek útjait jelzik.",
+   "explanation": "A kalandozások 899 körül kezdődtek, és nagyjából 970-ig tartottak. A gyors, könnyű lovas magyar íjászokat nehezen tudták megállítani a lassabb, nehéz páncélos nyugati seregek. A hadjáratok zsákmányt, ajándékokat és adót hoztak, de sok szenvedést okoztak a megtámadott vidékeken. 955-ben azonban Augsburg mellett, a Lech-mezőn a német király serege súlyos vereséget mért a magyarokra. A kudarcok után a magyar vezetők rájöttek, hogy a megmaradáshoz be kell illeszkedni Európába: Géza fejedelem és fia, István már a békére és a keresztény hit felvételére törekedett.",
+   "example": "Miért volt sikeres a magyar könnyűlovasság? A lovasok vágtában, akár hátrafelé fordulva is lőttek, és színlelt meneküléssel csalták csapdába az ellenséget. A nehéz páncélos lovagok nem tudták utolérni őket. Amikor azonban 955-ben a német sereg jól felkészült, és fegyelmezetten kitartott, ez a harcmodor már nem hozott győzelmet.",
+   "didYouKnow": "Jászberényben ma is őriznek egy faragott elefántcsont kürtöt, amelyet a monda Lehel vezér kürtjének tart, bár valójában egy bizánci mester készítette.",
+   "takeaways": [
+    "Kalandozások: nagyjából 899–970.",
+    "955: vereség Augsburg mellett.",
+    "Utána a magyarok beilleszkedtek Európába."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r12_q1",
+     "question": "Melyik vereség után értek véget a nyugati kalandozások?",
+     "options": [
+      "a mohácsi vereség után, 1526-ban",
+      "a muhi vereség után, 1241-ben",
+      "az augsburgi vereség után, 955-ben",
+      "a szigetvári ostrom után, 1566-ban"
+     ],
+     "answer": 2,
+     "explanation": "955-ben Augsburg mellett a magyarok vereséget szenvedtek, ezután megszűntek a nyugati kalandozások."
+    },
+    {
+     "id": "his_r12_q2",
+     "question": "Egy kalandozó magyar sereg menekülni látszik, a páncélos lovagok üldözőbe veszik. Mire kell vigyázniuk a lovagoknak?",
+     "options": [
+      "hogy a menekülés csel lehet, és csapdába csalják őket",
+      "hogy a magyarok lovai hamarosan elfáradnak",
+      "hogy hamarosan esni fog az eső",
+      "hogy a magyarok nem tudnak hátrafelé lőni"
+     ],
+     "answer": 0,
+     "explanation": "A magyarok gyakran színlelt meneküléssel csalták csapdába az üldözőket."
+    }
+   ]
+  },
+  {
+   "id": "his_r13",
+   "pack": 3,
+   "title": "Élet egy középkori faluban",
+   "summary": "A középkori falvakban a jobbágyok a földesúr földjén dolgoztak, és terményükből, munkájukból adóztak neki és az egyháznak.",
+   "everyday": "Ha falun jártál már a nagyszüleidnél, láthattál kertet, ólakat, szántóföldeket. A középkori faluban is a föld és az állatok körül forgott az élet, csak minden munkát kézzel vagy állati erővel végeztek.",
+   "explanation": "A középkorban az emberek nagy része faluban élt. A jobbágyok a földesúrtól kaptak földet, amelyet megművelhettek, ezért cserébe szolgáltatásokkal tartoztak: ingyen dolgoztak a földesúr saját földjén, ezt nevezték robotnak, és termésük egy részét is beadták. Az egyháznak a termés tizedrészét fizették, ezt hívták tizednek. A szántóföldeket gyakran háromfelé osztották: az egyik részen őszi, a másikon tavaszi gabona termett, a harmadik pihent, így a talaj nem merült ki. Ezt nevezzük háromnyomásos gazdálkodásnak.",
+   "example": "Számoljunk! Ha egy jobbágycsalád 90 kéve gabonát aratott, a tized 90 : 10 = 9 kéve volt, ezt az egyház kapta. 1351 után a földesúrnak is be kellett adni a kilencedet, ami szintén nagyjából ennyi volt. Így a termés jelentős része elment, mielőtt a család hozzányúlhatott volna.",
+   "didYouKnow": "A robot szó a magyarban eredetileg a jobbágyok kötelező, ingyenes munkáját jelentette, és csak jóval később lett belőle a gépemberek neve.",
+   "takeaways": [
+    "A jobbágy a földesúr földjén dolgozott.",
+    "Robot: ingyenes munka a földesúrnak.",
+    "Háromnyomásos gazdálkodás: egy rész pihen."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r13_q1",
+     "question": "Mit jelentett a középkorban a robot?",
+     "options": [
+      "a földesúrnak végzett ingyenes munkát",
+      "egy gépet, amely a jobbágyok helyett dolgozott",
+      "a vásáron fizetett vámot",
+      "a király seregében végzett szolgálatot"
+     ],
+     "answer": 0,
+     "explanation": "A robot a jobbágyok kötelező, ingyenes munkája volt a földesúr földjén."
+    },
+    {
+     "id": "his_r13_q2",
+     "question": "Egy középkori faluban három nagy szántóföld van. Miért hagyják minden évben az egyiket pihenni?",
+     "options": [
+      "mert nincs elég vetőmag",
+      "mert a király megtiltotta a vetést",
+      "mert ott tartják a vásárokat",
+      "hogy a talaj ne merüljön ki, és jobban teremjen"
+     ],
+     "answer": 3,
+     "explanation": "A pihenő föld újra erőre kap, így a következő években jobban terem."
+    }
+   ]
+  },
+  {
+   "id": "his_r14",
+   "pack": 3,
+   "title": "Városok és céhek",
+   "summary": "A középkori városok a kereskedelem és a kézművesség központjai voltak, ahol az azonos mesterséget űző iparosok céhekbe tömörültek.",
+   "everyday": "Ha egy régi belvárosban sétálsz, láthatsz olyan utcaneveket, mint Lakatos utca vagy Szabó utca. Ezek a nevek arra emlékeztethetnek, hogy régen egy-egy utcában egy mesterség képviselői laktak és dolgoztak.",
+   "explanation": "A középkori városokat fal vette körül, és a király kiváltságokat adott nekik: maguk választhatták vezetőiket, és vásárokat tarthattak. A városokban kézművesek dolgoztak: kovácsok, szabók, vargák, pékek, ötvösök. Az azonos mesterséget űzők céhbe tömörültek, amely meghatározta a termékek minőségét és árát, és segítette a beteg tagokat. A mesterséget inasként kezdték tanulni, aztán legények lettek, akik gyakran évekig vándoroltak, hogy más városokban is tanuljanak. Mester csak az lehetett, aki elkészítette a mesterremeket, egy kiváló minőségű próbadarabot.",
+   "example": "Kövessük egy fiatal csizmadia útját! Tizenkét évesen inasnak áll egy mesterhez, és néhány év alatt megtanulja az alapokat. Legényként vándorútra indul, és Bécsben, Prágában is dolgozik. Hazatérve elkészíti mesterremekét, egy gyönyörű csizmát, és ha a céh elfogadja, mester lesz, saját műhelyt nyithat.",
+   "didYouKnow": "Sok céhnek saját zászlója, pecsétje és díszes ládája volt, amelyben a fontos iratokat őrizték; ezek közül sok ma múzeumokban látható.",
+   "takeaways": [
+    "A városoknak kiváltságaik voltak.",
+    "Céh: az azonos mesterségűek szövetsége.",
+    "Inas, legény, mester."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r14_q1",
+     "question": "Mit kellett elkészítenie egy legénynek, hogy mester lehessen?",
+     "options": [
+      "egy várfalat",
+      "egy oklevelet",
+      "egy mesterremeket",
+      "egy céhzászlót"
+     ],
+     "answer": 2,
+     "explanation": "Mester csak az lehetett, aki elkészítette a mesterremeket, egy kiváló próbadarabot."
+    },
+    {
+     "id": "his_r14_q2",
+     "question": "Egy középkori városban egy pék a megszokott áron túl kicsi kenyereket árul. Ki lép fel ellene?",
+     "options": [
+      "a környező falvak jobbágyai",
+      "a szomszéd ország királya",
+      "a pékek céhe, amely ügyelt a minőségre",
+      "a vásárra érkező külföldi kereskedők"
+     ],
+     "answer": 2,
+     "explanation": "A céhek felügyelték a termékek minőségét és árát, és megbüntethették a csalókat."
+    }
+   ]
+  },
+  {
+   "id": "his_r15",
+   "pack": 3,
+   "title": "A keresztes hadjáratok",
+   "summary": "A keresztes hadjáratok a 11–13. században indított háborúk voltak, amelyekkel az európai keresztények Jeruzsálem megszerzésére törekedtek.",
+   "everyday": "Talán láttál már olyan lovagot ábrázoló képet, akinek a köpenyén nagy kereszt van. Ezek a keresztes lovagok voltak, akik a középkorban hosszú útra indultak a Szentföldre.",
+   "explanation": "1095-ben II. Orbán pápa arra szólította fel a keresztényeket, hogy szerezzék meg Jeruzsálemet, amely a keresztények, a zsidók és a muszlimok számára is szent város. Az első keresztes hadjárat 1096-ban indult, és a sereg egy része Magyarországon vonult át. Később II. András magyar király is vezetett keresztes hadjáratot 1217-ben. A hadjáratok minden oldalon sok szenvedést okoztak, ezért ma sokan bírálják őket. Ugyanakkor a keleti kapcsolatok révén Európába új áruk, például fűszerek és cukor, valamint új ismeretek is eljutottak.",
+   "example": "Mennyi ideig tartott az út? Ha egy sereg naponta körülbelül 20 kilométert gyalogolt, és Franciaországból Jeruzsálemig körülbelül 4000 kilométert kellett megtennie, akkor 4000 : 20 = 200 napig tartott az út, pihenőnapok nélkül is több mint fél évig.",
+   "didYouKnow": "Az első keresztes hadjárat egyik vezetőjével, Bouillon Gottfriddal Könyves Kálmán megállapodott, és túszokat kért tőle, hogy a sereg ne fosztogasson Magyarországon.",
+   "takeaways": [
+    "Cél: Jeruzsálem megszerzése.",
+    "Az első hadjárat 1096-ban indult.",
+    "II. András 1217-ben keresztes hadat vezetett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r15_q1",
+     "question": "Melyik várost akarták megszerezni a keresztes hadjáratokkal?",
+     "options": [
+      "Rómát",
+      "Jeruzsálemet",
+      "Párizst",
+      "Velencét"
+     ],
+     "answer": 1,
+     "explanation": "A keresztesek célja Jeruzsálem, a keresztények számára is szent város megszerzése volt."
+    },
+    {
+     "id": "his_r15_q2",
+     "question": "Egy nagy idegen sereg át akar vonulni egy országon. Hogyan előzhető meg a legjobban, hogy fosztogassanak?",
+     "options": [
+      "megállapodással és biztosítékkal, ahogy Könyves Kálmán tette",
+      "úgy, hogy az egész sereget beengedik a fővárosba",
+      "úgy, hogy a király elhagyja az országot",
+      "úgy, hogy minden falut kiürítenek"
+     ],
+     "answer": 0,
+     "explanation": "Könyves Kálmán megállapodott a keresztesek vezetőjével, és túszokat kért, így a sereg rendben vonult át."
+    }
+   ]
+  },
+  {
+   "id": "his_r16",
+   "pack": 4,
+   "title": "Szent László, a lovagkirály",
+   "summary": "Szent László király a 11. század végén uralkodott, igazságos törvényei és vitézsége miatt lovagkirályként emlékezünk rá.",
+   "everyday": "Ha egy régi templom falán lovas harcost látsz, aki egy elrabolt lányt ment meg, nagy eséllyel Szent László legendáját látod. Ezt a jelenetet sok középkori templomban megfestették.",
+   "explanation": "László 1077-től 1095-ig uralkodott. Erős, bátor harcos volt, aki megvédte az országot a betörő kunok és más támadók ellen. Szigorú törvényeket hozott a lopás ellen, hogy rend legyen az országban. Megalapította a zágrábi püspökséget, kedvelt városa Nagyvárad volt, ott is temették el. 1192-ben szentté avatták. Halála után sok legenda született róla: a leghíresebb szerint egy csatában üldözőbe vett egy kun vitézt, aki egy magyar lányt rabolt el, és kiszabadította a lányt.",
+   "example": "Hogyan lett egy legendából képsor? A középkori templomok falán a László-legenda gyakran egymás után festett képekben látható: a csata, az üldözés, a birkózás, végül a pihenés. Akik nem tudtak olvasni, ezekből a képekből ismerték meg a történetet, mintha egy képregényt néznének.",
+   "didYouKnow": "Szent László ereklyetartó mellszobra, a hermája ma a győri székesegyházban látható.",
+   "takeaways": [
+    "László 1077–1095 között uralkodott.",
+    "Szigorú törvényeket hozott.",
+    "1192-ben szentté avatták."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r16_q1",
+     "question": "Melyik jelenetet festették meg sok középkori templom falán a Szent László-legendából?",
+     "options": [
+      "ahogy László felfedez egy új földrészt",
+      "ahogy László megment egy elrabolt lányt",
+      "ahogy László megkoronázza Szent Istvánt",
+      "ahogy László hidat épít a Dunán"
+     ],
+     "answer": 1,
+     "explanation": "A legenda leghíresebb jelenete, ahogy László üldözi a kun vitézt, és megmenti az elrabolt lányt."
+    },
+    {
+     "id": "his_r16_q2",
+     "question": "A középkorban sok ember nem tudott olvasni. Hogyan ismerték meg mégis a László-legendát?",
+     "options": [
+      "a hétvégi újságokból",
+      "az iskolai tankönyvekből",
+      "a templomok falán sorban megfestett képekből",
+      "a vándorszínészek plakátjairól"
+     ],
+     "answer": 2,
+     "explanation": "A falképek képsorként mesélték el a legendát, így az olvasni nem tudók is megismerték."
+    }
+   ]
+  },
+  {
+   "id": "his_r17",
+   "pack": 4,
+   "title": "Könyves Kálmán, a tudós király",
+   "summary": "Könyves Kálmán a 12. század elején uralkodott, nevét műveltségéről kapta, és bölcs törvényeiről híres.",
+   "everyday": "Ha valakit könyvmolynak neveznek, az nagyon szeret olvasni. Kálmán királyt is a könyvek iránti szeretete és nagy tudása miatt nevezték Könyvesnek.",
+   "explanation": "Kálmán 1095-től 1116-ig uralkodott, nagybátyját, Szent Lászlót követte a trónon. Fiatalon papnak készült, ezért nagyon művelt volt, sokat olvasott, és kiválóan tudott latinul. 1102-ben Horvátország királyává is megkoronázták, és a két országnak ettől kezdve évszázadokon át közös királya volt. Törvényei közül a leghíresebb a boszorkányokról szól: kimondta, hogy boszorkányokról, mivel nincsenek, ne legyen szó a bíróságon. Abban a korban, amikor sok helyen hittek a boszorkányokban, ez nagyon bölcs és előremutató gondolat volt.",
+   "example": "Gondoljuk végig, miért volt fontos ez a törvény! Ha valakit boszorkánysággal vádoltak, nem tudta bizonyítani, hogy ártatlan, hiszen a vád nem valódi tettről szólt. Kálmán törvénye megvédte az embereket az ilyen igazságtalan vádaktól, mert emiatt bíróság elé sem lehetett állítani őket.",
+   "didYouKnow": "Kálmánt 1102-ben a horvát tengerparton, Tengerfehérváron koronázták horvát királlyá.",
+   "takeaways": [
+    "Kálmán 1095–1116 között uralkodott.",
+    "1102-ben horvát király is lett.",
+    "Boszorkányokról, mivel nincsenek, ne legyen per."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r17_q1",
+     "question": "Miért nevezték Kálmán királyt Könyvesnek?",
+     "options": [
+      "mert ő találta fel a könyvnyomtatást",
+      "mert könyvekkel fizetett a katonáinak",
+      "mert nagyon művelt volt, és szerette a könyveket",
+      "mert ő írta az első magyar szótárt"
+     ],
+     "answer": 2,
+     "explanation": "Kálmán papnak készült, nagyon művelt volt, innen kapta a Könyves melléknevet."
+    },
+    {
+     "id": "his_r17_q2",
+     "question": "Egy 12. századi faluban valakit azzal vádolnak, hogy boszorkány. Mit mond erről Kálmán törvénye?",
+     "options": [
+      "hogy a vádlottat azonnal el kell ítélni",
+      "hogy a falu lakóinak kell dönteniük",
+      "hogy a vádlottnak el kell hagynia az országot",
+      "hogy boszorkányok nincsenek, ezért nem lehet per"
+     ],
+     "answer": 3,
+     "explanation": "Kálmán kimondta, hogy boszorkányok nincsenek, ezért ilyen vád miatt nem lehet pert indítani."
+    }
+   ]
+  },
+  {
+   "id": "his_r18",
+   "pack": 4,
+   "title": "Az Aranybulla",
+   "summary": "1222-ben II. András király kiadta az Aranybullát, amely írásba foglalta a nemesek jogait, és korlátozta a király hatalmát.",
+   "everyday": "Az iskolai házirend leírja, mit szabad és mit nem, és sok szabálya a tanárokra is vonatkozik. Hasonló volt az Aranybulla: egy írásos szabálygyűjtemény, amelyet még a királynak is be kellett tartania.",
+   "explanation": "II. András király sokat költött háborúkra és ajándékokra, és nagy birtokokat adományozott az előkelőknek, ezért a kisebb nemesek, a királyi szerviensek elégedetlenek lettek. 1222-ben kikényszerítették, hogy a király oklevélben rögzítse a jogaikat. Az oklevelet aranypecsét, latinul bulla hitelesítette, innen kapta a nevét. Kimondta például, hogy a nemest nem lehet bírói ítélet nélkül elfogni, és ha a király megszegi az ígéreteit, a nemesek ellenállhatnak neki. Az Aranybulla évszázadokig a magyar jog egyik alapja maradt.",
+   "example": "Hasonlítsuk össze! Angliában 1215-ben adták ki a Magna Chartát, amely szintén korlátozta a király hatalmát. Az Aranybulla 1222 − 1215 = 7 évvel később született. A két oklevél azt mutatja, hogy Európa több országában is ekkor kezdték írásba foglalni, mit tehet és mit nem tehet az uralkodó.",
+   "didYouKnow": "Az Aranybulla eredeti példányai elvesztek, a szövegét csak későbbi másolatokból ismerjük.",
+   "takeaways": [
+    "1222: II. András kiadta az Aranybullát.",
+    "Nevét az aranypecsétről kapta.",
+    "Korlátozta a király hatalmát."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r18_q1",
+     "question": "Honnan kapta a nevét az Aranybulla?",
+     "options": [
+      "az oklevelet hitelesítő aranypecsétről",
+      "az aranyból készült lapjairól",
+      "arról, hogy aranyat osztottak a nemeseknek",
+      "egy Arany nevű tudósról"
+     ],
+     "answer": 0,
+     "explanation": "A bulla függő pecsétet jelent, és ezt az oklevelet aranypecsét hitelesítette."
+    },
+    {
+     "id": "his_r18_q2",
+     "question": "Egy király bírói ítélet nélkül börtönbe záratna egy nemest. Mit mond erről az Aranybulla?",
+     "options": [
+      "hogy a király bárkit börtönbe zárhat",
+      "hogy a nemest ilyenkor száműzni kell",
+      "hogy a nemesnek fizetnie kell a szabadságáért",
+      "hogy nemest csak bírói ítélet alapján lehet elfogni"
+     ],
+     "answer": 3,
+     "explanation": "Az Aranybulla kimondta, hogy a nemest nem lehet bírói ítélet nélkül elfogni."
+    }
+   ]
+  },
+  {
+   "id": "his_r19",
+   "pack": 4,
+   "title": "Az Anjou-királyok kora",
+   "summary": "A 14. században az Anjou-házi Károly Róbert és fia, Nagy Lajos uralkodása alatt Magyarország gazdag és erős európai királyság lett.",
+   "everyday": "A pénztárcádban forintok lapulnak. Tudtad, hogy a forint neve csaknem hét évszázados? Károly Róbert király veretett először aranyforintot, egy olasz város pénzének mintájára.",
+   "explanation": "Károly Róbert 1308-tól 1342-ig uralkodott. Rendbe hozta az ország gazdaságát: a gazdag erdélyi és felvidéki bányákban sok aranyat bányásztak, és 1325 körül megkezdődött az értékálló aranyforint verése, amely a firenzei aranypénz mintájára készült. Európa aranyának jelentős része ekkor Magyarországról származott. Fia, Nagy Lajos 1342-től 1382-ig uralkodott, és 1370-től Lengyelország királya is lett. Uralkodása alatt olyan messzire terjedt a hatalma, hogy azt mondták: birodalmát három tenger mossa.",
+   "example": "Miért volt fontos a firenzei minta? A firenzei aranypénz akkor Európa-szerte ismert és megbízható volt. Ha egy kereskedő Velencében vagy Prágában magyar aranyforintot kapott, tudta, hogy ugyanannyi aranyat ér, mint a firenzei, ezért szívesen elfogadta. A jó pénz így a kereskedelmet is segítette.",
+   "didYouKnow": "1335-ben Visegrádon a magyar, a cseh és a lengyel király találkozott; erre a híres királytalálkozóra utal ma is a visegrádi együttműködés neve.",
+   "takeaways": [
+    "Károly Róbert: aranyforint, 1325 körül.",
+    "Nagy Lajos lengyel király is lett.",
+    "1335: visegrádi királytalálkozó."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r19_q1",
+     "question": "Minek a mintájára verték Károly Róbert aranyforintját?",
+     "options": [
+      "a londoni ezüstpénz mintájára",
+      "a bécsi rézpénz mintájára",
+      "a firenzei aranypénz mintájára",
+      "az athéni bronzpénz mintájára"
+     ],
+     "answer": 2,
+     "explanation": "Az aranyforint a firenzei aranypénz mintájára készült, innen ered a neve is."
+    },
+    {
+     "id": "his_r19_q2",
+     "question": "Egy 14. századi velencei kereskedő magyar aranyforintot kap fizetségül. Miért fogadja el szívesen?",
+     "options": [
+      "mert megbízható, értékálló aranypénz volt",
+      "mert papírból készült, és könnyű volt",
+      "mert a király megtiltotta a többi pénzt",
+      "mert minden kereskedőnek kötelező volt elfogadni"
+     ],
+     "answer": 0,
+     "explanation": "Az aranyforint értékálló volt, ezért Európa-szerte szívesen elfogadták."
+    }
+   ]
+  },
+  {
+   "id": "his_r20",
+   "pack": 4,
+   "title": "Luxemburgi Zsigmond",
+   "summary": "Luxemburgi Zsigmond fél évszázadig, 1387-től 1437-ig volt magyar király, később német-római császár is lett.",
+   "everyday": "Ha a budai Várban sétálsz, a mai palota alatt a középkori királyi palota maradványait is láthatod. Ennek a palotának jelentős részét Zsigmond király építtette, aki Budát Európa egyik fontos központjává tette.",
+   "explanation": "Zsigmond fiatalon, házassága révén lett magyar király, és 1387-től 1437-ig, ötven évig uralkodott. Később cseh király és német-római császár is lett, így Európa egyik leghatalmasabb uralkodója volt. 1396-ban Nikápolynál nagy keresztény sereggel próbálta megállítani a törököket, de vereséget szenvedett, ezért később erős végvárakkal védte a déli határt. Nagy szerepe volt a konstanzi zsinat összehívásában, amely véget vetett az egyházszakadásnak. Budán pompás palotát építtetett, ahová külföldi uralkodókat is meghívott.",
+   "example": "Számoljunk! Zsigmond 1387-ben lett király, és 1437-ben halt meg: 1437 − 1387 = 50 év. Ha egy nemzedéket 25 évnek veszünk, uralkodása alatt 50 : 25 = 2 nemzedék nőtt fel. Aki gyerekként hallotta a koronázás hírét, unokáival együtt értesült a király haláláról.",
+   "didYouKnow": "1974-ben a budai Várban a föld alól Zsigmond korabeli szobrok tucatjai kerültek elő; ezek ma a Budapesti Történeti Múzeumban láthatók.",
+   "takeaways": [
+    "Zsigmond 50 évig volt magyar király.",
+    "Német-római császár is lett.",
+    "1396: vereség Nikápolynál."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r20_q1",
+     "question": "Hány évig uralkodott Zsigmond Magyarországon?",
+     "options": [
+      "körülbelül 5 évig",
+      "körülbelül 15 évig",
+      "körülbelül 100 évig",
+      "körülbelül 50 évig"
+     ],
+     "answer": 3,
+     "explanation": "Zsigmond 1387-től 1437-ig, vagyis ötven évig uralkodott."
+    },
+    {
+     "id": "his_r20_q2",
+     "question": "A nikápolyi vereség után Zsigmond végvárakat építtetett a déli határon. Mi volt ezzel a célja?",
+     "options": [
+      "hogy börtönnek használja őket",
+      "hogy megállítsa a török támadásokat",
+      "hogy vásárokat tartson bennük",
+      "hogy a nemesek ott lakjanak"
+     ],
+     "answer": 1,
+     "explanation": "A vereség megmutatta a török veszélyt, ezért erős végvárakkal védte a déli határt."
+    }
+   ]
+  },
+  {
+   "id": "his_r21",
+   "pack": 5,
+   "title": "A reformáció és a vizsolyi Biblia",
+   "summary": "A 16. században a reformáció nyomán új egyházak jöttek létre, Magyarországon pedig 1590-ben Vizsolyban kinyomtatták az első teljes magyar nyelvű Bibliát.",
+   "everyday": "Ha voltál már templomban istentiszteleten vagy misén, ott magyarul szólnak a hívekhez. Régen ez nem volt magától értetődő: a nyugati egyházban a szertartások nyelve évszázadokig a latin volt, amelyet a legtöbb ember nem értett.",
+   "explanation": "1517-ben Luther Márton német szerzetes közzétette 95 tételét, amelyekben az egyház egyes szokásait bírálta. Ezzel elindult a reformáció, amelynek nyomán új, protestáns egyházak jöttek létre, például az evangélikus és a református. A reformátorok fontosnak tartották, hogy mindenki a saját nyelvén olvashassa a Bibliát, ezért anyanyelvű iskolákat alapítottak és könyveket nyomtattak. Magyarországon a reformáció gyorsan terjedt, különösen Debrecenben. Károli Gáspár gönci lelkész és társai lefordították a teljes Bibliát, amelyet 1590-ben Vizsolyban nyomtattak ki.",
+   "example": "Miért volt fontos az anyanyelvű Biblia? Ha egy falusi gyerek csak latinul hallotta a szövegeket, nem értette őket. Ha viszont magyarul olvashatta, megérthette, és kedvet kapott az olvasáshoz. A reformáció ezért az iskolázást is segítette: a debreceni és a sárospataki kollégium is ebben a korban vált híres iskolává.",
+   "didYouKnow": "Debrecent a reformátusok nagy száma miatt kálvinista Rómának is nevezték.",
+   "takeaways": [
+    "1517: Luther 95 tétele.",
+    "Protestáns egyházak jöttek létre.",
+    "1590: vizsolyi Biblia, Károli Gáspár fordítása."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r21_q1",
+     "question": "Ki fordította le a vizsolyi Bibliát?",
+     "options": [
+      "Károli Gáspár és társai",
+      "Luther Márton egyedül",
+      "Kazinczy Ferenc és barátai",
+      "Könyves Kálmán udvari papjai"
+     ],
+     "answer": 0,
+     "explanation": "A teljes Bibliát Károli Gáspár gönci lelkész és társai fordították le."
+    },
+    {
+     "id": "his_r21_q2",
+     "question": "Egy 16. századi falusi gyerek csak magyarul tud. Miért segítette őt a vizsolyi Biblia megjelenése?",
+     "options": [
+      "mert anyanyelvén olvashatta, és megérthette",
+      "mert ingyen latin szótárt is adtak hozzá",
+      "mert ettől kezdve tilos volt latinul tanulni",
+      "mert a könyvben csak képek voltak"
+     ],
+     "answer": 0,
+     "explanation": "Az anyanyelvű Bibliát a latinul nem tudók is megérthették, és ez az olvasás terjedését is segítette."
+    }
+   ]
+  },
+  {
+   "id": "his_r22",
+   "pack": 5,
+   "title": "A mohácsi csata",
+   "summary": "1526-ban Mohácsnál a török szultán serege legyőzte II. Lajos magyar király hadát, és ez az ország három részre szakadásához vezetett.",
+   "everyday": "Talán hallottad már a mondást: Több is veszett Mohácsnál. Ezt akkor mondjuk, ha valami kisebb baj történt, és vigasztalni akarunk valakit. A mondás egy valódi, nagy vereségre emlékeztet.",
+   "explanation": "1526. augusztus 29-én a Duna menti Mohács mellett csapott össze a magyar sereg I. Szulejmán szultán jóval nagyobb seregével. A magyar sereg vereséget szenvedett, és a fiatal II. Lajos király is életét vesztette, amikor menekülés közben a megáradt Csele-patakba fulladt. A vereség után két királyt is választottak: Szapolyai Jánost és Habsburg Ferdinándot. 1541-ben a törökök elfoglalták Budát, és az ország három részre szakadt: a nyugati és északi rész Habsburg uralom alá, a középső rész török uralom alá került, keleten pedig létrejött az Erdélyi Fejedelemség.",
+   "example": "Gondoljuk végig, miért volt ilyen nehéz a helyzet! A török sereg jóval nagyobb volt a magyarnál, és sok jó ágyúja volt. A magyar sereg nem várta meg a késve érkező erdélyi és horvát csapatokat. A túlerő és a rossz időzítés együtt vezetett a vereséghez.",
+   "didYouKnow": "A mohácsi csata helyén ma emlékpark áll, ahol faragott fejfák emlékeznek az elesettekre.",
+   "takeaways": [
+    "1526. augusztus 29.: mohácsi csata.",
+    "II. Lajos király is életét vesztette.",
+    "1541 után az ország három részre szakadt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r22_q1",
+     "question": "Melyik évben zajlott a mohácsi csata?",
+     "options": [
+      "1526-ban",
+      "1456-ban",
+      "1241-ben",
+      "1686-ban"
+     ],
+     "answer": 0,
+     "explanation": "A mohácsi csata 1526. augusztus 29-én volt."
+    },
+    {
+     "id": "his_r22_q2",
+     "question": "A barátod elveszíti a radírját, és nagyon szomorú. Te azt mondod neki: Több is veszett Mohácsnál! Mit akarsz ezzel kifejezni?",
+     "options": [
+      "hogy a radírt Mohácson kell keresni",
+      "hogy ez csak kis baj, nem kell nagyon búsulni",
+      "hogy nagyobb baj történt, mint gondolja",
+      "hogy a radírt egy csatában veszítette el"
+     ],
+     "answer": 1,
+     "explanation": "A mondás szerint a mohácsi vereséghez képest a kisebb bajok könnyen elviselhetők."
+    }
+   ]
+  },
+  {
+   "id": "his_r23",
+   "pack": 5,
+   "title": "Szigetvár és Zrínyi Miklós",
+   "summary": "1566-ban Zrínyi Miklós néhány ezer védővel több mint egy hónapig tartotta Szigetvárt a hatalmas török sereggel szemben, és hősi kirohanásban esett el.",
+   "everyday": "Ha Szigetváron jársz, a várban és a városban sok emlék idézi Zrínyi Miklóst. A várvédők kitartása ma is a bátorság és a hűség jelképe.",
+   "explanation": "1566 nyarán I. Szulejmán szultán hatalmas sereggel indult hadjáratra, és ostrom alá vette Szigetvárt. A várat Zrínyi Miklós horvát–magyar főúr védte körülbelül 2500 katonával. A védők több mint egy hónapig kitartottak, Szulejmán pedig az ostrom alatt, a vár eleste előtt meghalt a táborában. Amikor a vár már nem volt tartható, Zrínyi szeptember 7-én a megmaradt védőkkel kirohant, és hősi halált halt. Az ostrom annyira meggyengítette a török sereget, hogy abban az évben nem folytatta tovább a hadjáratot.",
+   "example": "Hasonlítsuk össze! Ha a török sereg legalább 50 000 fős volt, a védők száma pedig körülbelül 2500, akkor egy védőre legalább 50 000 : 2500 = 20 támadó jutott. Ilyen túlerővel szemben a hetekig tartó kitartás rendkívüli teljesítmény volt.",
+   "didYouKnow": "Zrínyi Miklós dédunokája, a szintén Zrínyi Miklós nevű költő és hadvezér a Szigeti veszedelem című eposzban írta meg dédapja hőstettét.",
+   "takeaways": [
+    "1566: Szigetvár ostroma.",
+    "Zrínyi Miklós kirohanásban esett el.",
+    "Szulejmán az ostrom alatt meghalt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r23_q1",
+     "question": "Ki védte Szigetvárt 1566-ban?",
+     "options": [
+      "Zrínyi Miklós",
+      "Dobó István",
+      "Hunyadi János",
+      "Bethlen Gábor"
+     ],
+     "answer": 0,
+     "explanation": "Szigetvárt 1566-ban Zrínyi Miklós védte."
+    },
+    {
+     "id": "his_r23_q2",
+     "question": "Szigetvár végül elesett, a török sereg mégsem folytatta abban az évben a hadjáratot. Miért tekintik ezért sikernek is a védelmet?",
+     "options": [
+      "mert a védők elfoglalták a török fővárost",
+      "mert a hosszú ostrom kifárasztotta és megállította a sereget",
+      "mert a török sereg eltévedt a mocsarakban",
+      "mert a vár valójában nem esett el"
+     ],
+     "answer": 1,
+     "explanation": "A hetekig tartó ostrom meggyengítette a török sereget, így abban az évben nem vonult tovább."
+    }
+   ]
+  },
+  {
+   "id": "his_r24",
+   "pack": 5,
+   "title": "Bethlen Gábor és Erdély aranykora",
+   "summary": "Bethlen Gábor erdélyi fejedelem a 17. század elején békét, gazdagságot és virágzó kultúrát hozott Erdélynek.",
+   "everyday": "Az iskolák sokszor egy-egy híres ember nevét viselik. Ha egy Bethlen Gábor nevű iskola előtt mész el, egy olyan fejedelemre emlékezhetsz, aki különösen sokat tett a tanulásért.",
+   "explanation": "Az ország három részre szakadása után keleten létrejött az Erdélyi Fejedelemség, amely a török szultántól függött, de belügyeiben önálló volt. Bethlen Gábor 1613-tól 1629-ig volt Erdély fejedelme. Ügyes politikus volt: rendbe hozta a gazdaságot, támogatta a kereskedelmet és a bányászatot. Gyulafehérváron főiskolát alapított, külföldről tanárokat hívott, és tehetséges diákokat küldött külföldi egyetemekre. Erdélyben már 1568-ban kimondták a vallásszabadságot, így ott több vallás hívei békében élhettek egymás mellett.",
+   "example": "Hogyan segítette Bethlen a tehetséges diákokat? Ha egy szegény, de okos fiú jól tanult a kollégiumban, támogatást kaphatott, hogy Hollandiában vagy Németországban egyetemre járjon. Hazatérve tanár vagy lelkész lett, és a tudását továbbadta. Így egyetlen diák támogatása később sok száz gyerek tanulását segíthette.",
+   "didYouKnow": "Az 1568-as tordai országgyűlés vallásszabadságot kimondó törvénye az elsők között volt Európában.",
+   "takeaways": [
+    "Bethlen Gábor 1613–1629 között volt fejedelem.",
+    "Gyulafehérváron főiskolát alapított.",
+    "Erdélyben 1568 óta vallásszabadság volt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r24_q1",
+     "question": "Melyik városban alapított főiskolát Bethlen Gábor?",
+     "options": [
+      "Budán",
+      "Bécsben",
+      "Gyulafehérváron",
+      "Szigetváron"
+     ],
+     "answer": 2,
+     "explanation": "Bethlen Gábor Gyulafehérváron alapított főiskolát, és külföldi tanárokat hívott oda."
+    },
+    {
+     "id": "his_r24_q2",
+     "question": "Egy 17. századi erdélyi városban katolikusok, reformátusok és unitáriusok élnek. Miért élhetnek békében egymás mellett?",
+     "options": [
+      "mert mindenkinek ugyanabba a templomba kellett járnia",
+      "mert a fejedelem minden vallást betiltott",
+      "mert Erdélyben törvény biztosította a vallásszabadságot",
+      "mert senki sem tudta, ki milyen vallású"
+     ],
+     "answer": 2,
+     "explanation": "Az 1568-as tordai törvény óta Erdélyben több vallás hívei szabadon gyakorolhatták a hitüket."
+    }
+   ]
+  },
+  {
+   "id": "his_r25",
+   "pack": 5,
+   "title": "Buda visszafoglalása",
+   "summary": "1686-ban a keresztény szövetséges seregek visszafoglalták Budát a törököktől, és ezzel megkezdődött az ország felszabadítása.",
+   "everyday": "Ha a budai Várban sétálsz, emléktáblák és emlékművek idézik fel az 1686-os ostromot. Ezek egy több mint háromszáz évvel ezelőtti, fontos eseményről mesélnek.",
+   "explanation": "1683-ban a török sereg megpróbálta elfoglalni Bécset, de a szövetséges seregek visszaverték. Ezután XI. Ince pápa támogatásával szövetség jött létre a törökök kiűzésére, ez volt a Szent Liga. 1686 nyarán a szövetséges sereg Lotaringiai Károly vezetésével ostrom alá vette Budát. Sok európai országból érkeztek katonák, és magyarok is harcoltak a soraikban. Szeptember 2-án a szövetségesek bevették a várat. A következő években az ország többi részéről is kiszorították a törököket, és az 1699-es karlócai béke lezárta a háborút.",
+   "example": "Számoljuk ki! Buda 1541-ben került török uralom alá, és 1686-ban szabadult fel. 1686 − 1541 = 145 év. Ha egy nemzedéket 25 évnek veszünk, 145 : 25 ≈ 6, vagyis majdnem hat nemzedék élt le török uralom alatt Budán.",
+   "didYouKnow": "A budai Várban emlékkő áll ott, ahol Buda utolsó pasája, Abdurrahmán a vár védelmében elesett; a felirat szerint hős ellenség volt, és békét kíván a poraira.",
+   "takeaways": [
+    "1686. szeptember 2.: Buda visszafoglalása.",
+    "A Szent Liga seregei harcoltak érte.",
+    "1699: karlócai béke."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r25_q1",
+     "question": "Melyik évben foglalták vissza Budát a törököktől?",
+     "options": [
+      "1526-ban",
+      "1541-ben",
+      "1686-ban",
+      "1848-ban"
+     ],
+     "answer": 2,
+     "explanation": "Budát 1686. szeptember 2-án foglalták vissza a szövetséges seregek."
+    },
+    {
+     "id": "his_r25_q2",
+     "question": "Egy emlékkő tisztelettel emlékezik a Budát védő török pasára, aki hős ellenség volt. Mit tanít ez nekünk?",
+     "options": [
+      "hogy a pasa valójában magyar volt",
+      "hogy a törökök nyerték meg az ostromot",
+      "hogy az emlékkövet tévedésből állították",
+      "hogy az ellenfél bátorságát is lehet tisztelni"
+     ],
+     "answer": 3,
+     "explanation": "A felirat azt mutatja, hogy a bátor ellenfelet is meg lehet becsülni."
+    }
+   ]
+  },
+  {
+   "id": "his_r26",
+   "pack": 6,
+   "title": "Mária Terézia",
+   "summary": "Mária Terézia 1740-től 1780-ig uralkodott, és sok reformmal korszerűsítette birodalmát és Magyarországot.",
+   "everyday": "Ha Bécsben jársz, a schönbrunni kastélyban Mária Terézia és népes családja nyomaival találkozhatsz. Ő volt a Habsburgok egyik legismertebb uralkodója, és tizenhat gyermeke született.",
+   "explanation": "Mária Terézia apja, III. Károly idején törvény mondta ki, hogy fiú utód hiányában a leánya is örökölheti a trónt. Amikor 1740-ben trónra lépett, több ország megtámadta a birodalmát. 1741-ben a pozsonyi országgyűlésen a magyar nemesek segítséget ígértek neki, és seregük hozzájárult, hogy megtarthassa a trónját. Uralkodása alatt rendelettel szabályozta a jobbágyok terheit, ez volt az úrbéri rendelet, és megreformálta az oktatást is. Gyermekei közül ketten császárok lettek, lánya, Mária Antónia pedig Marie Antoinette néven francia királyné.",
+   "example": "Számoljunk! Mária Terézia 1717-ben született, és 1740-ben lépett trónra, vagyis 1740 − 1717 = 23 évesen lett uralkodó. 1780-ig, 1780 − 1740 = 40 évig uralkodott. Ezalatt született 16 gyermeke közül több fiatalon meghalt, ami akkoriban sajnos gyakori volt.",
+   "didYouKnow": "Miután a családjában himlő pusztított, Mária Terézia 1768-ban gyermekeit beoltatta a himlő ellen, és ezzel sokaknak példát mutatott.",
+   "takeaways": [
+    "Mária Terézia 1740–1780 között uralkodott.",
+    "Úrbéri rendelettel szabályozta a jobbágyok terheit.",
+    "Tizenhat gyermeke született."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r26_q1",
+     "question": "Hány gyermeke született Mária Teréziának?",
+     "options": [
+      "kettő",
+      "tizenhat",
+      "öt",
+      "harminc"
+     ],
+     "answer": 1,
+     "explanation": "Mária Teréziának tizenhat gyermeke született, közülük ketten császárok lettek."
+    },
+    {
+     "id": "his_r26_q2",
+     "question": "Egy jobbágy panaszkodik, hogy földesura egyre több munkát követel tőle. Melyik rendelet szabott határt ennek Mária Terézia idején?",
+     "options": [
+      "az iskolákról szóló Ratio Educationis",
+      "a vallásokról szóló türelmi rendelet",
+      "a nemesek jogairól szóló Aranybulla",
+      "az úrbéri rendelet, amely megszabta a terheket"
+     ],
+     "answer": 3,
+     "explanation": "Az 1767-es úrbéri rendelet megszabta, mennyi munkával és terménnyel tartoznak a jobbágyok."
+    }
+   ]
+  },
+  {
+   "id": "his_r27",
+   "pack": 6,
+   "title": "II. József, a kalapos király",
+   "summary": "II. József, Mária Terézia fia, sok merész reformot vezetett be, de mivel nem koronáztatta meg magát magyar királlyá, kalapos királynak nevezték.",
+   "everyday": "Ha valakire azt mondják, hogy kalapos, az csak egy fejfedőre utal. A magyar történelemben azonban a kalapos király kifejezés egy uralkodót jelöl, aki korona helyett kalapot viselt.",
+   "explanation": "II. József 1780-tól 1790-ig uralkodott. Úgy gondolta, hogy rendeletekkel gyorsan modern, jól szervezett állammá alakíthatja a birodalmát. 1781-ben kiadta a türelmi rendeletet, amely szabadabb vallásgyakorlást biztosított a protestánsoknak és más felekezeteknek. Enyhítette a jobbágyok helyzetét, és kórházakat, iskolákat támogatott. A Szent Koronát azonban Bécsbe vitette, és elrendelte, hogy a hivatalos ügyeket német nyelven intézzék. Ez nagy ellenállást váltott ki, és halála előtt rendeleteinek nagy részét visszavonta.",
+   "example": "Miért okozott bajt a nyelvrendelet? Képzeld el, hogy holnaptól az iskolában minden órát, dolgozatot és bizonyítványt egy idegen nyelven kellene intézni. Sokan tiltakoznának, mert nem értenék. A magyarok is így éreztek, és ez arra ösztönözte őket, hogy még jobban ápolják és fejlesszék a magyar nyelvet.",
+   "didYouKnow": "Amikor 1790-ben a Szent Korona visszatért Budára, az emberek nagy ünnepséggel, örömujjongással fogadták.",
+   "takeaways": [
+    "II. József 1780–1790 között uralkodott.",
+    "1781: türelmi rendelet.",
+    "Halála előtt rendeletei nagy részét visszavonta."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r27_q1",
+     "question": "Miért nevezték II. Józsefet kalapos királynak?",
+     "options": [
+      "mert mindig vadászkalapban járt",
+      "mert nem koronáztatta meg magát magyar királlyá",
+      "mert kalapgyárat alapított Budán",
+      "mert elveszítette a koronát egy csatában"
+     ],
+     "answer": 1,
+     "explanation": "II. József nem koronáztatta meg magát magyar királlyá, ezért kalapos királynak nevezték."
+    },
+    {
+     "id": "his_r27_q2",
+     "question": "Egy uralkodó elrendeli, hogy minden hivatalos ügyet egy idegen nyelven kell intézni. Mire számíthat az emberek részéről?",
+     "options": [
+      "ellenállásra, és a saját nyelvük még nagyobb megbecsülésére",
+      "arra, hogy mindenki egy nap alatt megtanulja az új nyelvet",
+      "arra, hogy örömmel elfelejtik az anyanyelvüket",
+      "arra, hogy senki sem veszi észre a változást"
+     ],
+     "answer": 0,
+     "explanation": "A nyelvrendelet II. József idején is ellenállást váltott ki, és erősítette a magyar nyelv ápolását."
+    }
+   ]
+  },
+  {
+   "id": "his_r28",
+   "pack": 6,
+   "title": "Az amerikai függetlenség",
+   "summary": "1776. július 4-én az észak-amerikai brit gyarmatok kimondták függetlenségüket, és megszületett az Amerikai Egyesült Államok.",
+   "everyday": "Ha egy amerikai filmben július 4-én tűzijátékot látsz, az a függetlenség napja, az Egyesült Államok legnagyobb nemzeti ünnepe.",
+   "explanation": "Észak-Amerika keleti partján 13 brit gyarmat volt. A telepesek elégedetlenek lettek, mert a brit kormány adókat vetett ki rájuk, de ők nem szólhattak bele a döntésekbe. 1773-ban Bostonban tiltakozásul a tengerbe szórták egy hajó teaszállítmányát; ezt nevezik bostoni teadélutánnak. 1776. július 4-én kiadták a Függetlenségi nyilatkozatot, amely kimondta, hogy minden ember egyenlőnek születik, és joga van az élethez, a szabadsághoz és a boldogság kereséséhez. A háborút az amerikaiak nyerték, és 1789-ben George Washington lett az első elnök.",
+   "example": "Miért van 13 csík az amerikai zászlón? A 13 piros és fehér csík a 13 alapító gyarmatra emlékeztet. A csillagok száma viszont az államokéval együtt nőtt: ma 50 csillag van rajta, mert 50 állam alkotja az országot. 50 − 13 = 37, tehát 37 állam csatlakozott később.",
+   "didYouKnow": "Az amerikai függetlenségi háborúban egy magyar huszártiszt, Kováts Mihály is harcolt, akit az amerikai lovasság egyik megalapítójaként tisztelnek.",
+   "takeaways": [
+    "1776. július 4.: Függetlenségi nyilatkozat.",
+    "13 gyarmatból lett az Egyesült Államok.",
+    "Az első elnök George Washington volt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r28_q1",
+     "question": "Ki lett az Egyesült Államok első elnöke?",
+     "options": [
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "George Washington",
+      "Thomas Edison"
+     ],
+     "answer": 2,
+     "explanation": "Az Egyesült Államok első elnöke 1789-ben George Washington lett."
+    },
+    {
+     "id": "his_r28_q2",
+     "question": "Az amerikai zászlón 50 csillag és 13 csík van. Mire emlékeztet a 13 csík?",
+     "options": [
+      "az első 13 elnökre",
+      "a 13 alapító gyarmatra",
+      "az év 13 ünnepnapjára",
+      "az ország 13 nagy folyójára"
+     ],
+     "answer": 1,
+     "explanation": "A 13 csík az Egyesült Államokat megalapító 13 egykori gyarmatra emlékeztet."
+    }
+   ]
+  },
+  {
+   "id": "his_r29",
+   "pack": 6,
+   "title": "A francia forradalom",
+   "summary": "1789-ben Franciaországban forradalom tört ki, amely véget vetett a király korlátlan hatalmának, és kimondta, hogy az emberek szabadnak és egyenlő jogúnak születnek.",
+   "everyday": "Ha Franciaországban jársz, középületeken gyakran látod ezt a jelmondatot: szabadság, egyenlőség, testvériség. Ez a francia forradalom öröksége, amely több mint kétszáz éves.",
+   "explanation": "A 18. század végén Franciaországban a király korlátlan hatalommal uralkodott, a papok és a nemesek kiváltságokat élveztek, a nép többsége viszont szegény volt, és súlyos adókat fizetett. Az elégedetlenség 1789-ben forradalomhoz vezetett. Július 14-én a párizsiak elfoglalták a Bastille-t, a király hatalmát jelképező börtönt. Augusztusban kihirdették az emberi és polgári jogok nyilatkozatát, amely kimondta, hogy az emberek szabadnak és egyenlő jogúnak születnek. A forradalom évei zűrzavarosak és erőszakosak is voltak, de eszméi egész Európára hatottak.",
+   "example": "Miért olyan fontos a Bastille ostroma? A Bastille-ban akkor már csak néhány fogoly volt, mégis óriási jelentősége lett: a nép megmutatta, hogy nem fél a király hatalmától. Ezért lett július 14. Franciaország nemzeti ünnepe, ahogy nálunk március 15. emlékeztet a szabadságért kiálló emberekre.",
+   "didYouKnow": "A méter és a kilogramm, vagyis a ma használt mértékegységek is a francia forradalom idején születtek, hogy mindenhol ugyanazokkal az egységekkel mérjenek.",
+   "takeaways": [
+    "1789. július 14.: a Bastille ostroma.",
+    "Szabadság, egyenlőség, testvériség.",
+    "Emberi és polgári jogok nyilatkozata."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r29_q1",
+     "question": "Mi a francia forradalom híres jelmondata?",
+     "options": [
+      "béke, kenyér, föld",
+      "egy mindenkiért, mindenki egyért",
+      "erő, gyorsaság, ügyesség",
+      "szabadság, egyenlőség, testvériség"
+     ],
+     "answer": 3,
+     "explanation": "A forradalom jelmondata: szabadság, egyenlőség, testvériség."
+    },
+    {
+     "id": "his_r29_q2",
+     "question": "Franciaországban július 14-én tűzijátékkal ünnepelnek. Melyik eseményre emlékeznek?",
+     "options": [
+      "a Bastille 1789-es ostromára",
+      "Napóleon születésére",
+      "az első modern olimpiára",
+      "az Eiffel-torony átadására"
+     ],
+     "answer": 0,
+     "explanation": "Július 14. a Bastille ostromának évfordulója, Franciaország nemzeti ünnepe."
+    }
+   ]
+  },
+  {
+   "id": "his_r30",
+   "pack": 6,
+   "title": "Napóleon",
+   "summary": "Napóleon Bonaparte tehetséges francia hadvezérből császár lett, és a 19. század elején Európa nagy részét meghódította.",
+   "everyday": "Ha egy festményen kétszarvú kalapos, a kezét a mellényébe dugó hadvezért látsz, az nagy eséllyel Napóleon. A történelem egyik legismertebb alakja volt.",
+   "explanation": "Napóleon 1769-ben született Korzika szigetén. A francia forradalom idején tehetséges tisztként gyorsan emelkedett, és sorra nyerte a csatákat. 1804-ben Franciaország császárává koronázták. Törvénykönyve, a Code civil sok országban mintát adott a modern jogrendhez. Seregei Európa nagy részét meghódították, 1812-ben azonban oroszországi hadjárata kudarcba fulladt a zord tél és az ellátás hiánya miatt. 1815-ben Waterloonál végleg vereséget szenvedett, és élete hátralévő részét egy távoli szigeten, Szent Ilonán töltötte.",
+   "example": "Számoljunk! Napóleon 1769-ben született, és 1804-ben lett császár, vagyis 1804 − 1769 = 35 évesen. A waterlooi vereségig 1815 − 1804 = 11 év telt el. Ennyi idő alatt Európa térképe teljesen átalakult, majd a háborúk után újra megváltozott.",
+   "didYouKnow": "1809-ben Győr mellett Napóleon seregei legyőzték a magyar nemesi felkelőket; ez volt az utolsó nemesi felkelés a magyar történelemben.",
+   "takeaways": [
+    "1804: Napóleon császár lett.",
+    "1812: kudarc Oroszországban.",
+    "1815: végső vereség Waterloonál."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r30_q1",
+     "question": "Hol szenvedett végső vereséget Napóleon 1815-ben?",
+     "options": [
+      "Waterloonál",
+      "Mohácsnál",
+      "Augsburgnál",
+      "Nikápolynál"
+     ],
+     "answer": 0,
+     "explanation": "Napóleon 1815-ben Waterloonál szenvedett végleges vereséget."
+    },
+    {
+     "id": "his_r30_q2",
+     "question": "Valaki egy nagy kudarc után azt mondja: Ez volt az én Waterloom. Mit akar kifejezni?",
+     "options": [
+      "hogy megnyert egy fontos versenyt",
+      "hogy végleges, nagy vereséget szenvedett",
+      "hogy Belgiumba utazott nyaralni",
+      "hogy új barátot szerzett"
+     ],
+     "answer": 1,
+     "explanation": "Waterloo Napóleon végső veresége volt, ezért a név a döntő kudarc jelképe lett."
+    }
+   ]
+  },
+  {
+   "id": "his_r31",
+   "pack": 7,
+   "title": "Kazinczy Ferenc és a nyelvújítás",
+   "summary": "A 18–19. század fordulóján a nyelvújítók, élükön Kazinczy Ferenccel, sok ezer új szóval gazdagították a magyar nyelvet.",
+   "everyday": "Az iroda, az uszoda, a zongora szó ma teljesen hétköznapinak tűnik. Pedig kétszáz éve még nem léteztek: a nyelvújítók alkották meg őket.",
+   "explanation": "A 18. század végén a magyar nyelvben sok fogalomra nem volt szó, mert a tudományban, a hivatalokban és a művelt társaságban a latin és a német uralkodott. A nyelvújítók úgy gondolták, hogy a magyar nyelvnek mindenre alkalmasnak kell lennie: a tudományra, a hivatalokra és az irodalomra is. Vezetőjük Kazinczy Ferenc volt, aki rengeteg levelet írt, hogy az írókat a nyelv megújítására buzdítsa. Új szavakat képeztek meglévő szavakból, régi, elfeledett szavakat elevenítettek fel, és idegen szavakat magyarítottak. Munkájuk eredményeként 1844-ben a magyar lett az ország hivatalos nyelve.",
+   "example": "Hogyan született egy új szó? Az ír igéből és a -da képzőből lett az iroda, vagyis az a hely, ahol írnak. Ugyanígy az úszik igéből lett az uszoda, az a hely, ahol úsznak. Ha ezt a mintát követed, te is kitalálhatnál új szavakat, ahogy a nyelvújítók tették.",
+   "didYouKnow": "Kazinczy egykori lakóhelyén, Széphalmon ma a Magyar Nyelv Múzeuma működik.",
+   "takeaways": [
+    "Kazinczy Ferenc vezette a nyelvújítást.",
+    "Sok ezer új szó született.",
+    "1844: a magyar lett a hivatalos nyelv."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r31_q1",
+     "question": "Ki volt a nyelvújítás vezéralakja?",
+     "options": [
+      "Károli Gáspár",
+      "Kossuth Lajos",
+      "Kazinczy Ferenc",
+      "Könyves Kálmán"
+     ],
+     "answer": 2,
+     "explanation": "A nyelvújítás vezéralakja Kazinczy Ferenc volt."
+    },
+    {
+     "id": "his_r31_q2",
+     "question": "Az ír igéből a -da képzővel lett az iroda. Melyik szó készült ugyanígy az úszik igéből?",
+     "options": [
+      "úszómester",
+      "úszósapka",
+      "uszoda",
+      "úszógumi"
+     ],
+     "answer": 2,
+     "explanation": "Az úszik igéből a -da képzővel lett az uszoda, az a hely, ahol úsznak."
+    }
+   ]
+  },
+  {
+   "id": "his_r32",
+   "pack": 7,
+   "title": "Kossuth Lajos",
+   "summary": "Kossuth Lajos a reformkor és az 1848–49-es forradalom és szabadságharc egyik legnagyobb vezetője volt, akire ma is az egész ország emlékezik.",
+   "everyday": "Szinte minden magyar városban van Kossuth utca vagy Kossuth tér, Budapesten pedig a Parlament előtti teret nevezték el róla. Ki volt ez az ember, akire ennyien emlékeznek?",
+   "explanation": "Kossuth Lajos 1802-ben született. Ügyvéd és újságíró volt: 1841-től a Pesti Hírlap szerkesztőjeként cikkeiben a jobbágyok felszabadítását, a közteherviselést és az ország fejlődését sürgette. Kiváló szónok volt, beszédeivel tömegeket lelkesített. 1848-ban az első felelős magyar kormány pénzügyminisztere lett, a szabadságharc idején pedig az ország vezetője. A szabadságharc leverése után külföldre kényszerült, és ott is a magyar ügyért dolgozott. 1894-ben Torinóban halt meg, temetésén Budapesten hatalmas tömeg gyűlt össze.",
+   "example": "Mit jelent a közteherviselés? Régen a nemesek nem fizettek adót, a terheket a parasztok viselték. Ha egy faluban 100 forint adót kellett összegyűjteni, és csak a 80 paraszt fizetett, egy-egy parasztra 100 : 80 = 1,25 forint jutott. Ha a 20 nemes is fizetett, a teher 100 ember között oszlott meg, és mindenkire csak 1 forint jutott.",
+   "didYouKnow": "Kossuth 1851–1852-ben az Egyesült Államokban is járt, ahol hatalmas tömegek ünnepelték, és ma is több amerikai városban áll a szobra.",
+   "takeaways": [
+    "1841-től a Pesti Hírlap szerkesztője volt.",
+    "1848-ban pénzügyminiszter lett.",
+    "Közteherviselést és jobbágyfelszabadítást sürgetett."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "his_r32_q1",
+     "question": "Melyik újságot szerkesztette Kossuth 1841-től?",
+     "options": [
+      "a Pesti Naplót",
+      "a Vasárnapi Ujságot",
+      "a Jelenkort",
+      "a Pesti Hírlapot"
+     ],
+     "answer": 3,
+     "explanation": "Kossuth 1841-től a Pesti Hírlap szerkesztője volt, cikkeivel sokakat meggyőzött."
+    },
+    {
+     "id": "his_r32_q2",
+     "question": "Egy faluban 200 forint adót kell összegyűjteni. Eddig 50 paraszt fizette, most 100 ember osztozik rajta. Mennyi jut ezután egy főre?",
+     "options": [
+      "4 forint",
+      "2 forint",
+      "1 forint",
+      "50 forint"
+     ],
+     "answer": 1,
+     "explanation": "200 : 100 = 2 forint, korábban 200 : 50 = 4 forint volt, így a közteherviselés felére csökkentette a terhet."
+    }
+   ]
+  },
+  {
+   "id": "his_r33",
+   "pack": 7,
+   "title": "Deák Ferenc, a haza bölcse",
+   "summary": "Deák Ferencet higgadt, bölcs politikájáért a haza bölcsének nevezték, és nagy szerepe volt az 1867-es kiegyezés létrejöttében.",
+   "everyday": "Ha Budapesten a Deák téren szállsz át a metrón, egy olyan politikus nevét mondod ki, akit a kortársai a haza bölcsének neveztek.",
+   "explanation": "Deák Ferenc 1803-ban született Zala megyében. Jogász volt, és a reformkorban az országgyűlés egyik legtiszteltebb tagja lett. 1848-ban az első felelős kormány igazságügy-minisztere volt. A szabadságharc leverése után, amikor az ország osztrák elnyomás alatt állt, Deák a passzív ellenállást hirdette: ne fogjanak fegyvert, de ne is működjenek együtt az elnyomó hatalommal. Türelmes, okos tárgyalásai vezettek el az 1867-es kiegyezéshez. Szerény ember volt, a neki felajánlott magas rangokat és kitüntetéseket visszautasította.",
+   "example": "Hogyan működött a passzív ellenállás? Az 1850-es években sok magyar nem vállalt hivatalt az osztrák kormány alatt, és nem vett részt a rendezvényein. Fegyvert nem fogtak, de az együttműködés hiánya miatt a birodalom nehezen tudta kormányozni az országot. Ez végül tárgyalásra késztette az uralkodót.",
+   "didYouKnow": "Deák Ferenc évekig egy pesti szállodában, az Angol Királynőben lakott, ahol egyszerű, szerény életet élt.",
+   "takeaways": [
+    "Deák a haza bölcse.",
+    "Passzív ellenállás: erőszak és együttműködés nélkül.",
+    "Tárgyalásai vezettek a kiegyezéshez."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r33_q1",
+     "question": "Milyen ellenállást hirdetett Deák Ferenc a szabadságharc leverése után?",
+     "options": [
+      "újabb fegyveres felkelést",
+      "az ország tömeges elhagyását",
+      "a teljes behódolást",
+      "passzív, erőszakmentes ellenállást"
+     ],
+     "answer": 3,
+     "explanation": "Deák a passzív ellenállást hirdette: fegyver nélkül, de együttműködés nélkül."
+    },
+    {
+     "id": "his_r33_q2",
+     "question": "Két osztály vitatkozik, kié legyen az udvar egyik része. Mit tanácsolna Deák Ferenc módszere?",
+     "options": [
+      "hogy döntse el egy verekedés",
+      "türelmes tárgyalást, amíg mindkét fél elfogadható megoldást talál",
+      "hogy az erősebb osztály vegye el",
+      "hogy soha többé ne beszéljenek egymással"
+     ],
+     "answer": 1,
+     "explanation": "Deák türelmes tárgyalással érte el a kiegyezést, ahol mindkét fél engedett valamennyit."
+    }
+   ]
+  },
+  {
+   "id": "his_r34",
+   "pack": 7,
+   "title": "A rabszolgaság eltörlése",
+   "summary": "A 19. században sok országban eltörölték a rabszolgaságot, és ezzel milliók nyerték vissza a szabadságukat.",
+   "everyday": "Ma természetesnek tartjuk, hogy minden ember szabad, és senki sem lehet másnak a tulajdona. Ez azonban nem volt mindig így: a rabszolgaság évezredeken át sok helyen létezett.",
+   "explanation": "Az újkorban európai kereskedők emberek millióit hurcolták el Afrikából, és Amerikában rabszolgaként adták el őket ültetvényeken végzett munkára. Sok bátor ember, köztük egykori rabszolgák is, küzdött ez ellen. Nagy-Britannia 1807-ben a rabszolga-kereskedelmet, 1833-ban gyarmatain magát a rabszolgaságot is betiltotta. Az Egyesült Államokban a polgárháború után, 1865-ben törölték el. Magyarországon a szabadság kiterjesztésének fontos lépése volt, hogy 1848-ban eltörölték a jobbágyságot.",
+   "example": "Mi volt a földalatti vasút? Nem igazi vasút volt, hanem titkos útvonalak és rejtekhelyek hálózata az Egyesült Államokban. A segítők vasutas szavakkal beszéltek róla: az állomások a biztonságos házak, az utasok a szökevények, a kalauzok a vezetők voltak. A szökevények éjszaka haladtak házról házra észak felé, ahol már szabadok lehettek.",
+   "didYouKnow": "Harriet Tubman rabszolgaként született, megszökött, majd körülbelül tizenháromszor visszatért, hogy másokat is a szabadságba vezessen.",
+   "takeaways": [
+    "A rabszolgaságot a 19. században sok helyen eltörölték.",
+    "Egyesült Államok: 1865, a polgárháború után.",
+    "Magyarország: 1848, a jobbágyság eltörlése."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r34_q1",
+     "question": "Melyik évben törölték el a rabszolgaságot az Egyesült Államokban?",
+     "options": [
+      "1776-ban",
+      "1492-ben",
+      "1989-ben",
+      "1865-ben"
+     ],
+     "answer": 3,
+     "explanation": "Az Egyesült Államokban a polgárháború után, 1865-ben törölték el a rabszolgaságot."
+    },
+    {
+     "id": "his_r34_q2",
+     "question": "Egy 19. századi amerikai levélben ez áll: Ma éjjel két utas érkezik az állomásra. Mit jelenthetett ez a földalatti vasút nyelvén?",
+     "options": [
+      "hogy két vendég vonattal érkezik",
+      "hogy új vasútállomást nyitnak",
+      "hogy a vonat két órát késik",
+      "hogy két szökevény érkezik egy biztonságos házba"
+     ],
+     "answer": 3,
+     "explanation": "A földalatti vasút nyelvén az utasok a szökevények, az állomások a biztonságos rejtekhelyek voltak."
+    }
+   ]
+  },
+  {
+   "id": "his_r35",
+   "pack": 7,
+   "title": "Budapest születése",
+   "summary": "1873-ban Pest, Buda és Óbuda egyesítésével létrejött Budapest, amely hamarosan Európa egyik leggyorsabban fejlődő nagyvárosa lett.",
+   "everyday": "Ha valaki megkérdezi, hány éves Budapest, meglepő lehet a válasz: a város neve alig több mint 150 éves. Pedig Buda és Pest már sok száz éve létezett, csak két külön városként.",
+   "explanation": "A Duna két partján évszázadokon át két külön város állt: a dombos Buda, a királyi vár városa, és a sík, kereskedő Pest. Sokáig csak hajóhíd kötötte össze őket, amelyet télen, jégzajláskor szét kellett szedni. 1849-ben átadták a Lánchidat, az első állandó hidat a két város között, amely Széchenyi István kezdeményezésére épült. 1873-ban Pestet, Budát és Óbudát egyetlen várossá egyesítették, és ekkor született meg a Budapest név. A következő évtizedekben új hidak, sugárutak és bérházak épültek, 1896-ban pedig az első földalatti vasút is elkészült.",
+   "example": "Számoljunk! Budapest 1873-ban jött létre, és 2023-ban ünnepelte a 150. születésnapját: 2023 − 1873 = 150. A budai vár viszont már a 13. században, IV. Béla idején épült, vagyis több mint hétszáz éves.",
+   "didYouKnow": "A Lánchíd oroszlánjairól azt tartja a legenda, hogy nincs nyelvük; valójában van, csak alulról nem látszik.",
+   "takeaways": [
+    "1873: Pest, Buda és Óbuda egyesült.",
+    "1849: átadták a Lánchidat.",
+    "A Lánchíd Széchenyi kezdeményezésére épült."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r35_q1",
+     "question": "Mely városok egyesítésével jött létre Budapest?",
+     "options": [
+      "Pest, Buda és Esztergom",
+      "Buda, Visegrád és Szentendre",
+      "Pest, Buda és Óbuda",
+      "Pest, Vác és Gödöllő"
+     ],
+     "answer": 2,
+     "explanation": "Budapest 1873-ban Pest, Buda és Óbuda egyesítésével jött létre."
+    },
+    {
+     "id": "his_r35_q2",
+     "question": "A Lánchíd előtt csak hajóhíd kötötte össze a két partot. Mi volt ennek a legnagyobb hátránya?",
+     "options": [
+      "télen, jégzajláskor szét kellett szedni",
+      "túl széles volt a kocsiknak",
+      "csak éjszaka lehetett használni",
+      "túl magasan volt a víz felett"
+     ],
+     "answer": 0,
+     "explanation": "A hajóhidat jégzajláskor szét kellett szedni, ilyenkor megszakadt a kapcsolat a két város között."
+    }
+   ]
+  },
+  {
+   "id": "his_r36",
+   "pack": 8,
+   "title": "Az ENSZ és az emberi jogok",
+   "summary": "A második világháború után, 1945-ben megalakult az Egyesült Nemzetek Szervezete, amely 1948-ban kihirdette az emberi jogok egyetemes nyilatkozatát.",
+   "everyday": "Ha a hírekben egy nemzetközi találkozót látsz, ahol sok ország zászlaja áll egymás mellett, az gyakran az ENSZ. Itt tárgyalnak a világ országai a békéről és a közös gondokról.",
+   "explanation": "A második világháború szörnyű szenvedései után az országok elhatározták, hogy közös szervezetet hoznak létre a béke megőrzésére. 1945-ben 51 ország megalapította az Egyesült Nemzetek Szervezetét, az ENSZ-t, amelynek székhelye New Yorkban van. Ma 193 tagja van, Magyarország 1955 óta tag. 1948. december 10-én az ENSZ kihirdette az emberi jogok egyetemes nyilatkozatát, amely kimondja, hogy minden ember szabadnak születik, és egyenlő méltósággal és jogokkal rendelkezik. Ezért december 10. az emberi jogok napja.",
+   "example": "Milyen jogok szerepelnek a nyilatkozatban? Például a jog az élethez és a biztonsághoz, a gondolat és a vallás szabadsága, a szabad véleménynyilvánítás, a jog a tanuláshoz és a munkához. Ha egy ország törvényei ezeket biztosítják, az emberek biztonságban és méltósággal élhetnek.",
+   "didYouKnow": "Az emberi jogok egyetemes nyilatkozatát több mint 500 nyelvre fordították le, így a világ egyik legtöbb nyelven olvasható szövege.",
+   "takeaways": [
+    "1945: megalakult az ENSZ.",
+    "1948: az emberi jogok egyetemes nyilatkozata.",
+    "December 10.: az emberi jogok napja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r36_q1",
+     "question": "Melyik városban van az ENSZ székhelye?",
+     "options": [
+      "Párizsban",
+      "New Yorkban",
+      "Londonban",
+      "Moszkvában"
+     ],
+     "answer": 1,
+     "explanation": "Az ENSZ székhelye New Yorkban van."
+    },
+    {
+     "id": "his_r36_q2",
+     "question": "Egy országban megtiltják, hogy az emberek elmondják a véleményüket. Melyik emberi jogot sérti ez?",
+     "options": [
+      "a pihenéshez való jogot",
+      "a tanuláshoz való jogot",
+      "a szabad véleménynyilvánítás jogát",
+      "a munkához való jogot"
+     ],
+     "answer": 2,
+     "explanation": "A szabad véleménynyilvánítás az emberi jogok egyetemes nyilatkozatában szereplő alapvető jog."
+    }
+   ]
+  },
+  {
+   "id": "his_r37",
+   "pack": 8,
+   "title": "A berlini fal",
+   "summary": "A berlini fal 1961-től 1989-ig kettéosztotta Berlint, leomlása pedig a kettéosztott Európa újraegyesülésének jelképe lett.",
+   "everyday": "Képzeld el, hogy egy nap falat építenek a városodon keresztül, és a nagymamádat, aki a túloldalon lakik, évekig nem látogathatod meg. Berlinben pontosan ez történt.",
+   "explanation": "A második világháború után Németországot két részre osztották: a nyugati részen demokratikus ország, a keletin a Szovjetunió befolyása alatt álló, szabad választások nélküli állam jött létre. Mivel sokan menekültek keletről nyugatra, a keletnémet vezetés 1961-ben falat építtetett Nyugat-Berlin köré. A fal 28 éven át választotta el a családokat és a barátokat. 1989-ben Kelet-Európában békés változások kezdődtek: Magyarország megnyitotta a nyugati határát, november 9-én pedig a berlini fal is megnyílt. 1990-ben a két német állam újra egyesült.",
+   "example": "Hogyan segített Magyarország? 1989 augusztusában Sopron mellett, a Páneurópai pikniken néhány órára megnyitottak egy határkaput, és több száz keletnémet jutott át rajta Ausztriába. Szeptemberben Magyarország végleg megnyitotta a határt a keletnémetek előtt. Ezek a lépések is hozzájárultak ahhoz, hogy néhány héttel később a berlini fal is leomoljon.",
+   "didYouKnow": "A fal maradványait ma emlékműként őrzik Berlinben; a leghosszabb megmaradt szakasz, az East Side Gallery falfestményekkel díszített, és több mint egy kilométer hosszú.",
+   "takeaways": [
+    "1961–1989: a berlini fal.",
+    "Magyarország 1989-ben megnyitotta a határt.",
+    "1990: Németország újra egyesült."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r37_q1",
+     "question": "Melyik évben nyílt meg a berlini fal?",
+     "options": [
+      "1989-ben",
+      "1961-ben",
+      "1945-ben",
+      "2004-ben"
+     ],
+     "answer": 0,
+     "explanation": "A berlini fal 1989. november 9-én nyílt meg."
+    },
+    {
+     "id": "his_r37_q2",
+     "question": "Egy osztálykiránduláson Sopron mellett emlékparkot látsz, amely a berlini fal leomlásához kapcsolódik. Mi történt itt?",
+     "options": [
+      "itt építették fel a berlini fal első szakaszát",
+      "itt írták alá a második világháborút lezáró békét",
+      "itt találkozott a két német állam vezetője",
+      "a Páneurópai pikniken keletnémetek jutottak nyugatra"
+     ],
+     "answer": 3,
+     "explanation": "A Sopron melletti Páneurópai pikniken 1989-ben több száz keletnémet jutott át Ausztriába."
+    }
+   ]
+  },
+  {
+   "id": "his_r38",
+   "pack": 8,
+   "title": "A gyermekek jogai",
+   "summary": "1989-ben az ENSZ elfogadta a gyermekjogi egyezményt, amely kimondja, hogy minden gyereknek joga van a védelemhez, a tanuláshoz, a játékhoz, és ahhoz, hogy meghallgassák.",
+   "everyday": "Ha az iskolában megkérdezik a véleményedet egy osztálykirándulásról vagy a diáknapról, az a gyermekjogokhoz is kapcsolódik: a gyerekeknek joguk van ahhoz, hogy a saját ügyeikben elmondhassák a véleményüket.",
+   "explanation": "A gyermekjogi egyezményt az ENSZ 1989. november 20-án fogadta el, Magyarország 1991-ben csatlakozott hozzá. Az egyezmény szerint gyermek minden 18 év alatti ember. Kimondja, hogy minden gyereknek, bárhol él, joga van az egészséghez, a tanuláshoz, a pihenéshez és a játékhoz, a védelemhez mindenféle bántással szemben, és ahhoz, hogy a véleményét meghallgassák az őt érintő ügyekben. A szülők, a felnőttek és az állam feladata, hogy ezeket a jogokat biztosítsák.",
+   "example": "A jogok és a kötelességek együtt járnak. Ha neked jogod van a tanuláshoz, akkor a társaidnak is: ezért nem zavarod az órát, hogy ők is tanulhassanak. Ha jogod van ahhoz, hogy meghallgassanak, neked is meg kell hallgatnod másokat. Így a jogok mindenkit védenek.",
+   "didYouKnow": "A gyermekjogi egyezményt a világ szinte minden országa elfogadta, ez a legtöbb ország által elfogadott emberi jogi egyezmény.",
+   "takeaways": [
+    "1989. november 20.: gyermekjogi egyezmény.",
+    "Gyermek minden 18 év alatti ember.",
+    "A jogok mellett kötelességeink is vannak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r38_q1",
+     "question": "Az egyezmény szerint ki számít gyermeknek?",
+     "options": [
+      "minden 10 év alatti ember",
+      "minden 18 év alatti ember",
+      "csak az óvodás korúak",
+      "aki még nem jár iskolába"
+     ],
+     "answer": 1,
+     "explanation": "A gyermekjogi egyezmény szerint minden 18 év alatti ember gyermek."
+    },
+    {
+     "id": "his_r38_q2",
+     "question": "Az osztályod kirándulási helyet választ, és a tanító megkérdezi a véleményeteket. Melyik gyermekjoghoz kapcsolódik ez?",
+     "options": [
+      "a pihenéshez és a szabadidőhöz való joghoz",
+      "az egészséghez és az orvosi ellátáshoz való joghoz",
+      "ahhoz, hogy a gyereket meghallgassák az őt érintő ügyekben",
+      "a saját névhez és az állampolgársághoz való joghoz"
+     ],
+     "answer": 2,
+     "explanation": "A gyerekeknek joguk van elmondani a véleményüket az őket érintő ügyekben."
+    }
+   ]
+  },
+  {
+   "id": "his_r39",
+   "pack": 8,
+   "title": "Nők, akik történelmet írtak",
+   "summary": "A történelemben sok bátor nő küzdött azért, hogy a nők is tanulhassanak, dolgozhassanak és szavazhassanak, és közülük sokan nagy felfedezéseket tettek.",
+   "everyday": "Ma természetes, hogy egy osztályban lányok és fiúk együtt tanulnak, és a lányokból orvos, tudós vagy mérnök lehet. Kétszáz éve azonban a lányok előtt a legtöbb pálya zárva volt.",
+   "explanation": "Teleki Blanka 1846-ban Pesten nevelőintézetet nyitott lányoknak, hogy ők is magas szintű oktatást kapjanak. Hugonnai Vilma 1879-ben Zürichben szerzett orvosi diplomát, mert itthon nők akkor még nem tanulhattak egyetemen; ő lett az első magyar orvosnő, de diplomáját csak 1897-ben ismerték el Magyarországon. A lengyel származású Marie Curie kétszer kapott Nobel-díjat fizikai és kémiai kutatásaiért. A nők választójogáért is sokáig küzdöttek: Új-Zéland 1893-ban elsőként adta meg országosan, Magyarországon pedig 1945-től szavazhattak a nők a férfiakkal azonos feltételekkel.",
+   "example": "Számoljunk! Hugonnai Vilma 1879-ben szerezte meg a diplomáját, de csak 1897-ben ismerték el itthon: 1897 − 1879 = 18 évig kellett várnia, hogy orvosként dolgozhasson Magyarországon. Ez idő alatt sem adta fel: bábaként segítette az édesanyákat és a családokat.",
+   "didYouKnow": "Marie Curie volt az első nő, aki Nobel-díjat kapott, és máig ő az egyetlen, aki két különböző természettudományban is elnyerte.",
+   "takeaways": [
+    "Teleki Blanka: lányiskola Pesten, 1846.",
+    "Hugonnai Vilma: az első magyar orvosnő.",
+    "Marie Curie: két Nobel-díj."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r39_q1",
+     "question": "Ki volt az első magyar orvosnő?",
+     "options": [
+      "Teleki Blanka",
+      "Marie Curie",
+      "Hugonnai Vilma",
+      "Mária Terézia"
+     ],
+     "answer": 2,
+     "explanation": "Hugonnai Vilma Zürichben szerzett orvosi diplomát, ő lett az első magyar orvosnő."
+    },
+    {
+     "id": "his_r39_q2",
+     "question": "Egy 1870-es években élő magyar lány orvos szeretne lenni. Mit kell tennie?",
+     "options": [
+      "beiratkozni a pesti egyetem orvosi karára",
+      "egy céhben inasként tanulni egy mesternél",
+      "levelet írni a királynak, aki diplomát ad neki",
+      "külföldön tanulni, mert itthon nők nem járhattak egyetemre"
+     ],
+     "answer": 3,
+     "explanation": "Akkoriban nők itthon nem tanulhattak egyetemen, ezért Hugonnai Vilma is Zürichben szerzett diplomát."
+    }
+   ]
+  },
+  {
+   "id": "his_r40",
+   "pack": 8,
+   "title": "A családfa és a múlt nyomai",
+   "summary": "A múzeumok, a levéltárak és a családi emlékek segítenek megismerni a múltat, a saját családod történetét is.",
+   "everyday": "Ha a nagyszüleid fiókjában régi fényképeket, leveleket vagy bizonyítványokat találsz, az a családod történetének egy darabja. Ezekből kiderülhet, hol és hogyan éltek a dédszüleid.",
+   "explanation": "A múzeumok régi tárgyakat őriznek és állítanak ki. A Magyar Nemzeti Múzeumot 1802-ben Széchényi Ferenc alapította, amikor gyűjteményét a nemzetnek ajándékozta. A levéltárak régi iratokat őriznek: okleveleket, térképeket és anyakönyveket, amelyekbe a születéseket, házasságkötéseket és halálozásokat jegyezték be. Ha valaki a családja múltját kutatja, ezekből az iratokból és a családi emlékekből családfát rajzolhat. A családfa megmutatja a szülőket, nagyszülőket, dédszülőket, és azt, hogyan kapcsolódnak egymáshoz a családtagok.",
+   "example": "Hány őse van egy embernek? Két szülő, négy nagyszülő, nyolc dédszülő. Minden nemzedékkel visszafelé megduplázódik a szám: 2, 4, 8, 16, 32. Öt nemzedékkel visszafelé már 2 · 2 · 2 · 2 · 2 = 32 ősöd van, és ha mindegyikükről tudnál egy történetet, egy egész könyvet írhatnál.",
+   "didYouKnow": "Tíz nemzedéket visszamenve papíron már 1024 ősünk lenne. Valójában kevesebb, mert ugyanaz a személy a családfa több ágán is megjelenhet.",
+   "takeaways": [
+    "A múzeum tárgyakat, a levéltár iratokat őriz.",
+    "1802: a Magyar Nemzeti Múzeum alapítása.",
+    "Visszafelé minden nemzedékben duplázódnak az ősök."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "his_r40_q1",
+     "question": "Ki alapította a Magyar Nemzeti Múzeumot 1802-ben?",
+     "options": [
+      "Kossuth Lajos",
+      "Széchényi Ferenc",
+      "Mária Terézia",
+      "Deák Ferenc"
+     ],
+     "answer": 1,
+     "explanation": "A Magyar Nemzeti Múzeumot Széchényi Ferenc alapította, saját gyűjteményét ajánlotta fel a nemzetnek."
+    },
+    {
+     "id": "his_r40_q2",
+     "question": "A családfádat rajzolod. A nagyszülők sorában négy név áll. Hány név kerül egy sorral feljebb, a dédszülők sorába?",
+     "options": [
+      "négy",
+      "nyolc",
+      "hat",
+      "tizenkettő"
+     ],
+     "answer": 1,
+     "explanation": "Minden nagyszülőnek két szülője van, így 4 · 2 = 8 dédszülő kerül a sorba."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Kr. e. 753",
+   "b": "Róma alapítása"
+  },
+  {
+   "a": "Athén",
+   "b": "demokrácia"
+  },
+  {
+   "a": "Kheopsz",
+   "b": "nagy piramis"
+  },
+  {
+   "a": "Savaria",
+   "b": "Szombathely"
+  },
+  {
+   "a": "Szent István",
+   "b": "államalapítás"
+  },
+  {
+   "a": "1241",
+   "b": "tatárjárás"
+  },
+  {
+   "a": "IV. Béla",
+   "b": "kővárak"
+  },
+  {
+   "a": "1456",
+   "b": "Nándorfehérvár"
+  },
+  {
+   "a": "Mátyás király",
+   "b": "corvinák"
+  },
+  {
+   "a": "1492",
+   "b": "Kolumbusz útja"
+  },
+  {
+   "a": "Magellán",
+   "b": "Föld körüli út"
+  },
+  {
+   "a": "Dobó István",
+   "b": "Eger védelme"
+  },
+  {
+   "a": "Rákóczi Ferenc",
+   "b": "kurucok"
+  },
+  {
+   "a": "Petőfi Sándor",
+   "b": "Nemzeti dal"
+  },
+  {
+   "a": "1867",
+   "b": "kiegyezés"
+  },
+  {
+   "a": "1896",
+   "b": "millennium"
+  },
+  {
+   "a": "Eötvös József",
+   "b": "kötelező iskola"
+  },
+  {
+   "a": "2004",
+   "b": "uniós tagság"
+  },
+  {
+   "a": "1222",
+   "b": "Aranybulla"
+  },
+  {
+   "a": "1526",
+   "b": "mohácsi csata"
+  },
+  {
+   "a": "1686",
+   "b": "Buda visszavétele"
+  },
+  {
+   "a": "1873",
+   "b": "Budapest születése"
+  },
+  {
+   "a": "1789",
+   "b": "francia forradalom"
+  },
+  {
+   "a": "Julius Caesar",
+   "b": "Rubicon"
+  },
+  {
+   "a": "Nagy Sándor",
+   "b": "Bukephalosz"
+  },
+  {
+   "a": "Attila",
+   "b": "hunok"
+  },
+  {
+   "a": "Julianus barát",
+   "b": "Magna Hungaria"
+  },
+  {
+   "a": "Szent László",
+   "b": "lovagkirály"
+  },
+  {
+   "a": "Könyves Kálmán",
+   "b": "tudós király"
+  },
+  {
+   "a": "Károly Róbert",
+   "b": "aranyforint"
+  },
+  {
+   "a": "Károli Gáspár",
+   "b": "vizsolyi Biblia"
+  },
+  {
+   "a": "Zrínyi Miklós",
+   "b": "Szigetvár"
+  },
+  {
+   "a": "Bethlen Gábor",
+   "b": "Gyulafehérvár"
+  },
+  {
+   "a": "Kazinczy Ferenc",
+   "b": "nyelvújítás"
+  },
+  {
+   "a": "Kossuth Lajos",
+   "b": "Pesti Hírlap"
+  },
+  {
+   "a": "Deák Ferenc",
+   "b": "a haza bölcse"
+  },
+  {
+   "a": "Hugonnai Vilma",
+   "b": "első orvosnő"
+  },
+  {
+   "a": "Marie Curie",
+   "b": "két Nobel-díj"
+  }
+ ],
+ "words": [
+  {
+   "word": "PIRAMIS",
+   "hint": "A fáraók hatalmas kősírja",
+   "lang": "hu"
+  },
+  {
+   "word": "FÁRAÓ",
+   "hint": "Az ókori Egyiptom uralkodója",
+   "lang": "hu"
+  },
+  {
+   "word": "ZIKKURAT",
+   "hint": "Lépcsős toronytemplom Mezopotámiában",
+   "lang": "hu"
+  },
+  {
+   "word": "ÉKÍRÁS",
+   "hint": "Ék alakú jelek agyagtáblán",
+   "lang": "hu"
+  },
+  {
+   "word": "POLISZ",
+   "hint": "Ókori görög városállam",
+   "lang": "hu"
+  },
+  {
+   "word": "DEMOKRÁCIA",
+   "hint": "Görög szó, jelentése: a nép uralma",
+   "lang": "hu"
+  },
+  {
+   "word": "LOVAG",
+   "hint": "Páncélos, lovon harcoló vitéz",
+   "lang": "hu"
+  },
+  {
+   "word": "APRÓD",
+   "hint": "Hétévesen kezdte a lovaggá válást",
+   "lang": "hu"
+  },
+  {
+   "word": "BÁSTYA",
+   "hint": "A várfalból kiugró védőépítmény",
+   "lang": "hu"
+  },
+  {
+   "word": "VÁRMEGYE",
+   "hint": "Élén az ispán állt",
+   "lang": "hu"
+  },
+  {
+   "word": "KORONA",
+   "hint": "Királyi fejdísz",
+   "lang": "hu"
+  },
+  {
+   "word": "CORVINA",
+   "hint": "Mátyás király díszes kódexe",
+   "lang": "hu"
+  },
+  {
+   "word": "KURUC",
+   "hint": "Rákóczi katonája",
+   "lang": "hu"
+  },
+  {
+   "word": "KOKÁRDA",
+   "hint": "Piros-fehér-zöld szalagrózsa",
+   "lang": "hu"
+  },
+  {
+   "word": "PALATÁBLA",
+   "hint": "Letörölhető régi iskolai írólap",
+   "lang": "hu"
+  },
+  {
+   "word": "GYÁR",
+   "hint": "Gépekkel termelő nagy üzem",
+   "lang": "hu"
+  },
+  {
+   "word": "HARANG",
+   "hint": "Délben szól a templomtoronyban",
+   "lang": "hu"
+  },
+  {
+   "word": "RÉGÉSZ",
+   "hint": "Ásatáson kutatja a múltat",
+   "lang": "hu"
+  },
+  {
+   "word": "NAPTÁR",
+   "hint": "A napok, hetek és hónapok rendje",
+   "lang": "hu"
+  },
+  {
+   "word": "ÁBÉCÉ",
+   "hint": "A betűk rendezett sora",
+   "lang": "hu"
+  },
+  {
+   "word": "GLADIÁTOR",
+   "hint": "Az arénában küzdött Rómában",
+   "lang": "hu"
+  },
+  {
+   "word": "SELYEM",
+   "hint": "Hernyógubó fonalából szőtt kelme",
+   "lang": "hu"
+  },
+  {
+   "word": "JOBBÁGY",
+   "hint": "A földesúr földjét művelő paraszt",
+   "lang": "hu"
+  },
+  {
+   "word": "CÉH",
+   "hint": "Azonos mesterségű iparosok szövetsége",
+   "lang": "hu"
+  },
+  {
+   "word": "INAS",
+   "hint": "A mesterséget tanuló fiú",
+   "lang": "hu"
+  },
+  {
+   "word": "BULLA",
+   "hint": "Függő pecsét az oklevélen",
+   "lang": "hu"
+  },
+  {
+   "word": "REFORMÁCIÓ",
+   "hint": "Luther fellépésével indult 1517-ben",
+   "lang": "hu"
+  },
+  {
+   "word": "HÓDOLTSÁG",
+   "hint": "A törökök uralta országrész",
+   "lang": "hu"
+  },
+  {
+   "word": "LEVÉLTÁR",
+   "hint": "Régi iratok őrzőhelye",
+   "lang": "hu"
+  },
+  {
+   "word": "CSALÁDFA",
+   "hint": "Az ősök ágas-bogas rajza",
+   "lang": "hu"
+  },
+  {
+   "word": "MÚZEUM",
+   "hint": "Itt állítják ki a régi kincseket",
+   "lang": "hu"
+  }
+ ]
+}

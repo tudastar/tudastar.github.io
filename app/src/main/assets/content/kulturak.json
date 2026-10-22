@@ -1,0 +1,2755 @@
+{
+ "category": "CULTURES",
+ "cards": [
+  {
+   "id": "cul_b01",
+   "pack": 0,
+   "title": "Japán és a cseresznyevirágzás",
+   "summary": "Japánban tavasszal az egész ország a cseresznyefák virágzását ünnepli, és sok szép szokásuk a tiszteletről szól.",
+   "everyday": "Ha tavasszal meglátsz egy rózsaszín virágba borult fát, biztosan megállsz egy pillanatra gyönyörködni. Japánban ezt az érzést egy egész ünnep köré szervezik: családok, barátok piknikeznek a virágzó fák alatt.",
+   "explanation": "A cseresznyevirág japánul szakura, a virágnézés ünnepe a hanami. A virágok csak egy-két hétig nyílnak, ezért a japánok számára a szépség mulandóságát is jelképezik: becsüld meg a pillanatot! Japánban fontos a tisztelet: köszönéskor meghajolnak, a lakásba belépve leveszik a cipőjüket. Japánból származik az origami, a papírhajtogatás művészete is.",
+   "example": "Hogyan köszönnek Japánban? Kézfogás helyett meghajolnak: minél mélyebb a meghajlás, annál nagyobb tiszteletet fejez ki. Egy tanárnak vagy idősebbnek mélyebben hajolnak meg, mint egy barátnak.",
+   "didYouKnow": "Egy japán legenda szerint, aki ezer origamidarut hajtogat, annak teljesül egy kívánsága. A darut a hosszú élet és a béke jelképének tartják.",
+   "takeaways": [
+    "Szakura: cseresznyevirág; hanami: virágnézés.",
+    "Japánban meghajolással köszönnek, és a lakásban nem hordanak cipőt.",
+    "Az origami a papírhajtogatás művészete."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b01_q1",
+     "question": "Mit jelent a japán hanami szó?",
+     "options": [
+      "teaszertartás",
+      "virágnézés",
+      "papírhajtogatás",
+      "harcművészet"
+     ],
+     "answer": 1,
+     "explanation": "A hanami a cseresznyevirágzás megcsodálásának ünnepe."
+    },
+    {
+     "id": "cul_b01_q2",
+     "question": "Mit csinálnak Japánban, amikor belépnek egy lakásba?",
+     "options": [
+      "tapsolnak háromszor",
+      "énekelnek egy dalt",
+      "kinyitják az összes ablakot",
+      "leveszik a cipőjüket"
+     ],
+     "answer": 3,
+     "explanation": "Japánban a lakásba belépve leveszik a cipőt, és papucsot vesznek."
+    }
+   ]
+  },
+  {
+   "id": "cul_b02",
+   "pack": 0,
+   "title": "Kína és a Nagy Fal",
+   "summary": "Kína a világ egyik legősibb kultúrája; a Nagy Fal, a selyem és a papír is innen ered.",
+   "everyday": "A papír, amire írsz, és a sárkányeregetés is Kínából indult hódító útjára. Sőt, a teát is a kínaiak kezdték el először fogyasztani.",
+   "explanation": "A kínai Nagy Fal több ezer kilométer hosszú védőfal, amelyet évszázadokon át építettek, hogy megvédje az országot az északi támadóktól. A kínaiak találták fel a papírt, a selyem készítését, az iránytűt és a puskaport is. A kínai írás nem betűkből, hanem írásjegyekből áll: egy-egy jel egész szót vagy szótagot jelent. A kínai újévet január végén vagy február elején ünneplik, tavaszünnepnek is hívják, és sárkánytánccal, piros díszekkel köszöntik.",
+   "example": "Hogyan készül a selyem? A selyemhernyó gubót sző maga köré egyetlen hosszú, nagyon vékony szálból. Ezt a szálat óvatosan legombolyítják, és fonalat, majd csillogó selyemszövetet készítenek belőle.",
+   "didYouKnow": "Gyakran mondják, hogy a Nagy Fal szabad szemmel látható a világűrből, de ez nem igaz. Túl keskeny ahhoz, hogy az űrhajósok puszta szemmel felismerjék.",
+   "takeaways": [
+    "A kínai Nagy Fal több ezer kilométer hosszú.",
+    "Kínából ered a papír, a selyem, az iránytű.",
+    "A kínai írás írásjegyekből áll."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b02_q1",
+     "question": "Melyik találmány származik Kínából?",
+     "options": [
+      "a golyóstoll",
+      "a papír",
+      "a Rubik-kocka",
+      "a villanykörte"
+     ],
+     "answer": 1,
+     "explanation": "A papírt Kínában találták fel. A golyóstoll és a Rubik-kocka magyar, a villanykörte amerikai és magyar mérnökök munkája."
+    },
+    {
+     "id": "cul_b02_q2",
+     "question": "Igaz-e, hogy a Nagy Fal szabad szemmel látható a világűrből?",
+     "options": [
+      "Igaz, ez az egyetlen látható építmény.",
+      "Igaz, mert világít éjjel.",
+      "Nem igaz, túl keskeny ehhez.",
+      "Igaz, de csak a Holdról."
+     ],
+     "answer": 2,
+     "explanation": "Ez egy elterjedt tévhit. A fal túl keskeny ahhoz, hogy az űrből puszta szemmel látszódjon."
+    }
+   ]
+  },
+  {
+   "id": "cul_b03",
+   "pack": 0,
+   "title": "India és a színek ünnepe",
+   "summary": "Indiában tavasszal ünneplik a holit, amikor az emberek színes porral szórják meg egymást.",
+   "everyday": "Képzeld el, hogy egy napon mindenki kimegy az utcára, és színes porral, festékes vízzel önti le egymást, nevetve, barátokat és idegeneket egyaránt. Indiában ez minden tavasszal megtörténik!",
+   "explanation": "India a világ legnépesebb országa, ahol sokféle nyelvet beszélnek és sokféle vallás él egymás mellett. A holi a tavasz és a jó győzelmének ünnepe a rossz felett. Ilyenkor az emberek színes porral szórják meg egymást, megbocsátanak egymásnak, és közösen ünnepelnek. Indiában fontos ünnep a diváli is, a fények ünnepe, amikor mécseseket gyújtanak.",
+   "example": "Mit jelképeznek a holi színei? A vidám színek a tavaszt, a virágokat, az életet jelentik. Mivel mindenki egyformán színes lesz, ezen a napon nem számít, ki gazdag vagy szegény, idős vagy fiatal: mindenki egyforma.",
+   "didYouKnow": "Indiában nagyon sok ételt kézzel esznek, a jobb kézzel. A lepényszerű kenyér, a csapati, egyszerre étel és evőeszköz: azzal markolják fel a szószt.",
+   "takeaways": [
+    "A holi a színek és a tavasz ünnepe.",
+    "A diváli a fények ünnepe.",
+    "India a világ legnépesebb országa."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b03_q1",
+     "question": "Mi történik a holi ünnepén?",
+     "options": [
+      "mindenki csendben marad egész nap",
+      "csak éjszaka szabad ünnepelni",
+      "színes porral szórják meg egymást",
+      "hóembert építenek"
+     ],
+     "answer": 2,
+     "explanation": "A holin az emberek színes porral és festékes vízzel szórják meg egymást."
+    },
+    {
+     "id": "cul_b03_q2",
+     "question": "Minek az ünnepe a diváli?",
+     "options": [
+      "a havazásé",
+      "a tengeré",
+      "a fényeké",
+      "a betakarítás befejezéséé"
+     ],
+     "answer": 2,
+     "explanation": "A diváli a fények ünnepe, ilyenkor mécseseket, lámpásokat gyújtanak."
+    }
+   ]
+  },
+  {
+   "id": "cul_b04",
+   "pack": 0,
+   "title": "A maják és a kakaó",
+   "summary": "A közép-amerikai maják gazdag kultúrát hoztak létre, és tőlük ered a kakaó, a csokoládé alapja.",
+   "everyday": "Szereted a csokit? Akkor egy ősi közép-amerikai népnek tartozol köszönettel! A maják már több mint kétezer évvel ezelőtt ittak kakaóból készült italt, igaz, nem édesen, hanem keserűen és csípősen.",
+   "explanation": "A maják Közép-Amerikában, a mai Mexikó és Guatemala területén éltek. Hatalmas lépcsős piramisokat, városokat építettek, és kiváló csillagászok voltak: pontos naptárt készítettek. Saját írásuk volt, és ismerték a nulla fogalmát. A kakaófa babjából habos, keserű italt készítettek, a kakaóbabot pedig pénzként is használták.",
+   "example": "Hogyan lesz a kakaóbabból csokoládé? A kakaófa termésében lévő babokat erjesztik, megszárítják, megpörkölik, majd megőrlik. Ebből lesz a kakaómassza. Cukorral, tejjel összekeverve készül belőle a mai csokoládé, amit az európaiak találtak ki sokkal később.",
+   "didYouKnow": "A kakaófa tudományos neve azt jelenti: istenek eledele. Már a régi tudósok is tudták, mennyire különleges ez a növény.",
+   "takeaways": [
+    "A maják Közép-Amerikában éltek, piramisokat építettek.",
+    "Pontos naptáruk volt, és ismerték a nullát.",
+    "A kakaóbabot pénzként is használták."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b04_q1",
+     "question": "Mire használták a maják a kakaóbabot az ital mellett?",
+     "options": [
+      "tüzelőnek",
+      "építőkőnek",
+      "pénzként",
+      "játékgolyónak"
+     ],
+     "answer": 2,
+     "explanation": "A kakaóbab olyan értékes volt, hogy pénzként is fizettek vele."
+    },
+    {
+     "id": "cul_b04_q2",
+     "question": "Hol éltek a maják?",
+     "options": [
+      "Ausztráliában",
+      "Észak-Európában",
+      "az Antarktiszon",
+      "Közép-Amerikában"
+     ],
+     "answer": 3,
+     "explanation": "A maják a mai Mexikó és Guatemala területén, Közép-Amerikában éltek."
+    }
+   ]
+  },
+  {
+   "id": "cul_b05",
+   "pack": 0,
+   "title": "Az inkák és Machu Picchu",
+   "summary": "Az inkák Dél-Amerika magas hegyei között hatalmas birodalmat építettek, és lenyűgöző városokat emeltek a hegycsúcsokon.",
+   "everyday": "Képzeld el, hogy egy város a felhők fölött, egy meredek hegygerincen áll, kőből építve, habarcs nélkül! Ilyen Machu Picchu, az inkák egykori városa Peruban.",
+   "explanation": "Az inkák az Andok hegységben éltek, a 15. században nagy birodalmat hoztak létre. Kiváló építők voltak: a köveket olyan pontosan faragták, hogy habarcs nélkül is szorosan illeszkedtek, és a földrengéseket is kibírták. A meredek hegyoldalakon teraszokat építettek, ahol krumplit és kukoricát termesztettek. Írásuk nem volt, de csomós zsinórokkal, a kipukkal jegyezték fel a számokat.",
+   "example": "Miért építettek teraszokat? A meredek hegyoldalon az eső lemosná a földet. A lépcsőzetes teraszok vízszintesek, így a föld és a víz megmarad, a növények pedig jól fejlődnek. Mintha egy óriási lépcsőn kertek sorakoznának.",
+   "didYouKnow": "Az Andok népei termesztettek először krumplit, és az inkák több száz fajtáját ismerték. A krumpli csak több száz évvel később jutott el Európába, ma pedig nálunk is mindennapi étel.",
+   "takeaways": [
+    "Az inkák az Andokban éltek, Machu Picchu az ő városuk.",
+    "Habarcs nélkül, pontosan illesztett kövekből építettek.",
+    "Teraszokon gazdálkodtak, csomós zsinórral számoltak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b05_q1",
+     "question": "Melyik hegységben élt az inka nép?",
+     "options": [
+      "az Alpokban",
+      "a Himalájában",
+      "a Kárpátokban",
+      "az Andokban"
+     ],
+     "answer": 3,
+     "explanation": "Az inkák Dél-Amerikában, az Andok hegyei között éltek."
+    },
+    {
+     "id": "cul_b05_q2",
+     "question": "Miért építettek az inkák teraszokat a hegyoldalon?",
+     "options": [
+      "hogy a gyerekek csúszkálhassanak",
+      "hogy elriasszák a lámákat",
+      "hogy az eső ne mossa le a földet, és termeszteni tudjanak",
+      "hogy a napot eltakarják"
+     ],
+     "answer": 2,
+     "explanation": "A vízszintes teraszokon megmaradt a föld és a víz, így termeszteni lehetett."
+    }
+   ]
+  },
+  {
+   "id": "cul_b06",
+   "pack": 0,
+   "title": "Ausztrália és a bumeráng",
+   "summary": "Ausztrália őslakóinak kultúrája a világ egyik legrégebbi, élő kultúrája, a bumeráng is tőlük ered.",
+   "everyday": "Dobtál már olyan tárgyat, amely visszajön hozzád? A visszatérő bumeráng ilyen! Ha jól hajítod el, ívben megfordul, és visszarepül feléd.",
+   "explanation": "Ausztrália őslakói, az ausztrál bennszülöttek több tízezer éve élnek a kontinensen. Történeteiket, tudásukat dalokban, táncokban és pontozott mintájú festményekben adják tovább. A bumerángot vadászatra és játékra is használták: a szárnyakhoz hasonló, ívelt formája miatt repül. Ausztráliában élnek a kenguruk, a koalák és a kacsacsőrű emlős.",
+   "example": "Miért fordul vissza a bumeráng? A két szára olyan alakú, mint egy repülőgép szárnya. Pörögve repül, és a két szárára ható erők miatt fokozatosan elfordul, míg körbe nem ér. Ehhez azonban gyakorlás kell, és nagy, üres térség!",
+   "didYouKnow": "A kenguru hátrafelé nem tud ugrálni, csak előre. Egy elterjedt magyarázat szerint ezért került Ausztrália címerébe: azt jelképezi, hogy az ország mindig előre halad.",
+   "takeaways": [
+    "Ausztrália őslakóinak kultúrája több tízezer éves.",
+    "A visszatérő bumeráng ívben visszarepül.",
+    "Ausztrália jellegzetes állatai: kenguru, koala."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b06_q1",
+     "question": "Mi a különleges a visszatérő bumerángban?",
+     "options": [
+      "jól elhajítva visszarepül a dobóhoz",
+      "úszik a vízen",
+      "éjszaka világít",
+      "magától elindul"
+     ],
+     "answer": 0,
+     "explanation": "A bumeráng formája miatt ívben repül, és visszatér a dobóhoz."
+    },
+    {
+     "id": "cul_b06_q2",
+     "question": "Melyik ausztrál állat nem tud hátrafelé ugrálni, csak előre?",
+     "options": [
+      "a koala",
+      "a kenguru",
+      "a pingvin",
+      "a teve"
+     ],
+     "answer": 1,
+     "explanation": "A kenguru csak előre ugrál. Egy elterjedt magyarázat szerint ezért szerepel Ausztrália címerében."
+    }
+   ]
+  },
+  {
+   "id": "cul_b07",
+   "pack": 0,
+   "title": "A Szahara és a sivatagi élet",
+   "summary": "A Szahara a világ legnagyobb forró sivataga, ahol az emberek és az állatok különleges módon alkalmazkodtak a szárazsághoz.",
+   "everyday": "Ha nyáron a tűző napon kirándulsz, hamar megszomjazol. Képzeld el, milyen lehet egy olyan helyen élni, ahol hónapokig nem esik eső, nappal tűz a nap, éjjel pedig hideg lesz!",
+   "explanation": "A Szahara Afrika északi részén terül el. Nappal akár 50 fokos hőség is lehet, éjjel viszont a homok gyorsan lehűl. A sivatagi nomádok, például a tuaregek, tevékkel vándorolnak, és bő, hosszú ruhát, fejkendőt viselnek, ami véd a nap, a homok és az éjszakai hideg ellen. A sivatagban az élet az oázisok körül összpontosul, ahol víz tör fel, és datolyapálmák nőnek.",
+   "example": "Mit tárol a teve púpja? Sokan azt hiszik, vizet, de valójában zsírt. Ha nincs mit ennie, ebből a tartalékból él. A teve hosszú ideig kibírja víz nélkül, aztán egyszerre nagyon sokat iszik.",
+   "didYouKnow": "A tuareg férfiak gyakran indigókék kendőt viselnek az arcuk előtt. A festék néha a bőrükre is átkerül, ezért nevezik őket a sivatag kék embereinek.",
+   "takeaways": [
+    "A Szahara a legnagyobb forró sivatag.",
+    "A teve púpjában zsír van, nem víz.",
+    "Az oázisban víz és datolyapálma van."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b07_q1",
+     "question": "Mit tárol a teve a púpjában?",
+     "options": [
+      "vizet",
+      "homokot",
+      "zsírt",
+      "levegőt"
+     ],
+     "answer": 2,
+     "explanation": "Ez gyakori tévhit: a púpban zsír van, ebből él a teve, ha nincs mit ennie."
+    },
+    {
+     "id": "cul_b07_q2",
+     "question": "Mi az oázis?",
+     "options": [
+      "egy homokvihar neve",
+      "egy sivatagi állat",
+      "víz körüli zöld terület a sivatagban",
+      "egy hegyi kunyhó"
+     ],
+     "answer": 2,
+     "explanation": "Az oázisban víz tör fel, ezért ott fák, például datolyapálmák nőnek, és emberek élnek."
+    }
+   ]
+  },
+  {
+   "id": "cul_b08",
+   "pack": 0,
+   "title": "Az inuitok a jég birodalmában",
+   "summary": "Az inuitok az Északi-sarkvidék népe, akik a jég és a hideg között is ügyesen megélnek.",
+   "everyday": "Ha télen kimész a hóba, sapkát, sálat, kesztyűt veszel. De mit tennél, ha szinte egész évben fagyna, és mínusz 40 fok is lehetne? Az inuitok ilyen helyen élnek Kanada, Alaszka és Grönland északi részén.",
+   "explanation": "Az inuitok régen halászatból és vadászatból éltek: fókára, rozmárra, bálnára vadásztak. Az állatok bőréből meleg ruhát készítettek. Vadászat közben hóból építettek ideiglenes házat, az iglut. A hó jó hőszigetelő, ezért bent sokkal melegebb van, mint kint. Tőlük ered a kajak, a gyors, könnyű csónak is. Ma az inuitok többsége modern házakban él, de sok hagyományukat őrzik.",
+   "example": "Hogyan épül az iglu? Kemény, összetömörödött hóból tömböket vágnak, és ezeket csigavonalban egymásra rakják, egyre szűkülő körben, míg kupola nem lesz belőle. A bejárat alacsonyan van, hogy a hideg levegő ne áramoljon be.",
+   "didYouKnow": "Az anorák és a kajak szó is az Északi-sarkvidék népeinek nyelvéből került a mi nyelvünkbe.",
+   "takeaways": [
+    "Az inuitok az Északi-sarkvidéken élnek.",
+    "Az iglu hóból épült, jól tartja a meleget.",
+    "A kajak az inuitok találmánya."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b08_q1",
+     "question": "Miért meleg belül az iglu?",
+     "options": [
+      "mert fűtött padlója van",
+      "mert a hó meleg",
+      "mert mindig süt rá a nap",
+      "mert a hó jó hőszigetelő"
+     ],
+     "answer": 3,
+     "explanation": "A hóban sok levegő van, ezért jól szigetel, megtartja a bent élők testmelegét."
+    },
+    {
+     "id": "cul_b08_q2",
+     "question": "Melyik vízi jármű az inuitok találmánya?",
+     "options": [
+      "a vitorlás hajó",
+      "a gőzhajó",
+      "a kajak",
+      "a tutaj"
+     ],
+     "answer": 2,
+     "explanation": "A kajak könnyű, gyors, egyszemélyes csónak, az inuitok találták ki."
+    }
+   ]
+  },
+  {
+   "id": "cul_b09",
+   "pack": 0,
+   "title": "Az ókori görögök színháza",
+   "summary": "Az ókori görögök találták ki a színházat, és tőlük ered az olimpiai játékok hagyománya is.",
+   "everyday": "Ha színházban ülsz, és lekapcsolják a fényeket, izgatottan várod, mi történik. Ezt az izgalmat már 2500 évvel ezelőtt is átélték a görögök, a szabad ég alatt, kőből épült színházakban.",
+   "explanation": "Az ókori görög színházak félkör alakú, lépcsőzetes nézőterek voltak, hegyoldalba építve. A színészek maszkot viseltek: a mosolygó maszk a vígjátékot, a szomorú a tragédiát jelezte. A színház alakja miatt még a leghátsó sorban is jól lehetett hallani a színészeket. Az olimpiai játékokat Olümpiában rendezték meg időszámításunk előtt 776-tól, négyévente.",
+   "example": "Miért hallani jól a hátsó sorokban is? A nézőtér tölcsérszerűen veszi körül a színpadot, a kőlépcsők visszaverik a hangot a nézők felé. Az epidauroszi színházban ma is kipróbálhatod: ha lent leejtenek egy pénzérmét, fent is hallod.",
+   "didYouKnow": "A színház, a dráma, a tragédia és az olimpia szó is görög eredetű. A mai olimpiák lángját is mindig Görögországban, Olümpiában gyújtják meg.",
+   "takeaways": [
+    "A görögök találták ki a színházat.",
+    "Mosolygó maszk: vígjáték; szomorú maszk: tragédia.",
+    "Az olimpiai játékok Olümpiából erednek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b09_q1",
+     "question": "Mit jelzett a szomorú maszk a görög színházban?",
+     "options": [
+      "a vígjátékot",
+      "a szünetet",
+      "az előadás végét",
+      "a tragédiát"
+     ],
+     "answer": 3,
+     "explanation": "A szomorú maszk a tragédia, a mosolygó a vígjáték jelképe."
+    },
+    {
+     "id": "cul_b09_q2",
+     "question": "Hol gyújtják meg a mai olimpiák lángját?",
+     "options": [
+      "Rómában",
+      "Párizsban",
+      "Budapesten",
+      "Olümpiában, Görögországban"
+     ],
+     "answer": 3,
+     "explanation": "Az olimpiai lángot mindig Görögországban, az ókori olimpiák helyszínén, Olümpiában gyújtják meg."
+    }
+   ]
+  },
+  {
+   "id": "cul_b10",
+   "pack": 0,
+   "title": "A rómaiak és Aquincum",
+   "summary": "A rómaiak hatalmas birodalmat építettek, és hazánk területén is hagytak nyomot: Budapesten állt Aquincum városa.",
+   "everyday": "Ha Óbudán jársz, egy régi romvárosba is betérhetsz: utcák, házak, fürdők maradványai, sőt egy amfiteátrum is áll ott. Ez Aquincum, amely körülbelül kétezer éve a rómaiak városa volt.",
+   "explanation": "Az ókori Róma birodalma egész Európában utakat, hidakat, vízvezetékeket és fürdőket épített. A rómaiak latinul beszéltek, és a latin betűkkel írtak, amelyekkel ma mi is írunk. A Dunántúl Pannónia néven a Római Birodalom tartománya volt. Aquincum, a mai Óbuda területén, Pannónia egyik legfontosabb városa lett. A Duna volt a birodalom határa, mentén őrtornyok és táborok álltak.",
+   "example": "Hogyan jutott a víz Aquincumba? A rómaiak vízvezetéket építettek: a forrásokból a víz enyhe lejtésű csatornákban folyt a városba. Így jutott víz a fürdőkbe és a szökőkutakba. Ma is látható az óbudai vízvezeték maradványa.",
+   "didYouKnow": "A rómaiak imádták a fürdőket. Ezekben meleg, langyos és hideg vizes medencék voltak, és a fürdő a barátkozás, beszélgetés helye is volt, akárcsak ma egy strand.",
+   "takeaways": [
+    "A rómaiak utakat, vízvezetékeket, fürdőket építettek.",
+    "A Dunántúl Pannónia tartomány volt.",
+    "Aquincum a mai Óbuda területén állt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b10_q1",
+     "question": "Hogyan hívták a rómaiak városát a mai Óbuda területén?",
+     "options": [
+      "Aquincum",
+      "Athén",
+      "Pompeji",
+      "Karthágó"
+     ],
+     "answer": 0,
+     "explanation": "Aquincum Pannónia egyik legfontosabb városa volt, maradványai Óbudán ma is láthatók."
+    },
+    {
+     "id": "cul_b10_q2",
+     "question": "Melyik nyelven beszéltek a rómaiak?",
+     "options": [
+      "görögül",
+      "latinul",
+      "angolul",
+      "magyarul"
+     ],
+     "answer": 1,
+     "explanation": "A rómaiak latinul beszéltek, a latin betűket ma is használjuk."
+    }
+   ]
+  },
+  {
+   "id": "cul_b11",
+   "pack": 0,
+   "title": "Hollandia, a szélmalmok és tulipánok országa",
+   "summary": "Hollandia egy része a tenger szintje alatt fekszik, ezért a hollandok gátakkal és szélmalmokkal védekeztek a víz ellen.",
+   "everyday": "Képzeld el, hogy a házatok mellett a tenger hullámzik, de egy gát a víz szintje fölé emelkedik, és megvédi a földeket. Hollandiában ez a mindennapi élet része.",
+   "explanation": "Hollandia területének körülbelül negyede a tenger szintje alatt van. A hollandok évszázadok óta gátakat építenek, és a régi szélmalmokkal szivattyúzták ki a vizet a földekről. A kiszárított, gátakkal védett területet poldernek nevezik. Hollandia híres a tulipánmezőiről, a sajtjairól és arról, hogy rengetegen kerékpároznak, még esőben is.",
+   "example": "Hogyan segített a szélmalom a víz elleni harcban? A szél forgatta a malom vitorláit, a forgás pedig egy lapátkereket mozgatott, amely a vizet a mélyebben fekvő földekről a csatornákba emelte. Így a mocsaras föld kiszáradt, és termőfölddé vált.",
+   "didYouKnow": "A tulipán eredetileg nem Hollandiából, hanem Közép-Ázsiából és a Török Birodalomból származik. A hollandok annyira megszerették, hogy egy időben egyetlen ritka tulipánhagyma ára egy házéval vetekedett.",
+   "takeaways": [
+    "Hollandia negyede a tenger szintje alatt fekszik.",
+    "Gátakkal és szélmalmokkal védekeztek a víz ellen.",
+    "Híres a tulipánokról, a sajtokról és a kerékpározásról."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b11_q1",
+     "question": "Mire használták a holland szélmalmokat a gabona őrlése mellett?",
+     "options": [
+      "villám előállítására",
+      "a víz kiszivattyúzására a földekről",
+      "a felhők elfújására",
+      "a hajók vontatására"
+     ],
+     "answer": 1,
+     "explanation": "A szélmalmok a mélyen fekvő földekről a csatornákba emelték a vizet."
+    },
+    {
+     "id": "cul_b11_q2",
+     "question": "Honnan származik eredetileg a tulipán?",
+     "options": [
+      "Ausztráliából",
+      "Dél-Amerikából",
+      "az Antarktiszról",
+      "Közép-Ázsiából"
+     ],
+     "answer": 3,
+     "explanation": "A tulipán Közép-Ázsiából és a Török Birodalomból került Hollandiába."
+    }
+   ]
+  },
+  {
+   "id": "cul_b12",
+   "pack": 0,
+   "title": "A vikingek",
+   "summary": "A vikingek bátor tengerjárók voltak Észak-Európában, és hosszúhajóikkal messzi tájakra is eljutottak.",
+   "everyday": "A filmekben a vikingek szarvas sisakban hadakoznak. A régészek azonban egyetlen szarvas viking harci sisakot sem találtak! Ezt a képet évszázadokkal később a festők és jelmeztervezők találták ki.",
+   "explanation": "A vikingek a mai Norvégia, Svédország és Dánia területén éltek körülbelül ezer-ezerkétszáz évvel ezelőtt. Gyors, karcsú hosszúhajóikkal tengereken és folyókon utaztak, kereskedtek, és sokszor hadjáratokat vezettek. Leif Eriksson vezetésével körülbelül ezer évvel ezelőtt Észak-Amerika partjait is elérték, jóval Kolumbusz előtt. Saját írásuk is volt, a rúnaírás.",
+   "example": "Miért voltak olyan ügyesek a hosszúhajók? Keskenyek és könnyűek voltak, sekély vízben is haladtak, így folyókon is fel tudtak hajózni. Vitorlával és evezőkkel is mentek, és mindkét végük hegyes volt, így megfordulás nélkül is irányt válthattak.",
+   "didYouKnow": "Több napunk neve is viking istenektől származik az angolban: a csütörtök, a Thursday, Thor, a mennydörgés istenének a napja.",
+   "takeaways": [
+    "A vikingek Észak-Európában éltek, hosszúhajókkal utaztak.",
+    "Szarvas sisakot valójában nem hordtak.",
+    "Kolumbusz előtt elérték Észak-Amerikát."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b12_q1",
+     "question": "Igaz-e, hogy a vikingek szarvas sisakot viseltek a csatákban?",
+     "options": [
+      "Igaz, mindig.",
+      "Igaz, de csak télen.",
+      "Nem igaz, ezt később találták ki.",
+      "Igaz, a szarv aranyból volt."
+     ],
+     "answer": 2,
+     "explanation": "A régészek nem találtak szarvas viking harci sisakot. Ez a kép a későbbi festők és jelmezek nyomán terjedt el."
+    },
+    {
+     "id": "cul_b12_q2",
+     "question": "Melyik kontinens partjait érték el a vikingek Kolumbusz előtt?",
+     "options": [
+      "Ausztráliáét",
+      "az Antarktiszét",
+      "Dél-Afrikáét",
+      "Észak-Amerikáét"
+     ],
+     "answer": 3,
+     "explanation": "Leif Eriksson vikingjei körülbelül ezer évvel ezelőtt kikötöttek Észak-Amerika partjainál."
+    }
+   ]
+  },
+  {
+   "id": "cul_b13",
+   "pack": 0,
+   "title": "Brazília, a karnevál és az esőerdő",
+   "summary": "Brazília Dél-Amerika legnagyobb országa, ahol a világ legnagyobb esőerdeje és a híres riói karnevál is található.",
+   "everyday": "Februárban Rio de Janeiro utcáit dobszó, tánc és csillogó jelmezek töltik meg. A szamba ritmusára egész éjszaka ünnepel a város, mintha az egész ország egyetlen nagy táncparkett lenne.",
+   "explanation": "Brazíliában portugálul beszélnek, mert sokáig Portugália gyarmata volt. A riói karnevál a világ egyik legnagyobb ünnepe: a szambaiskolák egész évben készülnek a felvonulásra. Brazília nagy részét az Amazonas esőerdő borítja, amely a Föld éghajlatának egyik fontos szabályozója, és rengeteg állat- és növényfajnak ad otthont. Az Amazonas a világ legbővizűbb folyója.",
+   "example": "Miért fontos az esőerdő mindannyiunknak? A fák levegőt tisztítanak, megkötik a szén-dioxidot, és befolyásolják az esőzést is. Ha kivágják az erdőt, az állatok elveszítik az otthonukat, és az egész Föld éghajlata megérzi.",
+   "didYouKnow": "Az esőerdőben élő állatok közül sok még fel sem fedezett faj. A kutatók szinte minden évben találnak új békát, rovart vagy növényt.",
+   "takeaways": [
+    "Brazíliában portugálul beszélnek.",
+    "A riói karnevál a szamba ünnepe.",
+    "Az Amazonas a világ legbővizűbb folyója."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b13_q1",
+     "question": "Milyen nyelven beszélnek Brazíliában?",
+     "options": [
+      "spanyolul",
+      "portugálul",
+      "angolul",
+      "franciául"
+     ],
+     "answer": 1,
+     "explanation": "Brazília sokáig portugál gyarmat volt, ezért ott portugálul beszélnek."
+    },
+    {
+     "id": "cul_b13_q2",
+     "question": "Melyik híres tánc ritmusára vonulnak fel a riói karneválon?",
+     "options": [
+      "a csárdás",
+      "a szamba",
+      "a keringő",
+      "a balett"
+     ],
+     "answer": 1,
+     "explanation": "A riói karnevál a szamba ünnepe, a szambaiskolák egész évben készülnek rá."
+    }
+   ]
+  },
+  {
+   "id": "cul_b14",
+   "pack": 0,
+   "title": "Párizs és az Eiffel-torony",
+   "summary": "Az Eiffel-torony Párizs jelképe, pedig eredetileg csak egy kiállításra építették, és le akarták bontani.",
+   "everyday": "Ha valaki egy fényképen meglát egy hatalmas, csipkés vasszerkezetű tornyot, rögtön tudja: Párizs! Pedig amikor felépült, sok párizsi csúnyának tartotta.",
+   "explanation": "Az Eiffel-tornyot Gustave Eiffel cége tervezte és építette az 1889-es párizsi világkiállításra. Körülbelül 300 méter magas, és sokáig a világ legmagasabb építménye volt. Kezdetben csak húsz évre tervezték, de a tetejére rádióantennát szereltek, így hasznos lett, és megmaradt. Franciaország a művészetek, a divat és a finom ételek, például a croissant és a sokféle sajt hazája is.",
+   "example": "Miért vasból építették? A vas erős és viszonylag könnyű, a rácsos szerkezeten pedig a szél is átfúj, így nem dönti meg a tornyot. Nyáron a hőség miatt a vas kitágul, ezért a torony néhány centiméterrel magasabb, mint télen.",
+   "didYouKnow": "A tornyot körülbelül hétévente újrafestik, és ehhez rengeteg festék kell. A színét mindig gondosan választják ki, hogy szépen illeszkedjen Párizs egéhez.",
+   "takeaways": [
+    "Az Eiffel-torony az 1889-es világkiállításra épült.",
+    "Le akarták bontani, de a rádióantenna megmentette.",
+    "Nyáron a hőtágulás miatt kicsit magasabb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b14_q1",
+     "question": "Milyen alkalomra építették az Eiffel-tornyot?",
+     "options": [
+      "egy királyi esküvőre",
+      "az 1889-es párizsi világkiállításra",
+      "az első olimpiára",
+      "egy háború emlékére"
+     ],
+     "answer": 1,
+     "explanation": "Az Eiffel-torony az 1889-es párizsi világkiállításra készült."
+    },
+    {
+     "id": "cul_b14_q2",
+     "question": "Miért magasabb nyáron az Eiffel-torony, mint télen?",
+     "options": [
+      "mert a vas a melegben kitágul",
+      "mert nyáron hozzáépítenek",
+      "mert télen a hó lenyomja",
+      "mert nyáron többen állnak a tetején"
+     ],
+     "answer": 0,
+     "explanation": "A fémek a melegben kitágulnak, ezért nyáron a torony néhány centiméterrel magasabb."
+    }
+   ]
+  },
+  {
+   "id": "cul_b15",
+   "pack": 0,
+   "title": "Hungarikumok",
+   "summary": "A hungarikumok a magyarság kiemelkedő, egyedi értékei, amelyekre az egész ország büszke lehet.",
+   "everyday": "Ha egy külföldi barátod Magyarországra jön, mit mutatnál meg neki, ami igazán magyar? A Rubik-kockát, a busójárást vagy a puli kutyát? Ezek mind hungarikumok!",
+   "explanation": "A hungarikum olyan magyar érték, amely kiemelkedő minőségű, egyedi, és jellemző a magyarságra. A hungarikumokat egy erre létrehozott bizottság választja ki. Lehet közöttük étel, kézműves termék, természeti érték, népszokás vagy találmány is. Néhány hungarikum: a Rubik-kocka, a Herendi porcelán, a busójárás, a Kodály-módszer, a puli és a komondor, a magyar szürke marha és a csabai kolbász.",
+   "example": "Mi a busójárás? Mohácson minden év farsangján, télbúcsúztatáskor ijesztő, faragott fa álarcos, bundás busók vonulnak végig a városon, kereplőkkel, kolompokkal zajonganak. A hagyomány szerint így űzik el a telet. A busójárás a hungarikumok közé tartozik, és az UNESCO is felvette a világ szellemi kulturális örökségének listájára.",
+   "didYouKnow": "A puli szőre zsinórokba csavarodik, mintha raszta frizurája lenne. Régen a pásztorok segítője volt a nyáj terelésében.",
+   "takeaways": [
+    "A hungarikum kiemelkedő, egyedi magyar érték.",
+    "Lehet étel, termék, népszokás, találmány.",
+    "Hungarikum például a busójárás és a Rubik-kocka."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b15_q1",
+     "question": "Melyik település híres a busójárásról?",
+     "options": [
+      "Hollókő",
+      "Eger",
+      "Mohács",
+      "Herend"
+     ],
+     "answer": 2,
+     "explanation": "A busójárást Mohácson rendezik meg minden farsangkor."
+    },
+    {
+     "id": "cul_b15_q2",
+     "question": "Melyik NEM hungarikum?",
+     "options": [
+      "a Rubik-kocka",
+      "a busójárás",
+      "a pizza",
+      "a puli"
+     ],
+     "answer": 2,
+     "explanation": "A pizza olasz étel. A Rubik-kocka, a busójárás és a puli hungarikumok."
+    }
+   ]
+  },
+  {
+   "id": "cul_b16",
+   "pack": 0,
+   "title": "Az ókori Egyiptom és a hieroglifák",
+   "summary": "Az ókori egyiptomiak piramisokat építettek a Nílus partján, és képírással, hieroglifákkal írtak.",
+   "everyday": "Ha egy múzeumban egyiptomi múmiát vagy kőtáblát látsz rajzos jelekkel, mintha egy titkos üzenetet néznél. Pedig ezek valódi szövegek, amelyeket ma már el tudunk olvasni.",
+   "explanation": "Az ókori Egyiptom a Nílus folyó mentén alakult ki, mert a folyó évente kiöntött, és termékeny iszapot hagyott a földeken. Az egyiptomiak a fáraók sírjaként hatalmas piramisokat építettek, a leghíresebbek Gízában állnak. Írásuk, a hieroglifák képszerű jelekből álltak. Sokáig senki nem tudta elolvasni őket, míg 1799-ben meg nem találták a rosette-i követ, amelyen ugyanaz a szöveg három írással szerepelt.",
+   "example": "Hogyan segített a rosette-i kő? A kövön ugyanaz a szöveg állt hieroglifákkal, egy másik egyiptomi írással és ógörögül. Mivel a görögöt értették, a tudósok összehasonlíthatták a jeleket. Jean-François Champollion 1822-ben fejtette meg a hieroglifákat.",
+   "didYouKnow": "A gízai nagy piramis majdnem négyezer évig a világ legmagasabb építménye volt. Több mint kétmillió kőtömbből építették, egy-egy tömb átlagosan nehezebb egy autónál.",
+   "takeaways": [
+    "Az egyiptomi kultúra a Nílus mentén alakult ki.",
+    "A hieroglifák képszerű írásjelek.",
+    "A rosette-i kő segítségével fejtették meg az írást."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b16_q1",
+     "question": "Melyik kő segített megfejteni a hieroglifákat?",
+     "options": [
+      "a rosette-i kő",
+      "a bölcsek köve",
+      "a Kőleves köve",
+      "a sarokkő"
+     ],
+     "answer": 0,
+     "explanation": "A rosette-i kövön ugyanaz a szöveg háromféle írással állt, ez segített a megfejtésben."
+    },
+    {
+     "id": "cul_b16_q2",
+     "question": "Miért a Nílus mentén alakult ki az egyiptomi kultúra?",
+     "options": [
+      "mert a folyóban arany folyt",
+      "mert a sivatagban sok volt az eső",
+      "mert a folyó termékeny iszapot hagyott a földeken",
+      "mert a Nílus fölött nem sütött a nap"
+     ],
+     "answer": 2,
+     "explanation": "A Nílus áradása után termékeny iszap maradt a földeken, ezért ott lehetett gazdálkodni."
+    }
+   ]
+  },
+  {
+   "id": "cul_b17",
+   "pack": 0,
+   "title": "Korea és a hangul ábécé",
+   "summary": "A koreai ábécét, a hangult egy király találta ki, hogy minden ember könnyen megtanulhasson olvasni.",
+   "everyday": "Te is emlékszel, milyen sok munkával tanultad meg a betűket? Képzeld el, ha több ezer bonyolult írásjegyet kellene megtanulnod! Régen Koreában így volt, ezért csak kevesen tudtak írni és olvasni.",
+   "explanation": "Koreában régen kínai írásjegyekkel írtak, amelyeket nagyon nehéz volt megtanulni. Szedzsong király 1443-ban egy új, egyszerű ábécét alkotott: a hangult. A betűk alakja azt utánozza, hogyan áll a száj és a nyelv a hangok kiejtésekor. A betűket szótagokba rendezik, kis négyzetekbe. Koreában ma is ünnepnap a hangul napja.",
+   "example": "Miért könnyű megtanulni a hangult? Mindössze huszonnégy alapbetűből áll, és a jelek logikusan épülnek egymásra. Egy mondás szerint egy okos ember egy délelőtt alatt megtanulja, és még a lassabbak is legfeljebb tíz nap alatt.",
+   "didYouKnow": "A koreai gyerekeknek a hangul napja, október 9. az anyanyelvük ünnepe, olyan, mint nálunk a magyar nyelv napja, november 13.",
+   "takeaways": [
+    "A hangult Szedzsong király alkotta 1443-ban.",
+    "A betűk a beszélő száj alakját utánozzák.",
+    "A hangul napja ma is ünnep Koreában."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b17_q1",
+     "question": "Ki alkotta meg a koreai ábécét?",
+     "options": [
+      "egy kínai szerzetes",
+      "Gutenberg",
+      "egy japán festő",
+      "Szedzsong király"
+     ],
+     "answer": 3,
+     "explanation": "A hangult Szedzsong király alkotta 1443-ban, hogy mindenki megtanulhasson olvasni."
+    },
+    {
+     "id": "cul_b17_q2",
+     "question": "Miért készült a hangul?",
+     "options": [
+      "hogy titkos üzeneteket küldjenek",
+      "hogy mindenki könnyen megtanulhasson írni és olvasni",
+      "hogy a kínaiak ne értsék",
+      "hogy csak a király olvashasson"
+     ],
+     "answer": 1,
+     "explanation": "A régi írás nagyon nehéz volt, ezért Szedzsong király egyszerű, mindenki számára tanulható ábécét alkotott."
+    }
+   ]
+  },
+  {
+   "id": "cul_b18",
+   "pack": 0,
+   "title": "A számik és az északi fény",
+   "summary": "A számik Észak-Európa őslakói, akik rénszarvasokkal élnek a messzi északon, és a nyelvük távoli rokona a magyarnak.",
+   "everyday": "A Mikulás szánját húzó rénszarvasokat ismered a mesékből. A messzi északon, Lappföldön azonban valódi rénszarvascsordák élnek, és egy egész nép, a számik élete kötődik hozzájuk.",
+   "explanation": "A számik Norvégia, Svédország, Finnország és Oroszország északi részén élnek. Hagyományosan rénszarvastartással foglalkoztak: a rénszarvas húst, tejet, bundát és csontot adott, és a szánt is húzta. Nyelvük az uráli nyelvcsaládba tartozik, akárcsak a finn, az észt és a magyar, tehát távoli nyelvrokonaink. Télen a sarkvidéki égen gyakran látható az északi fény.",
+   "example": "Mi az északi fény? A Napból érkező apró részecskék a Föld légkörébe ütköznek a sarkok közelében, és ott zöldes, néha rózsaszínes fényfüggönyök táncolnak az égen. Hazánkban ritkán, nagyon erős naptevékenységkor látható.",
+   "didYouKnow": "A számi nyelvben nagyon sok szó van a hóra és a rénszarvasra: ezekkel pontosan meg tudják mondani, milyen a hó, vagy hány éves, milyen színű egy állat.",
+   "takeaways": [
+    "A számik a messzi északon élnek, rénszarvasokat tartanak.",
+    "Nyelvük uráli, távoli rokona a magyarnak.",
+    "Az északi fény a Napból érkező részecskék fénye."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b18_q1",
+     "question": "Melyik állatot tartják hagyományosan a számik?",
+     "options": [
+      "a tevét",
+      "a kengurut",
+      "a lámát",
+      "a rénszarvast"
+     ],
+     "answer": 3,
+     "explanation": "A számik hagyományosan rénszarvastartással foglalkoztak."
+    },
+    {
+     "id": "cul_b18_q2",
+     "question": "Melyik nyelvcsaládba tartozik a magyar és a számi nyelv?",
+     "options": [
+      "a latin nyelvcsaládba",
+      "a germán nyelvcsaládba",
+      "a szláv nyelvcsaládba",
+      "az uráli nyelvcsaládba"
+     ],
+     "answer": 3,
+     "explanation": "A magyar, a finn, az észt és a számi is az uráli nyelvcsaládba tartozik."
+    }
+   ]
+  },
+  {
+   "id": "cul_b19",
+   "pack": 0,
+   "title": "Ételek, amelyek Amerikából érkeztek",
+   "summary": "Sok ételünk, amelyet ma igazán magyarnak érzünk, valójában Amerikából került hozzánk Kolumbusz utazásai után.",
+   "everyday": "Paprikás krumpli, töltött paprika, paradicsomleves, pattogatott kukorica. Magyarosan hangzanak, igaz? Pedig a paprika, a krumpli, a paradicsom és a kukorica is Amerikából érkezett!",
+   "explanation": "Kolumbusz Kristóf 1492-ben eljutott Amerikába. Ezután sok, Európában addig ismeretlen növény került át az óceánon: a krumpli, a paradicsom, a kukorica, a paprika, a bab, a napraforgó, a tök és a kakaó. Európából pedig a búza, a ló, a szarvasmarha jutott el Amerikába. Ezt a nagy cserét azóta is az egyik legfontosabb eseménynek tartják a táplálkozás történetében.",
+   "example": "Nézzük meg a gulyáslevest! A marhahús és a hagyma már régóta ismert volt Európában. A krumpli, a paprika és a paradicsom azonban Amerikából jött. Kolumbusz utazásai előtt tehát a gulyás egészen másképp nézett ki!",
+   "didYouKnow": "A paprika Magyarországon lett igazán híres, a szegedi és a kalocsai fűszerpaprika világszerte ismert. Szent-Györgyi Albert éppen a paprikából nyert ki sok C-vitamint.",
+   "takeaways": [
+    "Kolumbusz 1492-ben jutott el Amerikába.",
+    "Amerikából jött a krumpli, a paradicsom, a kukorica, a paprika.",
+    "Európából a ló és a búza jutott Amerikába."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b19_q1",
+     "question": "Melyik növény érkezett Amerikából Európába?",
+     "options": [
+      "a búza",
+      "a krumpli",
+      "a hagyma",
+      "a szőlő"
+     ],
+     "answer": 1,
+     "explanation": "A krumpli Amerikából került Európába. A búza, a hagyma és a szőlő már korábban is ismert volt Európában."
+    },
+    {
+     "id": "cul_b19_q2",
+     "question": "Melyik évben jutott el Kolumbusz Amerikába?",
+     "options": [
+      "1492-ben",
+      "1848-ban",
+      "1000-ben",
+      "1903-ban"
+     ],
+     "answer": 0,
+     "explanation": "Kolumbusz 1492-ben érte el Amerika partjait."
+    }
+   ]
+  },
+  {
+   "id": "cul_b20",
+   "pack": 0,
+   "title": "Ábécék és a rovásírás",
+   "summary": "A világon sokféle írás létezik, a magyaroknak régen saját írásuk is volt, a rovásírás.",
+   "everyday": "Ha egy orosz, görög vagy arab feliratot látsz, lehet, hogy egyetlen betűt sem ismersz fel. Pedig ezek is ábécék, csak más jelekkel írnak. Mi a latin betűket használjuk.",
+   "explanation": "A latin ábécét a rómaiaktól örököltük, ma a világon ezt használják a legtöbben. A görög ábécé a görögök írása, a cirill ábécével pedig például az oroszok, a szerbek és a bolgárok írnak. A régi magyarok saját írást is használtak: a székely-magyar rovásírást. A jeleket fapálcákba vésték, rótták, innen ered a neve. A rovásírást jobbról balra írjuk és olvassuk.",
+   "example": "Miért jobbról balra írták a rovásírást? Egy magyarázat szerint azért, mert ha a jobb kezedben késsel fába vésel, a másik kezedben tartott pálcát könnyebb úgy forgatni, hogy jobbról haladj balra. Az írás iránya így alkalmazkodott a vésés módjához.",
+   "didYouKnow": "A rovás szóból ered a sok van a rovásán mondás is. Régen az adósságot fapálcára rótták fel, és ha valaki túl sokat tartozott, sok volt a rovásán.",
+   "takeaways": [
+    "Mi a latin ábécét használjuk.",
+    "A régi magyarok rovásírással is írtak.",
+    "A rovásírást jobbról balra írjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_b20_q1",
+     "question": "Milyen irányban írjuk a rovásírást?",
+     "options": [
+      "balról jobbra",
+      "jobbról balra",
+      "fentről lefelé",
+      "körben"
+     ],
+     "answer": 1,
+     "explanation": "A rovásírást jobbról balra írjuk, mert eredetileg fapálcákba vésték."
+    },
+    {
+     "id": "cul_b20_q2",
+     "question": "Honnan kapta a nevét a rovásírás?",
+     "options": [
+      "egy Rovás nevű királyról",
+      "a rókák nyomairól",
+      "egy hegy nevéről",
+      "a jeleket fába rótták, vésték"
+     ],
+     "answer": 3,
+     "explanation": "A jeleket fapálcákba rótták, vésték, ezért hívjuk rovásírásnak."
+    }
+   ]
+  },
+  {
+   "id": "cul_r01",
+   "pack": 1,
+   "title": "Mexikó és a halottak napja",
+   "summary": "Mexikóban november elején színes ünneppel emlékeznek az elhunyt szeretteikre, virágokkal, gyertyákkal és cukorkoponyákkal.",
+   "everyday": "Nálunk november elején a temetőkben mécsesek égnek, és csendesen emlékezünk azokra, akik már nincsenek velünk. Mexikóban ugyanebben az időben vidám színek, zene és virágok kísérik az emlékezést.",
+   "explanation": "A mexikói halottak napja november 1-jén és 2-án van. A családok otthon kis oltárt díszítenek az elhunyt rokonok fényképével, kedvenc ételeikkel, gyertyákkal és narancssárga büdöskevirággal. Úgy tartják, ezekben a napokban a szeretteik lelke hazalátogat. Jellegzetes édesség a díszes cukorkoponya és a halottak kenyere. Az ünnep nem szomorú, hanem a szeretet és az emlékezés ünnepe.",
+   "example": "Hasonlítsuk össze a magyar és a mexikói szokást! Mindkét helyen november elején emlékeznek, és mindkét helyen gyertyát gyújtanak. Nálunk csendesebb az ünnep, Mexikóban vidámabb, zenével és színes díszekkel. A cél ugyanaz: emlékezni azokra, akiket szeretünk.",
+   "didYouKnow": "A mexikói halottak napja a világ szellemi kulturális örökségének része. Egy ismert animációs film is erről az ünnepről szól.",
+   "takeaways": [
+    "A mexikói halottak napja november 1–2.",
+    "Oltárokat díszítenek fényképekkel, virággal, gyertyával.",
+    "Az emlékezés vidám, színes ünnepe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r01_q1",
+     "question": "Mikor tartják Mexikóban a halottak napját?",
+     "options": [
+      "május elsején",
+      "karácsonykor",
+      "november elején",
+      "húsvétkor"
+     ],
+     "answer": 2,
+     "explanation": "A mexikói halottak napja november 1-jén és 2-án van, akárcsak nálunk a halottak napja."
+    },
+    {
+     "id": "cul_r01_q2",
+     "question": "Mi a közös a magyar és a mexikói halottak napjában?",
+     "options": [
+      "jelmezes futóversenyt tartanak",
+      "az elhunyt szeretteinkre emlékezünk, és gyertyát gyújtunk",
+      "tűzijátékkal köszöntik az újévet",
+      "nyáron tartják őket"
+     ],
+     "answer": 1,
+     "explanation": "Mindkét ünnep az elhunyt szeretteinkre való emlékezésről szól, és a gyertyagyújtás is közös."
+    }
+   ]
+  },
+  {
+   "id": "cul_r02",
+   "pack": 1,
+   "title": "Kenya és a maszájok",
+   "summary": "A kelet-afrikai maszájok híresek piros öltözékükről, ugrótáncukról és arról, hogy életük a szarvasmarhák körül forog.",
+   "everyday": "Képzeld el, hogy egy versenyen az nyer, aki egy helyben a legmagasabbra tud felugrani, egyenes testtel, mint egy rugó! A maszáj fiatalok ugrótánca pontosan ilyen.",
+   "explanation": "A maszájok Kenya és Tanzánia füves szavannáin élnek. Hagyományosan pásztorkodnak: a szarvasmarha a vagyonukat jelenti, tejet, húst és bőrt ad. Jellegzetes viseletük az élénkpiros vagy kockás lepel és a színes gyöngyökből fűzött ékszerek. Az ugrótáncban a fiatal harcosok körben állnak, és egymás után minél magasabbra ugranak, miközben a többiek énekelnek.",
+   "example": "Miért piros a maszájok ruhája? A hagyomány szerint a piros szín a bátorságot jelképezi, és messziről is jól látszik a szavanna sárgás füvében. A gyöngyékszerek színei is jelentést hordoznak: a fehér a tisztaságot, a zöld a földet és a növényeket jelképezi.",
+   "didYouKnow": "A maszájok földje közelében terül el a híres Maszai Mara nemzeti park, ahol oroszlánok, zsiráfok, elefántok és hatalmas gnúcsordák élnek.",
+   "takeaways": [
+    "A maszájok Kenyában és Tanzániában élnek.",
+    "A szarvasmarha a vagyonuk.",
+    "Híresek a piros öltözékükről és az ugrótáncukról."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r02_q1",
+     "question": "Mi jelenti hagyományosan a maszájok vagyonát?",
+     "options": [
+      "az arany",
+      "a hajók",
+      "a gabonaföld",
+      "a szarvasmarha"
+     ],
+     "answer": 3,
+     "explanation": "A maszájok pásztorok, számukra a szarvasmarha a legfontosabb vagyon."
+    },
+    {
+     "id": "cul_r02_q2",
+     "question": "Mi jellemző a maszáj fiatalok hagyományos táncára?",
+     "options": [
+      "jégen csúszkálnak",
+      "csak ülve táncolnak",
+      "hangszer nélkül, némán vonulnak",
+      "egymás után minél magasabbra ugranak"
+     ],
+     "answer": 3,
+     "explanation": "Az ugrótáncban a fiatal harcosok egyenes testtel, minél magasabbra ugranak."
+    }
+   ]
+  },
+  {
+   "id": "cul_r03",
+   "pack": 1,
+   "title": "Marokkó: bazárok és mozaikok",
+   "summary": "Marokkó városaiban szűk sikátorok, színes bazárok és csodálatos csempemozaikok várják az utazót.",
+   "everyday": "Képzelj el egy piacot, ahol fűszerek illata száll, színes szőnyegek, bőrpapucsok és réztálak sorakoznak, és az árusok kedvesen mentateát kínálnak. Ez egy marokkói bazár.",
+   "explanation": "Marokkó Észak-Afrikában fekszik, a Földközi-tenger és az Atlanti-óceán partján. A régi városrészeket medinának hívják: szűk, kanyargós utcák, falakkal körülvéve. A bazárokban, más néven szukokban kézművesek és kereskedők dolgoznak. Az épületeket gyakran apró, színes csempedarabokból kirakott, bonyolult mértani mozaikok díszítik. A vendéglátás jelképe a friss mentalevéllel készített, édes zöld tea.",
+   "example": "Miért mértani minták díszítik a mozaikokat? Az iszlám díszítőművészetben gyakoriak a csillagok, sokszögek és indák ismétlődő mintái. Ha közelről nézed, látod, hogy a nagy minta apró, szabályos darabokból épül fel, mint egy óriási kirakós.",
+   "didYouKnow": "Marokkóban a mentateát magasról töltik a poharakba, hogy habos legyen. Az ügyes teatöltés valóságos művészet.",
+   "takeaways": [
+    "Marokkó Észak-Afrikában fekszik.",
+    "A régi városrész a medina, a bazár a szuk.",
+    "Jellegzetesek a mértani csempemozaikok és a mentatea."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r03_q1",
+     "question": "Hogyan hívják a marokkói városok régi, falakkal körülvett részét?",
+     "options": [
+      "pagoda",
+      "iglu",
+      "jurta",
+      "medina"
+     ],
+     "answer": 3,
+     "explanation": "A medina a marokkói városok régi, szűk utcás, falakkal körülvett része."
+    },
+    {
+     "id": "cul_r03_q2",
+     "question": "Mivel kínálják a vendéget hagyományosan Marokkóban?",
+     "options": [
+      "forró csokoládéval",
+      "hideg tejjel",
+      "mentateával",
+      "paradicsomlével"
+     ],
+     "answer": 2,
+     "explanation": "A vendéglátás jelképe Marokkóban a friss mentalevéllel készített édes zöld tea."
+    }
+   ]
+  },
+  {
+   "id": "cul_r04",
+   "pack": 1,
+   "title": "Isztambul, a két kontinens városa",
+   "summary": "Isztambul a világ legismertebb olyan nagyvárosa, amely két kontinensen, Európában és Ázsiában is fekszik.",
+   "everyday": "Isztambulban reggel Európában reggelizhetsz, aztán egy rövid hajóúttal átkelsz a Boszporuszon, és Ázsiában ebédelsz. Mindezt ugyanabban a városban!",
+   "explanation": "Isztambul Törökország legnagyobb városa. A Boszporusz nevű tengerszoros választja ketté: az egyik partja Európához, a másik Ázsiához tartozik. A város évszázadokig birodalmak fővárosa volt, régen Konstantinápolynak hívták. Híres épülete a Hagia Szophia és a Kék mecset. A hatalmas fedett bazárban több ezer bolt sorakozik.",
+   "example": "Miért volt mindig fontos ez a hely? A Boszporusz köti össze a Fekete-tengert a Földközi-tenger felé vezető vízi úttal, és itt találkozott Európa és Ázsia kereskedelme. Aki ezt a helyet birtokolta, ellenőrizte a forgalmat.",
+   "didYouKnow": "A tulipán, Hollandia híres virága, a Török Birodalomból került Európába. A tulipán szó is a török nyelvből származik, a turbán szóval rokon.",
+   "takeaways": [
+    "Isztambul két kontinensen fekszik.",
+    "A Boszporusz választja el Európát és Ázsiát.",
+    "Régi neve Konstantinápoly."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r04_q1",
+     "question": "Melyik két kontinensen fekszik Isztambul?",
+     "options": [
+      "Európában és Ázsiában",
+      "Afrikában és Európában",
+      "Ázsiában és Ausztráliában",
+      "Amerikában és Európában"
+     ],
+     "answer": 0,
+     "explanation": "Isztambult a Boszporusz választja ketté: egyik része Európában, a másik Ázsiában van."
+    },
+    {
+     "id": "cul_r04_q2",
+     "question": "Mi választja ketté Isztambult?",
+     "options": [
+      "a Duna",
+      "a Nílus",
+      "a Boszporusz tengerszoros",
+      "egy hegység"
+     ],
+     "answer": 2,
+     "explanation": "A Boszporusz nevű tengerszoros szeli ketté a várost."
+    }
+   ]
+  },
+  {
+   "id": "cul_r05",
+   "pack": 1,
+   "title": "Oroszország és a matrjoska",
+   "summary": "Az orosz matrjoska egymásba rakható fababák sorozata, amely az orosz népművészet egyik legismertebb jelképe lett.",
+   "everyday": "Kinyitsz egy festett fababát, és benne egy kisebb van. Abban egy még kisebb, aztán egy még kisebb… A legkisebb olyan apró, mint egy borsószem. Ez a matrjoska.",
+   "explanation": "Oroszország a világ legnagyobb területű országa, Európában és Ázsiában is fekszik. Az oroszok cirill betűkkel írnak. A matrjoska az 1890-es években született meg: egymásba illeszthető, kézzel festett fababák sorozata. A babák általában népviseletes asszonyokat ábrázolnak, kendővel és kötényben. A matrjoska a család, a nemzedékek összetartozásának jelképe is.",
+   "example": "Hogyan készül a matrjoska? A mesterek puha fából, gyakran hársfából esztergálják ki a babákat, a legkisebbtől a legnagyobbig. A belsejüket kivájják, hogy beleférjen a következő. Végül kézzel kifestik őket, mindegyiket egy kicsit másképp.",
+   "didYouKnow": "Oroszország olyan hatalmas, hogy amikor a nyugati részén este van, a keleti részén már másnap reggel. Az ország tizenegy időzónán ível át.",
+   "takeaways": [
+    "Oroszország a világ legnagyobb területű országa.",
+    "A matrjoska egymásba rakható festett fababa.",
+    "Az oroszok cirill betűkkel írnak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r05_q1",
+     "question": "Mi a matrjoska?",
+     "options": [
+      "egy orosz étel",
+      "egy hangszer",
+      "egy tánclépés",
+      "egymásba rakható, festett fababák sorozata"
+     ],
+     "answer": 3,
+     "explanation": "A matrjoska egymásba illeszthető, kézzel festett fababák sorozata."
+    },
+    {
+     "id": "cul_r05_q2",
+     "question": "Melyik a világ legnagyobb területű országa?",
+     "options": [
+      "Kína",
+      "Kanada",
+      "Oroszország",
+      "Magyarország"
+     ],
+     "answer": 2,
+     "explanation": "Oroszország a világ legnagyobb területű országa, Európában és Ázsiában is fekszik."
+    }
+   ]
+  },
+  {
+   "id": "cul_r06",
+   "pack": 2,
+   "title": "Lengyelország és a lengyel–magyar barátság",
+   "summary": "A lengyel és a magyar nép barátsága évszázadok óta tart; a közös mondás is szól róla.",
+   "everyday": "Talán hallottad már a mondást: Lengyel, magyar – két jó barát, együtt harcol, s issza borát. Ez a régi mondás a két nép különleges barátságáról szól.",
+   "explanation": "Lengyelország Magyarországtól északra fekszik, Szlovákia választja el tőlünk. Fővárosa Varsó. A két nép története sokszor összefonódott: voltak közös királyaink, és a nehéz időkben segítették egymást. Bem József lengyel tábornok a magyar szabadságharcban harcolt, 1956-ban pedig a lengyelek vért adtak a magyar sebesülteknek. Március 23. a lengyel–magyar barátság napja.",
+   "example": "Hol találkozol a lengyel–magyar barátsággal? Budapesten szobrok, emléktáblák őrzik a közös hősök emlékét. Lengyelországban is sok helyen találsz magyar vonatkozású emlékhelyet, például Krakkóban.",
+   "didYouKnow": "Báthory István erdélyi fejedelmet a lengyelek királyukká választották a 16. században. Ma is a legnagyobb lengyel királyok között tartják számon.",
+   "takeaways": [
+    "Lengyelország fővárosa Varsó.",
+    "Lengyel, magyar – két jó barát.",
+    "Március 23.: a lengyel–magyar barátság napja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r06_q1",
+     "question": "Melyik napon ünnepeljük a lengyel–magyar barátság napját?",
+     "options": [
+      "augusztus 20-án",
+      "október 23-án",
+      "március 23-án",
+      "december 24-én"
+     ],
+     "answer": 2,
+     "explanation": "Március 23. a lengyel–magyar barátság napja."
+    },
+    {
+     "id": "cul_r06_q2",
+     "question": "Melyik erdélyi fejedelmet választották a lengyelek királyukká?",
+     "options": [
+      "Mátyás királyt",
+      "Báthory Istvánt",
+      "Szent Istvánt",
+      "IV. Bélát"
+     ],
+     "answer": 1,
+     "explanation": "Báthory István erdélyi fejedelem a 16. században lengyel király lett."
+    }
+   ]
+  },
+  {
+   "id": "cul_r07",
+   "pack": 2,
+   "title": "Bécs, a zene városa",
+   "summary": "Bécs, Ausztria fővárosa a komolyzene egyik központja: itt élt Mozart, Beethoven és a keringőkirály, ifjabb Johann Strauss.",
+   "everyday": "Újév napján sok családban a tévében nézik a bécsi újévi koncertet, ahol a zenekar Strauss keringőit és polkáit játssza, a közönség pedig tapssal kíséri a Radetzky-indulót.",
+   "explanation": "Ausztria Magyarország nyugati szomszédja, fővárosa Bécs. A város évszázadokig a Habsburg Birodalom központja volt, ezért gyönyörű paloták, operaház és koncerttermek díszítik. Itt alkotott Mozart, Haydn, Beethoven és Schubert. Ifjabb Johann Strauss a keringők mestere volt, legismertebb műve A kék Duna keringő. A bécsiek ma is nagyon szeretik a zenét és a bálokat.",
+   "example": "Mi a keringő? Háromnegyedes ütemű, forgó páros tánc: egy-két-há, egy-két-há. A párok körbe-körbe forognak a táncparketten. A bécsi bálokon ma is keringővel nyitják a táncot.",
+   "didYouKnow": "A bécsi kávéházak is híresek: régen írók, zenészek, tudósok ültek bennük órákig, beszélgettek és dolgoztak. A bécsi kávéházi kultúra ma Ausztria szellemi kulturális örökségének része.",
+   "takeaways": [
+    "Bécs Ausztria fővárosa, a zene városa.",
+    "Itt alkotott Mozart, Haydn, Beethoven.",
+    "Ifjabb Johann Strauss a keringőkirály."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r07_q1",
+     "question": "Melyik zeneszerző írta A kék Duna keringőt?",
+     "options": [
+      "Bartók Béla",
+      "Kodály Zoltán",
+      "ifjabb Johann Strauss",
+      "Liszt Ferenc"
+     ],
+     "answer": 2,
+     "explanation": "A kék Duna keringő ifjabb Johann Strauss műve."
+    },
+    {
+     "id": "cul_r07_q2",
+     "question": "Milyen ütemű tánc a keringő?",
+     "options": [
+      "négynegyedes, menetelő",
+      "ütem nélküli",
+      "háromnegyedes, egy-két-há ütemű",
+      "csak dobokkal kísért"
+     ],
+     "answer": 2,
+     "explanation": "A keringő háromnegyedes ütemű forgó páros tánc."
+    }
+   ]
+  },
+  {
+   "id": "cul_r08",
+   "pack": 2,
+   "title": "Velence, a csatornák városa",
+   "summary": "Velencében utcák helyett csatornák vannak, és autók helyett hajók, gondolák közlekednek.",
+   "everyday": "Képzeld el, hogy reggel nem busszal mész iskolába, hanem vízibusszal, és a mentő, a tűzoltóság, sőt a postás is csónakkal érkezik. Velencében ez a hétköznapi élet.",
+   "explanation": "Velence Olaszország északkeleti részén, egy lagúnában fekszik, sok apró szigeten. A szigeteket csatornák választják el, és több száz híd köti össze. Az épületek alá a sáros talajba fa cölöpöket vertek, ezek tartják a házakat évszázadok óta. A hagyományos csónak a gondola, amelyet a gondolás egy hosszú evezővel, állva hajt. A város híres a farsangi álarcos karneváljáról is.",
+   "example": "Miért nem rohadnak el a víz alatti fa cölöpök? Mert az iszap alatt nincs oxigén, így a fát lebontó gombák és baktériumok nem tudnak dolgozni. A cölöpök a víz alatt megkeményedtek, és évszázadok óta tartják a házakat.",
+   "didYouKnow": "Velencét néha elönti a víz: a magas dagály idején a Szent Márk tér víz alá kerül, és az emberek gumicsizmában vagy pallókon közlekednek.",
+   "takeaways": [
+    "Velence egy lagúnában, sok szigeten fekszik.",
+    "Utcák helyett csatornák, autók helyett hajók.",
+    "A házakat fa cölöpök tartják."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r08_q1",
+     "question": "Mi a gondola?",
+     "options": [
+      "egy olasz étel",
+      "egy hangszer",
+      "hagyományos velencei csónak",
+      "egy hegycsúcs"
+     ],
+     "answer": 2,
+     "explanation": "A gondola a hagyományos velencei csónak, amelyet egy hosszú evezővel, állva hajtanak."
+    },
+    {
+     "id": "cul_r08_q2",
+     "question": "Mi tartja Velence házait a sáros talajon?",
+     "options": [
+      "hatalmas lufik",
+      "a talajba vert fa cölöpök",
+      "láncok a hegyekhez kötve",
+      "a víz felhajtóereje önmagában"
+     ],
+     "answer": 1,
+     "explanation": "A házak alá fa cölöpöket vertek, ezek tartják őket évszázadok óta."
+    }
+   ]
+  },
+  {
+   "id": "cul_r09",
+   "pack": 2,
+   "title": "Spanyolország: flamenco és Gaudí",
+   "summary": "Spanyolország híres a szenvedélyes flamencóról és Gaudí mesébe illő épületeiről.",
+   "everyday": "Ha Barcelonában sétálsz, egy épület tornyai úgy néznek ki, mintha homokvár lenne, a falai hullámzanak, és a kerítése mintha élne. Ez Gaudí építészete.",
+   "explanation": "Spanyolország az Ibériai-félszigeten fekszik, fővárosa Madrid. A flamenco Dél-Spanyolországból, Andalúziából származó zene és tánc: gitárjáték, ének, taps és a táncosok cipőjének kopogása kíséri. Antoni Gaudí építész Barcelonában alkotott; épületeit a természet formái ihlették: kagylók, fák, csontok. Leghíresebb műve a Sagrada Família templom, amelyet 1882 óta építenek, és ma is épül.",
+   "example": "Miért tűnnek élőnek Gaudí épületei? Mert kerülte az egyenes vonalakat és a derékszögeket, ahogy a természet is. Oszlopai fák törzseire hasonlítanak, a mennyezetek levelekként ágaznak szét, a színes kerámiadarabokból kirakott felületek pedig csillognak a napon.",
+   "didYouKnow": "A spanyolok sokszor később vacsoráznak, mint mi: este 9-10 órakor sem ritka a vacsora, mert napközben, a legnagyobb hőségben hosszabb pihenőt tartanak.",
+   "takeaways": [
+    "Spanyolország fővárosa Madrid.",
+    "A flamenco Andalúziából származó zene és tánc.",
+    "Gaudí épületeit a természet formái ihlették."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r09_q1",
+     "question": "Melyik híres templomot tervezte Gaudí, amely ma is épül?",
+     "options": [
+      "a Notre-Dame",
+      "a Szent István-bazilika",
+      "a Hagia Szophia",
+      "a Sagrada Família"
+     ],
+     "answer": 3,
+     "explanation": "A barcelonai Sagrada Família Gaudí műve, 1882 óta építik."
+    },
+    {
+     "id": "cul_r09_q2",
+     "question": "Mi ihlette Gaudí épületeinek formáit?",
+     "options": [
+      "a téglalapok és a derékszögek",
+      "a gyárépületek",
+      "a számítógépes játékok",
+      "a természet: fák, kagylók, levelek"
+     ],
+     "answer": 3,
+     "explanation": "Gaudí a természet formáit utánozta, kerülte az egyenes vonalakat."
+    }
+   ]
+  },
+  {
+   "id": "cul_r10",
+   "pack": 2,
+   "title": "Skócia: duda és kockás szoknya",
+   "summary": "Skóciában a dudaszó, a kockás minták és a misztikus hegyvidéki tavak adják a táj és a kultúra jellegét.",
+   "everyday": "Egy skót ünnepségen kockás szoknyás férfiak vonulnak, és erős, zúgó hangú dudát fújnak. Ez a skót hagyomány legismertebb képe.",
+   "explanation": "Skócia Nagy-Britannia északi része, fővárosa Edinburgh. A férfiak hagyományos viselete a kilt, egy térdig érő, kockás mintás szoknya. A kockás minta neve tartán, és régen minden családnak, klánnak saját mintája volt. A skót duda egy bőrzsákból és sípokból álló hangszer: a zenész a zsákba fúj levegőt, és karjával szorítja ki a sípokon. A skót felföldön sok mély, hosszú tó található.",
+   "example": "Hogyan szól a duda folyamatosan? A zenész a zsákot levegővel tölti meg, és miközben új levegőt vesz, a karjával szorítja a zsákot. Így a hang nem szakad meg. A magyar népzenében is van duda, amelyet a pásztorok fújtak.",
+   "didYouKnow": "A Loch Ness a skót felföld egyik leghíresebb tava. A legenda szerint egy titokzatos szörny, Nessie él benne, bár soha senki nem bizonyította a létezését.",
+   "takeaways": [
+    "Skócia fővárosa Edinburgh.",
+    "A kilt kockás, tartánmintás szoknya.",
+    "A duda folyamatos hangú, zsákos hangszer."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r10_q1",
+     "question": "Hogyan nevezik a skót férfiak hagyományos kockás szoknyáját?",
+     "options": [
+      "kimonó",
+      "kilt",
+      "szári",
+      "poncsó"
+     ],
+     "answer": 1,
+     "explanation": "A kilt a skót férfiak hagyományos, kockás mintás szoknyája."
+    },
+    {
+     "id": "cul_r10_q2",
+     "question": "Miért szól folyamatosan a duda?",
+     "options": [
+      "mert elemmel működik",
+      "mert a szél fújja",
+      "mert két ember fújja egyszerre",
+      "mert a zenész a zsákból szorítja ki a levegőt, miközben levegőt vesz"
+     ],
+     "answer": 3,
+     "explanation": "A zsákban tárolt levegő akkor is szól, amikor a zenész éppen levegőt vesz."
+    }
+   ]
+  },
+  {
+   "id": "cul_r11",
+   "pack": 3,
+   "title": "Írország és Szent Patrik napja",
+   "summary": "Írország a smaragdzöld sziget, ahol március 17-én Szent Patrik napján mindent elborít a zöld szín.",
+   "everyday": "Március közepén a világ sok városában zöldbe öltöznek az emberek, zöld fénnyel világítják meg az épületeket, és vidám ír zenére táncolnak. Ilyenkor Szent Patrik napját ünneplik.",
+   "explanation": "Írország az Atlanti-óceánban fekvő szigeten található, fővárosa Dublin. Esős éghajlata miatt a sziget rendkívül zöld, ezért nevezik smaragdszigetnek. Szent Patrik Írország védőszentje, aki a hagyomány szerint a háromlevelű lóherével magyarázta el a hitet az íreknek. Ünnepén, március 17-én felvonulásokat tartanak, és mindenki zöldet visel.",
+   "example": "Miért lett a lóhere az ünnep jelképe? A legenda szerint Szent Patrik egy háromlevelű lóherével szemléltette, hogyan lehet valami egyszerre három és egy. Azóta a lóhere Írország egyik jelképe, és az ünnepen sokan kitűzik a ruhájukra.",
+   "didYouKnow": "Az ír népzene vidám, gyors táncdalairól híres. Az ír sztepptáncban a táncosok felsőteste szinte mozdulatlan, csak a lábuk mozog villámgyorsan.",
+   "takeaways": [
+    "Írország fővárosa Dublin.",
+    "Szent Patrik napja március 17.",
+    "Jelképe a lóhere és a zöld szín."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r11_q1",
+     "question": "Melyik szín jellemző Szent Patrik napjára?",
+     "options": [
+      "piros",
+      "lila",
+      "fekete",
+      "zöld"
+     ],
+     "answer": 3,
+     "explanation": "Szent Patrik napján mindenki zöldet visel, ez Írország színe."
+    },
+    {
+     "id": "cul_r11_q2",
+     "question": "Melyik növény Írország egyik jelképe?",
+     "options": [
+      "a tulipán",
+      "a háromlevelű lóhere",
+      "a cseresznyevirág",
+      "a kaktusz"
+     ],
+     "answer": 1,
+     "explanation": "A háromlevelű lóhere Szent Patrik legendája miatt lett Írország jelképe."
+    }
+   ]
+  },
+  {
+   "id": "cul_r12",
+   "pack": 3,
+   "title": "Svédország és a Lucia-nap",
+   "summary": "Svédországban december 13-án, a Lucia-napon fehér ruhás, gyertyakoronás lányok hozzák a fényt a sötét télbe.",
+   "everyday": "Képzeld el, hogy egy sötét decemberi reggelen fehér ruhás gyerekek vonulnak be a terembe, és a sor élén egy lány halad, a fején égő gyertyákból álló koszorúval. Énekelnek, és a sötétség mintha egy pillanatra eltűnne.",
+   "explanation": "Svédország Észak-Európában fekszik, fővárosa Stockholm. Télen nagyon rövidek a nappalok, északon napokig fel sem kel a Nap. December 13-án Lucia-napot ünnepelnek: a menet élén Lucia halad fehér ruhában, piros övvel és gyertyakoronával, mögötte társai gyertyát tartanak. Közben énekelnek, és sáfrányos süteményt, lussekattert kínálnak. A Lucia-nap a fény ünnepe a leghosszabb éjszakák idején.",
+   "example": "Mi a közös a svéd Lucia-napban és a magyar Luca-napban? Ugyanazon a napon, december 13-án tartjuk mindkettőt, és mindkettő a téli sötétséghez kapcsolódik. Nálunk búzát ültetnek és Luca-széket készítenek, Svédországban fényes menetet tartanak.",
+   "didYouKnow": "A svéd gyerekek nagyon szeretik a szabadban játszani, még télen is. A svédek szerint nincs rossz idő, csak rossz öltözék.",
+   "takeaways": [
+    "Svédország fővárosa Stockholm.",
+    "Lucia-nap: december 13., a fény ünnepe.",
+    "Ugyanazon a napon van, mint a magyar Luca-nap."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r12_q1",
+     "question": "Mit visel a fején Lucia a svéd ünnepen?",
+     "options": [
+      "kockás sapkát",
+      "vikingsisakot",
+      "virágos kalapot",
+      "gyertyákból álló koszorút"
+     ],
+     "answer": 3,
+     "explanation": "Lucia a fején égő gyertyákból álló koszorút visel."
+    },
+    {
+     "id": "cul_r12_q2",
+     "question": "Mi a közös a svéd Lucia-napban és a magyar Luca-napban?",
+     "options": [
+      "nyári ünnepek",
+      "tojást festenek rajtuk",
+      "ugyanazon a napon, december 13-án vannak",
+      "tűzijátékot rendeznek rajtuk"
+     ],
+     "answer": 2,
+     "explanation": "A svéd Lucia-nap és a magyar Luca-nap is december 13-án van."
+    }
+   ]
+  },
+  {
+   "id": "cul_r13",
+   "pack": 3,
+   "title": "Finnország és a szauna",
+   "summary": "Finnországban a szauna a mindennapi élet része, a finn nyelv pedig távoli rokona a magyarnak.",
+   "everyday": "Ha egy finn családhoz mész vendégségbe, nagy eséllyel meghívnak egy szaunázásra. Ott ez olyan természetes, mint nálunk egy közös ebéd.",
+   "explanation": "Finnország Észak-Európában, Svédország és Oroszország között fekszik, fővárosa Helsinki. Az országban rengeteg tó és erdő van. A szauna forró, száraz levegőjű helyiség, ahol a felhevült kövekre vizet öntenek, és a gőz átmelegíti a testet. A finnek a szaunázás után gyakran hideg tóba ugranak, télen akár a jég alatti vízbe is. A finn és a magyar nyelv az uráli nyelvcsaládba tartozik, de nagyon távoli rokonok.",
+   "example": "Melyik szavak hasonlítanak? A finn kéz szó: käsi, a vér: veri, a hal: kala, a víz: vesi. Ha figyelmesen hallgatod, néhány szóban felfedezheted a rokonságot, bár a két nyelv ma már nagyon különböző.",
+   "didYouKnow": "Finnországban több millió szauna van, közel annyi, mint ahány autó. Szinte minden lakásban, házban, sőt sok irodában és a parlamentben is van szauna.",
+   "takeaways": [
+    "Finnország fővárosa Helsinki.",
+    "A szauna a finn élet része.",
+    "A finn és a magyar nyelv távoli rokon."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r13_q1",
+     "question": "Melyik nyelvcsaládba tartozik a finn és a magyar nyelv?",
+     "options": [
+      "a germán nyelvcsaládba",
+      "az uráli nyelvcsaládba",
+      "a latin nyelvcsaládba",
+      "a szláv nyelvcsaládba"
+     ],
+     "answer": 1,
+     "explanation": "A finn és a magyar is az uráli nyelvcsaládba tartozik."
+    },
+    {
+     "id": "cul_r13_q2",
+     "question": "Mit öntenek a finn szaunában a felhevült kövekre?",
+     "options": [
+      "homokot",
+      "tejet",
+      "vizet",
+      "olajat"
+     ],
+     "answer": 2,
+     "explanation": "A felhevült kövekre vizet öntenek, és a gőz átmelegíti a testet."
+    }
+   ]
+  },
+  {
+   "id": "cul_r14",
+   "pack": 3,
+   "title": "Izland: a tűz és a jég szigete",
+   "summary": "Izland vulkánok, gleccserek és gejzírek szigete, ahol a föld hője fűti a házakat.",
+   "everyday": "Izlandon a földből időnként forró vízsugár lövell az ég felé, akár húsz-harminc méter magasra. Ez egy gejzír, és a turisták órákig várják, hogy lefényképezhessék.",
+   "explanation": "Izland az Atlanti-óceán északi részén fekvő sziget, fővárosa Reykjavík. A sziget alatt aktív vulkánok működnek, ugyanakkor hatalmas jégmezők, gleccserek is borítják. A gejzír olyan forrás, amely időnként forró vizet és gőzt lövell a magasba. A gejzír szó is egy izlandi forrás, a Geysir nevéből ered. Az izlandiak a föld hőjét fűtésre és áramtermelésre használják.",
+   "example": "Hogyan működik a gejzír? A föld alatti járatokban a víz a forró kőzetektől felhevül. Amikor a nyomás túl nagy lesz, a víz és a gőz hirtelen kitör a felszínre, majd a járat újra megtelik, és kezdődik elölről.",
+   "didYouKnow": "Izlandon a melegvizes medencékben egész évben lehet fürödni a szabadban, még hóesésben is, mert a vizet a föld hője melegíti.",
+   "takeaways": [
+    "Izland a tűz és a jég szigete.",
+    "A gejzír időnként forró vizet lövell a magasba.",
+    "A föld hője fűti a házakat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r14_q1",
+     "question": "Honnan ered a gejzír szó?",
+     "options": [
+      "egy görög isten nevéből",
+      "egy izlandi forrás, a Geysir nevéből",
+      "egy angol feltaláló nevéből",
+      "egy japán városnévből"
+     ],
+     "answer": 1,
+     "explanation": "A gejzír szó az izlandi Geysir nevű forrásról kapta a nevét."
+    },
+    {
+     "id": "cul_r14_q2",
+     "question": "Mivel fűtik az izlandiak sok házukat?",
+     "options": [
+      "a föld belső hőjével",
+      "szénnel",
+      "fával",
+      "jéggel"
+     ],
+     "answer": 0,
+     "explanation": "Izlandon a föld hőjét fűtésre és áramtermelésre is használják."
+    }
+   ]
+  },
+  {
+   "id": "cul_r15",
+   "pack": 3,
+   "title": "Norvégia: fjordok és éjféli nap",
+   "summary": "Norvégia tengerpartját mélyen benyúló, sziklás öblök, fjordok szabdalják, nyáron pedig északon éjfélkor is süt a nap.",
+   "everyday": "Képzeld el, hogy nyári este 11 órakor is fényesen süt a nap, és lefekvéskor be kell húzni a sötétítőt, mert különben nem tudsz elaludni. Norvégia északi részén ez a valóság.",
+   "explanation": "Norvégia Skandinávia nyugati részén fekszik, fővárosa Oslo. Partját fjordok szabdalják: ezek egykori gleccserek által vájt, a tenger által elárasztott, meredek falú völgyek. Az ország északi része a sarkkörön túl fekszik. Ott nyáron hetekig nem nyugszik le a nap, ez az éjféli nap, télen viszont hetekig fel sem kel, ez a sarki éjszaka.",
+   "example": "Miért nem nyugszik le nyáron a nap a messzi északon? Mert a Föld tengelye ferde. Nyáron az északi sark a Nap felé dől, így a sarkkörön túli területek a Föld forgása közben is folyamatosan a napfényben maradnak.",
+   "didYouKnow": "A norvégoknak van egy mondásuk: a gyerekek síléccel a lábukon születnek. A sífutás és a síugrás ott nemzeti sportnak számít.",
+   "takeaways": [
+    "Norvégia fővárosa Oslo.",
+    "A fjord gleccser vájta, tengerrel elárasztott völgy.",
+    "Északon nyáron éjféli nap, télen sarki éjszaka."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r15_q1",
+     "question": "Mi a fjord?",
+     "options": [
+      "egy norvég étel",
+      "gleccser vájta, tengerrel elárasztott, meredek falú völgy",
+      "egy vulkán",
+      "egy sivatagi oázis"
+     ],
+     "answer": 1,
+     "explanation": "A fjordokat egykori gleccserek vájták, majd a tenger elárasztotta őket."
+    },
+    {
+     "id": "cul_r15_q2",
+     "question": "Mi az éjféli nap?",
+     "options": [
+      "egy norvég ünnep neve",
+      "amikor nyáron a messzi északon éjfélkor is süt a nap",
+      "egy csillag",
+      "amikor télen soha nem kel fel a nap"
+     ],
+     "answer": 1,
+     "explanation": "A sarkkörön túl nyáron hetekig nem nyugszik le a nap, ez az éjféli nap."
+    }
+   ]
+  },
+  {
+   "id": "cul_r16",
+   "pack": 4,
+   "title": "Kanada: juharszirup és két nyelv",
+   "summary": "Kanada a világ második legnagyobb területű országa, ahol angolul és franciául is beszélnek, és ahonnan a juharszirup nagy része származik.",
+   "everyday": "Palacsintára vagy gofrira édes, aranybarna szirupot csorgatsz. Ha ez juharszirup, valószínűleg Kanadából érkezett.",
+   "explanation": "Kanada Észak-Amerika északi részén fekszik, fővárosa Ottawa. Két hivatalos nyelve van: az angol és a francia. Québec tartományban főleg franciául beszélnek. A juharszirupot a cukorjuhar fa nedvéből főzik: tavasszal megcsapolják a fákat, a kicsorgó nedvet összegyűjtik és hosszan forralják. A juharlevél Kanada zászlójának is jelképe.",
+   "example": "Mennyi nedv kell egy kis üveg sziruphoz? Nagyon sok! Körülbelül negyven liter nedvet kell besűríteni, amíg egy liter szirup lesz belőle. Ezért értékes és nem olcsó a juharszirup.",
+   "didYouKnow": "Kanada partvonala a világ leghosszabb tengerpartja. Ha valaki naponta 20 kilométert gyalogolna végig rajta, több mint harminc évig tartana az út.",
+   "takeaways": [
+    "Kanada fővárosa Ottawa.",
+    "Két hivatalos nyelve van: angol és francia.",
+    "A juharszirupot a cukorjuhar nedvéből főzik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r16_q1",
+     "question": "Melyik két hivatalos nyelve van Kanadának?",
+     "options": [
+      "spanyol és portugál",
+      "német és olasz",
+      "orosz és kínai",
+      "angol és francia"
+     ],
+     "answer": 3,
+     "explanation": "Kanadában az angol és a francia is hivatalos nyelv."
+    },
+    {
+     "id": "cul_r16_q2",
+     "question": "Miből készül a juharszirup?",
+     "options": [
+      "a cukorrépából",
+      "a mézből",
+      "a kukoricából",
+      "a cukorjuhar fa nedvéből"
+     ],
+     "answer": 3,
+     "explanation": "A juharszirupot a cukorjuhar tavasszal kicsorgó nedvéből főzik."
+    }
+   ]
+  },
+  {
+   "id": "cul_r17",
+   "pack": 4,
+   "title": "Az Egyesült Államok és a hálaadás",
+   "summary": "Az Egyesült Államokban a hálaadás napja a család és a hála ünnepe, pulykával és tökös pitével.",
+   "everyday": "November végén sok amerikai család hosszú utat tesz meg, hogy együtt ülhessenek egy nagy, ünnepi asztal köré. Ilyenkor mindenki elmondja, miért hálás abban az évben.",
+   "explanation": "Az Egyesült Államok Észak-Amerikában fekszik, fővárosa Washington. A hálaadás napját november negyedik csütörtökén tartják. A hagyomány szerint az ünnep az első európai telepesek és a helyi őslakosok közös aratási lakomájára emlékeztet. Jellegzetes ételei a sült pulyka, az áfonyaszósz, a krumplipüré és a tökös pite. Ez az év egyik legfontosabb családi ünnepe.",
+   "example": "Hogyan ünnepelhetnénk mi is a hálát? Egy családi vacsorán mindenki mondhat egy dolgot, amiért abban az évben hálás volt. Ez egyszerű, de nagyon szép szokás, bárhol el lehet kezdeni.",
+   "didYouKnow": "A hálaadás napján New Yorkban óriási felvonulást tartanak, ahol több emelet magas, héliummal töltött mesefigura-lufik úsznak az utcák felett.",
+   "takeaways": [
+    "Az USA fővárosa Washington.",
+    "Hálaadás: november negyedik csütörtökén.",
+    "Jellegzetes étele a sült pulyka."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r17_q1",
+     "question": "Melyik napon ünneplik az Egyesült Államokban a hálaadást?",
+     "options": [
+      "november negyedik csütörtökén",
+      "július 4-én",
+      "december 25-én",
+      "január 1-jén"
+     ],
+     "answer": 0,
+     "explanation": "A hálaadás napja november negyedik csütörtöke."
+    },
+    {
+     "id": "cul_r17_q2",
+     "question": "Melyik a hálaadás jellegzetes étele?",
+     "options": [
+      "a sushi",
+      "a halászlé",
+      "a pizza",
+      "a sült pulyka"
+     ],
+     "answer": 3,
+     "explanation": "A hálaadás ünnepi asztalának fő fogása a sült pulyka."
+    }
+   ]
+  },
+  {
+   "id": "cul_r18",
+   "pack": 4,
+   "title": "A Titicaca-tó és az úszó szigetek",
+   "summary": "A Dél-Amerikában fekvő Titicaca-tavon nádból épített, úszó szigeteken is élnek emberek.",
+   "everyday": "Képzeld el, hogy a házad, a kerted, sőt az egész szigeted nádból van, és ha rálépsz, kicsit ruganyos a talaj alattad. A Titicaca-tó uruk népe évszázadok óta így él.",
+   "explanation": "A Titicaca-tó Peru és Bolívia határán, az Andok hegyei között fekszik, körülbelül 3800 méter magasan. Ez a világ egyik legmagasabban fekvő hajózható tava. A tavon az uruk nép a vízben növő totora nádból épít úszó szigeteket, házakat és csónakokat. A nád alja folyamatosan elrothad, ezért a szigetlakóknak rendszeresen új nádréteggel kell borítaniuk a szigetet.",
+   "example": "Hogyan marad a víz felett egy nádsziget? A nád szára tele van levegővel, ezért úszik. A gyökerekkel összefonódott nádtömböket kötelekkel összekötik, és a tetejükre újabb és újabb nádréteget raknak. A sziget így egy hatalmas, lebegő nádtutaj.",
+   "didYouKnow": "Az uruk nép nádcsónakjai gyakran állatfejekben, például pumafejben végződnek. A totora nád fiatal, puha részét meg is eszik.",
+   "takeaways": [
+    "A Titicaca-tó Peru és Bolívia határán fekszik.",
+    "Körülbelül 3800 méter magasan van.",
+    "Az uruk nádból építenek úszó szigeteket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r18_q1",
+     "question": "Miből építik az uruk nép úszó szigeteit?",
+     "options": [
+      "kőből",
+      "nádból",
+      "betonból",
+      "jégből"
+     ],
+     "answer": 1,
+     "explanation": "Az úszó szigetek a tóban növő totora nádból épülnek."
+    },
+    {
+     "id": "cul_r18_q2",
+     "question": "Miért úszik a nád a vízen?",
+     "options": [
+      "mert mágnes tartja",
+      "mert a tó vize sós",
+      "mert a szára tele van levegővel",
+      "mert láncokkal kötik a fenékhez"
+     ],
+     "answer": 2,
+     "explanation": "A nád szárában sok levegő van, ezért könnyű, és úszik."
+    }
+   ]
+  },
+  {
+   "id": "cul_r19",
+   "pack": 4,
+   "title": "Argentína: tangó és a pampák",
+   "summary": "Argentína híres a tangóról, a végtelen füves pampákról és a lovas pásztorokról, a gaucsókról.",
+   "everyday": "Egy argentin téren este zene szól, és párok táncolnak: szoros, drámai mozdulatokkal, éles fordulatokkal. Ez a tangó, amely Buenos Airesből indult világhódító útjára.",
+   "explanation": "Argentína Dél-Amerika déli részén fekszik, fővárosa Buenos Aires. A tangó a 19. század végén a főváros kikötőnegyedeiben született zene és tánc, jellegzetes hangszere a harmonikára hasonlító bandoneón. A pampák hatalmas füves síkságok, ahol a gaucsók, a lovas pásztorok terelik a marhacsordákat. Az argentinok kedvelt itala a mate, egy keserű tea, amelyet tökből készült edényből, fém szívószállal isznak.",
+   "example": "Mi a hasonlóság a gaucsók és a magyar csikósok, gulyások között? Mindkettő lovas pásztor egy hatalmas füves síkságon, a pampán vagy a pusztán. Mindkettő ügyesen lovagol, és saját viselete, eszközei vannak.",
+   "didYouKnow": "Bíró László, a golyóstoll feltalálója Argentínában élt és dolgozott. Ott ma is a feltalálók napját ünneplik a születésnapján.",
+   "takeaways": [
+    "Argentína fővárosa Buenos Aires.",
+    "A tangó argentin zene és tánc.",
+    "A gaucsók a pampák lovas pásztorai."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r19_q1",
+     "question": "Melyik tánc született Argentínában?",
+     "options": [
+      "a csárdás",
+      "a tangó",
+      "a flamenco",
+      "a szamba"
+     ],
+     "answer": 1,
+     "explanation": "A tangó Buenos Aires kikötőnegyedeiben született. A szamba brazil, a flamenco spanyol, a csárdás magyar."
+    },
+    {
+     "id": "cul_r19_q2",
+     "question": "Kik a gaucsók?",
+     "options": [
+      "argentin halászok",
+      "hegymászók",
+      "tangótáncosok",
+      "a pampák lovas pásztorai"
+     ],
+     "answer": 3,
+     "explanation": "A gaucsók lovas pásztorok, akik a pampákon terelik a marhacsordákat."
+    }
+   ]
+  },
+  {
+   "id": "cul_r20",
+   "pack": 4,
+   "title": "Új-Zéland és a maorik",
+   "summary": "Új-Zéland őslakói, a maorik híresek a hakáról, a lenyűgöző harci táncukról, és a gazdag faragóművészetükről.",
+   "everyday": "Egy rögbimérkőzés előtt az új-zélandi játékosok sorba állnak, és ütemesen kiabálva, a combjukat csapkodva, nyelvüket kiöltve előadják a hakát. Az ellenfél és a közönség is libabőrös lesz tőle.",
+   "explanation": "Új-Zéland két nagyobb szigetből áll a Csendes-óceán déli részén, fővárosa Wellington. Őslakói a maorik, akik több száz évvel ezelőtt kenukkal érkeztek a szigetekre. A haka hagyományos maori tánc, amelyet régen harc előtt, ma ünnepeken, fogadásokon, sportversenyek előtt adnak elő. A maorik híresek a faragásaikról és a jellegzetes, csigavonalas mintáikról is.",
+   "example": "Mit fejez ki a haka? Erőt, bátorságot és összetartozást. A tánc közben a résztvevők egyszerre mozognak, egyszerre kiáltanak, ezzel mutatják, hogy egy közösség. A haka nemcsak harci tánc: köszöntésre és tiszteletadásra is előadják.",
+   "didYouKnow": "Új-Zéland jellegzetes madara, a kivi nem tud repülni. Az új-zélandiakat a madár után szeretettel kivinek is becézik.",
+   "takeaways": [
+    "Új-Zéland fővárosa Wellington.",
+    "Az őslakók a maorik.",
+    "A haka erőt és összetartozást kifejező maori tánc."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r20_q1",
+     "question": "Mi a haka?",
+     "options": [
+      "hagyományos maori tánc",
+      "egy új-zélandi madár",
+      "egy hegycsúcs",
+      "egy étel"
+     ],
+     "answer": 0,
+     "explanation": "A haka a maorik hagyományos, erőt és összetartozást kifejező tánca."
+    },
+    {
+     "id": "cul_r20_q2",
+     "question": "Melyik madár Új-Zéland jelképe, amely nem tud repülni?",
+     "options": [
+      "a sas",
+      "a papagáj",
+      "a pingvin",
+      "a kivi"
+     ],
+     "answer": 3,
+     "explanation": "A kivi Új-Zéland jellegzetes, röpképtelen madara."
+    }
+   ]
+  },
+  {
+   "id": "cul_r21",
+   "pack": 5,
+   "title": "Polinézia: hajózás a csillagok szerint",
+   "summary": "A polinéz hajósok térkép és iránytű nélkül, a csillagok, a hullámok és a madarak alapján találtak rá a Csendes-óceán apró szigeteire.",
+   "everyday": "Képzeld el, hogy egy kenuban ülsz a végtelen óceán közepén, körülötted csak víz, és mégis pontosan tudod, merre van egy alig néhány kilométeres sziget. A polinéz hajósok ezt tudták.",
+   "explanation": "Polinézia a Csendes-óceán hatalmas területén szétszórt szigetvilág, ide tartozik például Hawaii, Tahiti és a Húsvét-sziget. A polinéz hajósok kettős testű kenukkal ezer kilométereket hajóztak. Éjjel a csillagok felkelésének és lenyugvásának helyéből határozták meg az irányt, nappal a Nap állásából. Figyelték a hullámok irányát, a felhőket és a madarakat is, amelyek reggel a szigetről a tengerre repülnek, este pedig vissza.",
+   "example": "Hogyan árulják el a madarak a szigetet? Bizonyos tengeri madarak reggel a szárazföldről kirepülnek halászni, este pedig visszatérnek. Ha a hajós este látja, merre repülnek, tudja, hogy arra van a sziget.",
+   "didYouKnow": "A Húsvét-sziget óriási kőszobrai, a moaik is a polinézek alkotásai. Sok közülük több méter magas, és több tonnát nyom.",
+   "takeaways": [
+    "Polinézia a Csendes-óceán szigetvilága.",
+    "A hajósok csillagok, hullámok és madarak szerint tájékozódtak.",
+    "A Húsvét-sziget szobrai is polinéz alkotások."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r21_q1",
+     "question": "Mi alapján tájékozódtak éjjel a polinéz hajósok?",
+     "options": [
+      "a csillagok szerint",
+      "GPS-szel",
+      "iránytűvel",
+      "világítótornyokkal"
+     ],
+     "answer": 0,
+     "explanation": "A polinéz hajósok éjjel a csillagok felkelésének és lenyugvásának helye alapján tájékozódtak."
+    },
+    {
+     "id": "cul_r21_q2",
+     "question": "Hogyan segítettek a madarak a szigetek megtalálásában?",
+     "options": [
+      "énekükkel elmondták a sziget nevét",
+      "este a szigetre repültek vissza, így mutatták az irányt",
+      "húzták a kenut",
+      "térképet rajzoltak a homokba"
+     ],
+     "answer": 1,
+     "explanation": "A tengeri madarak este visszatérnek a szárazföldre, így a hajós tudta, merre van a sziget."
+    }
+   ]
+  },
+  {
+   "id": "cul_r22",
+   "pack": 5,
+   "title": "Kína: a holdújév és az állatjegyek",
+   "summary": "A kínai újév a holdnaptár szerint januárban vagy februárban kezdődik, és minden évnek van egy állatjegye a tizenkettőből.",
+   "everyday": "A kínai negyedekben az újév idején piros lámpások lógnak, petárdák pukkannak, és táncoló sárkányok kígyóznak az utcákon. A gyerekek pénzt kapnak piros borítékokban.",
+   "explanation": "A kínai naptár a Hold járásához igazodik, ezért az újév minden évben más napra esik január vége és február közepe között. A kínai állatöv tizenkét állatból áll: patkány, bivaly, tigris, nyúl, sárkány, kígyó, ló, kecske, majom, kakas, kutya és disznó. Minden évnek egy állat a jelképe, és tizenkét évente ismétlődnek. A piros szín a szerencsét és az örömet jelképezi.",
+   "example": "Melyik az állatjegyed? Ha tudod, hogy 2024 a sárkány éve volt, visszafelé és előre is kiszámolhatod: 2025 a kígyó, 2026 a ló éve. Ha a sárkány éve 12 évente ismétlődik, akkor 2012 és 2036 is a sárkány éve.",
+   "didYouKnow": "Egy kínai legenda szerint az állatok versenyt futottak, és érkezési sorrendjük döntötte el a helyüket az állatövben. A ravasz patkány a bivaly hátán utazott, és a célnál leugrott, így lett első.",
+   "takeaways": [
+    "A kínai újév január vége és február közepe közé esik.",
+    "Tizenkét állatjegy van, tizenkét évente ismétlődnek.",
+    "A piros a szerencse színe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r22_q1",
+     "question": "Hány állat van a kínai állatövben?",
+     "options": [
+      "7",
+      "10",
+      "24",
+      "12"
+     ],
+     "answer": 3,
+     "explanation": "A kínai állatöv tizenkét állatból áll, tizenkét évente ismétlődnek."
+    },
+    {
+     "id": "cul_r22_q2",
+     "question": "Ha 2024 a sárkány éve volt, melyik év lesz legközelebb a sárkány éve?",
+     "options": [
+      "2025",
+      "2036",
+      "2030",
+      "2048"
+     ],
+     "answer": 1,
+     "explanation": "Az állatjegyek tizenkét évente ismétlődnek: 2024 + 12 = 2036."
+    }
+   ]
+  },
+  {
+   "id": "cul_r23",
+   "pack": 5,
+   "title": "Japán: kimonó és teaszertartás",
+   "summary": "A japán teaszertartás a nyugalom, a figyelem és a vendég tiszteletének művészete; a hagyományos viselet hozzá a kimonó.",
+   "everyday": "Egy japán teaszobában minden mozdulatnak jelentése van: ahogy a teát elkészítik, ahogy átnyújtják a csészét, és ahogy a vendég megköszöni. Egy csésze tea itt egy egész szertartás.",
+   "explanation": "A japán teaszertartáson egy porrá őrölt zöld teát, a matcsát készítik el bambuszhabverővel. A szertartás lényege a nyugalom, az egyszerűség, a harmónia és a vendég tisztelete. A vendég a csészét kétszer elfordítja, mielőtt iszik belőle, és a végén megcsodálja a csésze szépségét. A kimonó hosszú, bő ujjú, övvel megkötött hagyományos japán ruha, amelyet ma főleg ünnepeken viselnek.",
+   "example": "Mit tanulhatunk a teaszertartásból? Azt, hogy egy egyszerű dolgot is lehet teljes figyelemmel csinálni. Próbáld ki: egyél meg egy almát lassan, figyelve az ízére, az illatára, a ropogására. Egészen más élmény, mint futtában bekapni.",
+   "didYouKnow": "A japán teaszobák bejárata gyakran nagyon alacsony, ezért mindenkinek, még a legrangosabb vendégnek is meg kell hajolnia, amikor belép. Ez azt jelképezi, hogy a teaszobában mindenki egyenlő.",
+   "takeaways": [
+    "A teaszertartáson matcsa teát készítenek.",
+    "A lényeg: nyugalom, egyszerűség, tisztelet.",
+    "A kimonó hagyományos japán ruha."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r23_q1",
+     "question": "Milyen teát készítenek a japán teaszertartáson?",
+     "options": [
+      "gyümölcsteát filterből",
+      "porrá őrölt zöld teát, matcsát",
+      "jeges citromos teát",
+      "tejes fekete teát"
+     ],
+     "answer": 1,
+     "explanation": "A teaszertartáson porrá őrölt zöld teát, matcsát készítenek bambuszhabverővel."
+    },
+    {
+     "id": "cul_r23_q2",
+     "question": "Miért alacsony gyakran a japán teaszobák bejárata?",
+     "options": [
+      "mert a japánok mind alacsonyak",
+      "hogy ne jöjjön be a hideg",
+      "hogy mindenki meghajoljon, mert ott mindenki egyenlő",
+      "mert így olcsóbb volt építeni"
+     ],
+     "answer": 2,
+     "explanation": "Az alacsony bejáraton mindenkinek meg kell hajolnia, ez az egyenlőséget jelképezi."
+    }
+   ]
+  },
+  {
+   "id": "cul_r24",
+   "pack": 5,
+   "title": "Korea: a kimcsi",
+   "summary": "A kimcsi a koreai konyha legfontosabb étele: erjesztett, fűszeres zöldség, amelyet szinte minden étkezéshez felszolgálnak.",
+   "everyday": "Nálunk a savanyú káposzta télen sok családban az asztalra kerül. Koreában is van egy hasonló, de csípős, piros színű erjesztett zöldség: a kimcsi.",
+   "explanation": "A kimcsi leggyakrabban kínai kelből készül, amelyet sóval, csípős paprikával, fokhagymával, gyömbérrel és más fűszerekkel kevernek össze, majd hagynak megerjedni. Az erjedés során a jótékony baktériumok savanyúvá teszik, és tartóssá is. Ősszel a családok, szomszédok közösen készítik el a téli kimcsit; ezt a szokást kimdzsangnak hívják, és az UNESCO szellemi örökségének része.",
+   "example": "Mi a közös a kimcsiben és a savanyú káposztában? Mindkettő erjesztéssel készül: a zöldséget sóval keverik, és a jótékony baktériumok savanyítják meg. Így télen is van vitaminban gazdag zöldség az asztalon.",
+   "didYouKnow": "A koreaiak fényképezéskor gyakran nem azt mondják, hogy csíz, hanem azt, hogy kimcsi. A szó kiejtésétől mindenki mosolyog a képen.",
+   "takeaways": [
+    "A kimcsi erjesztett, fűszeres zöldség.",
+    "Az erjedés savanyúvá és tartóssá teszi.",
+    "A közös téli kimcsikészítés a kimdzsang."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r24_q1",
+     "question": "Mi a kimcsi?",
+     "options": [
+      "erjesztett, fűszeres zöldség Koreából",
+      "egy koreai tánc",
+      "egy japán ruha",
+      "egy kínai hangszer"
+     ],
+     "answer": 0,
+     "explanation": "A kimcsi Korea legfontosabb étele: erjesztett, fűszeres zöldség."
+    },
+    {
+     "id": "cul_r24_q2",
+     "question": "Melyik magyar ételhez hasonlít a kimcsi elkészítése?",
+     "options": [
+      "a palacsintához",
+      "a savanyú káposztához",
+      "a gulyáshoz",
+      "a kakaós csigához"
+     ],
+     "answer": 1,
+     "explanation": "Mindkettő erjesztéssel, sózott zöldségből készül."
+    }
+   ]
+  },
+  {
+   "id": "cul_r25",
+   "pack": 5,
+   "title": "Thaiföld: úszó piacok és elefántok",
+   "summary": "Thaiföldön a folyókon és csatornákon csónakokból árulnak, az elefánt pedig az ország egyik jelképe.",
+   "everyday": "Képzelj el egy piacot, ahol nem standok, hanem csónakok sorakoznak a vízen, tele gyümölccsel, virággal és frissen főtt étellel. A vásárlók is csónakkal érkeznek. Ez egy thaiföldi úszó piac.",
+   "explanation": "Thaiföld Délkelet-Ázsiában fekszik, fővárosa Bangkok. A folyók és csatornák mentén régóta működnek úszó piacok, ahol az árusok csónakokból kínálják a portékájukat. Az ázsiai elefánt Thaiföld nemzeti állata, régen munkára és ünnepi felvonulásokra is használták. A thai emberek köszönéskor a kezüket imádságszerűen összeteszik, és fejet hajtanak.",
+   "example": "Miért alakultak ki úszó piacok? Mert régen a víz volt a legfontosabb közlekedési út: a földeken termő gyümölcsöt és zöldséget csónakon vitték a vásárba. A csatornák menti házak lakói így az ajtajuk előtt vásárolhattak.",
+   "didYouKnow": "Az ázsiai elefántnak kisebb a füle, mint az afrikai elefántnak. Erről könnyen meg lehet különböztetni a kettőt.",
+   "takeaways": [
+    "Thaiföld fővárosa Bangkok.",
+    "Az úszó piacokon csónakokból árulnak.",
+    "Az ázsiai elefánt Thaiföld nemzeti állata."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r25_q1",
+     "question": "Mi az úszó piac?",
+     "options": [
+      "piac, ahol csónakokból árulnak a vízen",
+      "egy úszóverseny",
+      "egy hajógyár",
+      "egy víz alatti étterem"
+     ],
+     "answer": 0,
+     "explanation": "Az úszó piacon az árusok és a vásárlók is csónakokon vannak."
+    },
+    {
+     "id": "cul_r25_q2",
+     "question": "Miről lehet megkülönböztetni az ázsiai elefántot az afrikaitól?",
+     "options": [
+      "kisebb a füle",
+      "csíkos a bőre",
+      "három ormánya van",
+      "nagyobb a füle"
+     ],
+     "answer": 0,
+     "explanation": "Az ázsiai elefánt füle kisebb, mint az afrikai elefánté."
+    }
+   ]
+  },
+  {
+   "id": "cul_r26",
+   "pack": 6,
+   "title": "Indonézia és a batik",
+   "summary": "Az indonéz batik viasszal festett, gyönyörű mintájú textil; a technika az UNESCO szellemi örökségének része.",
+   "everyday": "Láttál már olyan színes kendőt vagy inget, amelyen bonyolult virágok, madarak és indák kanyarognak, mintha kézzel rajzolták volna? Lehet, hogy batik volt.",
+   "explanation": "Indonézia több ezer szigetből álló ország Délkelet-Ázsiában, legnagyobb városa Dzsakarta. A batik készítésekor a mintát forró, folyékony viasszal rajzolják az anyagra. Ezután az anyagot befestik: a viasszal fedett részekre nem jut festék. Ha több színt szeretnének, a műveletet többször megismétlik. Végül a viaszt kiolvasztják, és megjelenik a minta.",
+   "example": "Készíts egyszerű batikszerű képet! Rajzolj egy fehér papírra fehér zsírkrétával mintát, aztán fesd át az egészet vízfestékkel. A zsírkréta taszítja a festéket, így a minta fehéren előtűnik, akárcsak a batiknál a viasz alól.",
+   "didYouKnow": "Indonéziában a batikot hivatalos alkalmakon is viselik. Egyes mintákat régen csak a királyi család tagjai hordhattak.",
+   "takeaways": [
+    "A batik viasszal festett textil.",
+    "A viasszal fedett részek festetlenek maradnak.",
+    "Indonézia több ezer szigetből álló ország."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r26_q1",
+     "question": "Mivel rajzolják a mintát a batik készítésekor?",
+     "options": [
+      "filctollal",
+      "ceruzával",
+      "forró, folyékony viasszal",
+      "ragasztóval"
+     ],
+     "answer": 2,
+     "explanation": "A mintát forró viasszal rajzolják az anyagra, és a viasz alá nem jut festék."
+    },
+    {
+     "id": "cul_r26_q2",
+     "question": "Miért marad fehér a minta a batikszerű képeden, ha zsírkrétával rajzoltál?",
+     "options": [
+      "mert a zsírkréta elnyeli a színt",
+      "mert a papír hátulja fehér",
+      "mert a zsírkréta taszítja a vízfestéket",
+      "mert a festék elpárolog"
+     ],
+     "answer": 2,
+     "explanation": "A viaszos zsírkréta taszítja a vízfestéket, ahogy a batiknál a viasz."
+    }
+   ]
+  },
+  {
+   "id": "cul_r27",
+   "pack": 6,
+   "title": "Mongólia: jurták és lovas nomádok",
+   "summary": "Mongóliában sok család ma is vándorló pásztorként él, és a jurtának nevezett, kerek, összecsukható sátorban lakik.",
+   "everyday": "Képzeld el, hogy a házatokat néhány óra alatt szétszedhetitek, felpakolhatjátok a tevékre vagy egy teherautóra, és egy új legelőn újra felállíthatjátok. Egy mongol jurtával ez lehetséges.",
+   "explanation": "Mongólia Kína és Oroszország között fekszik, fővárosa Ulánbátor. Hatalmas füves pusztái a lótartás és a pásztorkodás hazája. Sok család ma is vándorló, nomád életet él, és évszakonként új legelőre költözik a juhaival, kecskéivel, lovaival. Otthonuk a jurta: kerek, fa vázas sátor, amelyet vastag nemezzel, gyapjúból készült anyaggal borítanak. Nyáron Naadam ünnepén lovaglásban, birkózásban és íjászatban versenyeznek.",
+   "example": "Miért kerek a jurta? A kerek forma ellenáll az erős pusztai szeleknek, mert a szél körbefújja, és nincs sarka, ahol belekapaszkodhatna. A közepén a kályha egyenletesen melegíti az egész teret.",
+   "didYouKnow": "A honfoglalás előtti magyarok is lovas, állattartó életet éltek a pusztákon, és vándorlásuk idején valószínűleg hasonló, nemezzel borított sátrakban laktak.",
+   "takeaways": [
+    "Mongólia fővárosa Ulánbátor.",
+    "A jurta kerek, nemezzel borított, szétszedhető sátor.",
+    "Naadam: lovaglás, birkózás, íjászat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r27_q1",
+     "question": "Mi a jurta?",
+     "options": [
+      "kerek, nemezzel borított, szétszedhető sátor",
+      "egy mongol étel",
+      "egy hangszer",
+      "egy hegycsúcs"
+     ],
+     "answer": 0,
+     "explanation": "A jurta a nomád mongolok kerek, szétszedhető lakóhelye."
+    },
+    {
+     "id": "cul_r27_q2",
+     "question": "Miért kerek a jurta?",
+     "options": [
+      "mert így jobban ellenáll az erős szélnek",
+      "mert így könnyebb festeni",
+      "mert a ló így szereti",
+      "mert a nap így jobban süt be"
+     ],
+     "answer": 0,
+     "explanation": "A kerek formát a szél körbefújja, nincs sarka, amibe belekapaszkodhatna."
+    }
+   ]
+  },
+  {
+   "id": "cul_r28",
+   "pack": 6,
+   "title": "Nepál, a Himalája és a serpák",
+   "summary": "A Himalájában emelkedik a Föld legmagasabb csúcsa, a Mount Everest, és itt élnek a serpák, a hegyek bátor ismerői.",
+   "everyday": "Képzeld el, hogy olyan magasan állsz, ahol a levegő olyan ritka, hogy minden lépés után meg kell állni pihenni. A Mount Everest csúcsán ilyen a helyzet.",
+   "explanation": "Nepál Ázsiában, India és Kína között fekszik, fővárosa Katmandu. Területén emelkedik a Himalája hegység, a Föld legmagasabb hegyeivel. A Mount Everest a Föld legmagasabb hegye, 8849 méter magas. A serpák a Himalája magas völgyeiben élő nép. Szervezetük alkalmazkodott a ritka levegőhöz, ezért kiváló hegyi vezetők. 1953-ban Edmund Hillary és Tenzing Norgay serpa jutott fel elsőként a csúcsra.",
+   "example": "Miért nehéz a magas hegyekben lélegezni? Mert minél magasabbra megyünk, annál ritkább a levegő, és annál kevesebb oxigén jut a tüdőbe egy-egy lélegzetvétellel. Ezért sok hegymászó oxigénpalackot visz magával a legmagasabb csúcsokra.",
+   "didYouKnow": "A Mount Everest tibeti neve Csomolungma, ami azt jelenti: a világ istenanyja. A nepáliak Szagarmathának hívják, vagyis az ég homlokának.",
+   "takeaways": [
+    "Nepál fővárosa Katmandu.",
+    "A Mount Everest 8849 méteres, a Föld legmagasabb hegye.",
+    "A serpák kiváló hegyi vezetők."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r28_q1",
+     "question": "Melyik a Föld legmagasabb hegye?",
+     "options": [
+      "a Kékes",
+      "a Mont Blanc",
+      "a Mount Everest",
+      "a Kilimandzsáró"
+     ],
+     "answer": 2,
+     "explanation": "A Mount Everest 8849 méterével a Föld legmagasabb hegye."
+    },
+    {
+     "id": "cul_r28_q2",
+     "question": "Miért nehéz a magas hegyekben lélegezni?",
+     "options": [
+      "mert túl meleg van",
+      "mert ritkább a levegő, kevesebb az oxigén",
+      "mert túl sok a por",
+      "mert a hegyek elnyelik a hangot"
+     ],
+     "answer": 1,
+     "explanation": "Nagy magasságban a levegő ritka, egy lélegzettel kevesebb oxigén jut a tüdőbe."
+    }
+   ]
+  },
+  {
+   "id": "cul_r29",
+   "pack": 6,
+   "title": "India: a Tádzs Mahal",
+   "summary": "A Tádzs Mahal fehér márványból épült csodálatos síremlék Indiában, a szeretet egyik leghíresebb jelképe.",
+   "everyday": "Képzelj el egy hófehér épületet, amely napkeltekor rózsaszínben, délben ragyogó fehérben, holdfényben pedig ezüstösen csillog. Ez a Tádzs Mahal Indiában.",
+   "explanation": "A Tádzs Mahal India északi részén, Agra városában áll. A 17. században egy uralkodó, Sáh Dzsahán építtette szeretett felesége, Mumtáz Mahal emlékére. Fehér márványból épült, falait drágakövekből kirakott virágminták díszítik. Az építése több mint húsz évig tartott, és húszezer munkás dolgozott rajta. A világörökség része, és a világ egyik leglátogatottabb épülete.",
+   "example": "Miért tűnik tökéletesnek a Tádzs Mahal? Mert szinte teljesen szimmetrikus: ha középen kettévágnánk, a két fele egymás tükörképe lenne. A kupola, a négy karcsú torony és a kert medencéi mind tükrözik egymást. A medence vizében az épület is tükröződik.",
+   "didYouKnow": "A Tádzs Mahal kertjét négy egyforma részre osztották, csatornákkal. A négyes felosztás a paradicsomkert ősi elképzelését tükrözi.",
+   "takeaways": [
+    "A Tádzs Mahal Agrában, Indiában áll.",
+    "Fehér márványból épült síremlék a 17. századból.",
+    "Szinte tökéletesen szimmetrikus."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r29_q1",
+     "question": "Kinek az emlékére építették a Tádzs Mahalt?",
+     "options": [
+      "egy híres hadvezér emlékére",
+      "az uralkodó szeretett feleségének emlékére",
+      "egy győztes csata emlékére",
+      "egy elefánt emlékére"
+     ],
+     "answer": 1,
+     "explanation": "Sáh Dzsahán szeretett felesége, Mumtáz Mahal emlékére építtette."
+    },
+    {
+     "id": "cul_r29_q2",
+     "question": "Mi teszi a Tádzs Mahal formáját különlegesen harmonikussá?",
+     "options": [
+      "hogy minden fala más színű",
+      "hogy ferde",
+      "a szinte tökéletes szimmetria",
+      "hogy nincs teteje"
+     ],
+     "answer": 2,
+     "explanation": "A Tádzs Mahal két fele egymás tükörképe, ettől olyan harmonikus."
+    }
+   ]
+  },
+  {
+   "id": "cul_r30",
+   "pack": 6,
+   "title": "Etiópia, a kávé szülőföldje",
+   "summary": "A legenda szerint a kávé hatását Etiópiában fedezték fel, ahol ma is különleges kávészertartást tartanak.",
+   "everyday": "Reggelente sok felnőtt kávéval indítja a napot. De vajon hogyan fedezték fel, hogy egy bokor bogyóinak magjából élénkítő ital készíthető? Egy etióp legenda kecskékről szól.",
+   "explanation": "Etiópia Kelet-Afrikában fekszik, fővárosa Addisz-Abeba. A legenda szerint egy Kaldi nevű kecskepásztor észrevette, hogy kecskéi egy bokor piros bogyóitól nagyon élénkek lettek, és táncoltak. Így fedezték fel a kávé hatását. Etiópiában ma is hagyományos kávészertartást tartanak: a nyers kávészemeket a vendégek előtt pörkölik, megőrlik és megfőzik, és háromszor töltenek a csészékbe.",
+   "example": "Hogyan lesz a kávébogyóból kávé? A piros bogyóban két mag van. Ezeket kiszedik, megszárítják, megpörkölik, ettől lesznek barnák és illatosak. Aztán megőrlik, és forró vízzel leöntik. A kávé gyerekeknek nem ajánlott, mert sok benne az élénkítő koffein.",
+   "didYouKnow": "A kávé Etiópiából Arábián keresztül jutott el a világba. Magyarországra a török hódoltság idején került, és a régi neve feketeleves volt.",
+   "takeaways": [
+    "A legenda szerint Kaldi kecskéi fedezték fel a kávé hatását.",
+    "Etiópiában hagyományos kávészertartást tartanak.",
+    "A kávé régi magyar neve feketeleves."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r30_q1",
+     "question": "A legenda szerint kik fedezték fel a kávé élénkítő hatását?",
+     "options": [
+      "egy király szakácsai",
+      "egy hajó matrózai",
+      "egy pásztor kecskéi",
+      "egy iskola tanulói"
+     ],
+     "answer": 2,
+     "explanation": "A legenda szerint Kaldi kecskéi lettek nagyon élénkek a kávébogyóktól."
+    },
+    {
+     "id": "cul_r30_q2",
+     "question": "Mi volt a kávé régi magyar neve?",
+     "options": [
+      "barnatea",
+      "keserűvíz",
+      "éjszakai szörp",
+      "feketeleves"
+     ],
+     "answer": 3,
+     "explanation": "A törökök által behozott kávét régen feketelevesnek hívták."
+    }
+   ]
+  },
+  {
+   "id": "cul_r31",
+   "pack": 7,
+   "title": "Nyugat-Afrika: a griotok és a dzsembe",
+   "summary": "Nyugat-Afrikában a griotok énekes mesemondók, akik a közösség történetét őrzik, a dzsembe dob pedig ünnepeken szól.",
+   "everyday": "Képzeld el, hogy a családod történetét nem könyvből tanulod meg, hanem egy idős mesemondó énekli el, aki ismeri a nagyszüleid nagyszüleinek nevét is. Nyugat-Afrikában ezt a feladatot a griotok végzik.",
+   "explanation": "A griotok Nyugat-Afrika sok népénél, például Maliban és Szenegálban élnek. Ők a közösség emlékezetei: énekelve, mesélve, hangszeren játszva adják tovább a családok, királyok és hősök történeteit. Kísérőhangszerük gyakran a kora, egy sokhúrú hárfaféle. A dzsembe kecskebőrrel bevont, serleg alakú dob, amelyet kézzel szólaltatnak meg. Ünnepeken, táncokhoz szól.",
+   "example": "Hogyan szól a dzsembe többféle hangon? Ha a dob közepét ütik tenyérrel, mély hang szól. Ha a széléhez közel, ujjakkal, magasabb, élesebb hangot ad. Az ügyes dobos így szinte beszélni tud a dobbal.",
+   "didYouKnow": "Sok nyugat-afrikai közösségben a griotok tudása nem írásban, hanem szóban öröklődik apáról fiúra, anyáról lányra, évszázadokon át.",
+   "takeaways": [
+    "A griotok énekes mesemondók, a közösség emlékezetei.",
+    "A dzsembe kézzel ütött, bőrrel bevont dob.",
+    "A tudást szóban adják tovább."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r31_q1",
+     "question": "Kik a griotok?",
+     "options": [
+      "északi vadászok",
+      "nyugat-afrikai énekes mesemondók",
+      "japán festők",
+      "tengeri halászok"
+     ],
+     "answer": 1,
+     "explanation": "A griotok Nyugat-Afrikában énekelve, mesélve őrzik a közösség történetét."
+    },
+    {
+     "id": "cul_r31_q2",
+     "question": "Mivel szólaltatják meg a dzsembe dobot?",
+     "options": [
+      "vonóval",
+      "fújással",
+      "kézzel",
+      "pedállal"
+     ],
+     "answer": 2,
+     "explanation": "A dzsembét kézzel ütik: a közepén mélyebb, a szélén magasabb a hangja."
+    }
+   ]
+  },
+  {
+   "id": "cul_r32",
+   "pack": 7,
+   "title": "Madagaszkár: makik és baobabfák",
+   "summary": "Madagaszkár hatalmas sziget Afrika partjainál, ahol olyan állatok és növények élnek, amelyek sehol máshol a világon.",
+   "everyday": "Ha Madagaszkáron jársz, láthatsz nagy, kerek szemű, csíkos farkú makikat, amint a fák között ugrálnak, és óriási, üveg alakú törzsű baobabfákat, amelyek fejjel lefelé ültetett fáknak tűnnek.",
+   "explanation": "Madagaszkár Afrika délkeleti partjainál, az Indiai-óceánban fekvő hatalmas sziget, fővárosa Antananarivo. Mivel nagyon régen elvált a szárazföldtől, élővilága külön fejlődött: állatainak és növényeinek nagy része csak itt él. A makik, vagyis a lemurok, csak Madagaszkáron élnek. A baobabfa törzse vastag, és rengeteg vizet tárol, így átvészeli a száraz időszakokat.",
+   "example": "Miért tárol vizet a baobab törzse? Mert Madagaszkár egyes részein hosszú száraz évszak van, amikor alig esik eső. Az esős időszakban a fa megszívja magát vízzel, mint egy szivacs, és ebből él a szárazság idején.",
+   "didYouKnow": "A gyűrűsfarkú maki reggelente napozni szokott: kitárja a karjait a nap felé, mintha napimádó lenne, és így melegíti fel a testét.",
+   "takeaways": [
+    "Madagaszkár az Indiai-óceánban fekvő hatalmas sziget.",
+    "Élővilágának nagy része csak itt él.",
+    "A makik és a baobabfák jellegzetesek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r32_q1",
+     "question": "Hol élnek a makik, vagyis a lemurok?",
+     "options": [
+      "Európa erdeiben",
+      "az Antarktiszon",
+      "Ausztráliában",
+      "csak Madagaszkáron"
+     ],
+     "answer": 3,
+     "explanation": "A makik csak Madagaszkáron élnek a vadonban."
+    },
+    {
+     "id": "cul_r32_q2",
+     "question": "Miért tárol sok vizet a baobabfa törzse?",
+     "options": [
+      "hogy átvészelje a száraz időszakot",
+      "hogy ne égjen le",
+      "hogy elriassza a majmokat",
+      "hogy úszni tudjon"
+     ],
+     "answer": 0,
+     "explanation": "A baobab az esős időszakban vizet tárol, és ebből él a szárazság idején."
+    }
+   ]
+  },
+  {
+   "id": "cul_r33",
+   "pack": 7,
+   "title": "Az arab tudomány aranykora",
+   "summary": "A középkorban az arab világ tudósai sokat fejlesztettek a matematikán, a csillagászaton és az orvoslásban; tőlük ered az algebra szó is.",
+   "everyday": "A számjegyeket, amelyekkel számolsz, arab számoknak hívjuk, és a matekban később tanulni fogod az algebrát. Mindkettő az arab tudósok közvetítésével jutott el Európába.",
+   "explanation": "A 8–13. században Bagdadban, Damaszkuszban és más városokban hatalmas könyvtárak és tudományos központok működtek. Az arab tudósok lefordították és megőrizték az ókori görög tudósok műveit, és továbbfejlesztették őket. Al-Hvárizmi matematikus egyik könyvének címéből lett az algebra szó, az ő nevéből pedig az algoritmus. Az indiai számjegyeket és a nullát is az arabok közvetítésével ismerte meg Európa.",
+   "example": "Mi az algoritmus? Egy feladat megoldásának pontos lépéssora, mint egy recept. Például az írásbeli összeadás is algoritmus: mindig az egyesekkel kezdünk, összeadunk, leírjuk, a maradékot visszük. A számítógépes programok is algoritmusokból állnak.",
+   "didYouKnow": "Sok csillag neve is arab eredetű, például az Aldebaran és a Betelgeuze. Ezeket az arab csillagászok nevezték el és figyelték meg.",
+   "takeaways": [
+    "Az arab tudósok megőrizték és továbbfejlesztették a tudományt.",
+    "Az algebra és az algoritmus szó arab tudóstól ered.",
+    "Az arab számok az arabok közvetítésével jutottak Európába."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r33_q1",
+     "question": "Melyik szó ered az arab matematikus, al-Hvárizmi nevéből?",
+     "options": [
+      "abakusz",
+      "atlasz",
+      "akvárium",
+      "algoritmus"
+     ],
+     "answer": 3,
+     "explanation": "Az algoritmus szó al-Hvárizmi nevéből ered."
+    },
+    {
+     "id": "cul_r33_q2",
+     "question": "Mi az algoritmus?",
+     "options": [
+      "egy feladat megoldásának pontos lépéssora",
+      "egy arab hangszer",
+      "egy csillagkép",
+      "egy sivatagi növény"
+     ],
+     "answer": 0,
+     "explanation": "Az algoritmus olyan lépéssor, mint egy recept: ha követed, megkapod a megoldást."
+    }
+   ]
+  },
+  {
+   "id": "cul_r34",
+   "pack": 7,
+   "title": "Petra, a sziklaváros",
+   "summary": "Jordániában, a sivatagban áll Petra, a vörös sziklákba vájt ősi város.",
+   "everyday": "Egy keskeny, kanyargós sziklahasadékban sétálsz, a falak magasan tornyosulnak feletted. Egyszer csak kiszélesedik az út, és előtted egy hatalmas, a sziklafalba faragott, oszlopos palota tárul fel. Ez Petra.",
+   "explanation": "Petra Jordánia déli részén fekszik. Több mint kétezer éve a nabateusok építették, akik kereskedők voltak, és tevekaravánokkal szállítottak fűszert, tömjént és selymet. Az épületeket nem falazták, hanem a vöröses homokkőbe faragták bele. Ügyes vízgyűjtő rendszereket építettek, hogy a sivatagban is legyen víz. Petra a világörökség része, és a világ új hét csodája közé is beválasztották.",
+   "example": "Hogyan juthattak vízhez a sivatagi városban? A nabateusok csatornákat vájtak a sziklába, és ciszternákat, vagyis föld alatti víztárolókat építettek. A ritka esők vizét összegyűjtötték, így egész évben volt vizük.",
+   "didYouKnow": "Petrát évszázadokig csak a környék lakói ismerték, az európaiak csak a 19. század elején fedezték fel újra. Színe miatt rózsavárosnak is nevezik.",
+   "takeaways": [
+    "Petra Jordániában, a sivatagban fekszik.",
+    "A nabateusok a homokkőbe faragták az épületeket.",
+    "Vízgyűjtő csatornákkal és ciszternákkal éltek túl."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r34_q1",
+     "question": "Hogyan építették Petra épületeit?",
+     "options": [
+      "a sziklába faragták bele őket",
+      "téglából falazták",
+      "fából ácsolták",
+      "jégből faragták"
+     ],
+     "answer": 0,
+     "explanation": "Petra épületeit a vöröses homokkő sziklafalba faragták bele."
+    },
+    {
+     "id": "cul_r34_q2",
+     "question": "Hogyan jutottak vízhez Petra lakói a sivatagban?",
+     "options": [
+      "csatornákkal és ciszternákkal gyűjtötték az esővizet",
+      "tengervizet ittak",
+      "vízvezetéket kötöttek a Nílusból",
+      "havat olvasztottak minden nap"
+     ],
+     "answer": 0,
+     "explanation": "A nabateusok ügyes vízgyűjtő rendszert építettek csatornákkal és föld alatti tárolókkal."
+    }
+   ]
+  },
+  {
+   "id": "cul_r35",
+   "pack": 7,
+   "title": "A Nagy-korallzátony",
+   "summary": "Ausztrália partjainál húzódik a Nagy-korallzátony, a Föld legnagyobb, élőlények által épített szerkezete.",
+   "everyday": "Ha búvárszemüveggel lenézel a vízbe, színes korallok, csíkos halak, teknősök és ráják között úszhatsz, mintha egy óriási akváriumban lennél. Ez a Nagy-korallzátony.",
+   "explanation": "A Nagy-korallzátony Ausztrália északkeleti partjai mentén több mint 2000 kilométer hosszan húzódik. Apró állatok, a korallpolipok építik: mészvázukból évezredek alatt hatalmas zátonyok épültek. A zátony több ezer halfajnak, teknősöknek, delfineknek ad otthont. A tenger vizének felmelegedése veszélyezteti: a túl meleg vízben a korallok kifehérednek, és elpusztulhatnak.",
+   "example": "Miért fontosak a korallzátonyok? Olyanok a tengerben, mint az esőerdők a szárazföldön: rengeteg élőlény otthonai. Megvédik a partokat a hullámoktól, és sok ember él a halászatukból és a turizmusból.",
+   "didYouKnow": "A Nagy-korallzátony olyan nagy, hogy az űrből is látható. A világörökség része.",
+   "takeaways": [
+    "A Nagy-korallzátony Ausztrália partjainál húzódik.",
+    "A korallpolipok mészvázából épül.",
+    "A víz felmelegedése veszélyezteti."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r35_q1",
+     "question": "Kik építik a korallzátonyt?",
+     "options": [
+      "búvárok",
+      "bálnák",
+      "apró állatok, a korallpolipok",
+      "tengeri csillagok"
+     ],
+     "answer": 2,
+     "explanation": "A korallzátonyt a korallpolipok mészváza építi évezredek alatt."
+    },
+    {
+     "id": "cul_r35_q2",
+     "question": "Mi veszélyezteti a korallzátonyokat?",
+     "options": [
+      "a túl sok hal",
+      "a holdfény",
+      "a sós víz",
+      "a tenger vizének felmelegedése"
+     ],
+     "answer": 3,
+     "explanation": "A túl meleg vízben a korallok kifehérednek, és elpusztulhatnak."
+    }
+   ]
+  },
+  {
+   "id": "cul_r36",
+   "pack": 8,
+   "title": "Az Antarktisz kutatói",
+   "summary": "Az Antarktiszon nincsenek országok és városok, csak kutatóállomások, ahol a világ tudósai együtt dolgoznak.",
+   "everyday": "Képzeld el, hogy hónapokig egy jégmezőn élsz egy kutatóállomáson, ahol a legközelebbi bolt több ezer kilométerre van, és odakint mínusz ötven fok van. Az antarktiszi kutatók így dolgoznak.",
+   "explanation": "Az Antarktisz a Déli-sark körül fekvő kontinens, amelyet vastag jégtakaró borít. Nincs állandó lakossága. Egy nemzetközi egyezmény szerint az Antarktisz csak békés célokra, tudományos kutatásra használható, és egyetlen ország sem birtokolhatja. Sok ország kutatóállomásokat épített ott. A tudósok az időjárást, a jeget, a tengeri élőlényeket, a pingvineket kutatják.",
+   "example": "Mit árul el a jég a múltról? A jégtakaró rétegeiben apró légbuborékok rekedtek, amelyek több százezer éves levegőt őriznek. A tudósok hosszú jégmagokat fúrnak ki, és ezekből megtudhatják, milyen volt a Föld éghajlata nagyon régen.",
+   "didYouKnow": "Az Antarktiszon él a császárpingvin, a legnagyobb pingvinfaj. A hím a lábán, egy bőrredő alatt melegíti a tojást hónapokig, a jeges szélben.",
+   "takeaways": [
+    "Az Antarktisz jéggel borított kontinens, állandó lakosok nélkül.",
+    "Csak békés, tudományos célokra használható.",
+    "A jég a múlt éghajlatáról is mesél."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r36_q1",
+     "question": "Mire használható egy nemzetközi egyezmény szerint az Antarktisz?",
+     "options": [
+      "városok építésére",
+      "békés célokra, tudományos kutatásra",
+      "katonai bázisokra",
+      "egyetlen ország birtokolja"
+     ],
+     "answer": 1,
+     "explanation": "Az Antarktiszt egy nemzetközi egyezmény szerint csak békésen, kutatásra lehet használni."
+    },
+    {
+     "id": "cul_r36_q2",
+     "question": "Mit őriznek a jégtakaró légbuborékai?",
+     "options": [
+      "dinoszauruszokat",
+      "több százezer éves levegőt",
+      "aranyat",
+      "friss tengervizet"
+     ],
+     "answer": 1,
+     "explanation": "A jégbe zárt légbuborékok a régi idők levegőjét őrzik."
+    }
+   ]
+  },
+  {
+   "id": "cul_r37",
+   "pack": 8,
+   "title": "A székelykapu",
+   "summary": "A székelykapu faragott, díszes fakapu, amely a székely porták büszke jelképe Erdélyben.",
+   "everyday": "Egy erdélyi faluban sétálva hatalmas, faragott fakapukat látsz a házak előtt, tetejükön kis galambdúccal, oldalukon virágos, indás mintákkal. Ezek a székelykapuk.",
+   "explanation": "A székelyek Erdély keleti részén élő magyar népcsoport. A székelykapu nagy, kocsibejáróból és egy kisebb, gyalogosoknak szánt kapuból áll, felettük fedett, galambdúcos tetővel. A kapu oszlopait és ívét gazdag faragás díszíti: tulipánok, napkorongok, indák, életfák. Gyakran felirat is áll rajta, például áldás vagy a ház építőjének neve. A kapu azt üzeni: a ház népe szívesen fogadja a vendéget.",
+   "example": "Mit jelentenek a faragott minták? A tulipán és az életfa az életet, a növekedést jelképezi, a napkorong a fényt és a melegséget. A galambdúc a békességre utal. A régi mesterek ezekkel a jelekkel áldást kértek a házra és lakóira.",
+   "didYouKnow": "Magyarországon is sok helyen állítottak székelykaput, például iskolák, parkok bejáratánál, emlékeztetőül az összetartozásra.",
+   "takeaways": [
+    "A székelykapu díszesen faragott fakapu.",
+    "Tetején galambdúc, oldalán tulipános, napos minták.",
+    "A vendégszeretet és az áldás jelképe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r37_q1",
+     "question": "Mi található gyakran a székelykapu tetején?",
+     "options": [
+      "harang",
+      "kémény",
+      "szélkerék",
+      "galambdúc"
+     ],
+     "answer": 3,
+     "explanation": "A székelykapuk fedett tetején gyakran galambdúc található."
+    },
+    {
+     "id": "cul_r37_q2",
+     "question": "Mit jelképez a faragott tulipán és életfa a székelykapun?",
+     "options": [
+      "a háborút",
+      "az életet és a növekedést",
+      "a telet",
+      "a szomorúságot"
+     ],
+     "answer": 1,
+     "explanation": "A tulipán és az életfa az élet, a növekedés jelképe."
+    }
+   ]
+  },
+  {
+   "id": "cul_r38",
+   "pack": 8,
+   "title": "Hagyományos magyar gyerekjátékok",
+   "summary": "A magyar gyerekek nemzedékek óta játszanak körjátékokat, kiszámolókat és ugróiskolát, amelyekhez nem kell más, csak egymás.",
+   "everyday": "Az udvaron valaki elkiáltja: Ki legyen a fogó? Elkezdődik a kiszámoló, és mindenki izgatottan várja, kire esik a végén. Ezt a jelenetet a nagyszüleid is ismerik gyerekkorukból.",
+   "explanation": "A hagyományos gyerekjátékok szájhagyománnyal terjedtek, akárcsak a népmesék. Vannak kiszámolók, amelyekkel eldöntik, ki legyen a fogó vagy a hunyó; körjátékok énekkel, például a Bújj, bújj, zöld ág; ugróiskola, amelyet krétával rajzolnak a járdára; csapatjátékok, például az Adj, király, katonát!, ahol a két csapat egymás kezét próbálja átszakítani. Ezek a játékok ügyességet, ritmusérzéket és együttműködést fejlesztenek.",
+   "example": "Hogyan zajlik az Adj, király, katonát!? Két csapat áll egymással szemben, kézen fogva, sorban. Az egyik csapat kiválaszt valakit a másikból, aki nekifutással megpróbálja átszakítani a láncot. Ha sikerül, visz magával egy játékost; ha nem, ott marad a másik csapatban.",
+   "didYouKnow": "Sok kiszámoló szövege értelmetlennek tűnik, például: Ecc, pecc, kimehetsz. A lényeg ugyanis a ritmus, amelyre szótagonként mutogatnak.",
+   "takeaways": [
+    "A gyerekjátékok szájhagyománnyal terjedtek.",
+    "Kiszámolók, körjátékok, ugróiskola, csapatjátékok.",
+    "Ügyességet, ritmust, együttműködést fejlesztenek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r38_q1",
+     "question": "Mire való a kiszámoló?",
+     "options": [
+      "annak eldöntésére, ki legyen például a fogó",
+      "a szorzótábla gyakorlására",
+      "a pénz megszámolására",
+      "a madarak megszámlálására"
+     ],
+     "answer": 0,
+     "explanation": "A kiszámolóval ritmusra mutogatva választják ki a fogót vagy a hunyót."
+    },
+    {
+     "id": "cul_r38_q2",
+     "question": "Mit kell tennie a kiválasztott játékosnak az Adj, király, katonát! játékban?",
+     "options": [
+      "elbújni a fa mögé",
+      "nekifutva átszakítani a másik csapat kézfogását",
+      "elénekelni egy dalt",
+      "egy labdát a kosárba dobni"
+     ],
+     "answer": 1,
+     "explanation": "A kiválasztott játékos nekifutással próbálja átszakítani a másik csapat láncát."
+    }
+   ]
+  },
+  {
+   "id": "cul_r39",
+   "pack": 8,
+   "title": "Az eszperantó",
+   "summary": "Az eszperantó egy mesterséges nyelv, amelyet azért alkottak, hogy a különböző nyelvű emberek könnyen megértsék egymást.",
+   "everyday": "Képzeld el, hogy egy nemzetközi táborban vagy, ahol mindenki más nyelven beszél: lengyelül, japánul, portugálul. Milyen jó lenne, ha lenne egy közös, könnyen megtanulható nyelv!",
+   "explanation": "Az eszperantót Lazar Zamenhof lengyel orvos alkotta meg 1887-ben. Célja az volt, hogy egy könnyen tanulható, semleges nyelv segítse a népek közötti megértést és barátságot. A nyelvtana nagyon egyszerű és szabályos, kivételek nélkül. A főnevek -o-ra, a melléknevek -a-ra végződnek. Szavai főleg európai nyelvekből származnak. A neve azt jelenti: reménykedő.",
+   "example": "Néhány eszperantó szó: saluton (szia), dankon (köszönöm), amiko (barát), granda (nagy). A bona tago azt jelenti: jó napot. Figyeld meg: a tago (nap) -o-ra, a bona (jó) -a-ra végződik, ahogy a szabály mondja.",
+   "didYouKnow": "Világszerte több tízezer, sőt egyes becslések szerint több százezer ember beszél eszperantóul, és vannak olyan családok, ahol a gyerekek anyanyelvként tanulják.",
+   "takeaways": [
+    "Az eszperantót Zamenhof alkotta meg 1887-ben.",
+    "Egyszerű, szabályos nyelvtan, kivételek nélkül.",
+    "A neve azt jelenti: reménykedő."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r39_q1",
+     "question": "Miért alkották meg az eszperantót?",
+     "options": [
+      "hogy titkos üzeneteket írjanak vele",
+      "hogy csak a tudósok beszéljék",
+      "hogy a különböző nyelvű emberek könnyen megértsék egymást",
+      "hogy a madarakkal beszélgessenek"
+     ],
+     "answer": 2,
+     "explanation": "Az eszperantó célja a népek közötti könnyű megértés és barátság."
+    },
+    {
+     "id": "cul_r39_q2",
+     "question": "Milyen betűre végződnek az eszperantóban a főnevek?",
+     "options": [
+      "-a-ra",
+      "-e-re",
+      "-o-ra",
+      "-i-re"
+     ],
+     "answer": 2,
+     "explanation": "Az eszperantóban a főnevek -o-ra, a melléknevek -a-ra végződnek."
+    }
+   ]
+  },
+  {
+   "id": "cul_r40",
+   "pack": 8,
+   "title": "Köszönések a világban",
+   "summary": "Ahány ország, annyi köszönés: szavakban és gesztusokban is másképp üdvözlik egymást az emberek.",
+   "everyday": "Ha egy idegen országba utazol, és a helyiek nyelvén köszönsz, egyből mosolyognak rád. Egy köszönés a legkisebb, de az egyik legkedvesebb ajándék.",
+   "explanation": "Néhány köszönés a világból: hello (angol), hola (spanyol), bonjour (francia), ciao (olasz), namaszté (hindi, összetett kézzel, meghajolva), ni hao (kínai), szalám (arab), dzsambo (szuahéli, Kelet-Afrika). A gesztusok is különböznek: van, ahol kezet fognak, máshol meghajolnak, összeteszik a kezüket, vagy két-három puszit adnak egymásnak.",
+   "example": "Hogyan köszönnél illendően? Japánban meghajolnál, Indiában összetett kézzel azt mondanád: namaszté, Franciaországban barátok között két puszi is járhat. Ha bizonytalan vagy, figyeld meg, mit csinálnak a helyiek, és kövesd őket.",
+   "didYouKnow": "Az angol hello szó viszonylag új: a telefon elterjedésével lett igazán népszerű köszönés, amikor felvették a kagylót.",
+   "takeaways": [
+    "Minden nyelvnek megvan a maga köszönése.",
+    "A gesztusok is különböznek: kézfogás, meghajlás, puszi.",
+    "Figyeld a helyieket, és kövesd őket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "cul_r40_q1",
+     "question": "Melyik országban mondják köszönésként: namaszté?",
+     "options": [
+      "Spanyolországban",
+      "Indiában",
+      "Franciaországban",
+      "Olaszországban"
+     ],
+     "answer": 1,
+     "explanation": "A namaszté indiai köszönés, összetett kézzel, kicsit meghajolva mondják."
+    },
+    {
+     "id": "cul_r40_q2",
+     "question": "Melyik a spanyol köszönés?",
+     "options": [
+      "ciao",
+      "bonjour",
+      "ni hao",
+      "hola"
+     ],
+     "answer": 3,
+     "explanation": "A hola spanyol, a ciao olasz, a bonjour francia, a ni hao kínai köszönés."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Japán",
+   "b": "origami"
+  },
+  {
+   "a": "Kína",
+   "b": "Nagy Fal"
+  },
+  {
+   "a": "India",
+   "b": "holi"
+  },
+  {
+   "a": "maják",
+   "b": "kakaó"
+  },
+  {
+   "a": "inkák",
+   "b": "Machu Picchu"
+  },
+  {
+   "a": "Ausztrália",
+   "b": "bumeráng"
+  },
+  {
+   "a": "inuitok",
+   "b": "iglu"
+  },
+  {
+   "a": "görögök",
+   "b": "olimpia"
+  },
+  {
+   "a": "rómaiak",
+   "b": "Aquincum"
+  },
+  {
+   "a": "Hollandia",
+   "b": "szélmalom"
+  },
+  {
+   "a": "vikingek",
+   "b": "hosszúhajó"
+  },
+  {
+   "a": "Brazília",
+   "b": "szamba"
+  },
+  {
+   "a": "Párizs",
+   "b": "Eiffel-torony"
+  },
+  {
+   "a": "Mohács",
+   "b": "busójárás"
+  },
+  {
+   "a": "Egyiptom",
+   "b": "hieroglifa"
+  },
+  {
+   "a": "Korea",
+   "b": "hangul"
+  },
+  {
+   "a": "számik",
+   "b": "rénszarvas"
+  },
+  {
+   "a": "Mexikó",
+   "b": "halottak napja"
+  },
+  {
+   "a": "Isztambul",
+   "b": "Boszporusz"
+  },
+  {
+   "a": "Velence",
+   "b": "gondola"
+  },
+  {
+   "a": "Skócia",
+   "b": "kilt"
+  },
+  {
+   "a": "Írország",
+   "b": "lóhere"
+  },
+  {
+   "a": "Finnország",
+   "b": "szauna"
+  },
+  {
+   "a": "Izland",
+   "b": "gejzír"
+  },
+  {
+   "a": "Kanada",
+   "b": "juharszirup"
+  },
+  {
+   "a": "Új-Zéland",
+   "b": "haka"
+  },
+  {
+   "a": "Mongólia",
+   "b": "jurta"
+  },
+  {
+   "a": "Nepál",
+   "b": "Mount Everest"
+  },
+  {
+   "a": "Etiópia",
+   "b": "kávé"
+  }
+ ],
+ "words": [
+  {
+   "word": "ORIGAMI",
+   "hint": "Japán papírhajtogatás",
+   "lang": "hu"
+  },
+  {
+   "word": "IGLU",
+   "hint": "Hóból épült ház",
+   "lang": "hu"
+  },
+  {
+   "word": "BUMERÁNG",
+   "hint": "Visszarepül, ha jól dobod",
+   "lang": "hu"
+  },
+  {
+   "word": "PIRAMIS",
+   "hint": "Egyiptomi fáraók sírja",
+   "lang": "hu"
+  },
+  {
+   "word": "KAKAÓ",
+   "hint": "A csokoládé alapanyaga",
+   "lang": "hu"
+  },
+  {
+   "word": "OÁZIS",
+   "hint": "Víz a sivatag közepén",
+   "lang": "hu"
+  },
+  {
+   "word": "SZAMBA",
+   "hint": "Brazil karneváli tánc",
+   "lang": "hu"
+  },
+  {
+   "word": "KAJAK",
+   "hint": "Inuit csónak",
+   "lang": "hu"
+  },
+  {
+   "word": "TULIPÁN",
+   "hint": "Holland virág, Ázsiából jött",
+   "lang": "hu"
+  },
+  {
+   "word": "OLIMPIA",
+   "hint": "Négyévente rendezett sportverseny",
+   "lang": "hu"
+  },
+  {
+   "word": "RÉNSZARVAS",
+   "hint": "Számik állata",
+   "lang": "hu"
+  },
+  {
+   "word": "ROVÁSÍRÁS",
+   "hint": "Régi magyar írás",
+   "lang": "hu"
+  },
+  {
+   "word": "HUNGARIKUM",
+   "hint": "Egyedi magyar érték",
+   "lang": "hu"
+  },
+  {
+   "word": "SZÉLMALOM",
+   "hint": "A szél forgatja a vitorláit",
+   "lang": "hu"
+  },
+  {
+   "word": "MATRJOSKA",
+   "hint": "Egymásba rakható orosz fababa",
+   "lang": "hu"
+  },
+  {
+   "word": "GONDOLA",
+   "hint": "Velencei csónak",
+   "lang": "hu"
+  },
+  {
+   "word": "GEJZÍR",
+   "hint": "Forró vizet lövell a magasba",
+   "lang": "hu"
+  },
+  {
+   "word": "JURTA",
+   "hint": "Kerek nomád sátor",
+   "lang": "hu"
+  },
+  {
+   "word": "TANGÓ",
+   "hint": "Argentin tánc",
+   "lang": "hu"
+  },
+  {
+   "word": "FJORD",
+   "hint": "Tengerrel elárasztott, meredek völgy",
+   "lang": "hu"
+  },
+  {
+   "word": "BATIK",
+   "hint": "Viasszal festett textil",
+   "lang": "hu"
+  },
+  {
+   "word": "ESZPERANTÓ",
+   "hint": "Mindenki számára alkotott közös nyelv",
+   "lang": "hu"
+  }
+ ]
+}

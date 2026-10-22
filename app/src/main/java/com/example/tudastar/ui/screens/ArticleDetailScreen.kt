@@ -1,0 +1,303 @@
+package com.example.tudastar.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.tudastar.data.model.Card
+import com.example.tudastar.data.repository.SearchRepository
+import com.example.tudastar.ui.util.KaraokeTtsManager
+import com.example.tudastar.ui.util.ReadingSettings
+import kotlinx.coroutines.launch
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ArticleDetailScreen(
+    card: Card,
+    repository: SearchRepository,
+    ttsManager: KaraokeTtsManager,
+    onStartQuiz: (Card) -> Unit,
+    onBack: () -> Unit
+) {
+    val scope = rememberCoroutineScope()
+    var isBookmarked by remember { mutableStateOf(card.isBookmarked) }
+    val isTtsPlaying by ttsManager.isPlaying.collectAsState()
+    val speakingIndex by ttsManager.currentSentenceIndex.collectAsState()
+
+    val explanationSentences = remember(card.explanation) {
+        card.explanation.split(Regex("(?<=[.!?])\\s+")).filter { it.isNotBlank() }
+    }
+
+    DisposableEffect(Unit) {
+        onDispose {
+            ttsManager.stop()
+        }
+    }
+
+    val backgroundColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperBackground else MaterialTheme.colorScheme.background
+    val textColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperText else MaterialTheme.colorScheme.onBackground
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(card.category.huName, fontSize = 18.sp, fontWeight = FontWeight.Bold) },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.Default.ArrowBack, contentDescription = "Vissza")
+                    }
+                },
+                actions = {
+                    IconButton(
+                        onClick = {
+                            scope.launch {
+                                isBookmarked = repository.toggleBookmark(card.id)
+                            }
+                        }
+                    ) {
+                        Icon(
+                            imageVector = if (isBookmarked) Icons.Default.Bookmark else Icons.Default.BookmarkBorder,
+                            contentDescription = "Mentés",
+                            tint = if (isBookmarked) Color(0xFFFFC107) else MaterialTheme.colorScheme.onSurface
+                        )
+                    }
+                }
+            )
+        }
+    ) { padding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(backgroundColor)
+                .padding(padding)
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            // CÍM ÉS NAT CÍMKE
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = card.natGradeTag,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.primary,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(MaterialTheme.colorScheme.primaryContainer)
+                        .padding(horizontal = 8.dp, vertical = 4.dp)
+                )
+
+                Text(
+                    text = "⏱️ ${card.readTime} perc olvasás",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = Color.Gray
+                )
+            }
+
+            Text(
+                text = card.title,
+                style = MaterialTheme.typography.headlineMedium,
+                fontWeight = FontWeight.ExtraBold,
+                color = textColor,
+                fontSize = (22 * ReadingSettings.fontSizeMultiplier).sp
+            )
+
+            // TTS HANGVEZÉRLŐ SÁV
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.5f))
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(
+                            onClick = {
+                                if (isTtsPlaying) {
+                                    ttsManager.stop()
+                                } else {
+                                    ttsManager.readCardSentences(explanationSentences)
+                                }
+                            }
+                        ) {
+                            Icon(
+                                imageVector = if (isTtsPlaying) Icons.Default.Stop else Icons.Default.VolumeUp,
+                                contentDescription = "Felolvasás",
+                                tint = MaterialTheme.colorScheme.primary
+                            )
+                        }
+                        Text(
+                            text = if (isTtsPlaying) "Felolvasás folyamatban..." else "Mondatok felolvasása",
+                            style = MaterialTheme.typography.bodyMedium,
+                            fontWeight = FontWeight.Medium
+                        )
+                    }
+
+                    Row {
+                        IconButton(onClick = { ReadingSettings.isWarmPaperMode = !ReadingSettings.isWarmPaperMode }) {
+                            Icon(
+                                imageVector = Icons.Default.LightMode,
+                                contentDescription = "Szemkímélő mód",
+                                tint = if (ReadingSettings.isWarmPaperMode) Color(0xFFD4AF37) else Color.Gray
+                            )
+                        }
+                    }
+                }
+            }
+
+            // ÖSSZEFOGLALÓ
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(14.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.4f))
+            ) {
+                Text(
+                    text = card.summary,
+                    style = MaterialTheme.typography.bodyLarge,
+                    fontWeight = FontWeight.SemiBold,
+                    color = textColor,
+                    fontSize = (16 * ReadingSettings.fontSizeMultiplier).sp,
+                    modifier = Modifier.padding(14.dp)
+                )
+            }
+
+            // HÉTKÖZNAPI KAPCSOLÓDÁS
+            if (card.everyday.isNotBlank()) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Color(0xFFE8F4FD))
+                        .padding(14.dp)
+                ) {
+                    Text(
+                        text = "👀 Nézz körül a világban!",
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.Bold,
+                        color = Color(0xFF0056B3)
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    Text(
+                        text = card.everyday,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color(0xFF1A202C),
+                        fontSize = (15 * ReadingSettings.fontSizeMultiplier).sp
+                    )
+                }
+            }
+
+            // RÉSZLETES MAGYARÁZAT (KARAOKE MONDATKÖVETÉSSEL)
+            Column(modifier = Modifier.fillMaxWidth()) {
+                Text(
+                    text = "Részletes magyarázat:",
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = textColor
+                )
+                Spacer(modifier = Modifier.height(8.dp))
+
+                explanationSentences.forEachIndexed { index, sentence ->
+                    val isCurrent = isTtsPlaying && speakingIndex == index
+                    Text(
+                        text = sentence,
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = if (isCurrent) MaterialTheme.colorScheme.primary else textColor,
+                        fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
+                        fontSize = (16 * ReadingSettings.fontSizeMultiplier).sp,
+                        lineHeight = (22 * ReadingSettings.lineSpacingMultiplier * ReadingSettings.fontSizeMultiplier).sp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(6.dp))
+                            .background(if (isCurrent) Color(0xFFFFF3CD) else Color.Transparent)
+                            .padding(vertical = 3.dp, horizontal = if (isCurrent) 6.dp else 0.dp)
+                    )
+                }
+            }
+
+            // TUDTAD-E?
+            if (card.didYouKnow.isNotBlank()) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Color(0xFFFFF8E1))
+                        .padding(14.dp)
+                ) {
+                    Text(
+                        text = "💡 Tudtad-e?",
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.Bold,
+                        color = Color(0xFFB78103)
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    Text(
+                        text = card.didYouKnow,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color(0xFF333333),
+                        fontSize = (15 * ReadingSettings.fontSizeMultiplier).sp
+                    )
+                }
+            }
+
+            // FONTOS TUDNIVALÓK (TAKEAWAYS)
+            if (card.takeaways.isNotEmpty()) {
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    Text("Jegyezd meg:", fontWeight = FontWeight.Bold, color = textColor)
+                    Spacer(modifier = Modifier.height(6.dp))
+                    card.takeaways.forEach { takeaway ->
+                        Row(modifier = Modifier.padding(vertical = 2.dp)) {
+                            Text("• ", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                            Text(
+                                text = takeaway,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = textColor,
+                                fontSize = (15 * ReadingSettings.fontSizeMultiplier).sp
+                            )
+                        }
+                    }
+                }
+            }
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            // KVÍZ INDÍTÁSA GOMB
+            if (card.quiz.isNotEmpty()) {
+                Button(
+                    onClick = { onStartQuiz(card) },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(54.dp),
+                    shape = RoundedCornerShape(16.dp)
+                ) {
+                    Icon(Icons.Default.Quiz, contentDescription = null)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(
+                        text = "Tudáspróba indítása (${card.quiz.size} kérdés)",
+                        fontSize = 16.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+        }
+    }
+}

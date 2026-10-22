@@ -1,0 +1,2743 @@
+{
+ "category": "INVENTIONS",
+ "cards": [
+  {
+   "id": "inv_b01",
+   "pack": 0,
+   "title": "A kerék",
+   "summary": "A kerék az emberiség egyik legfontosabb találmánya, nélküle nem lenne se bicikli, se autó, se óra.",
+   "everyday": "Próbáltál már egy nehéz dobozt a padlón tolni? Nagyon nehéz. Ha viszont egy kerekes kocsira teszed, szinte magától gurul. A kerék csökkenti a súrlódást, ezért könnyebb vele mozgatni a terheket.",
+   "explanation": "A kerék körülbelül 5500 évvel ezelőtt jelent meg. Eleinte a fazekasok használták korongként, csak később tették kocsik alá. Az első kerekek tömör fakorongok voltak, nehezek és lassúak. Később feltalálták a küllős kereket, amely könnyebb és gyorsabb lett. A kerék a tengely körül forog, és sokkal kisebb erő kell a mozgatásához, mint a csúsztatáshoz.",
+   "example": "Gondold végig, mi minden működik kerékkel: bicikli, gördeszka, bevásárlókocsi, de a fogaskerekek az órákban, a szélkerék, sőt a forgó ajtó is! Ha holnaptól eltűnne a kerék, szinte minden gép leállna.",
+   "didYouKnow": "Az ősi Amerika népei nem használták a kereket szállításra, pedig Mexikóban kerekes agyagjátékokat is találtak. Nem volt lovuk vagy ökrük, amely kocsit húzhatott volna, ezért emberek, az Andokban pedig lámák vitték a terheket.",
+   "takeaways": [
+    "A kerék kb. 5500 éves találmány.",
+    "Csökkenti a súrlódást, így könnyebb a mozgatás.",
+    "A küllős kerék könnyebb és gyorsabb a tömörnél."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b01_q1",
+     "question": "Mire használták először a kereket?",
+     "options": [
+      "autók kerekeként",
+      "fazekaskorongként",
+      "biciklihez",
+      "repülőgépekhez"
+     ],
+     "answer": 1,
+     "explanation": "A kereket eleinte a fazekasok használták korongként, csak később került kocsik alá."
+    },
+    {
+     "id": "inv_b01_q2",
+     "question": "Miért könnyebb egy kerekes kocsit húzni, mint egy dobozt a földön csúsztatni?",
+     "options": [
+      "mert a kerekes kocsi mindig könnyebb",
+      "mert a doboz mágneses",
+      "mert a kerék csökkenti a súrlódást",
+      "mert a padló csúszós"
+     ],
+     "answer": 2,
+     "explanation": "A guruló keréknél sokkal kisebb a súrlódás, mint amikor egy tárgyat csúsztatunk."
+    }
+   ]
+  },
+  {
+   "id": "inv_b02",
+   "pack": 0,
+   "title": "Az iránytű",
+   "summary": "Az iránytű tűje mindig észak felé mutat, ezért segít eligazodni ott is, ahol nincs semmilyen útjelző tábla.",
+   "everyday": "Képzeld el, hogy egy nagy erdőben vagy, és minden fa egyforma. Merre van a kijárat? Ha van nálad iránytű, megmutatja az északi irányt, és ebből már kitalálod a többit is.",
+   "explanation": "Az iránytű egy könnyen forgó mágnestű. A Föld maga is egy óriási mágnesként viselkedik, és a mágnestű ehhez igazodva mindig észak–déli irányba áll be. Az iránytűt a kínaiak találták fel több mint ezer évvel ezelőtt. A tengerészek ennek segítségével tudtak a nyílt tengeren is tájékozódni, ahol semmi nem látszik, csak a víz.",
+   "example": "Hogyan találod meg a keletet? Fogd az iránytűt vízszintesen, és várd meg, amíg a tű megáll. A tű színes vége északra mutat. Ha arccal észak felé fordulsz, jobb kezed felé van a kelet, bal kezed felé a nyugat, a hátad mögött pedig a dél.",
+   "didYouKnow": "Az iránytű közelében ne legyen mágnes vagy vas, mert megzavarja a tűt. Ezért a telefonodat se tartsd közvetlenül mellé!",
+   "takeaways": [
+    "Az iránytű mágnestűje észak felé mutat.",
+    "A kínaiak találták fel.",
+    "Észak felé fordulva jobbra kelet, balra nyugat van."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b02_q1",
+     "question": "Merre mutat az iránytű színes tűje?",
+     "options": [
+      "dél felé",
+      "kelet felé",
+      "észak felé",
+      "mindig arra, amerre mész"
+     ],
+     "answer": 2,
+     "explanation": "Az iránytű mágnestűje a Föld mágnessége miatt mindig észak felé fordul."
+    },
+    {
+     "id": "inv_b02_q2",
+     "question": "Ha arccal észak felé állsz, merre van a kelet?",
+     "options": [
+      "bal kéz felől",
+      "a hátad mögött",
+      "előtted",
+      "jobb kéz felől"
+     ],
+     "answer": 3,
+     "explanation": "Észak felé fordulva jobbra van a kelet, balra a nyugat, mögötted a dél."
+    }
+   ]
+  },
+  {
+   "id": "inv_b03",
+   "pack": 0,
+   "title": "A könyvnyomtatás",
+   "summary": "Gutenberg mozgatható betűkkel nyomtatott, így a könyvek olcsóbbak lettek, és sokkal többen olvashattak.",
+   "everyday": "Ha ma kell egy könyv, megveszed a boltban, vagy kikölcsönzöd a könyvtárból. Régen azonban minden könyvet kézzel kellett lemásolni, betűről betűre. Egyetlen könyv elkészítése hónapokig tartott.",
+   "explanation": "A 15. század közepén Johannes Gutenberg német mester kitalálta, hogyan lehet fémből öntött, mozgatható betűkkel nyomtatni. A betűket sorokba rakták, befestették, és papírra préselték. Ugyanazokból a betűkből újra és újra új oldalakat lehetett kirakni. Így egy könyvből rövid idő alatt sok példány készülhetett, a tudás pedig gyorsan terjedt.",
+   "example": "Hasonlítsuk össze! Egy szerzetes kézzel egy nagy könyvet akár egy évig is másolt. Gutenberg nyomdájában néhány év alatt körülbelül 180 példány készült el a híres Bibliájából. Ma egy modern nyomda egy nap alatt több ezer könyvet is kinyomtat.",
+   "didYouKnow": "Magyarországon az első könyvet 1473-ban nyomtatták Budán, Hess András nyomdájában. Ez a Budai krónika.",
+   "takeaways": [
+    "Gutenberg a 15. században mozgatható betűkkel nyomtatott.",
+    "A nyomtatás olcsóbbá tette a könyveket.",
+    "Az első magyarországi nyomtatott könyv a Budai krónika (1473)."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b03_q1",
+     "question": "Ki találta fel a mozgatható betűs könyvnyomtatást Európában?",
+     "options": [
+      "Johannes Gutenberg",
+      "Leonardo da Vinci",
+      "Isaac Newton",
+      "Thomas Edison"
+     ],
+     "answer": 0,
+     "explanation": "Gutenberg a 15. század közepén kezdett mozgatható fém betűkkel nyomtatni."
+    },
+    {
+     "id": "inv_b03_q2",
+     "question": "Mi volt a nagy előnye a nyomtatásnak a kézi másoláshoz képest?",
+     "options": [
+      "szebb volt a kézírás",
+      "rövid idő alatt sok egyforma példány készült",
+      "nem kellett hozzá papír",
+      "csak egy példány készülhetett"
+     ],
+     "answer": 1,
+     "explanation": "A nyomtatással gyorsan sok egyforma példány készült, ezért a könyvek olcsóbbak lettek."
+    }
+   ]
+  },
+  {
+   "id": "inv_b04",
+   "pack": 0,
+   "title": "A gőzgép és a vasút",
+   "summary": "A gőzgép a víz gőzének erejével mozgatott gépeket és mozdonyokat, és megváltoztatta az utazást.",
+   "everyday": "Ha egy fazék vizet forralsz, és rajta van a fedő, a gőz megemeli és megzörgeti azt. Ugyanez az erő hajtotta a régi gőzmozdonyokat, csak sokkal nagyobb kazánban.",
+   "explanation": "A gőzgépben tüzelőanyaggal, például szénnel vizet forralnak. A keletkező gőz nyomása egy dugattyút mozgat, a dugattyú pedig kerekeket forgat. A 18. században James Watt tökéletesítette a gőzgépet. A 19. század elején megépültek az első gőzmozdonyok és vasutak. A vonat sokkal gyorsabb volt, mint a lovaskocsi, és sok embert, árut tudott szállítani.",
+   "example": "Magyarország első gőzvasútja 1846-ban indult Pest és Vác között. Ma ez az út vonattal kb. 40 perc. Előtte lovaskocsival fél napig is eltarthatott, ha rossz volt az út.",
+   "didYouKnow": "A gőzmozdonyok füstjét és kéményét ma is láthatod múzeumvasutakon. A Magyar Vasúttörténeti Parkban Budapesten régi mozdonyokra is felmászhatsz.",
+   "takeaways": [
+    "A gőzgép a gőz nyomásával mozgat dugattyút.",
+    "James Watt tökéletesítette a gőzgépet.",
+    "Az első magyar vasút 1846-ban indult Pest és Vác között."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b04_q1",
+     "question": "Melyik két város között indult Magyarország első gőzvasútja 1846-ban?",
+     "options": [
+      "Budapest és Debrecen",
+      "Győr és Sopron",
+      "Pest és Vác",
+      "Szeged és Pécs"
+     ],
+     "answer": 2,
+     "explanation": "Az első hazai gőzvasút 1846-ban Pest és Vác között közlekedett."
+    },
+    {
+     "id": "inv_b04_q2",
+     "question": "Mi mozgatja a gőzgép dugattyúját?",
+     "options": [
+      "a szél",
+      "a forró gőz nyomása",
+      "egy ló",
+      "a Hold vonzása"
+     ],
+     "answer": 1,
+     "explanation": "A víz forralásakor keletkező gőz nyomása tolja a dugattyút, ez forgatja a kerekeket."
+    }
+   ]
+  },
+  {
+   "id": "inv_b05",
+   "pack": 0,
+   "title": "A villanykörte és a magyar feltalálók",
+   "summary": "Az izzólámpa éjszaka is fényt hozott a házakba, és ebben magyar mérnököknek is nagy szerepük volt.",
+   "everyday": "Este felkapcsolod a lámpát, és világos lesz. Pedig nem is olyan régen az emberek gyertyával és petróleumlámpával világítottak, ami halvány volt, kormos és tűzveszélyes.",
+   "explanation": "Az izzólámpában egy vékony szálon áram folyik át. A szál felforrósodik, izzani kezd, és fényt ad. Thomas Edison 1879-ben készített tartós, jól használható izzót. A magyar Just Sándor és Hanaman Ferenc 1904-ben feltalálták a volfrám izzószálat, amely sokkal tovább bírta és erősebben világított. Később Bródy Imre kidolgozta a kriptongázzal töltött izzót, amely még gazdaságosabb lett.",
+   "example": "Miért melegszik fel a régi izzó, ha hozzáérsz? Mert az áram nagy része nem fénnyé, hanem hővé alakul. Ezért használunk ma inkább LED-es lámpát: ugyanannyi fényhez sokkal kevesebb áram kell, és alig melegszik.",
+   "didYouKnow": "A volfrám az egyik legmagasabb olvadáspontú fém, ezért bírja ki az izzás közbeni óriási hőséget.",
+   "takeaways": [
+    "Az izzóban a szál az áramtól izzik és fényt ad.",
+    "Just Sándor és Hanaman Ferenc: volfrámszálas izzó (1904).",
+    "Bródy Imre: kriptonlámpa."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b05_q1",
+     "question": "Melyik két magyar mérnök találta fel a volfrám izzószálat 1904-ben?",
+     "options": [
+      "Rubik Ernő és Bíró László",
+      "Just Sándor és Hanaman Ferenc",
+      "Puskás Tivadar és Jedlik Ányos",
+      "Neumann János és Szent-Györgyi Albert"
+     ],
+     "answer": 1,
+     "explanation": "Just Sándor és Hanaman Ferenc 1904-ben dolgozta ki a volfrám izzószálat."
+    },
+    {
+     "id": "inv_b05_q2",
+     "question": "Miért jobb a LED-lámpa a régi izzónál?",
+     "options": [
+      "kevesebb áramot fogyaszt ugyanannyi fényhez",
+      "több hőt termel",
+      "gyorsabban kiég",
+      "csak nappal világít"
+     ],
+     "answer": 0,
+     "explanation": "A LED az áram nagy részét fénnyé alakítja, a régi izzó viszont főleg hőt termel."
+    }
+   ]
+  },
+  {
+   "id": "inv_b06",
+   "pack": 0,
+   "title": "A telefon és Puskás Tivadar",
+   "summary": "A telefon a hangot elektromos jellé alakítja, így messzire el lehet juttatni; Puskás Tivadar a telefonközpont ötletével segítette elterjedését.",
+   "everyday": "Ha felhívod a nagymamádat, a hangod egy pillanat alatt eljut hozzá, akár több száz kilométerre is. Ez ma természetes, de 150 évvel ezelőtt még csodának számított.",
+   "explanation": "Alexander Graham Bell 1876-ban szabadalmaztatta a telefont. A telefon a hang rezgését elektromos jellé alakítja, ami vezetéken halad, a másik végén pedig újra hanggá alakul. Az első telefonokat csak két ponton lehetett összekötni. Puskás Tivadar magyar mérnök ötlete volt a telefonközpont, amely sok telefont tudott összekapcsolni, így bárki bárkit felhívhatott.",
+   "example": "Hogyan működött a régi telefonközpont? Felvetted a kagylót, és a központos kisasszony beleszólt: Kit kapcsoljak? Megmondtad, kivel akarsz beszélni, ő pedig egy dugóval összekötötte a két vonalat.",
+   "didYouKnow": "Puskás Tivadar 1893-ban Budapesten elindította a Telefonhírmondót: telefonon keresztül hallgathattak az előfizetők híreket, zenét, sőt színházi előadást is. Ezt a rádió egyik elődjének tekinthetjük.",
+   "takeaways": [
+    "Bell 1876-ban szabadalmaztatta a telefont.",
+    "Puskás Tivadar ötlete a telefonközpont.",
+    "Telefonhírmondó: 1893, Budapest."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b06_q1",
+     "question": "Mi volt Puskás Tivadar nagy ötlete?",
+     "options": [
+      "a golyóstoll",
+      "a telefonközpont",
+      "a gyufa",
+      "a villanykörte"
+     ],
+     "answer": 1,
+     "explanation": "Puskás Tivadar telefonközpontja sok telefont tudott összekapcsolni."
+    },
+    {
+     "id": "inv_b06_q2",
+     "question": "Mi indult el Budapesten 1893-ban Puskás Tivadar jóvoltából?",
+     "options": [
+      "az első metró",
+      "az első televízió",
+      "a Telefonhírmondó",
+      "az első repülőtér"
+     ],
+     "answer": 2,
+     "explanation": "A Telefonhírmondó telefonon keresztül közvetített híreket és zenét. A rádió egyik elődjének tekinthető."
+    }
+   ]
+  },
+  {
+   "id": "inv_b07",
+   "pack": 0,
+   "title": "A repülés: a Wright fivérek",
+   "summary": "Az emberiség ősi álma volt a repülés; 1903-ban a Wright fivéreknek sikerült először motoros repülőgéppel a levegőbe emelkedni.",
+   "everyday": "Ha egy papírrepülőt eldobsz, egy darabig siklik. De mi kell ahhoz, hogy egy gép magától, motorral emelkedjen fel, és irányítani is lehessen?",
+   "explanation": "Orville és Wilbur Wright amerikai kerékpárszerelők voltak. Hosszú kísérletezés után 1903. december 17-én sikerült az első irányítható, motoros repülés. Az első út csak 12 másodpercig tartott, és körülbelül 37 métert repültek. A szárny különleges alakja miatt a levegő a szárny fölött gyorsabban áramlik, és ez felhajtóerőt hoz létre, amely fenntartja a gépet.",
+   "example": "Ha az autóban kinyújtod a kezed az ablakon, és kicsit megdöntöd a tenyered, érzed, hogy a szél felfelé emeli. Ugyanez a felhajtóerő tartja a levegőben a repülőgépet, csak sokkal nagyobb sebességnél.",
+   "didYouKnow": "Az első repülés még rövidebb volt, mint egy mai óriás utasszállító repülőgép szárnyfesztávolsága. Alig több mint 60 év múlva már ember lépett a Holdra.",
+   "takeaways": [
+    "Az első motoros repülés: 1903, Wright fivérek.",
+    "Az első út 12 másodpercig tartott.",
+    "A szárny alakja felhajtóerőt hoz létre."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b07_q1",
+     "question": "Melyik évben repültek először a Wright fivérek motoros repülőgéppel?",
+     "options": [
+      "1903-ban",
+      "1803-ban",
+      "1969-ben",
+      "1846-ban"
+     ],
+     "answer": 0,
+     "explanation": "Az első irányítható, motoros repülés 1903. december 17-én sikerült."
+    },
+    {
+     "id": "inv_b07_q2",
+     "question": "Mi tartja a levegőben a repülőgépet?",
+     "options": [
+      "a gép mágnessége",
+      "a felhők",
+      "a pilóta súlya",
+      "a szárnyon keletkező felhajtóerő"
+     ],
+     "answer": 3,
+     "explanation": "A szárny alakja miatt felhajtóerő keletkezik, ez tartja fenn a gépet."
+    }
+   ]
+  },
+  {
+   "id": "inv_b08",
+   "pack": 0,
+   "title": "Bíró László és a golyóstoll",
+   "summary": "A golyóstollat egy magyar újságíró, Bíró László találta fel, ma a világ minden táján használják.",
+   "everyday": "Írtál már töltőtollal? Ha nem vigyázol, elkenődik a tinta, és tintapacás lesz a füzet. Bíró László is ezen bosszankodott, és kitalált valami jobbat.",
+   "explanation": "Bíró László újságíróként azt figyelte meg, hogy a nyomdafesték gyorsan szárad, és nem kenődik el. A sűrű festék viszont nem folyt ki a töltőtollból. Ezért a toll hegyébe egy apró, forgó golyót tett: írás közben a golyó forog, és a tartályból éppen annyi festéket visz a papírra, amennyi kell. 1938-ban kapott rá szabadalmat, később Argentínában tökéletesítette a találmányát.",
+   "example": "Nézd meg alaposan egy golyóstoll hegyét! Egy apró fémgolyót látsz. Ha ráírsz egy papírra, a golyó végiggurul rajta, és vékony festékcsíkot hagy maga után, mint egy apró festőhenger.",
+   "didYouKnow": "Argentínában Bíró László születésnapján, szeptember 29-én ünneplik a feltalálók napját. Sok országban ma is bironak hívják a golyóstollat.",
+   "takeaways": [
+    "A golyóstollat Bíró László találta fel.",
+    "A hegyében forgó kis golyó viszi fel a festéket.",
+    "Argentínában az ő születésnapja a feltalálók napja."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b08_q1",
+     "question": "Ki találta fel a golyóstollat?",
+     "options": [
+      "Rubik Ernő",
+      "Puskás Tivadar",
+      "Bíró László",
+      "Irinyi János"
+     ],
+     "answer": 2,
+     "explanation": "A golyóstollat Bíró László magyar újságíró és feltaláló találta fel."
+    },
+    {
+     "id": "inv_b08_q2",
+     "question": "Miért nem kenődik el a golyóstoll festéke?",
+     "options": [
+      "mert vízből van",
+      "mert sűrű, gyorsan száradó festéket használ",
+      "mert a papír különleges",
+      "mert hidegen kell írni vele"
+     ],
+     "answer": 1,
+     "explanation": "Bíró a nyomdafestékhez hasonló, gyorsan száradó, sűrű festéket használt, ezt a forgó golyó viszi fel."
+    }
+   ]
+  },
+  {
+   "id": "inv_b09",
+   "pack": 0,
+   "title": "A Rubik-kocka",
+   "summary": "A Rubik-kockát Rubik Ernő találta ki 1974-ben, és a világ egyik legnépszerűbb játéka lett.",
+   "everyday": "Tekergetted már a Rubik-kockát? Néhány fordítás után a színek összekeverednek, és visszarendezni sokkal nehezebb, mint összekeverni.",
+   "explanation": "Rubik Ernő építész és tanár térbeli gondolkodást fejlesztő eszközt keresett a diákjainak. Így született meg 1974-ben a kocka, amelynek a lapjai egymástól függetlenül forgathatók. Hat oldala van, mindegyik más színű. A kocka a feladvány: ki kell rakni úgy, hogy minden oldal egyszínű legyen. A megoldáshoz logika, türelem és sok gyakorlás kell.",
+   "example": "Hogyan érdemes elkezdeni? A legtöbb kezdő módszer rétegenként halad: először egy oldalon kirakjuk a keresztet, aztán az első réteget, utána a középsőt, végül az utolsót. Minden lépéshez néhány megtanulható forgatássorozat tartozik.",
+   "didYouKnow": "A kockát körülbelül 43 trillió különböző módon lehet összekeverni. A legjobb versenyzők mégis néhány másodperc alatt kirakják!",
+   "takeaways": [
+    "Rubik Ernő 1974-ben találta fel.",
+    "Hat oldal, hat szín, függetlenül forgatható részek.",
+    "Kirakni rétegről rétegre érdemes."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b09_q1",
+     "question": "Ki találta fel a bűvös kockát?",
+     "options": [
+      "Bíró László",
+      "Rubik Ernő",
+      "Neumann János",
+      "Jedlik Ányos"
+     ],
+     "answer": 1,
+     "explanation": "A bűvös kockát Rubik Ernő találta ki 1974-ben."
+    },
+    {
+     "id": "inv_b09_q2",
+     "question": "Hány oldala van a Rubik-kockának?",
+     "options": [
+      "4",
+      "8",
+      "9",
+      "6"
+     ],
+     "answer": 3,
+     "explanation": "A kockának hat oldala van, mindegyik más színű."
+    }
+   ]
+  },
+  {
+   "id": "inv_b10",
+   "pack": 0,
+   "title": "Szent-Györgyi Albert és a C-vitamin",
+   "summary": "Szent-Györgyi Albert a C-vitaminnal kapcsolatos kutatásaiért Nobel-díjat kapott, és ebben a szegedi paprika is segítette.",
+   "everyday": "Ha megfázol, sokan azt mondják: egyél sok gyümölcsöt és zöldséget! Ezekben sok a vitamin, például a C-vitamin, amely segíti a szervezetedet.",
+   "explanation": "A vitaminok olyan anyagok, amelyekre a szervezetnek kis mennyiségben, de feltétlenül szüksége van. A C-vitamin segít az immunrendszer működésében és a sebek gyógyulásában. Szent-Györgyi Albert Szegeden kutatta, és rájött, hogy a paprika rendkívül sok C-vitamint tartalmaz. Így nagy mennyiségben elő tudta állítani a kutatásokhoz. 1937-ben orvosi Nobel-díjat kapott.",
+   "example": "Melyik ételben van sok C-vitamin? A paprikában, a citrusfélékben (narancs, citrom), a csipkebogyóban, a kiviben és a brokkoliban. Egy közepes sárga paprika több C-vitamint tartalmaz, mint egy narancs!",
+   "didYouKnow": "A régi tengerészek a hosszú utakon sokszor betegek lettek, mert nem ettek friss zöldséget és gyümölcsöt. Később citromot és savanyú káposztát vittek magukkal, így megelőzték a betegséget.",
+   "takeaways": [
+    "A C-vitamin segíti az immunrendszert.",
+    "Szent-Györgyi Albert a paprikából vonta ki nagy mennyiségben.",
+    "1937-ben Nobel-díjat kapott."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b10_q1",
+     "question": "Melyik növényből nyerte ki Szent-Györgyi Albert nagy mennyiségben a C-vitamint?",
+     "options": [
+      "a krumpliból",
+      "a búzából",
+      "a hagymából",
+      "a paprikából"
+     ],
+     "answer": 3,
+     "explanation": "Szent-Györgyi Szegeden rájött, hogy a paprika nagyon sok C-vitamint tartalmaz."
+    },
+    {
+     "id": "inv_b10_q2",
+     "question": "Melyik gyümölcsben vagy zöldségben van sok C-vitamin?",
+     "options": [
+      "citrom",
+      "kenyér",
+      "tej",
+      "rizs"
+     ],
+     "answer": 0,
+     "explanation": "A citrom citrusféle, sok C-vitamin van benne. A kenyér, a tej és a rizs nem jó C-vitamin-forrás."
+    }
+   ]
+  },
+  {
+   "id": "inv_b11",
+   "pack": 0,
+   "title": "Fleming és a penicillin",
+   "summary": "A penicillint Alexander Fleming fedezte fel véletlenül egy penészes tálkában, és ez lett az első antibiotikum.",
+   "everyday": "Ha valaki tüdőgyulladást kap, az orvos antibiotikumot írhat fel neki. Régen ezek a betegségek nagyon veszélyesek voltak, mert nem volt gyógyszer a baktériumok ellen.",
+   "explanation": "1928-ban Alexander Fleming skót kutató baktériumokat tenyésztett üvegtálkákban. Szabadsága után észrevette, hogy az egyik tálkába penészgomba került, és körülötte elpusztultak a baktériumok. Rájött, hogy a penész olyan anyagot termel, amely megöli a baktériumokat. Ez lett a penicillin, az első antibiotikum. Az antibiotikumok baktériumok ellen hatnak, a vírusok, például a nátha ellen nem.",
+   "example": "Mit tanulhatunk Fleming történetéből? Egy figyelmes kutató a hibában is észreveszi a lehetőséget. Fleming kidobhatta volna a penészes tálkát, de inkább megvizsgálta, mi történt.",
+   "didYouKnow": "A penicillint Fleming után más kutatók tették alkalmassá a nagy mennyiségű gyártásra. 1945-ben Fleming és két kutatótársa együtt kapott Nobel-díjat.",
+   "takeaways": [
+    "A penicillint Fleming fedezte fel 1928-ban.",
+    "Az antibiotikum a baktériumok ellen hat, a vírusok ellen nem.",
+    "A figyelmes megfigyelés vezetett a felfedezéshez."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b11_q1",
+     "question": "Mi ellen hatnak az antibiotikumok?",
+     "options": [
+      "a vírusok ellen",
+      "a baktériumok ellen",
+      "a fejtetű ellen",
+      "a napégés ellen"
+     ],
+     "answer": 1,
+     "explanation": "Az antibiotikumok a baktériumokat pusztítják el, a vírusokra, például a náthára nem hatnak."
+    },
+    {
+     "id": "inv_b11_q2",
+     "question": "Miből fedezte fel Fleming a penicillint?",
+     "options": [
+      "egy virágból",
+      "egy penészgombából",
+      "a tengervízből",
+      "egy kőzetből"
+     ],
+     "answer": 1,
+     "explanation": "A tálkába került penészgomba olyan anyagot termelt, amely megölte a baktériumokat."
+    }
+   ]
+  },
+  {
+   "id": "inv_b12",
+   "pack": 0,
+   "title": "Jedlik Ányos",
+   "summary": "Jedlik Ányos bencés szerzetes és tanár volt, aki az elektromos motor és a dinamó elvének megalkotásában is úttörő volt.",
+   "everyday": "A turmixgépben, a hajszárítóban és a villanyrollerben is elektromos motor forog. Az első ilyen motorok egyikét egy magyar tanár készítette, csaknem kétszáz évvel ezelőtt.",
+   "explanation": "Jedlik Ányos a 19. században élt, fizikát tanított, és rengeteg kísérletet végzett. Elkészítette a villamdelejes forgonyt, amely az egyik első elektromos motor volt. Később rájött a dinamó elvére: a forgó gép árammal önmagát is erősítheti, így nagy mennyiségű áramot lehet termelni. Ő dolgozta ki a szódavíz nagyüzemi előállításának módszerét is.",
+   "example": "Mi a különbség a motor és a dinamó között? A motor az áramot mozgássá alakítja: a ventilátor forogni kezd, ha bedugod. A dinamó fordítva működik: a mozgásból áramot termel, mint a bicikli lámpájához kapcsolt dinamó, amikor tekersz.",
+   "didYouKnow": "Jedlik Ányos szerény ember volt, sok találmányát nem szabadalmaztatta. Ezért később mások neve vált ismertebbé, pedig ő sok mindent korábban felfedezett.",
+   "takeaways": [
+    "Jedlik Ányos készítette az egyik első elektromos motort.",
+    "Megalkotta a dinamó elvét.",
+    "Ő dolgozta ki a szódavíz nagyüzemi gyártását."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b12_q1",
+     "question": "Melyik ital nagyüzemi gyártását dolgozta ki Jedlik Ányos?",
+     "options": [
+      "a kakaóét",
+      "a tejét",
+      "a szódavízét",
+      "a narancsléét"
+     ],
+     "answer": 2,
+     "explanation": "Jedlik Ányos dolgozta ki a szódavíz nagy mennyiségű előállításának módszerét."
+    },
+    {
+     "id": "inv_b12_q2",
+     "question": "Mit csinál a dinamó?",
+     "options": [
+      "az áramot mozgássá alakítja",
+      "a mozgásból áramot termel",
+      "vizet forral",
+      "hangot rögzít"
+     ],
+     "answer": 1,
+     "explanation": "A dinamó a mozgást árammá alakítja. A motor ennek fordítottja: az áramból mozgást hoz létre."
+    }
+   ]
+  },
+  {
+   "id": "inv_b13",
+   "pack": 0,
+   "title": "Neumann János és a számítógép",
+   "summary": "Neumann János a 20. század egyik legnagyobb matematikusa volt, az ő elvei szerint működnek ma is a számítógépek.",
+   "everyday": "A számítógéped, a telefonod és a játékkonzolod is ugyanazt csinálja: adatokat fogad, feldolgoz, megjegyez és kiír. Ezt a működési módot egy Budapesten született tudós írta le.",
+   "explanation": "Neumann János 1903-ban született Budapesten, és később Amerikában dolgozott. Leírta, hogyan kell felépíteni egy számítógépet: legyen benne feldolgozó egység, amely számol, memória, amely tárolja az adatokat és a programot is, valamint be- és kimeneti eszközök. A program és az adatok ugyanabban a memóriában vannak, így a gép programja könnyen cserélhető. Ezeket ma Neumann-elveknek hívjuk.",
+   "example": "Gondold végig, mi történik, amikor egy játékban lenyomod a gombot! A billentyűzet a bemenet. A processzor kiszámolja, mit kell csinálnia a figurának. A memória megjegyzi, hány pontod van. A képernyő a kimenet, ott látod az eredményt.",
+   "didYouKnow": "Neumann János már gyerekkorában fejben osztott el egymással nyolcjegyű számokat. Őt és más híres magyar tudósokat Amerikában tréfásan marslakóknak hívták, mert annyira okosak voltak.",
+   "takeaways": [
+    "Neumann János Budapesten született 1903-ban.",
+    "Neumann-elvek: feldolgozó egység, memória, be- és kimenet.",
+    "A program és az adat ugyanabban a memóriában van."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b13_q1",
+     "question": "Melyik a számítógép bemeneti eszköze?",
+     "options": [
+      "a billentyűzet",
+      "a képernyő",
+      "a hangszóró",
+      "a nyomtató"
+     ],
+     "answer": 0,
+     "explanation": "A billentyűzettel adatot viszünk be a gépbe. A képernyő, a hangszóró és a nyomtató kimeneti eszköz."
+    },
+    {
+     "id": "inv_b13_q2",
+     "question": "Melyik városban született Neumann János?",
+     "options": [
+      "Bécsben",
+      "New Yorkban",
+      "Budapesten",
+      "Szegeden"
+     ],
+     "answer": 2,
+     "explanation": "Neumann János 1903-ban Budapesten született."
+    }
+   ]
+  },
+  {
+   "id": "inv_b14",
+   "pack": 0,
+   "title": "Irinyi János és a gyufa",
+   "summary": "Irinyi János magyar vegyész 1836-ban feltalálta a zajtalan és robbanásmentes gyufát.",
+   "everyday": "A gyertyagyújtás vagy a tábortűz meggyújtása ma egyetlen gyufahúzás. Régen azonban a gyufák hangosan pattogtak, sőt veszélyesen robbanhattak is, mert rossz volt a gyufafej anyaga.",
+   "explanation": "A korábbi gyufák feje olyan anyagot tartalmazott, amely súrlódáskor pukkanva, szikrázva lobbant lángra. Irinyi János egy előadáson látott ilyen pukkanó gyufát, és azon gondolkodott, hogyan lehetne biztonságosabbá tenni. Más vegyszert kevert a gyufafejbe, így a gyufa csendesen és biztonságosan gyulladt meg. A találmányát később eladta, és a gyufagyártás gyorsan elterjedt.",
+   "example": "Hogyan gyújts biztonságosan gyufát? Csak felnőtt jelenlétében! A dobozt fogd erősen, a gyufát a doboz oldalán húzd el magadtól elfelé. A meggyulladt gyufát tartsd lefelé dőlve, és ha már nem kell, fújd el, majd vízbe dobd.",
+   "didYouKnow": "A mai biztonsági gyufa feje csak a doboz oldalán lévő speciális csíkon gyullad meg. Így a zsebben nem lobbanhat lángra véletlenül.",
+   "takeaways": [
+    "Irinyi János 1836-ban találta fel a zajtalan gyufát.",
+    "A gyufafej anyagát tette biztonságosabbá.",
+    "Gyufát csak felnőtt jelenlétében gyújts!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b14_q1",
+     "question": "Mit talált fel Irinyi János?",
+     "options": [
+      "a golyóstollat",
+      "a zajtalan, robbanásmentes gyufát",
+      "a telefont",
+      "az iránytűt"
+     ],
+     "answer": 1,
+     "explanation": "Irinyi János 1836-ban a gyufafej anyagát úgy változtatta meg, hogy csendesen és biztonságosan gyulladjon."
+    },
+    {
+     "id": "inv_b14_q2",
+     "question": "Melyik a biztonságos gyufagyújtás?",
+     "options": [
+      "magunk felé húzva, gyorsan",
+      "egyedül, a szobában ugrálva",
+      "a gyufát a zsebben dörzsölve",
+      "felnőtt jelenlétében, magunktól elfelé húzva"
+     ],
+     "answer": 3,
+     "explanation": "Gyufát csak felnőtt jelenlétében gyújtunk, és magunktól elfelé húzzuk, hogy a láng ne csapjon felénk."
+    }
+   ]
+  },
+  {
+   "id": "inv_b15",
+   "pack": 0,
+   "title": "Kempelen Farkas és a sakkozó gép",
+   "summary": "Kempelen Farkas magyar feltaláló 1770 körül olyan sakkozó gépet mutatott be, amely mintha magától gondolkodott volna.",
+   "everyday": "Ma már a számítógépek a legjobb sakkozókat is legyőzik. De mit szólnál, ha valaki 250 évvel ezelőtt mutatott volna egy gépet, amely sakkozik? Az emberek ámulva figyelték.",
+   "explanation": "Kempelen Farkas Mária Terézia királynő udvarában mutatta be a sakkozó törököt: egy szekrényen ülő, török ruhás bábut, amely sakkozott a nézőkkel, és sokszor győzött is. Valójában a szekrényben egy kiváló sakkozó rejtőzött, aki ügyes szerkezettel mozgatta a bábut. Kempelen ügyességét mutatja, hogy a titok évtizedekig nem derült ki. Kempelen beszélőgépet is épített, amely emberi hangokat és szavakat tudott kiejteni.",
+   "example": "Miért volt ügyes trükk a sakkozó gép? Kempelen a bemutató elején kinyitotta a szekrény ajtajait, és megmutatta a fogaskerekeket. A nézők azt hitték, az egész csupa gép. A rejtőzködő sakkozó közben ügyesen átcsúszott a szekrény másik részébe.",
+   "didYouKnow": "Kempelen beszélőgépe ma egy müncheni múzeumban látható. A sakkozó török egy tűzvészben elpusztult, de a története ma is lenyűgözi az embereket.",
+   "takeaways": [
+    "Kempelen sakkozó gépe 1770 körül készült.",
+    "A szekrényben egy ember rejtőzött.",
+    "Kempelen beszélőgépet is épített."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b15_q1",
+     "question": "Mi volt a sakkozó török titka?",
+     "options": [
+      "a szekrényben egy sakkozó ember rejtőzött",
+      "valódi számítógép volt benne",
+      "egy betanított majom mozgatta",
+      "mágnes húzta a figurákat magától"
+     ],
+     "answer": 0,
+     "explanation": "A szekrény belsejében egy kiváló sakkozó rejtőzött, aki ügyes szerkezettel mozgatta a bábut."
+    },
+    {
+     "id": "inv_b15_q2",
+     "question": "Mit épített még Kempelen Farkas?",
+     "options": [
+      "repülőgépet",
+      "gőzmozdonyt",
+      "golyóstollat",
+      "beszélőgépet"
+     ],
+     "answer": 3,
+     "explanation": "Kempelen beszélőgépet is készített, amely emberi hangokat, szavakat tudott kiejteni."
+    }
+   ]
+  },
+  {
+   "id": "inv_b16",
+   "pack": 0,
+   "title": "A tépőzár: a bojtorján ötlete",
+   "summary": "A tépőzárat egy svájci mérnök találta fel, miután megfigyelte, hogyan tapad a bojtorján termése a kutyája szőréhez.",
+   "everyday": "Kirándulás után a zoknidon és a kutya bundáján is ott lehetnek a tüskés kis gombócok, a bojtorján termései. Nehéz leszedni őket, mert ezer apró horog kapaszkodik beléd.",
+   "explanation": "George de Mestral egy séta után mikroszkóppal megnézte a bojtorján termését. Látta, hogy apró horgok borítják, amelyek beleakadnak a szőrbe és a szövet hurkaiba. Ezt utánozva megalkotta a tépőzárat: az egyik szalagon apró horgok, a másikon puha hurkok vannak. Ha összenyomod őket, összetapadnak, ha meghúzod, recsegve szétválnak. Azt a tudományt, amely a természet megoldásait utánozza, bionikának hívjuk.",
+   "example": "Hol találkozol tépőzárral? A cipődön, a táskádon, a sapka pántján, de még az űrhajósok ruháján is. Az űrben azért hasznos, mert a súlytalanságban így nem lebegnek el a tárgyak.",
+   "didYouKnow": "A bojtorján horgos termése így terjed: az állatok szőrébe kapaszkodva messzire jut, és új helyen kel ki. A növény tehát az állatokat utaztatja magának.",
+   "takeaways": [
+    "A tépőzár a bojtorján termésének utánzása.",
+    "Egyik oldalán horgok, a másikon hurkok.",
+    "A természet utánzása a bionika."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b16_q1",
+     "question": "Melyik növényről mintázták a tépőzárat?",
+     "options": [
+      "a rózsáról",
+      "a pitypangról",
+      "a tölgyfáról",
+      "a bojtorjánról"
+     ],
+     "answer": 3,
+     "explanation": "A bojtorján horgos termése adta az ötletet a tépőzárhoz."
+    },
+    {
+     "id": "inv_b16_q2",
+     "question": "Hogyan nevezzük azt a tudományt, amely a természet megoldásait utánozza?",
+     "options": [
+      "csillagászat",
+      "földrajz",
+      "bionika",
+      "nyelvtan"
+     ],
+     "answer": 2,
+     "explanation": "A bionika a természetben megfigyelt megoldásokat ülteti át a technikába."
+    }
+   ]
+  },
+  {
+   "id": "inv_b17",
+   "pack": 0,
+   "title": "A lótusz-hatás",
+   "summary": "A lótusz levele mindig tiszta marad, mert a víz legördül róla, és magával viszi a port; ezt a mérnökök is utánozzák.",
+   "everyday": "Esős idő után nézd meg a káposzta vagy a sás levelét! A vízcseppek kerek gyöngyökként ülnek rajta, és ha megbillented, legurulnak. A lótusz levele még ennél is ügyesebb.",
+   "explanation": "A lótusz levelének felszínét apró dudorok és viaszszerű anyag borítja. Emiatt a víz nem tud szétterülni rajta, hanem kerek cseppekbe gyűlik, és legurul. Közben a porszemcséket is felveszi, így a levél öntisztítóvá válik. Ezt nevezzük lótusz-hatásnak. A mérnökök ezt utánozva készítenek öntisztító festéket, ablaküveget és vízlepergető ruhát.",
+   "example": "Hogyan próbálhatod ki? Csepegtess vizet egy darab viaszos papírra és egy sima papírra! A sima papír beszívja, a viaszos papíron a víz cseppekben ül, és ha megdöntöd, legurul. Ez a lótusz-hatás egyszerű változata.",
+   "didYouKnow": "A lótusz a sáros tavak vizében él, mégis tiszta levelekkel és virágokkal nő ki belőle. Ezért Ázsiában a tisztaság jelképe.",
+   "takeaways": [
+    "A lótusz levele öntisztító.",
+    "A víz cseppekben legurul, és viszi a port.",
+    "Öntisztító festékek és ruhák készülnek a mintájára."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b17_q1",
+     "question": "Mi a lótusz-hatás?",
+     "options": [
+      "a levél éjszaka világít",
+      "a növény hangot ad ki",
+      "a levél megfagyasztja a vizet",
+      "a víz legurul a levélről, és viszi a port"
+     ],
+     "answer": 3,
+     "explanation": "A lótusz levelén a víz cseppekbe gyűlik, legurul, és magával viszi a szennyeződést."
+    },
+    {
+     "id": "inv_b17_q2",
+     "question": "Mit készítenek a lótusz-hatás mintájára?",
+     "options": [
+      "golyóstollat",
+      "villanykörtét",
+      "iránytűt",
+      "öntisztító festéket"
+     ],
+     "answer": 3,
+     "explanation": "A lótusz-hatás utánzásával öntisztító felületeket, festéket és vízlepergető anyagokat készítenek."
+    }
+   ]
+  },
+  {
+   "id": "inv_b18",
+   "pack": 0,
+   "title": "A gekkó lába",
+   "summary": "A gekkó gyík fejjel lefelé is képes a plafonon szaladni; lába titkát ragasztók és robotok fejlesztésénél is felhasználják.",
+   "everyday": "Ha egy gekkó a falon fut, és hirtelen megáll, fejjel lefelé is ott marad a plafonon. Nincs a lábán se ragasztó, se tapadókorong. Akkor mi tartja?",
+   "explanation": "A gekkó talpán milliónyi, szabad szemmel láthatatlan, apró szőrszál van, ezek végei még kisebb ágakra bomlanak. Ezek olyan szorosan simulnak a felülethez, hogy a parányi vonzóerők összeadódnak, és megtartják az állat súlyát. Mégsem ragad le: ha megdönti a lábujját, a szőrszálak egyenként válnak le. A kutatók ennek mintájára készítenek újra használható ragasztószalagot és falmászó robotokat.",
+   "example": "Miért nem marad a gekkó lába ragacsos, mint a cellux? Mert nem ragasztóval tapad. Nincs mit elkoszolnia, ezért a lába sok ezer lépés után is ugyanúgy működik. Egy ragasztószalag viszont néhány használat után elveszíti a ragadósságát.",
+   "didYouKnow": "A gekkók többsége éjjel aktív, és ki tud hullajtani a farkából, ha a ragadozó elkapja. A farka később visszanő.",
+   "takeaways": [
+    "A gekkó talpán milliónyi apró szőrszál van.",
+    "A parányi vonzóerők összeadva megtartják.",
+    "Mintájára falmászó robotok és szalagok készülnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b18_q1",
+     "question": "Mi segíti a gekkót abban, hogy a plafonon járjon?",
+     "options": [
+      "ragacsos nyál a lábán",
+      "apró szívókorongok a farkán",
+      "erős karmok, amelyekkel kilyukasztja a plafont",
+      "a talpán lévő milliónyi apró szőrszál"
+     ],
+     "answer": 3,
+     "explanation": "A gekkó talpán lévő parányi szőrszálak miatt összeadódó vonzóerők tartják meg."
+    },
+    {
+     "id": "inv_b18_q2",
+     "question": "Mit fejlesztenek a gekkó lába mintájára?",
+     "options": [
+      "iránytűt",
+      "villanykörtét",
+      "falmászó robotot",
+      "gyufát"
+     ],
+     "answer": 2,
+     "explanation": "A gekkó lábának utánzásával újra használható ragasztószalagot és falmászó robotokat készítenek."
+    }
+   ]
+  },
+  {
+   "id": "inv_b19",
+   "pack": 0,
+   "title": "A méhsejt és a hatszög",
+   "summary": "A méhek hatszögletű sejteket építenek, mert ez az alak erős és takarékos; a mérnökök is szívesen használják.",
+   "everyday": "Ha egy darab lépes mézet nézel, sok egyforma, hatszögletű kis kamrát látsz egymás mellett. Miért nem kerek vagy négyzet alakúak?",
+   "explanation": "A hatszögek hézag nélkül illeszkednek egymáshoz, mint a csempék a falon. A körök között rés maradna. A hatszög ráadásul kevés viasszal nagy teret zár körbe, így a méheknek kevesebb munkájába kerül megépíteni. A szerkezet nagyon erős is. A mérnökök a méhsejt mintájára könnyű, de erős lapokat készítenek repülőgépekhez, ajtókhoz és bútorokhoz.",
+   "example": "Rajzolj egymás mellé köröket egy papírra! Látni fogod a köztük maradó réseket. Aztán rajzolj hatszögeket: pontosan egymás mellé illeszthetők, és nem marad üres hely. A méhek ezt a természetben tökéletesen megoldják.",
+   "didYouKnow": "Egy méh egész élete során csak körülbelül egy tizenketted teáskanálnyi mézet gyűjt össze. Egy üveg mézhez sok száz, akár ezer méh egész életének munkája kell.",
+   "takeaways": [
+    "A méhsejt hatszögletű.",
+    "A hatszögek hézag nélkül illeszkednek, és kevés anyagból épülnek.",
+    "Méhsejtszerkezetű lapok repülőgépekben is vannak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b19_q1",
+     "question": "Milyen alakúak a méhsejtek?",
+     "options": [
+      "kerekek",
+      "hatszögletűek",
+      "háromszögletűek",
+      "nyolcszögletűek"
+     ],
+     "answer": 1,
+     "explanation": "A méhsejtek hatszögletűek, hézag nélkül illeszkednek egymáshoz."
+    },
+    {
+     "id": "inv_b19_q2",
+     "question": "Miért jó a hatszög alak a méheknek?",
+     "options": [
+      "mert így a méz édesebb lesz",
+      "mert így messziről világít",
+      "hézag nélkül illeszkedik, és kevés viasz kell hozzá",
+      "mert így hidegebb a kaptárban"
+     ],
+     "answer": 2,
+     "explanation": "A hatszögek nem hagynak rést egymás között, és kevés viasszal nagy teret zárnak körbe."
+    }
+   ]
+  },
+  {
+   "id": "inv_b20",
+   "pack": 0,
+   "title": "A távcső és Galilei",
+   "summary": "A távcső a messzi dolgokat közelebb hozza; Galileo Galilei elsőként fordította az ég felé, és csodálatos felfedezéseket tett.",
+   "everyday": "Ha egy kirándulás során messziről nézel egy várat, csak egy kis foltot látsz. Ha belenézel egy kis távcsőbe, hirtelen láthatók a tornyok és az ablakok is.",
+   "explanation": "A távcső lencséi összegyűjtik és felnagyítják a távoli tárgyakról érkező fényt. Az első távcsöveket Hollandiában készítették 1608 körül. Galileo Galilei olasz tudós 1609-ben saját távcsövet épített, és az égre irányította. Felfedezte, hogy a Hold felszínén hegyek és kráterek vannak, és hogy a Jupiter körül holdak keringenek. Ezzel bebizonyította, hogy nem minden égitest kering a Föld körül.",
+   "example": "Mit láthatsz egy egyszerű kézi távcsővel tiszta, holdas éjszakán? A Holdon a sötét foltokat és a krátereket, a Jupiter mellett pedig apró fénypontokként a négy legnagyobb holdját, éppúgy, ahogy Galilei is látta.",
+   "didYouKnow": "A Jupiter négy legnagyobb holdját ma Galilei-holdaknak hívjuk: Io, Európa, Ganümédész és Kallisztó.",
+   "takeaways": [
+    "A távcső összegyűjti és felnagyítja a fényt.",
+    "Galilei 1609-ben fordította az égre a távcsövet.",
+    "Felfedezte a Hold krátereit és a Jupiter holdjait."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_b20_q1",
+     "question": "Mit fedezett fel Galilei a Jupiter körül?",
+     "options": [
+      "gyűrűket",
+      "egy másik napot",
+      "holdakat",
+      "vizet"
+     ],
+     "answer": 2,
+     "explanation": "Galilei felfedezte, hogy a Jupiter körül holdak keringenek. A négy legnagyobbat ma Galilei-holdaknak hívjuk."
+    },
+    {
+     "id": "inv_b20_q2",
+     "question": "Mit csinálnak a távcső lencséi?",
+     "options": [
+      "elnyelik a fényt",
+      "hangot adnak",
+      "áramot termelnek",
+      "összegyűjtik és felnagyítják a fényt"
+     ],
+     "answer": 3,
+     "explanation": "A lencsék összegyűjtik a távoli tárgyak fényét, és nagyított képet adnak róluk."
+    }
+   ]
+  },
+  {
+   "id": "inv_r01",
+   "pack": 1,
+   "title": "A tűz megszelídítése",
+   "summary": "A tűz használata volt az emberiség egyik első nagy találmánya: meleget, fényt és főtt ételt adott.",
+   "everyday": "Egy tábortűz mellett ülve érzed a meleget, látod a lángok fényét, és a nyárson sült kolbász illata is a tűznek köszönhető. Ősi elődeink számára a tűz maga volt a csoda.",
+   "explanation": "Az emberek elődei több százezer éve tanulták meg használni és őrizni a tüzet. Kezdetben villámcsapás vagy erdőtűz után gyűjtötték össze a parazsat, és gondosan táplálták. Később rájöttek, hogyan gyújthatnak tüzet maguk: fadarabok gyors dörzsölésével, fúrásával, vagy kovakő és vas összeütésével keletkező szikrával. A tűz meleget adott, elriasztotta a vadállatokat, és megfőzve az étel könnyebben emészthetővé vált.",
+   "example": "Hogyan lesz a dörzsölésből tűz? Ha két fadarabot sokáig gyorsan egymáshoz dörzsölsz, a súrlódás miatt felmelegszenek, a faporból parázs lesz. Ha száraz fűbe, taplóba teszed és óvatosan ráfújsz, lángra kap. Ez nagyon nehéz, sok gyakorlás kell hozzá!",
+   "didYouKnow": "A régi magyar háztartásokban a tűzszerszám, vagyis a kovakő, az acél és a tapló sokáig minden zsebben ott volt, egészen a gyufa elterjedéséig.",
+   "takeaways": [
+    "Az emberek több százezer éve használják a tüzet.",
+    "Tűzgyújtás: dörzsölés, fúrás, kovakő és acél.",
+    "A tűz meleget, fényt és védelmet adott."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r01_q1",
+     "question": "Mire használták az ősemberek a tüzet?",
+     "options": [
+      "melegedésre, főzésre és a vadállatok elriasztására",
+      "csak díszítésre",
+      "üzenetek küldésére a Holdra",
+      "a kerekek forgatására"
+     ],
+     "answer": 0,
+     "explanation": "A tűz meleget adott, megfőzte az ételt, és távol tartotta a vadállatokat."
+    },
+    {
+     "id": "inv_r01_q2",
+     "question": "Hogyan keletkezik tűz két fadarab dörzsölésekor?",
+     "options": [
+      "a súrlódás felmelegíti a fát, és parázs lesz",
+      "a fa magától meggyullad, ha hozzáérünk",
+      "a fában lévő víz ég el",
+      "a hangtól gyullad meg"
+     ],
+     "answer": 0,
+     "explanation": "A gyors dörzsölés súrlódást okoz, ez annyira felmelegíti a faport, hogy parázs keletkezik."
+    }
+   ]
+  },
+  {
+   "id": "inv_r02",
+   "pack": 1,
+   "title": "Az írás születése",
+   "summary": "Az írás mintegy ötezer éve született meg, és lehetővé tette, hogy az emberek tudása megmaradjon és továbbadódjon.",
+   "everyday": "Ha nem tudnál írni, minden fontos dolgot fejben kellene tartanod: a bevásárlólistát, a születésnapokat, a recepteket. Az írás olyan, mint egy külső emlékezet.",
+   "explanation": "Az első írást körülbelül ötezer éve, Mezopotámiában a sumerek használták. Agyagtáblákba nyomtak ék alakú jeleket egy kihegyezett nádszállal, ezt ékírásnak nevezzük. Eleinte a gabona és az állatok számát jegyezték fel vele, később törvényeket, történeteket is. Szinte egy időben az egyiptomiak a hieroglifákat használták. Az írás segítségével a tudás nemzedékről nemzedékre megmaradt.",
+   "example": "Hogyan lett a képből betű? Az első jelek rajzok voltak: egy ökör feje az ökröt, egy hullámvonal a vizet jelentette. Később a jelek egyszerűsödtek, és hangokat kezdtek jelölni. Így születtek az ábécék, amelyekben minden betű egy hangot jelöl.",
+   "didYouKnow": "A legrégebbi ismert történet, a Gilgames-eposz, agyagtáblákon maradt fenn. Hősének kalandjait több mint négyezer évvel ezelőtt írták le.",
+   "takeaways": [
+    "Az első írás ötezer éve, Mezopotámiában született.",
+    "Az ékírást agyagtáblákba nyomták.",
+    "Az írás megőrzi és továbbadja a tudást."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r02_q1",
+     "question": "Mibe nyomták a sumerek az ékírás jeleit?",
+     "options": [
+      "papírba",
+      "üvegbe",
+      "agyagtáblákba",
+      "jégbe"
+     ],
+     "answer": 2,
+     "explanation": "A sumerek nedves agyagtáblákba nyomták az ék alakú jeleket."
+    },
+    {
+     "id": "inv_r02_q2",
+     "question": "Mire használták eleinte az írást?",
+     "options": [
+      "mesekönyvek nyomtatására",
+      "a gabona és az állatok számának feljegyzésére",
+      "e-mailek írására",
+      "újságok kiadására"
+     ],
+     "answer": 1,
+     "explanation": "Az írás először a gazdálkodás, a kereskedelem nyilvántartására szolgált."
+    }
+   ]
+  },
+  {
+   "id": "inv_r03",
+   "pack": 1,
+   "title": "A papír",
+   "summary": "A papírt Kínában találták fel, és több száz év alatt jutott el Európába, ahol a könyvek és füzetek alapanyaga lett.",
+   "everyday": "A füzeted, a rajzlapod és a kedvenc könyved is papírból van. Nehéz elképzelni, hogy egykor ez a mindennapi anyag titok volt, amelyet csak egy ország ismert.",
+   "explanation": "A hagyomány szerint Caj Lun kínai hivatalnok körülbelül 1900 évvel ezelőtt tökéletesítette a papírkészítést. Fakéregből, rongyból és növényi rostokból pépet készített, vékonyan szétterítette egy szitán, és megszárította. Előtte az emberek agyagtáblára, papiruszra vagy állatbőrből készült pergamenre írtak, amelyek nehezebbek vagy drágábbak voltak. A papír készítésének titka a középkorban az arabok közvetítésével jutott el Európába.",
+   "example": "Készíts merített papírt! Tépj apróra régi újságpapírt, áztasd be vízbe, és turmixold péppé egy felnőtt segítségével. Egy szitával emeld ki a pépet, nyomkodd ki a vizét, és hagyd megszáradni. Egyedi, kézzel merített papírt kapsz.",
+   "didYouKnow": "Ma a papír nagy része fából készül, de a használt papír újrahasznosítható. Egy tonna újrahasznosított papírral sok fát lehet megmenteni a kivágástól.",
+   "takeaways": [
+    "A papír Kínából származik.",
+    "Előtte papiruszra, pergamenre, agyagtáblára írtak.",
+    "A papír újrahasznosítható."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r03_q1",
+     "question": "Melyik országban találták fel a papírt?",
+     "options": [
+      "Görögországban",
+      "Magyarországon",
+      "Kínában",
+      "Angliában"
+     ],
+     "answer": 2,
+     "explanation": "A papírkészítést Kínában találták fel, és az arabok közvetítésével jutott el Európába."
+    },
+    {
+     "id": "inv_r03_q2",
+     "question": "Mire írtak az emberek a papír elterjedése előtt Európában?",
+     "options": [
+      "műanyag lapra",
+      "alumíniumfóliára",
+      "pergamenre",
+      "képernyőre"
+     ],
+     "answer": 2,
+     "explanation": "Európában a papír előtt főleg állatbőrből készült pergamenre írtak."
+    }
+   ]
+  },
+  {
+   "id": "inv_r04",
+   "pack": 1,
+   "title": "Az óra",
+   "summary": "Az emberek évezredek óta mérik az időt: a napórától a homokórán és az ingaórán át a mai, rendkívül pontos órákig.",
+   "everyday": "Reggel a vekker csörög, az iskolában csengetés jelzi az óra végét, a telefonod pedig pontosan mutatja az időt. Régen azonban csak a Nap járása segített eligazodni a napszakokban.",
+   "explanation": "Az első időmérő eszközök a napórák voltak: egy pálca árnyéka mutatta, hány óra van. Ez csak napos időben működött. A homokóra és a vízóra azt mérte, mennyi idő telt el. A 17. században Christiaan Huygens holland tudós feltalálta az ingaórát, amely sokkal pontosabb volt. Ma a legpontosabb órák az atomórák, amelyek évmilliók alatt is csak egy másodpercet tévednek.",
+   "example": "Készíts napórát! Szúrj le egy pálcát a földbe egy napos helyen, és minden egész órában jelöld meg egy kővel, hová esik az árnyéka. Másnap a kövekről leolvashatod az időt, ha süt a nap.",
+   "didYouKnow": "A homokórát a hajókon is használták: ezzel mérték az őrségváltások idejét és a hajó sebességét.",
+   "takeaways": [
+    "Napóra, homokóra, vízóra: régi időmérők.",
+    "Huygens találta fel az ingaórát a 17. században.",
+    "Az atomórák a legpontosabbak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r04_q1",
+     "question": "Mikor nem működik a napóra?",
+     "options": [
+      "délben",
+      "nyáron",
+      "felhős időben és éjszaka",
+      "vasárnap"
+     ],
+     "answer": 2,
+     "explanation": "A napóra az árnyék alapján mutatja az időt, ezért ha nem süt a nap, nem használható."
+    },
+    {
+     "id": "inv_r04_q2",
+     "question": "Melyik a legpontosabb óra?",
+     "options": [
+      "az atomóra",
+      "a homokóra",
+      "a napóra",
+      "a vízóra"
+     ],
+     "answer": 0,
+     "explanation": "Az atomórák évmilliók alatt is csak körülbelül egy másodpercet tévednek."
+    }
+   ]
+  },
+  {
+   "id": "inv_r05",
+   "pack": 1,
+   "title": "A szemüveg",
+   "summary": "A szemüveg több mint hétszáz éve segíti az embereket, hogy élesen lássanak; a lencsék a fény útját módosítják.",
+   "everyday": "Lehet, hogy az osztálytársad, a nagyszüleid vagy te is szemüveget hordasz. Nélküle az olvasás vagy a táblára nézés homályos és fárasztó lenne.",
+   "explanation": "Az első szemüvegeket a 13. század végén készítették Itáliában. Két lencséből álltak, amelyeket keretbe foglaltak. A lencse meghajlítja a fény útját: a domború lencse nagyít, és segít a közelre nézésben, a homorú lencse a távolra nézést segíti. A szemorvos méréssel határozza meg, milyen erős lencse kell. Ma már kontaktlencse is létezik, amely közvetlenül a szemre kerül.",
+   "example": "Próbáld ki! Egy pohár víz is lencseként működik: ha egy ceruzát a pohár mögé tartasz, nagyobbnak és megtörtnek látszik. A víz meghajlítja a fényt, ahogyan a szemüveg lencséje is.",
+   "didYouKnow": "A régi szemüvegeknek még nem volt szára: az orrnyeregre csíptették őket, vagy kézben tartották. A füllel tartott szemüvegszár csak a 18. században terjedt el.",
+   "takeaways": [
+    "Az első szemüveg a 13. században készült Itáliában.",
+    "A lencse meghajlítja a fény útját.",
+    "Domború lencse: közelre; homorú lencse: távolra."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r05_q1",
+     "question": "Mit csinál a szemüveg lencséje a fénnyel?",
+     "options": [
+      "elnyeli a fényt",
+      "meghajlítja a fény útját",
+      "színessé teszi a fényt",
+      "megállítja a fényt"
+     ],
+     "answer": 1,
+     "explanation": "A lencse meghajlítja a fény útját, így a kép élesen jelenik meg a szemben."
+    },
+    {
+     "id": "inv_r05_q2",
+     "question": "Miért látszik megtörtnek egy ceruza egy pohár víz mögött?",
+     "options": [
+      "mert a víz meghajlítja a fényt",
+      "mert a ceruza valóban eltörik",
+      "mert a víz hideg",
+      "mert a pohár kerek alja tükröz"
+     ],
+     "answer": 0,
+     "explanation": "A víz lencseként viselkedik: meghajlítja a fényt, ezért a ceruza megtörtnek látszik."
+    }
+   ]
+  },
+  {
+   "id": "inv_r06",
+   "pack": 2,
+   "title": "A mikroszkóp",
+   "summary": "A mikroszkóp láthatóvá tette a szabad szemmel láthatatlan apró élőlényeket, és új világot nyitott meg a tudomány előtt.",
+   "everyday": "Egy csepp tóvíz tisztának tűnik. Ha mikroszkóp alá teszed, kiderül, hogy apró, mozgó élőlények nyüzsögnek benne, mintha egy egész kis város lenne.",
+   "explanation": "A mikroszkóp lencsék segítségével sokszorosára nagyítja az apró dolgokat. A 17. században Antoni van Leeuwenhoek holland kereskedő maga csiszolt kiváló lencséket, és elsőként figyelte meg a baktériumokat és más parányi élőlényeket. Apró állatkáknak nevezte őket. A mikroszkóp nélkül ma sem tudnánk a betegségeket okozó kórokozókról, és a sejtekről sem.",
+   "example": "Mit láthatsz egy egyszerű iskolai mikroszkóppal? Egy hagymahártyán szabályos, téglaszerű sejteket, egy levélen apró nyílásokat, egy tóvízcseppben pedig mozgó egysejtű élőlényeket.",
+   "didYouKnow": "Ma már olyan elektronmikroszkópok is vannak, amelyek milliószorosára nagyítanak, és szinte az atomokat is láthatóvá teszik.",
+   "takeaways": [
+    "A mikroszkóp lencsékkel nagyít.",
+    "Leeuwenhoek figyelte meg elsőként a baktériumokat.",
+    "A mikroszkóppal a sejteket is láthatjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r06_q1",
+     "question": "Ki figyelte meg elsőként a baktériumokat mikroszkóppal?",
+     "options": [
+      "Galileo Galilei",
+      "Thomas Edison",
+      "Rubik Ernő",
+      "Antoni van Leeuwenhoek"
+     ],
+     "answer": 3,
+     "explanation": "Leeuwenhoek a 17. században saját csiszolású lencséivel figyelte meg a baktériumokat."
+    },
+    {
+     "id": "inv_r06_q2",
+     "question": "Mit láthatsz egy hagymahártyán iskolai mikroszkóppal?",
+     "options": [
+      "csillagokat",
+      "hegyeket",
+      "betűket",
+      "szabályos sejteket"
+     ],
+     "answer": 3,
+     "explanation": "A hagymahártyán jól láthatók a növényi sejtek."
+    }
+   ]
+  },
+  {
+   "id": "inv_r07",
+   "pack": 2,
+   "title": "A kerékpár",
+   "summary": "A kerékpár pedál nélküli futógépként kezdte, és mára a világ egyik legnépszerűbb, környezetbarát járműve lett.",
+   "everyday": "Amikor először ültél kisbiciklire, talán még pedál nélküli futóbiciklivel kezdted. Nem is gondolnád, hogy pontosan így kezdődött a kerékpár története is!",
+   "explanation": "1817-ben Karl Drais német feltaláló megépítette a futógépet: két fa kerék egy vázon, kormánnyal, de pedál nélkül. A lábunkkal kellett hajtani, mint egy rollert. Az 1860-as években kerültek pedálok az első kerékre. Később jött a lánchajtás, a gumiabroncs és a fék, és kialakult a mai kerékpár. A kerékpár nem szennyezi a levegőt, és egészséges mozgást ad.",
+   "example": "Hogyan működik a lánchajtás? A pedál egy nagy fogaskereket forgat, amely lánccal egy kisebb fogaskereket hajt meg a hátsó keréken. Mivel a hátsó fogaskerék kisebb, egy pedálfordulatra a hátsó kerék többször fordul, így gyorsabban haladsz.",
+   "didYouKnow": "A régi, óriás első kerekű kerékpárokat nagykerekű biciklinek hívták. Nagyon nehéz volt fel- és leszállni róluk, és könnyen fel lehetett borulni.",
+   "takeaways": [
+    "Az első kerékpár pedál nélküli futógép volt (1817).",
+    "Később jött a pedál, a lánc és a fék.",
+    "A kerékpár környezetbarát jármű."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r07_q1",
+     "question": "Milyen volt a legelső kerékpár?",
+     "options": [
+      "motoros jármű",
+      "pedál nélküli futógép",
+      "háromkerekű szekér",
+      "elektromos roller"
+     ],
+     "answer": 1,
+     "explanation": "Karl Drais futógépét még a lábbal, a földet tolva kellett hajtani."
+    },
+    {
+     "id": "inv_r07_q2",
+     "question": "Miért halad gyorsabban a kerékpár a lánchajtással?",
+     "options": [
+      "mert a lánc tolja a földet",
+      "mert a lánc nehezebbé teszi a biciklit",
+      "mert a lánc fékez",
+      "mert egy pedálfordulatra a hátsó kerék többször fordul"
+     ],
+     "answer": 3,
+     "explanation": "A nagy első fogaskerék a kisebb hátsót hajtja, így a hátsó kerék többször fordul egy pedálfordulatra."
+    }
+   ]
+  },
+  {
+   "id": "inv_r08",
+   "pack": 2,
+   "title": "Az autó és a porlasztó",
+   "summary": "Az első benzinmotoros autók a 19. század végén jelentek meg, és két magyar mérnök, Bánki Donát és Csonka János is fontos részét találta fel.",
+   "everyday": "Ma természetes, hogy autóval utazunk a nagymamához. Alig több mint száz évvel ezelőtt azonban az emberek még lovaskocsival tették meg ugyanezt az utat, és sokkal tovább tartott.",
+   "explanation": "1886-ban Carl Benz német mérnök megépítette az első benzinmotoros autót, egy háromkerekű járművet. A motorban az üzemanyag elégése hozza mozgásba a dugattyúkat. Ehhez a benzint finoman el kell porlasztani és levegővel keverni. Ezt a feladatot végzi a porlasztó, amelyet a magyar Bánki Donát és Csonka János talált fel 1893-ban. A porlasztó elve évtizedekig szinte minden benzinmotorban megtalálható volt.",
+   "example": "Hogyan működik a porlasztás? Olyan, mint amikor egy parfümös üvegből finom permetet fújsz: a folyadék apró cseppekre bomlik, és elkeveredik a levegővel. Az ilyen finom keverék sokkal jobban ég, mint egy nagy csepp benzin.",
+   "didYouKnow": "Benz felesége, Bertha Benz 1888-ban titokban elindult a két fiával az autóval egy több mint száz kilométeres útra, hogy megmutassa, a jármű tényleg működik. Útközben gyógyszertárban vásárolt benzint.",
+   "takeaways": [
+    "Az első benzinmotoros autót Carl Benz építette 1886-ban.",
+    "A porlasztót Bánki Donát és Csonka János találta fel.",
+    "A porlasztó a benzint levegővel keveri."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r08_q1",
+     "question": "Melyik két magyar mérnök találta fel a porlasztót?",
+     "options": [
+      "Jedlik Ányos és Irinyi János",
+      "Bánki Donát és Csonka János",
+      "Bíró László és Rubik Ernő",
+      "Neumann János és Kemény János"
+     ],
+     "answer": 1,
+     "explanation": "A porlasztót Bánki Donát és Csonka János találta fel 1893-ban."
+    },
+    {
+     "id": "inv_r08_q2",
+     "question": "Mit csinál a porlasztó?",
+     "options": [
+      "hűti a motort",
+      "fújja a dudát",
+      "finom cseppekre bontja a benzint, és levegővel keveri",
+      "tölti az akkumulátort"
+     ],
+     "answer": 2,
+     "explanation": "A porlasztó a benzint apró cseppekre bontja, és levegővel keveri, így jobban ég."
+    }
+   ]
+  },
+  {
+   "id": "inv_r09",
+   "pack": 2,
+   "title": "Az elem",
+   "summary": "Az első elemet Alessandro Volta készítette 1800-ban; azóta hordozható áramforrásként működteti a zseblámpát, a távirányítót és a játékokat.",
+   "everyday": "A távirányító, a zseblámpa vagy egy beszélő játék is elemmel működik. Ezek az apró hengerek árammal látják el a készülékeket, akkor is, ha nincs a közelben konnektor.",
+   "explanation": "Alessandro Volta olasz tudós 1800-ban egymásra rakott cink- és rézlemezeket, közéjük sós vízbe áztatott posztót tett. Az így készült Volta-oszlop állandó áramot termelt: ez volt az első elem. Az elemben vegyi anyagok egymásra hatása termel áramot. Az elektromos feszültség mértékegysége, a volt is róla kapta a nevét. Az elhasznált elemet nem szabad a kukába dobni, mert mérgező anyagokat tartalmaz: a kijelölt gyűjtőpontokba kell vinni.",
+   "example": "Készíts citromelemet! Szúrj egy citromba egy rézpénzt és egy horganyzott szöget úgy, hogy ne érjenek össze. Ha több ilyen citromot összekötsz drótokkal, akár egy kis LED-lámpát is felvillanthatsz.",
+   "didYouKnow": "Az újratölthető akkumulátorokat sokszor fel lehet tölteni, ezért kevesebb hulladék keletkezik belőlük, mint az eldobható elemekből.",
+   "takeaways": [
+    "Az első elemet Volta készítette 1800-ban.",
+    "Az elemben vegyi anyagok termelnek áramot.",
+    "A használt elemet gyűjtőpontba visszük!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r09_q1",
+     "question": "Hová kell vinni a használt elemet?",
+     "options": [
+      "a háztartási kukába",
+      "a komposztálóba",
+      "a kijelölt elemgyűjtő pontra",
+      "a patakba"
+     ],
+     "answer": 2,
+     "explanation": "Az elem mérgező anyagokat tartalmaz, ezért a kijelölt gyűjtőpontokon kell leadni."
+    },
+    {
+     "id": "inv_r09_q2",
+     "question": "Kiről kapta a nevét a feszültség mértékegysége, a volt?",
+     "options": [
+      "Thomas Edisonról",
+      "Jedlik Ányosról",
+      "Alessandro Voltáról",
+      "Isaac Newtonról"
+     ],
+     "answer": 2,
+     "explanation": "A volt Alessandro Volta nevét viseli, aki az első elemet készítette."
+    }
+   ]
+  },
+  {
+   "id": "inv_r10",
+   "pack": 2,
+   "title": "A fénykép",
+   "summary": "A fényképezés a 19. században született meg, és egy magyar származású tudós, Petzval József tervezte hozzá az egyik legfontosabb objektívet.",
+   "everyday": "A telefonoddal egy pillanat alatt fényképet készítesz. Az első fényképeknél viszont percekig mozdulatlanul kellett ülni, különben elmosódott a kép.",
+   "explanation": "1839-ben Louis Daguerre francia feltaláló mutatta be a dagerrotípiát, az egyik első fényképezési eljárást. A fény egy lencsén át egy fényérzékeny lemezre jutott, és ott képet hagyott. Az első képekhez hosszú ideig kellett exponálni. Petzval József magyar származású matematikus 1840-ben olyan objektívet tervezett, amely sokkal több fényt engedett át, így a felvétel ideje lerövidült, és lehetővé vált a portréfényképezés.",
+   "example": "Miért kellett régen mozdulatlanul ülni? Mert a lemeznek sok fény kellett ahhoz, hogy kialakuljon rajta a kép. Ha valaki megmozdult, elmosódott. Ezért a régi fényképeken az emberek ritkán mosolyognak: nehéz sokáig mosolyogni mozdulatlanul.",
+   "didYouKnow": "A digitális fényképezőgépekben és telefonokban a lemez helyett egy érzékelő chip van, amely a fényt számokká alakítja. Ezért lehet a képeket azonnal megnézni.",
+   "takeaways": [
+    "Daguerre 1839-ben mutatta be az egyik első fényképezési eljárást.",
+    "Petzval József objektívje lerövidítette a felvétel idejét.",
+    "A régi képekhez sokáig mozdulatlanul kellett ülni."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r10_q1",
+     "question": "Miért kellett az első fényképeknél sokáig mozdulatlanul ülni?",
+     "options": [
+      "mert a fotós lassan rajzolt",
+      "mert a gép nagyon nehéz volt",
+      "mert tilos volt mosolyogni",
+      "mert a lemeznek sok fény kellett a kép kialakulásához"
+     ],
+     "answer": 3,
+     "explanation": "Az első fényérzékeny lemezeknek hosszú ideig kellett fényt kapniuk, ezért minden mozdulat elmosta a képet."
+    },
+    {
+     "id": "inv_r10_q2",
+     "question": "Mit tervezett Petzval József?",
+     "options": [
+      "egy autómotort",
+      "egy golyóstollat",
+      "egy fényerős objektívet a fényképezőgéphez",
+      "egy villanykörtét"
+     ],
+     "answer": 2,
+     "explanation": "Petzval József objektívje sokkal több fényt engedett át, így rövidebb lett a felvétel ideje."
+    }
+   ]
+  },
+  {
+   "id": "inv_r11",
+   "pack": 3,
+   "title": "A rádió",
+   "summary": "A rádió vezeték nélkül, rádióhullámokkal juttatja el a hangot nagy távolságra.",
+   "everyday": "Az autóban bekapcsolod a rádiót, és máris hallod a zenét, pedig a stúdió több száz kilométerre van. Nincs semmilyen vezeték közöttetek, mégis eljut hozzád a hang.",
+   "explanation": "A rádióhullámok láthatatlan hullámok, amelyek fénysebességgel terjednek, és áthatolnak a levegőn és a falakon. A 19. század végén több feltaláló is kísérletezett velük. Guglielmo Marconi olasz feltalálónak sikerült üzenetet küldenie egyre nagyobb távolságra, 1901-ben még az Atlanti-óceánon át is. A rádióadó a hangot rádióhullámmá alakítja, a vevőkészülék pedig vissza hanggá.",
+   "example": "Miért kell a rádióban állomást keresni? Minden rádióadó más hullámhosszon, más frekvencián sugároz. Amikor a gombot tekered, a készüléket egy adott frekvenciára hangolod, így azt az adót hallod.",
+   "didYouKnow": "A mobiltelefon, a wifi és a bluetooth is rádióhullámokkal működik, csak más frekvenciákon. Körülöttünk a levegő tele van láthatatlan üzenetekkel.",
+   "takeaways": [
+    "A rádió rádióhullámokkal, vezeték nélkül továbbítja a hangot.",
+    "Marconi 1901-ben az óceánon át is üzenetet küldött.",
+    "A mobil és a wifi is rádióhullámokkal működik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r11_q1",
+     "question": "Mivel jut el a hang a rádióadótól a készülékhez?",
+     "options": [
+      "vezetéken",
+      "postán",
+      "rádióhullámokkal",
+      "csövön keresztül"
+     ],
+     "answer": 2,
+     "explanation": "A rádióadó a hangot láthatatlan rádióhullámokká alakítja, amelyek vezeték nélkül terjednek."
+    },
+    {
+     "id": "inv_r11_q2",
+     "question": "Melyik eszköz működik szintén rádióhullámokkal?",
+     "options": [
+      "a mobiltelefon",
+      "a homokóra",
+      "a nagyító",
+      "a vonalzó"
+     ],
+     "answer": 0,
+     "explanation": "A mobiltelefon is rádióhullámokkal kommunikál a hálózattal."
+    }
+   ]
+  },
+  {
+   "id": "inv_r12",
+   "pack": 3,
+   "title": "A televízió és Tihanyi Kálmán",
+   "summary": "A televízió a mozgóképet is elküldi a távolba; fejlődéséhez egy magyar mérnök, Tihanyi Kálmán ötlete is nagyban hozzájárult.",
+   "everyday": "Ma okostévén vagy telefonon nézel mesét. Száz éve még a mozgókép távolra küldése lehetetlennek tűnt, a feltalálók évtizedekig dolgoztak rajta.",
+   "explanation": "A televízió a kamera képét apró pontokra bontja, ezeket elektromos jellé alakítja és elküldi, a készülék pedig újra képpé rakja össze. Tihanyi Kálmán magyar mérnök 1926-ban szabadalmaztatta Radioskop nevű találmányát. Az ő ötlete, a töltéstárolás elve sokkal érzékenyebbé tette a tévékamerákat, ezért elvét a későbbi tévékamerák is felhasználták.",
+   "example": "Hogyan áll össze a kép? A képernyő sok apró pontból, sorokból áll. Ha közelről, nagyítóval nézed, látod a kis színes pontokat. Távolabbról az agyad egységes képpé rakja össze őket, ugyanúgy, mint egy mozaikot.",
+   "didYouKnow": "Magyarországon az 1950-es évek második felében kezdődtek a rendszeres tévéadások, és eleinte csak fekete-fehér kép volt.",
+   "takeaways": [
+    "A tévé apró pontokra bontja és újra összerakja a képet.",
+    "Tihanyi Kálmán 1926-ban szabadalmaztatta a Radioskopot.",
+    "A töltéstárolás elve érzékenyebbé tette a kamerákat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r12_q1",
+     "question": "Melyik magyar mérnök dolgozott a televízió fejlesztésén, és találta ki a töltéstárolás elvét?",
+     "options": [
+      "Puskás Tivadar",
+      "Tihanyi Kálmán",
+      "Jedlik Ányos",
+      "Irinyi János"
+     ],
+     "answer": 1,
+     "explanation": "Tihanyi Kálmán 1926-ban szabadalmaztatta a Radioskopot, a töltéstárolás elve az ő ötlete."
+    },
+    {
+     "id": "inv_r12_q2",
+     "question": "Miből áll össze a képernyőn látható kép?",
+     "options": [
+      "egyetlen nagy festményből",
+      "fényes homokszemekből",
+      "sok apró pontból",
+      "vékony fonalakból"
+     ],
+     "answer": 2,
+     "explanation": "A képernyő képe apró pontokból áll, amelyeket az agyunk egységes képpé rak össze."
+    }
+   ]
+  },
+  {
+   "id": "inv_r13",
+   "pack": 3,
+   "title": "A hologram és Gábor Dénes",
+   "summary": "A hologram háromdimenziósnak látszó kép, amelyet Gábor Dénes magyar fizikus talált ki, és ezért Nobel-díjat kapott.",
+   "everyday": "Nézd meg egy bankkártya vagy egy bankjegy csillogó kis matricáját! Ha döntögeted, a kép változik, mintha térbeli lenne. Ez egy hologram.",
+   "explanation": "A hagyományos fénykép csak síkban rögzíti a képet. A hologram a tárgyról visszaverődő fény minden fontos tulajdonságát rögzíti, ezért különböző szögből nézve más-más oldaláról látjuk a tárgyat, mintha térbeli lenne. Gábor Dénes 1947-ben találta ki a holográfia elvét. A gyakorlatban a lézer feltalálása után vált igazán használhatóvá. 1971-ben fizikai Nobel-díjat kapott.",
+   "example": "Miért teszik a hologramot a bankjegyekre? Mert nagyon nehéz lemásolni. Egy egyszerű nyomtatóval vagy fénymásolóval nem lehet a térhatású, csillogó képet előállítani, ezért a hologram védi a pénzt és a kártyákat a hamisítástól.",
+   "didYouKnow": "Gábor Dénes Budapesten született, és Angliában dolgozott, amikor a holográfia ötlete megszületett. Az ötlet állítólag akkor jutott eszébe, amikor egy teniszpályára várakozott, legalábbis ő maga így mesélte.",
+   "takeaways": [
+    "A hologram térbelinek látszó kép.",
+    "Gábor Dénes 1947-ben találta ki, 1971-ben Nobel-díjat kapott.",
+    "A hologram védi a pénzt a hamisítástól."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r13_q1",
+     "question": "Ki találta ki a holográfiát?",
+     "options": [
+      "Neumann János",
+      "Gábor Dénes",
+      "Szent-Györgyi Albert",
+      "Bíró László"
+     ],
+     "answer": 1,
+     "explanation": "A holográfia elvét Gábor Dénes magyar fizikus találta ki, ezért Nobel-díjat kapott."
+    },
+    {
+     "id": "inv_r13_q2",
+     "question": "Miért tesznek hologramot a bankjegyekre?",
+     "options": [
+      "mert nagyon nehéz lemásolni",
+      "mert így könnyebbek a bankjegyek",
+      "mert így vízállóak",
+      "mert így világítanak sötétben"
+     ],
+     "answer": 0,
+     "explanation": "A hologramot egyszerű nyomtatóval nem lehet lemásolni, ezért védi a pénzt a hamisítástól."
+    }
+   ]
+  },
+  {
+   "id": "inv_r14",
+   "pack": 3,
+   "title": "Simonyi Károly: a szövegszerkesztőtől a világűrig",
+   "summary": "Simonyi Károly magyar születésű programozó a ma is használt szövegszerkesztő és táblázatkezelő programok fejlesztésében vett részt, és kétszer járt a világűrben.",
+   "everyday": "Ha a számítógépen fogalmazást írsz, a betűket kijavíthatod, félkövérré teheted, és pontosan úgy nyomtathatod ki, ahogy a képernyőn látod. Ez a kényelem nem volt mindig természetes.",
+   "explanation": "Simonyi Károly Budapesten született, és fiatalon Amerikába ment. Egy olyan számítógépes szövegszerkesztő fejlesztésén dolgozott, amelyben a képernyőn pontosan az látszott, ami a nyomtatón is megjelenik. Később a Microsoftnál a Word szövegszerkesztő és az Excel táblázatkezelő fejlesztését vezette. 2007-ben és 2009-ben űrturistaként a Nemzetközi Űrállomáson járt.",
+   "example": "Mire jó egy táblázatkezelő? Ha feljegyzed, hány kártyát olvastál el minden nap, a program magától összeadja őket, átlagot számol, sőt diagramot is rajzol. Így a számolás egy része a gépre bízható.",
+   "didYouKnow": "Simonyi Károly volt az első űrturista, aki kétszer is a világűrbe utazott. Farkas Bertalan után ő a második magyar születésű ember, aki a világűrben járt.",
+   "takeaways": [
+    "Simonyi Károly a Word és az Excel fejlesztését vezette.",
+    "Kétszer járt a Nemzetközi Űrállomáson.",
+    "A táblázatkezelő számolni és diagramot rajzolni is tud."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r14_q1",
+     "question": "Milyen programok fejlesztését vezette Simonyi Károly?",
+     "options": [
+      "egy autós játékét",
+      "a Word szövegszerkesztőét és az Excel táblázatkezelőét",
+      "egy zeneszerkesztőét",
+      "egy térképprogramét"
+     ],
+     "answer": 1,
+     "explanation": "Simonyi Károly a Microsoftnál a Word és az Excel fejlesztését vezette."
+    },
+    {
+     "id": "inv_r14_q2",
+     "question": "Hányszor járt Simonyi Károly a világűrben?",
+     "options": [
+      "egyszer sem",
+      "tízszer",
+      "kétszer",
+      "ötször"
+     ],
+     "answer": 2,
+     "explanation": "Simonyi Károly 2007-ben és 2009-ben is a Nemzetközi Űrállomáson járt."
+    }
+   ]
+  },
+  {
+   "id": "inv_r15",
+   "pack": 3,
+   "title": "Kemény János és a BASIC",
+   "summary": "Kemény János magyar születésű matematikus társával megalkotta a BASIC programozási nyelvet, hogy mindenki megtanulhassa a programozást.",
+   "everyday": "Ha a számítógépnek azt mondod: rajzolj egy kört!, magyarul nem érti meg. Programozási nyelven kell utasítani. Az egyik első, kezdőknek is könnyű nyelv egy magyar tudós nevéhez fűződik.",
+   "explanation": "Kemény János Budapesten született, és Amerikában lett tudós. Fiatalon Albert Einstein munkatársa volt. 1964-ben Thomas Kurtzcal együtt létrehozta a BASIC programozási nyelvet. Céljuk az volt, hogy ne csak a tudósok, hanem minden diák megtanulhasson programozni. A BASIC utasításai egyszerű angol szavak voltak: PRINT (írd ki), INPUT (kérj be adatot), GOTO (ugorj).",
+   "example": "Egy nagyon egyszerű BASIC program: PRINT HELLO. Ez kiírja a képernyőre, hogy HELLO. Ha azt írod: FOR I = 1 TO 10 és a végén NEXT I, a gép tízszer megismétli a köztük lévő utasítást. A programozás lényege: pontos lépések sorozata.",
+   "didYouKnow": "A BASIC az 1980-as években sok otthoni számítógépen beépítve megtalálható volt. Sok mai programozó ezen tanult meg programozni gyerekként.",
+   "takeaways": [
+    "Kemény János 1964-ben alkotta meg a BASIC nyelvet.",
+    "Célja: mindenki megtanulhasson programozni.",
+    "A programozás pontos lépések sorozata."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r15_q1",
+     "question": "Mit hozott létre Kemény János Thomas Kurtzcal együtt?",
+     "options": [
+      "az első autót",
+      "a golyóstollat",
+      "a Rubik-kockát",
+      "a BASIC programozási nyelvet"
+     ],
+     "answer": 3,
+     "explanation": "Kemény János és Thomas Kurtz 1964-ben alkották meg a BASIC programozási nyelvet."
+    },
+    {
+     "id": "inv_r15_q2",
+     "question": "Mi a programozás lényege?",
+     "options": [
+      "a számítógép festése",
+      "a billentyűzet tisztítása",
+      "pontos lépések sorozata, amelyet a gép végrehajt",
+      "a képernyő fényerejének állítása"
+     ],
+     "answer": 2,
+     "explanation": "A program a gépnek szóló pontos utasítások sora."
+    }
+   ]
+  },
+  {
+   "id": "inv_r16",
+   "pack": 4,
+   "title": "Semmelweis Ignác és a kézmosás",
+   "summary": "Semmelweis Ignác magyar orvos felismerte, hogy a fertőzéseket kézmosással meg lehet előzni, ezért az anyák megmentőjének nevezik.",
+   "everyday": "Evés előtt, vécéhasználat után és hazaérkezéskor kezet mosol. Ma ez természetes, de régen még az orvosok sem mostak kezet a betegek vizsgálata előtt.",
+   "explanation": "Semmelweis Ignác a 19. században egy bécsi kórházban dolgozott, ahol sok édesanya halt meg szülés után egy fertőzésben. Megfigyelte, hogy a fertőzés gyakoribb ott, ahol az orvosok más munka után közvetlenül vizsgálták az anyákat. 1847-ben elrendelte, hogy vizsgálat előtt klórmeszes oldattal mossanak kezet. A betegségek száma drámaian csökkent. Ezért nevezik az anyák megmentőjének.",
+   "example": "Hogyan moss kezet helyesen? Nedvesítsd meg a kezed, szappanozd be alaposan, dörzsöld legalább 20 másodpercig, a körmöd alatt és az ujjaid között is. Öblítsd le, és töröld szárazra. A 20 másodperc nagyjából kétszer eldúdolt Boldog születésnapot dal.",
+   "didYouKnow": "Semmelweis nevét viseli a budapesti orvosi egyetem, a Semmelweis Egyetem. Július 1-jén, az ő születésnapján ünnepeljük a magyar egészségügy napját.",
+   "takeaways": [
+    "Semmelweis Ignác bevezette az orvosi kézfertőtlenítést.",
+    "Az anyák megmentőjének nevezik.",
+    "Moss kezet legalább 20 másodpercig!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r16_q1",
+     "question": "Miért nevezik Semmelweis Ignácot az anyák megmentőjének?",
+     "options": [
+      "mert gyógyszert talált fel a náthára",
+      "mert kórházat épített",
+      "mert sok gyereket tanított",
+      "mert a kézfertőtlenítéssel megelőzte a szülés utáni fertőzéseket"
+     ],
+     "answer": 3,
+     "explanation": "A kézmosás bevezetése után drámaian csökkent az édesanyák fertőzése és halála."
+    },
+    {
+     "id": "inv_r16_q2",
+     "question": "Legalább mennyi ideig érdemes szappannal kezet mosni?",
+     "options": [
+      "1 másodpercig",
+      "1 óráig",
+      "10 percig",
+      "20 másodpercig"
+     ],
+     "answer": 3,
+     "explanation": "A szappanos kézmosás legalább 20 másodpercig tartson, hogy eltávolítsa a kórokozókat."
+    }
+   ]
+  },
+  {
+   "id": "inv_r17",
+   "pack": 4,
+   "title": "Jenner és a védőoltás",
+   "summary": "Edward Jenner angol orvos 1796-ban kidolgozta az első védőoltást, amely a himlő legyőzéséhez vezetett.",
+   "everyday": "Lehet, hogy emlékszel, amikor oltást kaptál: egy kis szúrás, és utána a szervezeted megtanulja, hogyan védekezzen egy betegség ellen. Ennek az ötletnek is van egy története.",
+   "explanation": "A himlő régen veszélyes betegség volt. Edward Jenner megfigyelte, hogy azok a tejesasszonyok, akik a tehenektől egy enyhe betegséget, a tehénhimlőt kapták el, nem betegedtek meg a himlőben. 1796-ban egy kisfiút tehénhimlővel oltott be, és a fiú védett lett a himlő ellen. A védőoltás megtanítja a szervezet védekező rendszerét, hogy felismerje a kórokozót, mielőtt az valódi betegséget okozna.",
+   "example": "Hogyan működik a védőoltás? Olyan, mint egy próbariadó: a szervezet megismeri a kórokozó gyengített vagy ártalmatlan változatát, és felkészül rá. Ha később a valódi kórokozó támad, a szervezet már tudja, hogyan győzze le.",
+   "didYouKnow": "A vakcina szó a latin vacca, vagyis tehén szóból ered, Jenner tehénhimlős kísérlete miatt. A himlőt az oltásoknak köszönhetően 1980-ra teljesen legyőzték a világon.",
+   "takeaways": [
+    "Jenner 1796-ban dolgozta ki az első védőoltást.",
+    "Az oltás felkészíti a szervezetet a kórokozó ellen.",
+    "A himlőt oltásokkal győzték le."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r17_q1",
+     "question": "Mit tesz a védőoltás a szervezetben?",
+     "options": [
+      "azonnal meggyógyít minden betegséget",
+      "elaltatja a beteget",
+      "megtanítja felismerni a kórokozót, és felkészít a védekezésre",
+      "erősebb izmokat ad"
+     ],
+     "answer": 2,
+     "explanation": "Az oltás olyan, mint egy próbariadó: a szervezet megismeri és felismeri a kórokozót."
+    },
+    {
+     "id": "inv_r17_q2",
+     "question": "Melyik állatról kapta a nevét a vakcina?",
+     "options": [
+      "a lóról",
+      "a macskáról",
+      "a tehénről",
+      "a kecskéről"
+     ],
+     "answer": 2,
+     "explanation": "A vakcina a latin vacca, tehén szóból ered, Jenner tehénhimlős kísérlete miatt."
+    }
+   ]
+  },
+  {
+   "id": "inv_r18",
+   "pack": 4,
+   "title": "A röntgen",
+   "summary": "Wilhelm Röntgen 1895-ben fedezte fel a röntgensugarakat, amelyekkel belelátunk az emberi testbe.",
+   "everyday": "Ha valaki eltöri a karját, az orvos röntgenfelvételt készít. A képen fehéren látszanak a csontok, és pontosan látszik a törés helye, anélkül, hogy fel kellene vágni a bőrt.",
+   "explanation": "Wilhelm Röntgen német fizikus 1895-ben kísérletezés közben észrevette, hogy egy különös, láthatatlan sugárzás áthatol a papíron, a fán, sőt az emberi testen is. Ismeretlen volta miatt X-sugárnak nevezte el. A sugarak a lágy részeken könnyen áthatolnak, a csontokon kevésbé, ezért a felvételen a csontok fehéren látszanak. 1901-ben ő kapta az első fizikai Nobel-díjat.",
+   "example": "Hol használnak még röntgent? A repülőtereken a csomagokat röntgenkészülék világítja át, így a biztonsági őrök kinyitás nélkül látják, mi van bennük. A fogorvos is röntgenképen nézi meg a fogak gyökerét.",
+   "didYouKnow": "Röntgen első felvételét a felesége kezéről készítette. A képen jól látszottak a csontok és a jegygyűrű.",
+   "takeaways": [
+    "A röntgensugarakat Röntgen fedezte fel 1895-ben.",
+    "A csontok a felvételen fehéren látszanak.",
+    "Röntgen kapta az első fizikai Nobel-díjat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r18_q1",
+     "question": "Miért látszanak a csontok a röntgenképen?",
+     "options": [
+      "mert a csontok világítanak",
+      "mert a sugarak nehezebben hatolnak át rajtuk, mint a lágy részeken",
+      "mert a csontokat előtte befestik",
+      "mert a csontok melegebbek"
+     ],
+     "answer": 1,
+     "explanation": "A röntgensugarak a lágy részeken könnyen átjutnak, a csontokon kevésbé, ezért azok fehéren látszanak."
+    },
+    {
+     "id": "inv_r18_q2",
+     "question": "Hol használják még a röntgent az orvosi vizsgálatokon kívül?",
+     "options": [
+      "a repülőtéri csomagátvilágításnál",
+      "a hajszárításnál",
+      "a kenyérsütésnél",
+      "az utcai világításnál"
+     ],
+     "answer": 0,
+     "explanation": "A repülőtereken röntgenkészülékkel nézik át a csomagokat."
+    }
+   ]
+  },
+  {
+   "id": "inv_r19",
+   "pack": 4,
+   "title": "Az internet és a világháló",
+   "summary": "Az internet a világ számítógépeit összekötő hálózat, a világháló pedig a rajta elérhető, linkekkel összekapcsolt oldalak rendszere.",
+   "everyday": "Egy kattintással megnézheted, milyen idő van Tokióban, vagy videón beszélhetsz a nagymamával. Mindez az interneten keresztül történik.",
+   "explanation": "Az internet számítógépek világméretű hálózata, amelyek kábeleken és rádióhullámokon keresztül kapcsolódnak egymáshoz. A világhálót, vagyis a webet 1989-ben Tim Berners-Lee angol tudós találta ki Svájcban, a CERN kutatóközpontban. Ötlete az volt, hogy a dokumentumokat linkekkel kössük össze, így egyikről a másikra lehet ugrani. Az első weboldal 1991-ben készült el.",
+   "example": "Hogyan maradj biztonságban az interneten? Ne add meg idegeneknek a neved, címed, iskolád vagy jelszavad! Ha valami furcsát, ijesztőt látsz, szólj egy felnőttnek. Ne kattints ismeretlen linkekre, és ne tölts le semmit szülői engedély nélkül.",
+   "didYouKnow": "Az internet jelentős része tenger alatti kábeleken fut: vastag kábelek kötik össze a kontinenseket az óceánok fenekén.",
+   "takeaways": [
+    "Az internet számítógépek világhálózata.",
+    "A webet Tim Berners-Lee találta ki 1989-ben.",
+    "Az interneten ne add meg a személyes adataidat!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r19_q1",
+     "question": "Ki találta ki a világhálót, a webet?",
+     "options": [
+      "Tim Berners-Lee",
+      "Thomas Edison",
+      "Neumann János",
+      "Gábor Dénes"
+     ],
+     "answer": 0,
+     "explanation": "A webet Tim Berners-Lee találta ki 1989-ben a CERN-ben."
+    },
+    {
+     "id": "inv_r19_q2",
+     "question": "Mit teszel, ha az interneten egy idegen a lakcímedet kérdezi?",
+     "options": [
+      "azonnal megadom",
+      "nem adom meg, és szólok egy felnőttnek",
+      "elküldöm a jelszavamat is",
+      "megadom, ha kedvesen kéri"
+     ],
+     "answer": 1,
+     "explanation": "A személyes adatokat soha ne add meg idegeneknek, és szólj egy felnőttnek."
+    }
+   ]
+  },
+  {
+   "id": "inv_r20",
+   "pack": 4,
+   "title": "A műanyag és az újrahasznosítás",
+   "summary": "A műanyag könnyű, olcsó és sokoldalú anyag, de nagyon lassan bomlik le, ezért fontos az újrahasznosítás.",
+   "everyday": "Nézz körül: a tolltartód, a vizes palackod, a játékaid nagy része műanyagból van. Ez a 20. század egyik legelterjedtebb anyaga lett.",
+   "explanation": "Az első teljesen mesterséges műanyagot, a bakelitet 1907-ben készítette el Leo Baekeland. Azóta rengeteg fajta műanyag született, többnyire kőolajból. A műanyag nem rozsdásodik, könnyű és könnyen formázható. Hátránya, hogy a természetben több száz évig sem bomlik le, és sok szemét kerül belőle a tengerekbe. Ezért szelektíven gyűjtjük: a sárga kukába kerülő műanyagból új termékek készülhetnek.",
+   "example": "Hogyan csökkentheted a műanyag-hulladékot? Használj kulacsot az eldobható palack helyett, vigyél vászontáskát a boltba, és a műanyag palackot laposra taposva dobd a szelektív gyűjtőbe.",
+   "didYouKnow": "Az újrahasznosított műanyag palackokból akár fleece pulóver is készülhet: a palackokat apróra darálják, megolvasztják és szállá húzzák.",
+   "takeaways": [
+    "Az első mesterséges műanyag a bakelit volt (1907).",
+    "A műanyag nagyon lassan bomlik le.",
+    "Gyűjtsd szelektíven, használj kulacsot!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r20_q1",
+     "question": "Mi a műanyag legnagyobb hátránya a természetben?",
+     "options": [
+      "több száz évig sem bomlik le",
+      "túl gyorsan elrohad",
+      "rozsdásodik",
+      "túl nehéz"
+     ],
+     "answer": 0,
+     "explanation": "A műanyag nagyon lassan bomlik le, ezért szennyezi a természetet."
+    },
+    {
+     "id": "inv_r20_q2",
+     "question": "Melyik szokás csökkenti a műanyag-hulladékot?",
+     "options": [
+      "minden nap új műanyag palackot veszek",
+      "kulacsot használok eldobható palack helyett",
+      "a műanyagot a patakba dobom",
+      "a műanyagot a komposztba teszem"
+     ],
+     "answer": 1,
+     "explanation": "A kulacs sokszor használható, így kevesebb eldobható palack lesz szemét."
+    }
+   ]
+  },
+  {
+   "id": "inv_r21",
+   "pack": 5,
+   "title": "Rakéták és műholdak",
+   "summary": "A rakéták juttatják a világűrbe a műholdakat és az űrhajósokat; az első műhold 1957-ben indult útjára.",
+   "everyday": "Az időjárás-jelentés, a műholdas tévé és a telefonos térkép is a Föld körül keringő műholdakat használja. Ezek nélkül a mindennapi életünk egészen más lenne.",
+   "explanation": "A rakéta úgy működik, hogy hatalmas sebességgel gázt lövell ki hátrafelé, és ez előre löki. Ugyanezt érzed, ha felfújt lufit elengedsz. 1957-ben a Szovjetunió felbocsátotta az első mesterséges holdat, a Szputnyik–1-et. 1961-ben Jurij Gagarin volt az első ember a világűrben. 1980-ban Farkas Bertalan lett az első magyar űrhajós. Ma több ezer műhold kering a Föld körül.",
+   "example": "Kísérletezz lufirakétával! Fűzz át egy szívószálat egy hosszú zsinóron, és feszítsd ki a zsinórt a szoba két vége között. Ragassz a szívószálra egy felfújt lufit, és engedd el a száját: a kiáramló levegő előrelöki a lufit a zsinór mentén.",
+   "didYouKnow": "A Nemzetközi Űrállomás nagyjából másfél óra alatt kerüli meg a Földet, így az űrhajósok naponta tizenhatszor látnak napfelkeltét.",
+   "takeaways": [
+    "A rakétát a hátrafelé kiáramló gáz löki előre.",
+    "Az első műhold a Szputnyik–1 volt, 1957-ben.",
+    "Az első magyar űrhajós Farkas Bertalan, 1980."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r21_q1",
+     "question": "Ki volt az első magyar űrhajós?",
+     "options": [
+      "Farkas Bertalan",
+      "Jurij Gagarin",
+      "Simonyi Károly",
+      "Neumann János"
+     ],
+     "answer": 0,
+     "explanation": "Farkas Bertalan 1980-ban az első magyarként járt a világűrben."
+    },
+    {
+     "id": "inv_r21_q2",
+     "question": "Mi löki előre a rakétát?",
+     "options": [
+      "a szél",
+      "a hátrafelé nagy sebességgel kiáramló gáz",
+      "egy hatalmas rugó",
+      "a Hold vonzása"
+     ],
+     "answer": 1,
+     "explanation": "A rakéta hátrafelé gázt lövell ki, és ez előrelöki, mint az elengedett lufit."
+    }
+   ]
+  },
+  {
+   "id": "inv_r22",
+   "pack": 5,
+   "title": "A GPS",
+   "summary": "A GPS műholdak jelei alapján megmondja, hol vagyunk a Földön, és ezt használja a telefonos térkép is.",
+   "everyday": "Egy idegen városban a telefonod térképe megmutatja, hol állsz éppen, és melyik utcán kell továbbmenned. Ehhez a jeleket a magasban keringő műholdak küldik.",
+   "explanation": "A GPS műholdas helymeghatározó rendszer. Több tucat műhold kering a Föld körül, és folyamatosan jeleket sugároznak, amelyekben benne van a pontos idő. A telefonban lévő vevő méri, mennyi idő alatt érkeznek meg a jelek. Ebből kiszámolja, milyen messze van az egyes műholdaktól. Legalább négy műhold jele kell ahhoz, hogy pontosan meghatározza a helyzetünket.",
+   "example": "Képzeld el egy játékként! Ha tudod, hogy az iskolától 1 km-re, a parktól 2 km-re és a boltól 3 km-re vagy, csak egyetlen pont lehet a térképen, ahol mindhárom igaz. A GPS is így számol, csak a műholdaktól mért távolságokkal.",
+   "didYouKnow": "A GPS óráinak rendkívül pontosnak kell lenniük, ezért a műholdakon atomórák vannak. Ha az órák csak egy kicsit is eltérnének, a helymeghatározás több kilométert is tévedhetne.",
+   "takeaways": [
+    "A GPS műholdak jeleiből határozza meg a helyzetet.",
+    "A jelek érkezési idejéből számolja a távolságot.",
+    "Legalább négy műhold jele kell."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r22_q1",
+     "question": "Honnan kapja a GPS a jeleket?",
+     "options": [
+      "a Holdról",
+      "a földalatti kábelekből",
+      "a felhőkből",
+      "a Föld körül keringő műholdaktól"
+     ],
+     "answer": 3,
+     "explanation": "A GPS a Föld körül keringő műholdak jeleit használja."
+    },
+    {
+     "id": "inv_r22_q2",
+     "question": "Legalább hány műhold jele kell a pontos helymeghatározáshoz?",
+     "options": [
+      "1",
+      "2",
+      "100",
+      "4"
+     ],
+     "answer": 3,
+     "explanation": "A pontos helymeghatározáshoz legalább négy műhold jelére van szükség."
+    }
+   ]
+  },
+  {
+   "id": "inv_r23",
+   "pack": 5,
+   "title": "A napelem",
+   "summary": "A napelem a napfényt közvetlenül elektromos árammá alakítja, szennyezés nélkül.",
+   "everyday": "Egyre több háztetőn, sőt kerti lámpákon és zsebszámológépeken is látsz sötétkék, csillogó lapokat. Ezek napelemek, amelyek a napfényből áramot termelnek.",
+   "explanation": "A napelem különleges anyagból, főleg szilíciumból készül. Amikor a napfény ráesik, a benne lévő parányi részecskék mozgásba jönnek, és elektromos áram keletkezik. A napelem nem bocsát ki füstöt, nincs mozgó része, és csendben működik. Hátránya, hogy éjszaka és erősen felhős időben kevesebb áramot termel, ezért az áramot akkumulátorokban tárolják, vagy a hálózatba töltik.",
+   "example": "Hol a legjobb helye a napelemnek? Magyarországon a déli tájolású, napos tetőn, ahol nem árnyékolja fa vagy másik ház. Így termeli a legtöbb áramot, mert a nap délben délről süt.",
+   "didYouKnow": "Az űrben keringő műholdak és űrállomások is napelemekkel működnek: hatalmas, kinyitható napelemtáblákat visznek magukkal.",
+   "takeaways": [
+    "A napelem a napfényt árammá alakítja.",
+    "Nem szennyez, nincs mozgó része.",
+    "Délre néző, napos tetőn termel a legtöbbet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r23_q1",
+     "question": "Mit alakít át a napelem?",
+     "options": [
+      "a napfényt elektromos árammá",
+      "a szelet hővé",
+      "a vizet gőzzé",
+      "a hangot fénnyé"
+     ],
+     "answer": 0,
+     "explanation": "A napelem a napfény energiáját közvetlenül elektromos árammá alakítja."
+    },
+    {
+     "id": "inv_r23_q2",
+     "question": "Magyarországon melyik irányba érdemes fordítani a napelemet?",
+     "options": [
+      "észak felé",
+      "lefelé, a föld felé",
+      "bármerre, mindegy",
+      "dél felé"
+     ],
+     "answer": 3,
+     "explanation": "Nálunk a Nap délről süt a legerősebben, ezért a déli tájolású napelem termel a legtöbbet."
+    }
+   ]
+  },
+  {
+   "id": "inv_r24",
+   "pack": 5,
+   "title": "A hűtőszekrény és Szilárd Leó",
+   "summary": "A hűtőszekrény hosszú ideig frissen tartja az ételeket; fejlesztésén még Albert Einstein és a magyar Szilárd Leó is dolgozott.",
+   "everyday": "A tej, a sajt és a gyümölcs a hűtőben napokig friss marad. Régen a hűtés jégveremmel, jégtömbökkel történt, amelyeket télen a befagyott tavakból vágtak ki.",
+   "explanation": "A hűtőszekrény egy hűtőfolyadék segítségével kivonja a hőt a belsejéből, és a hátoldalán leadja a szobába. Ezért meleg a hűtő hátulja. A hidegben a baktériumok lassabban szaporodnak, így az étel tovább friss marad. A 20. század elején Szilárd Leó magyar fizikus és Albert Einstein közösen terveztek egy hűtőgépet, amely mozgó alkatrészek nélkül működött, és szabadalmat is kaptak rá.",
+   "example": "Hogyan pakolj a hűtőbe? A meleg ételt előbb hagyd kihűlni, mert különben a hűtőnek sokat kell dolgoznia. Az ajtót ne tartsd sokáig nyitva, mert kiszökik a hideg levegő, és több áramot fogyaszt.",
+   "didYouKnow": "A régi falvakban jégvermekben tárolták a télen kivágott jeget: mély, szalmával bélelt gödrökben a jég egészen nyárig is kitartott.",
+   "takeaways": [
+    "A hűtő kivonja a hőt a belsejéből, és hátul leadja.",
+    "A hidegben lassabban szaporodnak a baktériumok.",
+    "Szilárd Leó és Einstein is tervezett hűtőgépet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r24_q1",
+     "question": "Miért meleg a hűtőszekrény hátulja?",
+     "options": [
+      "mert ott adja le a belsejéből kivont hőt",
+      "mert hátul van a sütő",
+      "mert ott égő gyertya van",
+      "mert a fal melegíti"
+     ],
+     "answer": 0,
+     "explanation": "A hűtő a belsejéből kivont hőt a hátoldalán adja le a szobába."
+    },
+    {
+     "id": "inv_r24_q2",
+     "question": "Miért marad tovább friss az étel a hűtőben?",
+     "options": [
+      "mert a hűtőben sötét van",
+      "mert a hidegben lassabban szaporodnak a baktériumok",
+      "mert a hűtő megszárítja az ételt",
+      "mert a hűtő zenél"
+     ],
+     "answer": 1,
+     "explanation": "Alacsony hőmérsékleten a baktériumok lassan szaporodnak, így az étel tovább eláll."
+    }
+   ]
+  },
+  {
+   "id": "inv_r25",
+   "pack": 5,
+   "title": "A mikrohullámú sütő",
+   "summary": "A mikrohullámú sütőt egy véletlen felfedezés ihlette: egy mérnök zsebében megolvadt a csokoládé.",
+   "everyday": "Egy tányér levest a mikróban néhány perc alatt felmelegíthetsz. De hogyan melegszik fel az étel, ha a sütő belseje nem is forró?",
+   "explanation": "1945-ben Percy Spencer amerikai mérnök radarkészülékekkel dolgozott, amikor észrevette, hogy a zsebében lévő csokoládé megolvadt. Rájött, hogy a készülék által kibocsátott mikrohullámok melegítik fel. A mikrohullámú sütő mikrohullámai megrezegtetik az ételben lévő vízrészecskéket, és a rezgéstől az étel belülről felmelegszik. Fémet nem szabad a mikróba tenni, mert szikrázhat.",
+   "example": "Miért kell a mikróban melegített ételt megkeverni? Mert az étel nem egyenletesen melegszik: lehetnek benne forró és hideg részek is. Keverés után a meleg eloszlik. És vigyázz, a tányér is forró lehet!",
+   "didYouKnow": "Az első mikrohullámú sütők akkorák voltak, mint egy hűtőszekrény, és nagyon sokba kerültek. Csak évtizedekkel később lettek kicsik és olcsók.",
+   "takeaways": [
+    "Percy Spencer 1945-ben fedezte fel a mikrohullámú melegítést.",
+    "A mikrohullám megrezegteti az étel vízrészecskéit.",
+    "Fémet ne tegyél a mikróba!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r25_q1",
+     "question": "Mit rezegtetnek meg a mikrohullámok az ételben?",
+     "options": [
+      "a tányér színét",
+      "a sót",
+      "a levegőt a sütő mellett",
+      "a vízrészecskéket"
+     ],
+     "answer": 3,
+     "explanation": "A mikrohullámok az étel vízrészecskéit rezegtetik meg, és ettől melegszik fel az étel."
+    },
+    {
+     "id": "inv_r25_q2",
+     "question": "Mit nem szabad a mikrohullámú sütőbe tenni?",
+     "options": [
+      "üvegtányért",
+      "porcelánbögrét",
+      "fém edényt vagy alufóliát",
+      "mikróba való műanyag dobozt"
+     ],
+     "answer": 2,
+     "explanation": "A fém a mikróban szikrázhat, ezért veszélyes."
+    }
+   ]
+  },
+  {
+   "id": "inv_r26",
+   "pack": 6,
+   "title": "A cipzár",
+   "summary": "A cipzár fogacskái úgy kapaszkodnak egymásba, mint a kéz ujjai, és egy húzással nyitható és zárható.",
+   "everyday": "A kabátod, a táskád és a tolltartód is cipzárral záródik. Elképzelni is nehéz, mennyi gombot kellene nélküle nap mint nap begombolni.",
+   "explanation": "A mai cipzár fogacskás szerkezetét 1913-ban Gideon Sundback svéd származású amerikai mérnök tökéletesítette. A cipzár két sor apró fogacskából áll. A húzóka belsejében egy ék alakú rész van, amely húzáskor egymásba illeszti vagy szétválasztja a két sor fogait. Egy fogacska önmagában gyenge, de sok együtt erősen tart.",
+   "example": "Nézd meg közelről! Minden fogacskán van egy kis dudor és egy kis mélyedés. Záráskor az egyik sor dudora a másik sor mélyedésébe illeszkedik. A húzóka úgy vezeti őket, mint egy terelő, hogy mindig pontosan a helyükre kerüljenek.",
+   "didYouKnow": "A cipzár először a csizmákon és a dohányzacskókon terjedt el, csak később került a ruhákra. Neve onnan ered, hogy angolul a zip a gyors, suhanó mozgás hangja.",
+   "takeaways": [
+    "A mai cipzárt Gideon Sundback tökéletesítette 1913-ban.",
+    "Két sor fogacska illeszkedik egymásba.",
+    "A húzóka vezeti össze a fogakat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r26_q1",
+     "question": "Mi illeszti össze a cipzár két sor fogacskáját?",
+     "options": [
+      "a mágnes",
+      "a ragasztó",
+      "a húzóka",
+      "a varrógép"
+     ],
+     "answer": 2,
+     "explanation": "A húzóka belsejében lévő ék alakú rész vezeti egymásba a fogakat."
+    },
+    {
+     "id": "inv_r26_q2",
+     "question": "Miért tart erősen a cipzár, ha egy fogacska gyenge?",
+     "options": [
+      "mert be van ragasztva",
+      "mert vasból készült minden része",
+      "mert sok fogacska együtt tart",
+      "mert be van gombolva is"
+     ],
+     "answer": 2,
+     "explanation": "Egy fogacska gyenge, de a sok összekapcsolódó fogacska együtt erősen tart."
+    }
+   ]
+  },
+  {
+   "id": "inv_r27",
+   "pack": 6,
+   "title": "A konzerv",
+   "summary": "A konzervet Napóleon pályázata hívta életre: olyan módszer kellett, amellyel az étel hónapokig eláll.",
+   "everyday": "A kamrában álló befőttesüvegek, a konzervdobozban lévő bab vagy a dobozos kukorica hónapokig, akár évekig is eláll. Ez a tartósítás eredménye.",
+   "explanation": "A katonák élelmezése mindig nehéz volt, mert az étel hamar megromlott. Napóleon francia császár jutalmat ígért annak, aki megoldja ezt a problémát. Nicolas Appert francia szakács 1810-ben nyerte el a díjat: az ételt üvegekbe zárta, majd forró vízben főzte. A hő elpusztította a baktériumokat, a lezárt üvegbe pedig nem jutott be újabb. Hamarosan fémdobozokba is kezdték csomagolni az ételt.",
+   "example": "Hogyan készül otthon a befőtt? A gyümölcsöt üvegbe teszik, ráöntik a cukros levet, lezárják, és forró vízben hőkezelik. A lezárt, kihűlt üvegben a gyümölcs hónapokig friss marad. A nagyszüleid is így tartósították a nyári gyümölcsöt télire.",
+   "didYouKnow": "Furcsa, de igaz: a konzervdobozt évtizedekkel korábban feltalálták, mint a konzervnyitót. Eleinte késsel, vésővel, sőt kalapáccsal kellett kinyitni a dobozokat.",
+   "takeaways": [
+    "Nicolas Appert 1810-ben találta fel a tartósítást hőkezeléssel.",
+    "A hő elpusztítja a baktériumokat, a lezárás megvédi az ételt.",
+    "A konzervnyitó csak évtizedekkel később született meg."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r27_q1",
+     "question": "Ki nyerte el Napóleon jutalmát az étel tartósításáért?",
+     "options": [
+      "Thomas Edison",
+      "Nicolas Appert",
+      "Isaac Newton",
+      "Jedlik Ányos"
+     ],
+     "answer": 1,
+     "explanation": "Nicolas Appert francia szakács 1810-ben nyerte el a díjat a hőkezeléses tartósítással."
+    },
+    {
+     "id": "inv_r27_q2",
+     "question": "Miért nem romlik meg a lezárt, hőkezelt befőtt?",
+     "options": [
+      "mert a cukor megfagyasztja",
+      "mert az üveg hideg",
+      "mert a gyümölcs mindig friss marad magától",
+      "mert a hő elpusztította a baktériumokat, és újak nem juthatnak be"
+     ],
+     "answer": 3,
+     "explanation": "A hőkezelés elpusztítja a baktériumokat, a lezárt üvegbe pedig nem jut be újabb."
+    }
+   ]
+  },
+  {
+   "id": "inv_r28",
+   "pack": 6,
+   "title": "Bionika: a cápabőr",
+   "summary": "A cápa bőrét apró, fogszerű pikkelyek borítják, amelyek csökkentik a víz ellenállását; ezt a mérnökök is utánozzák.",
+   "everyday": "A cápák villámgyorsan úsznak. Ha végighúznád a kezed egy cápa bőrén, az egyik irányban simának, a másikban érdesnek éreznéd, mint a smirglipapírt.",
+   "explanation": "A cápa bőrét apró, bordázott pikkelyek, úgynevezett bőrfogak borítják. Ezek a víz örvényeit csökkentik, így a cápa könnyebben siklik a vízben. A pikkelyek a hínárt, kagylót és algát is nehezen engedik megtapadni. A mérnökök ezt utánozva készítettek gyorsabb úszódresszeket, hajófestékeket és olyan felületeket, amelyeken kevésbé tapadnak meg a baktériumok.",
+   "example": "Miért jó, ha egy hajó alján nem tapad meg a kagyló? Mert a rátapadt kagylók és algák lassítják a hajót, és több üzemanyagot fogyaszt. A cápabőrt utánzó felület tisztább marad, így a hajó takarékosabban halad.",
+   "didYouKnow": "A cápabőrt utánzó úszódresszek olyan hatékonyak lettek, hogy egy időre megváltoztatták a versenyszabályokat, és a legmodernebb teljes testes dresszeket 2010-től betiltották a versenyeken.",
+   "takeaways": [
+    "A cápa bőrét apró bőrfogak borítják.",
+    "Ezek csökkentik a víz ellenállását.",
+    "Mintájára úszódressz és hajófesték készül."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r28_q1",
+     "question": "Mi borítja a cápa bőrét?",
+     "options": [
+      "apró, fogszerű pikkelyek",
+      "puha szőr",
+      "tollak",
+      "sima, csúszós nyálka"
+     ],
+     "answer": 0,
+     "explanation": "A cápa bőrét apró, bordázott bőrfogak borítják."
+    },
+    {
+     "id": "inv_r28_q2",
+     "question": "Mit készítettek a cápabőr mintájára?",
+     "options": [
+      "villanykörtét",
+      "golyóstollat",
+      "gyorsabb úszódresszt",
+      "gyufát"
+     ],
+     "answer": 2,
+     "explanation": "A cápabőrt utánozva gyorsabb úszódresszeket és hajófestékeket fejlesztettek."
+    }
+   ]
+  },
+  {
+   "id": "inv_r29",
+   "pack": 6,
+   "title": "Bionika: a jégmadár és a gyorsvonat",
+   "summary": "A japán szupergyorsvonat orrát a jégmadár csőréről mintázták, így csendesebb és takarékosabb lett.",
+   "everyday": "A jégmadár villámgyorsan, szinte csobbanás nélkül csap le a vízbe, hogy halat fogjon. Egy japán mérnök ezt figyelte meg, és egy vonat problémáját oldotta meg vele.",
+   "explanation": "A japán gyorsvonat, a sinkanszen, amikor nagy sebességgel alagútba ért, a levegőt maga előtt összepréselte, és amikor kiért, nagy dörrenést okozott. Nakacu Eidzsi mérnök, aki madármegfigyelő is volt, rájött, hogy a jégmadár hosszú, hegyes csőre miatt csobbanás nélkül hatol a vízbe. A vonat orrát a csőr alakjára formálták. Az új vonat csendesebb, gyorsabb lett, és kevesebb áramot fogyasztott.",
+   "example": "Próbáld ki! Ejts egy lapos kanalat és egy hegyes ceruzát egy pohár vízbe. A lapos tárgy nagyot csobban és fröcsköl, a hegyes szinte nesztelenül merül el. A vonat is így hatol könnyebben a levegőbe.",
+   "didYouKnow": "A vonat áramszedőjét pedig a bagoly tollairól mintázták: a bagoly nesztelenül repül, mert tollai tompítják a levegő zúgását. Így a vonat még csendesebb lett.",
+   "takeaways": [
+    "A gyorsvonat orra a jégmadár csőrét utánozza.",
+    "Így megszűnt az alagútból kiérve a dörrenés.",
+    "A hegyes forma könnyebben hatol a levegőbe és a vízbe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r29_q1",
+     "question": "Melyik madár csőréről mintázták a japán gyorsvonat orrát?",
+     "options": [
+      "a jégmadáréról",
+      "a gólyáéról",
+      "a pelikánéról",
+      "a papagájéról"
+     ],
+     "answer": 0,
+     "explanation": "A sinkanszen orrát a jégmadár hosszú, hegyes csőrének mintájára formálták."
+    },
+    {
+     "id": "inv_r29_q2",
+     "question": "Miért jobb a hegyes orrú vonat?",
+     "options": [
+      "mert könnyebben hatol a levegőbe, ezért csendesebb és takarékosabb",
+      "mert szebb a színe",
+      "mert több ülés fér bele",
+      "mert lassabban megy"
+     ],
+     "answer": 0,
+     "explanation": "A hegyes orr kisebb ellenállással hatol a levegőbe, így megszűnt a dörrenés, és kevesebb áram kell."
+    }
+   ]
+  },
+  {
+   "id": "inv_r30",
+   "pack": 6,
+   "title": "Bionika: a termeszvár és a hűtés",
+   "summary": "A termeszek hatalmas várai légcsatornákkal hűtik magukat; ezt egy afrikai épület tervezői is utánozták.",
+   "everyday": "Afrikában a tűző napon is akár több méter magas termeszvárak állnak, belsejükben mégis egyenletes, kellemes a hőmérséklet. A termeszek nem használnak légkondicionálót, mégis hűvös van náluk.",
+   "explanation": "A termeszvárakban kürtőszerű járatok, csatornák futnak. A meleg levegő felfelé száll, és a kürtőkön távozik, alulról pedig hűvösebb levegő áramlik be. Így a vár belsejében folyamatosan cserélődik és hűl a levegő. Zimbabwe fővárosában, Hararéban egy építész ennek mintájára tervezett meg egy irodaházat, amelyben a szellőzőkürtők hűtik az épületet, így sokkal kevesebb energiát fogyaszt, mint egy légkondicionált ház.",
+   "example": "Miért száll fel a meleg levegő? Mert könnyebb a hidegnél. Ezért van a szoba plafonja közelében melegebb, mint a padlónál. A kürtők ezt használják ki: a meleg felszáll és kiszökik, helyére hűvös levegő érkezik.",
+   "didYouKnow": "A termeszek a várukban gombákat is termesztenek, amelyekkel táplálkoznak. A hűvös, egyenletes hőmérséklet a gombakertjük miatt is fontos.",
+   "takeaways": [
+    "A termeszvár kürtői szellőztetik és hűtik a várat.",
+    "A meleg levegő felszáll, a hűvös alulról érkezik.",
+    "Mintájára energiatakarékos épületet terveztek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r30_q1",
+     "question": "Hogyan hűtik a termeszek a várukat?",
+     "options": [
+      "ventilátorokkal",
+      "jégkockákkal",
+      "kürtőszerű járatokkal, amelyeken a meleg levegő távozik",
+      "vízzel locsolják a falakat"
+     ],
+     "answer": 2,
+     "explanation": "A meleg levegő a kürtőkön felfelé távozik, alulról pedig hűvös levegő áramlik be."
+    },
+    {
+     "id": "inv_r30_q2",
+     "question": "Mi történik a meleg levegővel egy szobában?",
+     "options": [
+      "felszáll a plafon felé",
+      "leszáll a padlóra",
+      "megáll a szoba közepén",
+      "kifolyik az ajtó alatt"
+     ],
+     "answer": 0,
+     "explanation": "A meleg levegő könnyebb a hidegnél, ezért felszáll."
+    }
+   ]
+  },
+  {
+   "id": "inv_r31",
+   "pack": 7,
+   "title": "Bionika: a pókselyem",
+   "summary": "A pókselyem tömegéhez képest erősebb az acélnál, ráadásul rugalmas is; a kutatók igyekeznek mesterségesen előállítani.",
+   "everyday": "Egy reggeli harmatos pókhálón csillognak a vízcseppek. A vékony szálak elbírják a cseppek súlyát, a fennakadt legyet, sőt a szél is csak hintáztatja őket.",
+   "explanation": "A pók a potrohán lévő mirigyekből folyékony selymet bocsát ki, amely a levegőn szilárd szállá válik. A pókselyem tömegéhez viszonyítva erősebb az acélnál, és nagyon rugalmas: sokáig nyúlik, mielőtt elszakadna. A tudósok szeretnének mesterséges pókselymet készíteni, amelyből könnyű, erős kötél, sebvarró fonal vagy védőruha lehetne.",
+   "example": "Miért nem szakad el a pókháló, amikor egy legy belerepül? Mert a szálak nyúlnak, és elnyelik az ütközés erejét, mint egy rugalmas háló. Ha merevek lennének, a legy egyszerűen átszakítaná őket.",
+   "didYouKnow": "A pókok többféle selymet is készítenek: egy ragacsosat a zsákmány fogásához, egy erőset a háló vázához, és egy puhát a petéik becsomagolásához.",
+   "takeaways": [
+    "A pókselyem tömegéhez képest erősebb az acélnál.",
+    "Rugalmas, elnyeli az ütközés erejét.",
+    "Mesterséges változatából kötél, varrófonal készülhet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r31_q1",
+     "question": "Mi a pókselyem különleges tulajdonsága?",
+     "options": [
+      "tömegéhez képest erősebb az acélnál, és rugalmas",
+      "olyan nehéz, mint a kő",
+      "világít a sötétben",
+      "vízben feloldódik"
+     ],
+     "answer": 0,
+     "explanation": "A pókselyem könnyű, rendkívül erős és rugalmas."
+    },
+    {
+     "id": "inv_r31_q2",
+     "question": "Miért nem szakad el a pókháló, amikor egy legy belerepül?",
+     "options": [
+      "mert a légy nagyon lassan repül",
+      "mert a szálak nyúlnak, és elnyelik az ütközést",
+      "mert a pók elkapja a legyet a levegőben",
+      "mert a háló fémből van"
+     ],
+     "answer": 1,
+     "explanation": "A rugalmas szálak megnyúlnak, és elnyelik az ütközés erejét."
+    }
+   ]
+  },
+  {
+   "id": "inv_r32",
+   "pack": 7,
+   "title": "Bionika: a denevér és az ultrahang",
+   "summary": "A denevér hangokkal tájékozódik a sötétben; ezt az elvet használják a tengeralattjárók és az autók parkolószenzorai is.",
+   "everyday": "Este a denevérek cikázva vadásznak a lámpák körül, és mégsem ütköznek neki semminek. Teljes sötétben is pontosan tudják, hol van egy szúnyog.",
+   "explanation": "A denevér nagyon magas hangokat bocsát ki, amelyeket mi nem hallunk, ez az ultrahang. A hangok visszaverődnek a tárgyakról, és a denevér a visszhangból megállapítja, mi van előtte, és milyen messze. Ezt visszhangos tájékozódásnak nevezzük. A hajók és tengeralattjárók szonárja, az autók tolatóradarja és az orvosi ultrahangos vizsgálat is ezen az elven működik.",
+   "example": "Hogyan működik az autó tolatóradarja? A lökhárítóba épített érzékelők ultrahangot bocsátanak ki, és mérik, mennyi idő alatt jön vissza a visszhang. Minél közelebb van az akadály, annál gyorsabban jön vissza, és annál sűrűbben sípol a készülék.",
+   "didYouKnow": "A delfinek is visszhanggal tájékozódnak a vízben, sőt a zavaros vízben is meg tudják különböztetni a különböző tárgyakat a visszaverődő hangjuk alapján.",
+   "takeaways": [
+    "A denevér ultrahanggal és visszhanggal tájékozódik.",
+    "Az ultrahangot az ember nem hallja.",
+    "Ezt használja a szonár és a tolatóradar."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r32_q1",
+     "question": "Hogyan tájékozódik a denevér a sötétben?",
+     "options": [
+      "világító szemével",
+      "magas hangokat ad ki, és figyeli a visszhangot",
+      "szaglással",
+      "tapogatózva a szárnyával"
+     ],
+     "answer": 1,
+     "explanation": "A denevér ultrahangot bocsát ki, és a visszhangból tudja, mi van előtte."
+    },
+    {
+     "id": "inv_r32_q2",
+     "question": "Melyik eszköz működik a denevérhez hasonló elven?",
+     "options": [
+      "a villanykörte",
+      "a golyóstoll",
+      "az autó tolatóradarja",
+      "a fogkefe"
+     ],
+     "answer": 2,
+     "explanation": "A tolatóradar is ultrahangot bocsát ki, és a visszhangból méri az akadály távolságát."
+    }
+   ]
+  },
+  {
+   "id": "inv_r33",
+   "pack": 7,
+   "title": "Bionika: a juharfa termése és a helikopter",
+   "summary": "A juharfa szárnyas termése pörögve, lassan ereszkedik le, és ez a forma a helikopterek és drónok tervezőit is inspirálta.",
+   "everyday": "Ősszel a juharfa alatt állva pörgő kis szárnyak hullanak az ágakról. Ha feldobsz egyet, úgy forog lefelé, mint egy apró helikopter.",
+   "explanation": "A juhar termése egy maggal a végén ellátott szárnyacska. Leeséskor pörögni kezd, és a forgás lelassítja a zuhanását. Így a szél messzebbre viheti a fától, ahol a mag jobb helyen csírázhat ki. A helikopter forgó rotorlapátjai hasonló elven tartják a levegőben a gépet. A mérnökök a juhartermés mintájára egyetlen lapátos, pörgő kis drónokat is terveztek.",
+   "example": "Készíts papírhelikoptert! Vágj egy hosszú papírcsíkot, az egyik végét hasítsd be félig, és hajtsd ki a két felét két ellentétes irányba. Az aljára tűzz egy gemkapcsot. Ha magasról elengeded, pörögve ereszkedik le, akárcsak a juhar termése.",
+   "didYouKnow": "A juhar sok fajtájának levelét Kanadában nagyon szeretik: a juharlevél Kanada zászlóján is szerepel.",
+   "takeaways": [
+    "A juhar termése pörögve ereszkedik.",
+    "A forgás lassítja a zuhanást, így a szél messzebbre viszi.",
+    "Mintájára pörgő drónokat terveztek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r33_q1",
+     "question": "Miért pörög a juharfa termése esés közben?",
+     "options": [
+      "mert a fa megpörgeti",
+      "hogy lassabban essen, és a szél messzebbre vigye",
+      "mert a mag nagyon nehéz",
+      "mert mágnes húzza"
+     ],
+     "answer": 1,
+     "explanation": "A pörgés lassítja a zuhanást, így a szél messzebbre viszi a magot."
+    },
+    {
+     "id": "inv_r33_q2",
+     "question": "Melyik repülő szerkezet működik a juhartermés pörgéséhez hasonló elven?",
+     "options": [
+      "a léggömb",
+      "a papírsárkány",
+      "a helikopter",
+      "a vitorlázó repülő"
+     ],
+     "answer": 2,
+     "explanation": "A helikopter forgó rotorlapátjai hasonló elven tartják a levegőben."
+    }
+   ]
+  },
+  {
+   "id": "inv_r34",
+   "pack": 7,
+   "title": "Bionika: a toboz és az okos anyagok",
+   "summary": "A fenyőtoboz száraz időben kinyílik, nedvesben bezárul; ez a viselkedés okos, időjáráshoz alkalmazkodó anyagok ötletét adta.",
+   "everyday": "Hozz be egy tobozt az erdőből! Ha a meleg szobában megszárad, pikkelyei szétnyílnak. Ha vízbe teszed, néhány óra alatt összezárul.",
+   "explanation": "A toboz pikkelyei két rétegből állnak, amelyek másképp reagálnak a nedvességre: az egyik jobban megduzzad, mint a másik. Ezért nedves időben a pikkelyek összehajlanak és bezárulnak, száraz időben szétnyílnak, és kiengedik a magokat. Így a magok száraz, szeles időben szóródnak szét, amikor messzebbre juthatnak. A kutatók ennek mintájára olyan anyagokat fejlesztenek, amelyek maguktól változnak a nedvesség hatására.",
+   "example": "Hogyan használhatnánk ezt az ötletet? Egy olyan sportruha, amelynek apró szellőzői izzadáskor maguktól kinyílnak, száraz állapotban pedig bezárulnak. Vagy egy épület árnyékolója, amely magától kinyílik vagy bezárul az időjárástól függően.",
+   "didYouKnow": "A régi falusi emberek tobozt tettek az ablakba, és abból jósolták az időt: ha a toboz bezárult, közeledett az eső.",
+   "takeaways": [
+    "A toboz szárazon kinyílik, nedvesen bezárul.",
+    "A két réteg különbözőképpen duzzad meg.",
+    "Mintájára okos anyagokat fejlesztenek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r34_q1",
+     "question": "Mit csinál a toboz nedves időben?",
+     "options": [
+      "kinyílik",
+      "bezárul",
+      "színt vált",
+      "elolvad"
+     ],
+     "answer": 1,
+     "explanation": "Nedvességben a toboz pikkelyei összehajlanak, és a toboz bezárul."
+    },
+    {
+     "id": "inv_r34_q2",
+     "question": "Miért jó a fenyőnek, hogy a toboz száraz időben nyílik ki?",
+     "options": [
+      "mert ilyenkor a madarak alszanak",
+      "mert esőben a magok jobban repülnek",
+      "mert így a toboz könnyebb lesz",
+      "mert ilyenkor a szél messzebbre viszi a magokat"
+     ],
+     "answer": 3,
+     "explanation": "Száraz, szeles időben a magok messzebbre szóródnak szét."
+    }
+   ]
+  },
+  {
+   "id": "inv_r35",
+   "pack": 7,
+   "title": "Kandó Kálmán és a villamos mozdony",
+   "summary": "Kandó Kálmán magyar mérnök a villamos vasút úttörője volt; mozdonyai nagy teljesítményű, gyors vonatokat húztak.",
+   "everyday": "A villamosvonatok csendesen, füst nélkül suhannak a felsővezeték alatt. Hogy a vonatok elektromos árammal is hosszú távolságokra tudjanak közlekedni, abban egy magyar mérnök munkája is benne van.",
+   "explanation": "Kandó Kálmán a 20. század elején Olaszországban megépítette az egyik első villamosított fővasúti vonalat, amelyen háromfázisú árammal közlekedtek a vonatok. Később kifejlesztette a fázisváltós mozdonyt, amely közvetlenül a közönséges hálózati áramot tudta használni. Ezzel a villamosítás olcsóbbá és egyszerűbbé vált. Az ő mozdonyai közlekedtek többek között a Budapest–Hegyeshalom vonalon.",
+   "example": "Miért jobb a villamos mozdony a gőzmozdonynál? Nem kell szenet hordani és fűteni, nem füstöl, gyorsabban gyorsul, és kevésbé szennyezi a levegőt ott, ahol jár. Az áramot erőművek termelik, amelyek ma egyre inkább megújuló forrásokat is használnak.",
+   "didYouKnow": "Kandó Kálmán mozdonyai évtizedekig szolgáltak a magyar vasúton. Egy ilyen mozdony ma is megtekinthető a budapesti Vasúttörténeti Parkban.",
+   "takeaways": [
+    "Kandó Kálmán a villamos vasút úttörője.",
+    "Kifejlesztette a fázisváltós mozdonyt.",
+    "A villamos mozdony nem füstöl, gyorsan gyorsul."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r35_q1",
+     "question": "Mit fejlesztett ki Kandó Kálmán?",
+     "options": [
+      "villamos mozdonyt",
+      "golyóstollat",
+      "rádiót",
+      "fényképezőgépet"
+     ],
+     "answer": 0,
+     "explanation": "Kandó Kálmán a villamos vasút úttörője volt, ő fejlesztette ki a fázisváltós mozdonyt."
+    },
+    {
+     "id": "inv_r35_q2",
+     "question": "Miért környezetbarátabb a villamos mozdony a gőzmozdonynál?",
+     "options": [
+      "mert lassabban megy",
+      "mert szénnel fűtik",
+      "mert ott, ahol jár, nem füstöl",
+      "mert nincs kereke"
+     ],
+     "answer": 2,
+     "explanation": "A villamos mozdony nem éget szenet, ezért nem füstöl a pálya mentén."
+    }
+   ]
+  },
+  {
+   "id": "inv_r36",
+   "pack": 8,
+   "title": "Asboth Oszkár helikoptere",
+   "summary": "Asboth Oszkár magyar feltaláló az 1920-as években az elsők között épített olyan helikoptert, amely stabilan, irányíthatóan repült.",
+   "everyday": "A mentőhelikopter néhány perc alatt a baleset helyszínére ér, függőlegesen száll fel és le, akár egy kis réten is. Ezt a különleges repülőgépet sokáig nagyon nehéz volt megépíteni.",
+   "explanation": "A helikopter forgó rotorlapátjai függőlegesen felemelik a gépet, így nincs szükség kifutópályára. Ahhoz, hogy a gép ne forogjon maga is körbe, és stabilan lebegjen, sok problémát kellett megoldani. Asboth Oszkár magyar mérnök 1928-ban sikeres repüléseket mutatott be helikopterével Magyarországon. Gépe az elsők között volt a világon, amely stabilan és irányíthatóan repült.",
+   "example": "Miért van a legtöbb helikopter farkán egy kis légcsavar? Mert a nagy rotor forgatása a gép testét az ellenkező irányba fordítaná. A kis farokrotor ezt ellensúlyozza, így a helikopter egyenesen tud maradni.",
+   "didYouKnow": "Asboth Oszkár már a helikopter előtt is repülőgépek légcsavarjain dolgozott, és a fiatal korában kezdett repülőkísérleteit egész életében folytatta.",
+   "takeaways": [
+    "A helikopter függőlegesen száll fel és le.",
+    "Asboth Oszkár 1928-ban sikeresen repült helikopterével.",
+    "A farokrotor egyensúlyban tartja a gépet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r36_q1",
+     "question": "Mi a helikopter nagy előnye a repülőgéppel szemben?",
+     "options": [
+      "sokkal gyorsabb",
+      "több utas fér bele",
+      "függőlegesen száll fel és le, nem kell kifutópálya",
+      "nincs szüksége pilótára"
+     ],
+     "answer": 2,
+     "explanation": "A helikopter forgó rotorja függőlegesen emeli fel, ezért kis helyen is le tud szállni."
+    },
+    {
+     "id": "inv_r36_q2",
+     "question": "Mire való a helikopter farkán lévő kis légcsavar?",
+     "options": [
+      "díszítésre",
+      "a pilóta hűtésére",
+      "a csomagok rögzítésére",
+      "megakadályozza, hogy a gép teste körbeforogjon"
+     ],
+     "answer": 3,
+     "explanation": "A farokrotor ellensúlyozza a nagy rotor forgatóhatását, így a helikopter egyenesen marad."
+    }
+   ]
+  },
+  {
+   "id": "inv_r37",
+   "pack": 8,
+   "title": "Galamb József és a T-modell",
+   "summary": "A legendás Ford T-modell autó egyik fő tervezője a makói születésű Galamb József volt.",
+   "everyday": "Régen az autó csak a nagyon gazdagok kiváltsága volt. Aztán megjelent egy egyszerű, megbízható és viszonylag olcsó autó, amelyet milliók vásárolhattak meg. Ez a Ford T-modell.",
+   "explanation": "Galamb József Makón született, és mérnökként Amerikába ment dolgozni. Henry Ford gyárában a T-modell egyik fő tervezője lett. Az 1908-ban bemutatott autó egyszerű szerkezetű, erős és könnyen javítható volt. A Ford gyárban futószalagon gyártották, így gyorsan és olcsón készült. Az autó a világ egyik legsikeresebb autójává vált: több mint tizenötmillió darab készült belőle.",
+   "example": "Mi a futószalag lényege? Az autó egy mozgó szalagon halad munkásról munkásra, és mindenki csak egy-egy részt szerel fel rá. Így sokkal gyorsabban készül el, mintha egyetlen ember építené meg az egészet.",
+   "didYouKnow": "A T-modellről azt mondták, hogy bármilyen színben megkapható, feltéve, hogy fekete. A fekete festék ugyanis gyorsabban száradt, így gyorsította a gyártást.",
+   "takeaways": [
+    "Galamb József a Ford T-modell egyik fő tervezője.",
+    "A T-modell 1908-ban jelent meg.",
+    "Futószalagon gyártották, ezért olcsó lett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r37_q1",
+     "question": "Melyik híres autó egyik fő tervezője volt Galamb József?",
+     "options": [
+      "az első Benz autó",
+      "a Ford T-modell",
+      "egy versenyautó",
+      "egy elektromos autó"
+     ],
+     "answer": 1,
+     "explanation": "Galamb József a Ford T-modell egyik fő tervezője volt."
+    },
+    {
+     "id": "inv_r37_q2",
+     "question": "Miért lett olcsó a T-modell?",
+     "options": [
+      "mert futószalagon gyorsan gyártották",
+      "mert papírból készült",
+      "mert nem volt motorja",
+      "mert csak egy darab készült"
+     ],
+     "answer": 0,
+     "explanation": "A futószalagos gyártás gyorssá és olcsóvá tette az autó elkészítését."
+    }
+   ]
+  },
+  {
+   "id": "inv_r38",
+   "pack": 8,
+   "title": "A transzformátor",
+   "summary": "A transzformátort három magyar mérnök, Bláthy Ottó, Déri Miksa és Zipernowsky Károly fejlesztette ki, és ezzel lehetővé vált a villany nagy távolságra szállítása.",
+   "everyday": "Az erőmű sokszor több száz kilométerre van tőled, az áram mégis eljut a lakásod konnektorába. Útközben többször átalakítják, és ebben egy magyar találmány segít.",
+   "explanation": "Az áramot nagy feszültségen gazdaságosabb nagy távolságra szállítani, mert így kevesebb vész el belőle útközben. A lakásban viszont ennél jóval kisebb, biztonságos feszültség kell. A feszültséget a transzformátor alakítja át. A Ganz gyárban dolgozó Bláthy Ottó, Déri Miksa és Zipernowsky Károly 1885-ben olyan transzformátort fejlesztett ki, amellyel a váltakozó áramú hálózatok kiépíthetővé váltak. Ez ma is a villamosenergia-hálózat alapja.",
+   "example": "Hol látsz transzformátort? A települések szélén álló transzformátorházakban és a villanyoszlopokon lévő nagyobb dobozokban. Ezek a nagyfeszültségű áramot alakítják át a házakba vezethető feszültségre. Soha ne menj a közelükbe, és ne mássz fel rájuk!",
+   "didYouKnow": "A telefontöltőd is egy kis transzformátort tartalmaz: a konnektor feszültségét alakítja át a telefonnak szükséges, sokkal kisebb feszültséggé.",
+   "takeaways": [
+    "A transzformátor átalakítja a feszültséget.",
+    "Bláthy, Déri és Zipernowsky fejlesztette ki 1885-ben.",
+    "Transzformátorházhoz soha ne menj közel!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r38_q1",
+     "question": "Mit csinál a transzformátor?",
+     "options": [
+      "áramot termel a napfényből",
+      "elraktározza a vizet",
+      "fényt kapcsol fel",
+      "átalakítja az áram feszültségét"
+     ],
+     "answer": 3,
+     "explanation": "A transzformátor a feszültséget alakítja át, például nagyfeszültségből kisebb feszültséget készít."
+    },
+    {
+     "id": "inv_r38_q2",
+     "question": "Melyik három magyar mérnök fejlesztette ki a transzformátort?",
+     "options": [
+      "Bláthy Ottó, Déri Miksa, Zipernowsky Károly",
+      "Bánki Donát, Csonka János, Kandó Kálmán",
+      "Neumann János, Kemény János, Gábor Dénes",
+      "Bíró László, Rubik Ernő, Irinyi János"
+     ],
+     "answer": 0,
+     "explanation": "A transzformátort a Ganz gyár mérnökei, Bláthy, Déri és Zipernowsky fejlesztették ki 1885-ben."
+    }
+   ]
+  },
+  {
+   "id": "inv_r39",
+   "pack": 8,
+   "title": "Goldmark Péter és a hanglemez",
+   "summary": "Goldmark Péter magyar születésű mérnök feltalálta a mikrobarázdás hanglemezt, amelyre egy egész albumnyi zene ráfért.",
+   "everyday": "Ma egy telefonon több ezer dalt hallgathatsz. Régen a zene lemezeken volt, és egy lemez egyik oldalára eleinte csak néhány perc zene fért rá.",
+   "explanation": "A hanglemezen egy hosszú, csigavonalban futó barázda van, amelynek apró hullámai rögzítik a hangot. Lejátszáskor egy tű végigfut a barázdában, és a hullámzást hanggá alakítják. Goldmark Péter 1948-ban olyan lemezt fejlesztett ki, amelyen a barázdák sokkal keskenyebbek és sűrűbbek voltak, és a lemez lassabban forgott. Így egy oldalra több mint húsz perc zene fért, egy egész szimfónia is.",
+   "example": "Miért fért több zene a mikrobarázdás lemezre? Mert keskenyebb barázdák több sorban férnek el ugyanakkora lemezen, mint ahogy vékonyabb vonalakból is többet tudsz egymás mellé rajzolni egy lapra. A lassabb forgás miatt ráadásul ugyanaz a barázdahossz tovább szól.",
+   "didYouKnow": "Goldmark Péter a színes televízió egyik korai rendszerén is dolgozott, és az űrkutatásban is használt eszközöket fejlesztett.",
+   "takeaways": [
+    "A hanglemez barázdájában hullámok rögzítik a hangot.",
+    "Goldmark Péter 1948-ban alkotta meg a mikrobarázdás lemezt.",
+    "Egy oldalra több mint húsz perc zene fért."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r39_q1",
+     "question": "Mit talált fel Goldmark Péter?",
+     "options": [
+      "a telefont",
+      "a mikrobarázdás hanglemezt",
+      "a villanykörtét",
+      "a rádiót"
+     ],
+     "answer": 1,
+     "explanation": "Goldmark Péter 1948-ban alkotta meg a mikrobarázdás hanglemezt."
+    },
+    {
+     "id": "inv_r39_q2",
+     "question": "Miért fért több zene a mikrobarázdás lemezre?",
+     "options": [
+      "mert nagyobb volt, mint egy asztal",
+      "mert gyorsabban forgott",
+      "mert keskenyebb, sűrűbb barázdákat tettek rá",
+      "mert két tűvel játszották le"
+     ],
+     "answer": 2,
+     "explanation": "A keskenyebb barázdákból több fért el, és a lassabb forgás miatt tovább szólt."
+    }
+   ]
+  },
+  {
+   "id": "inv_r40",
+   "pack": 8,
+   "title": "Karikó Katalin és az mRNS",
+   "summary": "Karikó Katalin magyar kutató évtizedeken át dolgozott az mRNS nevű molekulán; munkája tette lehetővé az új típusú védőoltásokat, amiért Nobel-díjat kapott.",
+   "everyday": "Előfordult már, hogy egy nehéz feladatot sokáig nem sikerült megoldanod, de nem adtad fel? Karikó Katalin évtizedekig kitartott egy ötlet mellett, amelyben sokan nem hittek, és végül az egész világnak segített.",
+   "explanation": "Karikó Katalin Szolnokon született, Kisújszálláson nőtt fel, és Szegeden tanult. Az mRNS egy olyan molekula, amely utasítást ad a sejteknek, hogy milyen fehérjét készítsenek. Karikó Katalin és kollégája, Drew Weissman rájöttek, hogyan lehet az mRNS-t úgy átalakítani, hogy a szervezet ne támadja meg, hanem felhasználja. Ez tette lehetővé az mRNS-alapú védőoltásokat. 2023-ban orvosi Nobel-díjat kaptak.",
+   "example": "Hogyan működik egy mRNS-oltás? Az oltás egy receptet visz a sejteknek: hogyan készítsék el a kórokozó egy ártalmatlan darabját. A szervezet megismeri ezt a darabot, és megtanul védekezni ellene. Maga a recept néhány nap alatt lebomlik.",
+   "didYouKnow": "Karikó Katalin sokszor elmondta, hogy a kudarcok nem tántorították el: ha egy kísérlet nem sikerült, abból is tanult, és folytatta a munkát.",
+   "takeaways": [
+    "Karikó Katalin az mRNS kutatója, 2023-ban Nobel-díjat kapott.",
+    "Az mRNS utasítást ad a sejteknek.",
+    "A kitartás nagy felfedezésekhez vezethet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "inv_r40_q1",
+     "question": "Melyik évben kapott Karikó Katalin Nobel-díjat?",
+     "options": [
+      "1937-ben",
+      "1971-ben",
+      "2000-ben",
+      "2023-ban"
+     ],
+     "answer": 3,
+     "explanation": "Karikó Katalin és Drew Weissman 2023-ban kapott orvosi Nobel-díjat."
+    },
+    {
+     "id": "inv_r40_q2",
+     "question": "Mit ad az mRNS a sejteknek?",
+     "options": [
+      "utasítást, hogy milyen fehérjét készítsenek",
+      "oxigént a légzéshez",
+      "cukrot az energiához",
+      "színt a bőrnek"
+     ],
+     "answer": 0,
+     "explanation": "Az mRNS egy molekula, amely receptként utasítja a sejteket egy fehérje elkészítésére."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Gutenberg",
+   "b": "nyomtatás"
+  },
+  {
+   "a": "Bíró László",
+   "b": "golyóstoll"
+  },
+  {
+   "a": "Rubik Ernő",
+   "b": "bűvös kocka"
+  },
+  {
+   "a": "Puskás Tivadar",
+   "b": "telefonközpont"
+  },
+  {
+   "a": "Irinyi János",
+   "b": "gyufa"
+  },
+  {
+   "a": "Szent-Györgyi",
+   "b": "C-vitamin"
+  },
+  {
+   "a": "Fleming",
+   "b": "penicillin"
+  },
+  {
+   "a": "Neumann János",
+   "b": "számítógép"
+  },
+  {
+   "a": "Jedlik Ányos",
+   "b": "szódavíz"
+  },
+  {
+   "a": "Kempelen",
+   "b": "sakkozó gép"
+  },
+  {
+   "a": "Galilei",
+   "b": "távcső"
+  },
+  {
+   "a": "Wright fivérek",
+   "b": "repülőgép"
+  },
+  {
+   "a": "bojtorján",
+   "b": "tépőzár"
+  },
+  {
+   "a": "lótusz",
+   "b": "öntisztító felület"
+  },
+  {
+   "a": "méhsejt",
+   "b": "hatszög"
+  },
+  {
+   "a": "kínaiak",
+   "b": "iránytű"
+  },
+  {
+   "a": "Volta",
+   "b": "elem"
+  },
+  {
+   "a": "Röntgen",
+   "b": "röntgensugár"
+  },
+  {
+   "a": "Gábor Dénes",
+   "b": "hologram"
+  },
+  {
+   "a": "Kemény János",
+   "b": "BASIC"
+  },
+  {
+   "a": "Semmelweis",
+   "b": "kézmosás"
+  },
+  {
+   "a": "Jenner",
+   "b": "védőoltás"
+  },
+  {
+   "a": "Farkas Bertalan",
+   "b": "űrhajós"
+  },
+  {
+   "a": "Karikó Katalin",
+   "b": "mRNS"
+  },
+  {
+   "a": "Galamb József",
+   "b": "Ford T-modell"
+  },
+  {
+   "a": "denevér",
+   "b": "ultrahang"
+  }
+ ],
+ "words": [
+  {
+   "word": "KERÉK",
+   "hint": "Gurulva segít a szállításban",
+   "lang": "hu"
+  },
+  {
+   "word": "IRÁNYTŰ",
+   "hint": "Megmutatja az északi irányt",
+   "lang": "hu"
+  },
+  {
+   "word": "GYUFA",
+   "hint": "Irinyi János tette zajtalanná",
+   "lang": "hu"
+  },
+  {
+   "word": "TÁVCSŐ",
+   "hint": "Galilei az égre fordította",
+   "lang": "hu"
+  },
+  {
+   "word": "DINAMÓ",
+   "hint": "Mozgásból áramot termel",
+   "lang": "hu"
+  },
+  {
+   "word": "GOLYÓSTOLL",
+   "hint": "Bíró László találmánya",
+   "lang": "hu"
+  },
+  {
+   "word": "PENICILLIN",
+   "hint": "Az első antibiotikum",
+   "lang": "hu"
+  },
+  {
+   "word": "TÉPŐZÁR",
+   "hint": "Horgok és hurkok tapadnak össze",
+   "lang": "hu"
+  },
+  {
+   "word": "MÉHSEJT",
+   "hint": "Hatszögletű kis kamra",
+   "lang": "hu"
+  },
+  {
+   "word": "NYOMDA",
+   "hint": "Itt készülnek a könyvek",
+   "lang": "hu"
+  },
+  {
+   "word": "MOTOR",
+   "hint": "Áramból mozgást csinál",
+   "lang": "hu"
+  },
+  {
+   "word": "GEKKÓ",
+   "hint": "Plafonon szaladó gyík",
+   "lang": "hu"
+  },
+  {
+   "word": "SZABADALOM",
+   "hint": "A találmány hivatalos védelme",
+   "lang": "hu"
+  },
+  {
+   "word": "VITAMIN",
+   "hint": "A C is ilyen",
+   "lang": "hu"
+  },
+  {
+   "word": "NAPÓRA",
+   "hint": "Az árnyék mutatja az időt",
+   "lang": "hu"
+  },
+  {
+   "word": "MIKROSZKÓP",
+   "hint": "Apró dolgokat nagyít fel",
+   "lang": "hu"
+  },
+  {
+   "word": "HOLOGRAM",
+   "hint": "Térbelinek látszó kép",
+   "lang": "hu"
+  },
+  {
+   "word": "RÖNTGEN",
+   "hint": "Átvilágító felvétel a csontokról",
+   "lang": "hu"
+  },
+  {
+   "word": "RAKÉTA",
+   "hint": "A kiáramló gáz löki előre",
+   "lang": "hu"
+  },
+  {
+   "word": "NAPELEM",
+   "hint": "Napfényből áramot termel",
+   "lang": "hu"
+  },
+  {
+   "word": "CIPZÁR",
+   "hint": "Fogacskák kapaszkodnak egymásba",
+   "lang": "hu"
+  },
+  {
+   "word": "KONZERV",
+   "hint": "Lezárt, tartós étel",
+   "lang": "hu"
+  }
+ ]
+}

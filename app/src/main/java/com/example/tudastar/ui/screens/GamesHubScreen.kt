@@ -1,0 +1,188 @@
+package com.example.tudastar.ui.screens
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+enum class GameType {
+    EXAM,
+    TIMELINE,
+    DUEL,
+    MEMORY,
+    SCRAMBLE,
+    LIGHTNING,
+    MENTAL_MATH
+}
+
+@Composable
+fun GamesHubScreen(
+    onSelectGame: (GameType) -> Unit
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(16.dp)
+    ) {
+        Text(
+            text = "🎮 Tudástár Játékközpont",
+            style = MaterialTheme.typography.headlineMedium,
+            fontWeight = FontWeight.ExtraBold
+        )
+        Text(
+            text = "Gyakorold a tanultakat szórakoztató játékokkal és gyűjts csillagokat!",
+            style = MaterialTheme.typography.bodyMedium,
+            color = Color.Gray
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            item {
+                GameMenuCard(
+                    icon = "📝",
+                    title = "Dolgozat Próbateszt (4. osztály)",
+                    subtitle = "Valós iskolai felmérõ környezetismeretbõl, matekból és magyar nyelvtanból!",
+                    badge = "Iskolai felkészítõ",
+                    badgeColor = Color(0xFFE83E8C),
+                    onClick = { onSelectGame(GameType.EXAM) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "⏳",
+                    title = "Idővonal Rendezés (ÚJ)",
+                    subtitle = "Történelmi események és nagy találmányok időrendi sorrendbe rakása.",
+                    badge = "Újdonság",
+                    badgeColor = Color(0xFF28A745),
+                    onClick = { onSelectGame(GameType.TIMELINE) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "⚔️",
+                    title = "Kétjátékos Párbaj Kvíz (ÚJ)",
+                    subtitle = "Osztott képernyős gyorsasági kvíz két játékosnak egyetlen tableten vagy telefonon!",
+                    badge = "Családi / 2 Játékos",
+                    badgeColor = Color(0xFF17A2B8),
+                    onClick = { onSelectGame(GameType.DUEL) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🧠",
+                    title = "Fogalom Párosító Memória",
+                    subtitle = "398 fogalompár: állatfajok, történelmi személyek és találmányok.",
+                    badge = "Gondolkodtató",
+                    badgeColor = Color(0xFF6F42C1),
+                    onClick = { onSelectGame(GameType.MEMORY) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🔤",
+                    title = "Magyar Szókirakó",
+                    subtitle = "Betűkből kirakósdi, amely kezeli a kettős betűket (CS, GY, SZ, ZS, DZS).",
+                    badge = "Magyar nyelv",
+                    badgeColor = Color(0xFFFD7E14),
+                    onClick = { onSelectGame(GameType.SCRAMBLE) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "⚡",
+                    title = "Villámkvíz",
+                    subtitle = "Gyors feleletválasztós kvíz az idő ellen a legmagasabb pontszámért.",
+                    badge = "Gyorsasági",
+                    badgeColor = Color(0xFFFFC107),
+                    onClick = { onSelectGame(GameType.LIGHTNING) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🔢",
+                    title = "Fejszámoló Mester",
+                    subtitle = "Szorzótábla, osztás, kerek tízesek és mértékváltás alsó tagozatosoknak.",
+                    badge = "Matematika",
+                    badgeColor = Color(0xFF007BFF),
+                    onClick = { onSelectGame(GameType.MENTAL_MATH) }
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun GameMenuCard(
+    icon: String,
+    title: String,
+    subtitle: String,
+    badge: String,
+    badgeColor: Color,
+    onClick: () -> Unit
+) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable { onClick() },
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f))
+    ) {
+        Row(
+            modifier = Modifier.padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(icon, fontSize = 36.sp)
+            Spacer(modifier = Modifier.width(16.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Spacer(modifier = Modifier.height(6.dp))
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = badgeColor.copy(alpha = 0.15f)
+                ) {
+                    Text(
+                        text = badge,
+                        color = badgeColor,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                    )
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,2106 @@
+{
+ "category": "NATURE_SCIENCE",
+ "availableFrom": "2026-12-20",
+ "cards": [
+  {
+   "id": "kv4_r41",
+   "pack": 9,
+   "title": "A zöldséges- és gyümölcsöskert",
+   "summary": "A zöldséges- és gyümölcsöskertben az ember zöldséget és gyümölcsöt termeszt, és folyamatosan gondozza.",
+   "everyday": "A nagymamánál a kertben sárgarépa, saláta és paradicsom nő, a kert végében pedig almafa, cseresznyefa és szilvafa áll. A család ebből eszik egész évben.",
+   "explanation": "A zöldségeskert (konyhakert) a zöldségnövények kertje: sárgarépa, retek, saláta, paradicsom, paprika. A gyümölcsöskert fákat és bokrokat tartalmaz: alma, körte, cseresznye, szilva, málna. Ez mesterséges életközösség, mert az ember hozta létre, és az ember gondozza. Gondozás nélkül elburjánzanak a gyomok, és a termés elmarad.",
+   "example": "Tavasszal elvetjük a retket és a salátát. Nyáron locsoljuk, kapáljuk és gyomlálunk. Ősszel szedjük a termést. Télen a föld pihen, a gyümölcsfákat pedig metszik.",
+   "didYouKnow": "A magyar konyhakertekben régen is termesztettek paprikát, a magyar konyha egyik jellemző fűszerét.",
+   "takeaways": [
+    "A kert mesterséges életközösség, az ember gondozza.",
+    "A konyhakertben zöldségeket termesztenek.",
+    "A gyümölcsöskertben fák és bokrok teremnek gyümölcsöt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r41_q1",
+     "question": "Melyik növény terem a gyümölcsöskertben?",
+     "options": [
+      "cseresznyefa",
+      "sárgarépa",
+      "saláta",
+      "retek"
+     ],
+     "answer": 0,
+     "explanation": "A cseresznyefa gyümölcsfa, a másik három zöldségnövény."
+    },
+    {
+     "id": "kv4_r41_q2",
+     "question": "Miért mesterséges életközösség a kert?",
+     "options": [
+      "az ember hozta létre és gondozza",
+      "nincsenek benne élőlények",
+      "csak műanyag növények vannak benne",
+      "az erdő része"
+     ],
+     "answer": 0,
+     "explanation": "A kertet az ember hozta létre, és gondozás nélkül megváltozna vagy elvadulna."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r42",
+   "pack": 9,
+   "title": "Mit eszünk a zöldségből?",
+   "summary": "A zöldségeknek a gyökerét, a szárát, a levelét, a termését vagy a virágát is megehetjük.",
+   "everyday": "A sárgarépát a föld alól húzzuk ki, a salátának a levelét esszük, a paradicsomot pedig a bokorról szedjük. Mindegyik zöldség, de mást eszünk belőlük.",
+   "explanation": "Gyökérzöldségek: sárgarépa, retek, petrezselyem. Levélzöldségek: saláta, spenót, káposzta. Terméses zöldségek: paradicsom, paprika, uborka, tök. Virágzöldség: karfiol, brokkoli. A burgonya gumó, a föld alatti szár része. Minél többféle színű zöldséget eszünk, annál több vitaminhoz jutunk.",
+   "example": "A kék káposzta levélzöldség. A sárgarépa gyökérzöldség. A paradicsom terméses zöldség. A karfiol virágzat. Egy zöldségleves többféle részt is tartalmazhat: gyökeret, levelet és termést.",
+   "didYouKnow": "A paradicsom botanikailag gyümölcs, a mindennapi nyelvben mégis zöldségnek hívjuk, mert főzéskor zöldségként használjuk.",
+   "takeaways": [
+    "Zöldségnek a gyökerét, levelét, termését vagy virágát esszük.",
+    "Gyökérzöldség: sárgarépa. Levélzöldség: saláta.",
+    "Minél többféle zöldséget eszünk, annál egészségesebb."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r42_q1",
+     "question": "Melyik zöldségnek a gyökerét esszük?",
+     "options": [
+      "a salátának",
+      "a sárgarépának",
+      "a paradicsomnak",
+      "a karfiolnak"
+     ],
+     "answer": 1,
+     "explanation": "A sárgarépa gyökérzöldség, a salátának a levelét, a paradicsomnak a termését esszük."
+    },
+    {
+     "id": "kv4_r42_q2",
+     "question": "Melyik a levélzöldség?",
+     "options": [
+      "a retek",
+      "az uborka",
+      "a spenót",
+      "a paprika"
+     ],
+     "answer": 2,
+     "explanation": "A spenótnak a levelét esszük, ezért levélzöldség."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r43",
+   "pack": 9,
+   "title": "Az almafa éve",
+   "summary": "Az almafa az év során megváltozik: virágzik, termést érlel, lombot hullat, és télen pihen.",
+   "everyday": "Tavasszal az almafa hófehér és rózsaszín virágokkal van tele, ősszel piros alma terem rajta, télen pedig kopár. Ugyanaz a fa, mégis mindig más.",
+   "explanation": "Télen az almafa nyugalomban van, és rügyei zárva vannak. Tavasszal (április) kinyílnak a virágok, és a méhek beporozzák őket. A beporzott virágból kisebb termés lesz, amely a nyár folyamán nő. Ősszel megérik az alma, és a fa lehullatja a levelét. Az alma magházas gyümölcs: a közepén mag van.",
+   "example": "Egy almafa éve: tél: nyugalom, rügyek. Április: virágzás. Május–június: kis alma nő. Nyár: az alma növekszik. Ősz: érés, szüret, lombhullás.",
+   "didYouKnow": "Az almafa virágzásakor a méhek nélkül nem lenne gyümölcs: a rovarok viszik át a virágport egyik virágról a másikra.",
+   "takeaways": [
+    "Az almafa virágzik, termést ér, lombot hullat, télen pihen.",
+    "A méhek beporozzák a virágokat.",
+    "Az alma magházas gyümölcs."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r43_q1",
+     "question": "Mikor virágzik az almafa?",
+     "options": [
+      "télen",
+      "ősszel",
+      "csak nyár közepén",
+      "tavasszal"
+     ],
+     "answer": 3,
+     "explanation": "Az almafa tavasszal, áprilisban virágzik."
+    },
+    {
+     "id": "kv4_r43_q2",
+     "question": "Kik porozzák be az almafa virágait?",
+     "options": [
+      "a méhek és más rovarok",
+      "a madarak",
+      "a halak",
+      "a gilisztak"
+     ],
+     "answer": 0,
+     "explanation": "A virágport a rovarok, főleg a méhek viszik át az egyik virágról a másikra."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r44",
+   "pack": 9,
+   "title": "Magházas és csonthéjas gyümölcsök",
+   "summary": "A gyümölcsök egy része magházas, más része csonthéjas, aszerint, hogy a magot mi veszi körül.",
+   "everyday": "Ha beleharapsz egy almába, a közepén több kis magot találsz, a cseresznyében viszont egy kemény magot. Ezért nem ugyanolyan a kétféle gyümölcs.",
+   "explanation": "A magházas gyümölcsöknek (alma, körte, birs) a közepén magház van, benne több maggal. A csonthéjas gyümölcsöknek (cseresznye, meggy, szilva, őszibarack, kajszi) egyetlen kemény magjuk, a csonthéjuk van. Léteznek még bogyós gyümölcsök (málna, ribizli, szamóca), de azok kicsi, puha termések, sok maggal.",
+   "example": "Az alma: magházas. A cseresznye: csonthéjas. A szilva: csonthéjas. A körte: magházas. A gyümölcssalátában többféle gyümölcs is lehet, és mindegyiket meg lehet különböztetni a mag szerint.",
+   "didYouKnow": "A mandula és a dió szintén a csonthéjasokhoz sorolható, mert kemény héj veszi körül a magot, amit eszünk.",
+   "takeaways": [
+    "Magházas: alma, körte (több mag a közepén).",
+    "Csonthéjas: cseresznye, szilva, kajszi (egy kemény mag).",
+    "A bogyók (málna, ribizli) kicsik, puhák, sok magvúak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r44_q1",
+     "question": "Melyik gyümölcs csonthéjas?",
+     "options": [
+      "az alma",
+      "a körte",
+      "a szilva",
+      "a birs"
+     ],
+     "answer": 2,
+     "explanation": "A szilvának egyetlen kemény magja, csonthéja van."
+    },
+    {
+     "id": "kv4_r44_q2",
+     "question": "Mi van a magházas gyümölcs közepén?",
+     "options": [
+      "egy kemény mag",
+      "magház, benne több maggal",
+      "üreg, mag nélkül",
+      "víz"
+     ],
+     "answer": 1,
+     "explanation": "A magházas gyümölcs, például az alma, közepén magház van több maggal."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r45",
+   "pack": 9,
+   "title": "Komposztálás",
+   "summary": "A komposztálás során a szerves hulladékból lebontók segítségével értékes tápanyagos föld lesz.",
+   "everyday": "Ha a konyhában megmaradnak a zöldséghéjak, nem kell kidobnunk: kivihetjük a kert végébe a komposztládába, és fél év múlva jó földdé válik.",
+   "explanation": "A komposztba kerülhet: zöldség- és gyümölcshéj, falevél, nyírt fű, kávézacc, tojáshéj. Nem kerülhet bele: hús, csont, olaj, műanyag, beteg növény, kutya- és macskaürülék. A lebontók (giliszta, gombák, baktériumok) a hulladékot lebontják. Néhány hónap, akár egy év alatt sötét, morzsalékos, jó illatú komposzt lesz belőle, amelyet a kertben tápanyagként használunk.",
+   "example": "A komposztláda feltöltése: alulra ágak, utána zöldséghéj, falevél, nyírt fű. Időnként megforgatjuk és megnedvesítjük. A kész komposztot a zöldségeságyásba keverjük. Így kevesebb szemét lesz, és nem kell műtrágya.",
+   "didYouKnow": "A komposztban a lebontó élőlények működésétől a belseje felmelegszik, akár 50–60 fokosra is.",
+   "takeaways": [
+    "Komposztba kerülhet a növényi hulladék.",
+    "Hús, csont, olaj, műanyag nem való bele.",
+    "A lebontók értékes tápanyagos földdé alakítják."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r45_q1",
+     "question": "Mi kerülhet a komposztba?",
+     "options": [
+      "műanyag flakon",
+      "sült hús",
+      "zöldséghéj és falevél",
+      "olaj"
+     ],
+     "answer": 2,
+     "explanation": "A komposztba növényi hulladék való, a műanyag, a hús és az olaj nem."
+    },
+    {
+     "id": "kv4_r45_q2",
+     "question": "Kik végzik a komposztban a lebontást?",
+     "options": [
+      "a madarak",
+      "a méhek",
+      "a lepkék",
+      "giliszták, gombák és baktériumok"
+     ],
+     "answer": 3,
+     "explanation": "A lebontók a szerves hulladékot tápanyagos földdé alakítják."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r46",
+   "pack": 10,
+   "title": "A kert segítői és kártevői",
+   "summary": "A kertben vannak hasznos élőlények és káros élőlények, és a jó kertész mindkettőt ismeri.",
+   "everyday": "A katicabogár a kertész barátja, mert megeszi a levéltetveket, a csiga viszont a friss salátát rágja meg. A kertben mindkettőt megtalálod.",
+   "explanation": "A kert segítői: a méhek (beporoznak), a katicabogarak (levéltetvet esznek), a giliszták (lazítják a talajt), a madarak (rovarokat és hernyókat esznek). A kártevők: a levéltetvek (kiszívják a növények nedvét), a csigák és a káposztalepke hernyója (megeszik a leveleket). A gyomnövények ott nőnek, ahol nem akarjuk, és elveszik a fény, a víz és a tápanyag egy részét a haszonnövények elől.",
+   "example": "A katicabogár naponta akár több tucat levéltetvet is megehet. Ezért nem permetezünk vegyszerrel, ha tehetjük, hanem a segítőket hívjuk: madáretetőt, odút állítunk. A gyomot kézzel kihúzzuk, hogy a zöldségnek legyen helye.",
+   "didYouKnow": "A méhek beporzása nélkül a gyümölcsfák nagy része alig teremne gyümölcsöt.",
+   "takeaways": [
+    "Segítők: méh, katica, giliszta, madarak.",
+    "Kártevők: levéltetű, csiga, káposztalepke hernyója.",
+    "A gyom elveszi a helyet a haszonnövény elől."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r46_q1",
+     "question": "Melyik állat a kertész segítője?",
+     "options": [
+      "a katicabogár",
+      "a levéltetű",
+      "a csiga",
+      "a káposztalepke hernyója"
+     ],
+     "answer": 0,
+     "explanation": "A katicabogár a levéltetveket eszi, ezért a kertész barátja."
+    },
+    {
+     "id": "kv4_r46_q2",
+     "question": "Mit jelent a gyomnövény?",
+     "options": [
+      "a legjobb zöldség",
+      "a kerti virág",
+      "olyan növény, amely ott nő, ahol nem akarjuk",
+      "a gyümölcsfa"
+     ],
+     "answer": 2,
+     "explanation": "A gyom nem kívánt növény, amely elveszi a helyet és a tápanyagot a haszonnövényektől."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r47",
+   "pack": 10,
+   "title": "A madárbarát kert",
+   "summary": "A madárbarát kertben madáretetőt, itatót és odút is elhelyezünk, hogy a madarak biztonságban érezzék magukat.",
+   "everyday": "Télen a madarak nehezen találnak táplálékot. Ha kiteszel nekik egy etetőt, megfigyelheted, ahogy a cinegék és a verebek odarepülnek.",
+   "explanation": "A madáretetőbe napraforgómagot, diót és faggyúgolyót teszünk. Kenyér, sós és fűszeres étel nem való a madaraknak. Az itatóban mindig tiszta vizet tartunk, nyáron és télen is. A madárodút ősszel kitisztítjuk, tavasszal pedig a madarak fészkelnek benne. Az etetőt és az odút a macskáktól védett helyre tesszük.",
+   "example": "A kert madárbarát lett: a fán odú, az ablak előtt etető, az udvaron kis itató. A cinegék naponta megeszik a rovarokat is, ezért a kertnek is hasznosak. Az etetést novembertől kora tavaszig végezzük, és ne hagyjuk abba hirtelen.",
+   "didYouKnow": "Egy cinegepár a fiókák felnevelése közben naponta több százszor is ellátogat a fészekhez, és hernyókat visz.",
+   "takeaways": [
+    "A madáretetőbe napraforgómagot teszünk, kenyeret nem.",
+    "Az itatóba mindig tiszta vizet töltünk.",
+    "Az odút ősszel kitisztítjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r47_q1",
+     "question": "Mi való a madáretetőbe?",
+     "options": [
+      "sós kenyér",
+      "napraforgómag",
+      "sült hús",
+      "cukros keksz"
+     ],
+     "answer": 1,
+     "explanation": "A napraforgómag a madarak természetes tápláléka, a sós és fűszeres étel ártalmas lehet."
+    },
+    {
+     "id": "kv4_r47_q2",
+     "question": "Mikor tisztítjuk ki a madárodút?",
+     "options": [
+      "fészekrakáskor",
+      "ősszel",
+      "tavasszal, a fiókák mellett",
+      "nyáron, a tojások mellett"
+     ],
+     "answer": 1,
+     "explanation": "Az odút ősszel, a fészkelési idő után tisztítjuk ki, hogy tavasszal újra használható legyen."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r48",
+   "pack": 10,
+   "title": "A park és gondozása",
+   "summary": "A park az emberek pihenésére és szépségére épített, gondozott zöld terület.",
+   "everyday": "A parkban a gyerekek játszanak, az idősek a padokon üldögélnek, a madarak a fákon énekelnek. Valaki mégis gondoskodik róla, hogy mindig rendezett legyen.",
+   "explanation": "A parkban fák, bokrok, virágágyások, pázsit, sétányok, padok és gyakran játszótér is van. A parkot kertészek gondozzák. Tavasszal ültetnek, gereblyéznek, nyáron locsolnak és nyírják a füvet, ősszel összegyűjtik a lehullott leveleket, télen metszik a fákat, és eltakarítják a havat. Mi is vigyázhatunk a parkra: szemetet a kukába dobunk, a virágot nem tépjük le.",
+   "example": "A park gondozása évszakonként: tavasz: virágok ültetése. Nyár: locsolás, fűnyírás. Ősz: levélgereblyézés. Tél: fák metszése, hóeltakarítás. A kertészek eszközei: ásó, gereblye, metszőolló, locsolótömlő.",
+   "didYouKnow": "Budapesten a Városliget és a Margitsziget népszerű parkok, ahol sokan sétálnak és pihennek.",
+   "takeaways": [
+    "A park mesterséges életközösség.",
+    "Kertészek gondozzák évszakonként más munkával.",
+    "Mi is vigyázunk rá: szemetet a kukába!"
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r48_q1",
+     "question": "Mi a kertész feladata ősszel a parkban?",
+     "options": [
+      "a virágok ültetése",
+      "a lehullott levelek összegyűjtése",
+      "a hó eltakarítása",
+      "a fűnyírás"
+     ],
+     "answer": 1,
+     "explanation": "Ősszel lehullanak a levelek, ezeket a kertészek összegyűjtik."
+    },
+    {
+     "id": "kv4_r48_q2",
+     "question": "Melyik eszköz a kertész eszköze?",
+     "options": [
+      "fúrógép",
+      "hegesztőpisztoly",
+      "metszőolló",
+      "vonalzó"
+     ],
+     "answer": 2,
+     "explanation": "A metszőollóval a kertész a fák és bokrok ágait vágja meg."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r49",
+   "pack": 10,
+   "title": "Természetes és mesterséges életközösségek",
+   "summary": "A természetes életközösséget a természet alakította ki, a mesterségeset az ember hozta létre.",
+   "everyday": "Az erdő magától is ott van, a kertet viszont valaki ültette, és gondozza. Az erdő akkor is megmaradna, ha az ember nem törődne vele, a kert nem.",
+   "explanation": "Természetes életközösségek: erdő, rét, folyó és tó, természetes mocsár. Mesterséges életközösségek: kert, park, szántóföld, halastó, gyümölcsös. A mesterséges életközösségekben kevesebb faj él, mert az ember kiválasztja, mit termeszt. Mindkettőre szükségünk van: a természetes védi a környezetet, a mesterséges élelmet és pihenőhelyet ad.",
+   "example": "Erdő: természetes. Búzatábla: mesterséges. Balaton: természetes. Halastó: mesterséges. Park: mesterséges. Rét: természetes, de a kaszálás hatására változik.",
+   "didYouKnow": "A magyar Alföld nagy része régen füves puszta volt, ma sok helyen szántóföld: ezt az ember alakította át.",
+   "takeaways": [
+    "Természetes: az ember nélkül is megmarad.",
+    "Mesterséges: az ember hozta létre, és gondozza.",
+    "Mindkét fajta fontos az életünknek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r49_q1",
+     "question": "Melyik életközösség természetes?",
+     "options": [
+      "az erdő",
+      "a park",
+      "a búzatábla",
+      "a halastó"
+     ],
+     "answer": 0,
+     "explanation": "Az erdő magától is kialakul, és az ember nélkül is megmarad."
+    },
+    {
+     "id": "kv4_r49_q2",
+     "question": "Melyik életközösséget hozta létre és gondozza az ember?",
+     "options": [
+      "a folyó",
+      "a tó",
+      "a szántóföld",
+      "az erdő"
+     ],
+     "answer": 2,
+     "explanation": "A szántóföldet az ember hozza létre, és gondozza."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r50",
+   "pack": 10,
+   "title": "A fák szerepe a városban",
+   "summary": "A városi fák árnyékot adnak, tisztítják a levegőt, és otthont nyújtanak az állatoknak.",
+   "everyday": "Nyáron a forró járdán a fa alatt sokkal hűvösebb van. A fa lombjában madarak fészkelnek, a gyökerei pedig megkötik a talajt.",
+   "explanation": "A városban a fák, a parkok és a zöld sávok sokat segítenek: árnyékot adnak, és hűtik a levegőt. A leveleik megkötik a port, és oxigént termelnek. A lombjaikban madarak, rovarok élnek. A gyökerük felszívja az esővizet. Védelmük közös ügyünk: nem szabad letörni az ágakat, megsérteni a kérget, és hagyni, hogy a fák körüli föld összetaposódjon.",
+   "example": "Egy nagy fa nyáron több száz liter vizet is elpárologtat, és ettől hűvösebb lesz a környezete. Ezért ültetnek fákat a forró betonos terekre. Az iskola udvarán a fa árnyékában a padokon hűvös a levegő.",
+   "didYouKnow": "Magyarországon minden évben október végén a Fák Napját ünnepeljük, ilyenkor sok helyen fát ültetnek.",
+   "takeaways": [
+    "A fák árnyékot adnak, és tisztítják a levegőt.",
+    "A fákon madarak és rovarok élnek.",
+    "Védjük a fákat: ne törjük le az ágaikat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r50_q1",
+     "question": "Hogyan segítik a fák a városban élőket?",
+     "options": [
+      "zajosabbá teszik a várost",
+      "melegebbé teszik a járdát",
+      "elveszik a levegőt",
+      "árnyékot adnak, és tisztítják a levegőt"
+     ],
+     "answer": 3,
+     "explanation": "A fák árnyékot adnak, hűtik a levegőt, és megkötik a port."
+    },
+    {
+     "id": "kv4_r50_q2",
+     "question": "Mit nem szabad csinálni a fákkal?",
+     "options": [
+      "megöntözni őket",
+      "ültetni újat",
+      "letörni az ágaikat és megsérteni a kérgüket",
+      "gyönyörködni bennük"
+     ],
+     "answer": 2,
+     "explanation": "A fák élőlények, a sérülés károsítja őket."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r51",
+   "pack": 11,
+   "title": "Testrészeink",
+   "summary": "Az emberi testet három fő részre oszthatjuk: fej, törzs és végtagok.",
+   "everyday": "Amikor tornaórán elmutogatod, hogy mi a fejed, a karod, a lábad, akkor a testrészeidről beszélsz. Mindegyiknek más feladata van.",
+   "explanation": "A fej tartalmazza az agyat és az érzékszerveket. A törzs a mellkas és a has: itt vannak a legfontosabb szerveink, például a szív, a tüdő, a gyomor. A végtagok a karok és a lábak. A szerv olyan testrész, amelynek külön feladata van, például a szív pumpálja a vért. Több szerv együtt szervrendszert alkot.",
+   "example": "Fej: agy, szem, fül, orr, száj. Törzs: szív, tüdő, gyomor, belek, vese. Végtagok: kéz, láb. A szív a törzsben van, a szem a fejben. A kéz végtag, a gyomor szerv.",
+   "didYouKnow": "A felnőtt ember testében nagyjából 206 csont és több mint 600 izom van.",
+   "takeaways": [
+    "A test fő részei: fej, törzs, végtagok.",
+    "A szerv olyan testrész, amelynek külön feladata van.",
+    "A szervek együtt szervrendszert alkotnak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r51_q1",
+     "question": "Melyik test része a törzs?",
+     "options": [
+      "a fej",
+      "a kar és a láb",
+      "a haj",
+      "a mellkas és a has"
+     ],
+     "answer": 3,
+     "explanation": "A törzs a mellkas és a has együtt, itt vannak a legfontosabb belső szerveink."
+    },
+    {
+     "id": "kv4_r51_q2",
+     "question": "Melyik szerv?",
+     "options": [
+      "a szív",
+      "a térd",
+      "a kéz",
+      "a láb"
+     ],
+     "answer": 0,
+     "explanation": "A szív szerv, mert külön feladata van: pumpálja a vért."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r52",
+   "pack": 11,
+   "title": "Az érzékszerveink",
+   "summary": "Az érzékszerveink segítségével ismerjük meg a világot: látunk, hallunk, szagolunk, ízlelünk és tapintunk.",
+   "everyday": "Egy zsákba rejtett tárgyat a kezeddel tapintva is felismersz, a sütemény illatát a szagából már messziről megérzed. Mindez az érzékszerveidnek köszönhető.",
+   "explanation": "A szem a látás szerve, a fül a hallásé, az orr a szaglásé, a nyelv az ízlelésé, a bőr pedig a tapintásé. Az érzékszervek jeleket küldenek az agyba, az agy pedig értelmezi őket. Az érzékszerveink segítenek a veszélyek észlelésében is: a füst szagából tudjuk, hogy tűz van, a forró tárgy érintésekor elkapjuk a kezünket.",
+   "example": "Látás: szem. Hallás: fül. Szaglás: orr. Ízlelés: nyelv. Tapintás: bőr. A csengő hangját a füllel halljuk, a rózsa illatát az orrunkkal szagoljuk, a citrom savanyú ízét a nyelvünkkel érezzük.",
+   "didYouKnow": "A bőr a legnagyobb érzékszervünk: az egész testünket beborítja.",
+   "takeaways": [
+    "Öt érzékszervünk van: szem, fül, orr, nyelv, bőr.",
+    "Az érzékszervek jeleket küldenek az agynak.",
+    "Az érzékszervek óvnak a veszélytől is."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r52_q1",
+     "question": "Melyik érzékszervvel tapintunk?",
+     "options": [
+      "a bőrrel",
+      "a füllel",
+      "a szemmel",
+      "az orral"
+     ],
+     "answer": 0,
+     "explanation": "A tapintás szerve a bőr."
+    },
+    {
+     "id": "kv4_r52_q2",
+     "question": "Melyik érzékszerv segít a füstszag felismerésében?",
+     "options": [
+      "a fül",
+      "az orr",
+      "a nyelv",
+      "a bőr"
+     ],
+     "answer": 1,
+     "explanation": "A füst szagát az orrunkkal érezzük, ez a szaglás."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r53",
+   "pack": 11,
+   "title": "A látás és védelme",
+   "summary": "A szemünk a látás szerve, amelyet óvnunk kell a sérülésektől és a túlterheléstől.",
+   "everyday": "Ha nagyon erős fényben kinézel, hunyorítasz, és a pupillád összehúzódik. A szem így védekezik a túl sok fény ellen.",
+   "explanation": "A szem az ember látószerve. A szemhéj és a pillák védik a szemet a portól. A könny nedvesen tartja és tisztítja. A szem védelme: olvasáskor jó világosság kell, a könyvet nem tartjuk túl közel. A képernyőt nem nézzük sokáig, közben pihentetjük a szemünket. A Napba soha nem nézünk, erős napfénynél napszemüveget viselünk. A látásunk ellenőrzése szemorvosnál történik.",
+   "example": "Olvasás közben legalább 30 centiméterre tartjuk a könyvet a szemünktől. Tablet előtt 20–30 percenként kinézünk az ablakon. Nyáron a napszemüveg véd az UV-sugárzástól. Ha rosszul látunk, szemüveget viselünk.",
+   "didYouKnow": "A szemüveget több mint 700 évvel ezelőtt találták fel Itáliában.",
+   "takeaways": [
+    "A szemet pillák és szemhéj védi.",
+    "Olvasáskor jó fény kell, a képernyőt nem nézzük sokáig.",
+    "A Napba nem nézünk, napszemüveget hordunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r53_q1",
+     "question": "Mit teszünk, hogy a látásunkat védjük?",
+     "options": [
+      "sötétben olvasunk",
+      "jó fényben olvasunk, a képernyő előtt szünetet tartunk",
+      "órákig nézzük a képernyőt",
+      "a Napba nézünk"
+     ],
+     "answer": 1,
+     "explanation": "A jó világítás és a pihentetés védi a szemet."
+    },
+    {
+     "id": "kv4_r53_q2",
+     "question": "Mi védi a szemet a portól?",
+     "options": [
+      "a szemhéj és a pillák",
+      "a szemöldök",
+      "a fül",
+      "a haj"
+     ],
+     "answer": 0,
+     "explanation": "A szemhéj és a pillák akadályozzák meg, hogy por vagy kosz kerüljön a szembe."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r54",
+   "pack": 11,
+   "title": "A hallás és védelme",
+   "summary": "A fülünk a hallás szerve, amely a hangokat fogja fel, és védeni kell a túl hangos zajoktól.",
+   "everyday": "Ha hangos zene szól, a füled belefájdul. A fül jelez, hogy a túl nagy hangerő árt neki.",
+   "explanation": "A fül három részből áll: a fülkagyló a hangot gyűjti, a hallójárat vezeti, a dobhártya pedig megrezeg, és a belső fülben a hang jelekké válik. Ezeket az agy érti meg. A hallásvédelem: nem hallgatunk túl hangos zenét, különösen fülhallgatóval. Nem dugunk semmit a fülünkbe (pálcikát, ceruzát). Ha fáj a fülünk, felnőttnek szólunk, orvoshoz megyünk.",
+   "example": "Ha fülhallgatóval hallgatsz zenét, a hangerőt csak közepesre állítsd. Ha a mellettünk lévő nem hallja a zenét, akkor sem túl hangos, ha ő is ott van. Zajos helyen, például koncerten füldugót lehet használni.",
+   "didYouKnow": "A test legkisebb csontja, a kengyel a fülünkben található, és nem nagyobb egy rizsszemnél.",
+   "takeaways": [
+    "A fül három része: fülkagyló, hallójárat, dobhártya.",
+    "Nem hallgatunk túl hangos zenét.",
+    "Nem dugunk semmit a fülünkbe."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r54_q1",
+     "question": "Mit teszünk a hallásunk védelmében?",
+     "options": [
+      "nem hallgatunk túl hangos zenét",
+      "fülpálcikával tisztítjuk a hallójáratot",
+      "hangos zenét fülhallgatón át hallgatunk",
+      "mindig hangos helyen tartózkodunk"
+     ],
+     "answer": 0,
+     "explanation": "A túl hangos zene károsíthatja a hallást."
+    },
+    {
+     "id": "kv4_r54_q2",
+     "question": "Mi rezeg meg a fülben a hang hatására?",
+     "options": [
+      "a szemhéj",
+      "a nyelv",
+      "a gerinc",
+      "a dobhártya"
+     ],
+     "answer": 3,
+     "explanation": "A hang megrezegteti a dobhártyát, így jut tovább a hallóidegekhez."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r55",
+   "pack": 11,
+   "title": "Az ízlelés és a szaglás",
+   "summary": "Az ízeket a nyelvünkkel érezzük, az illatokat az orrunkkal, és a kettő együtt adja az étel élményét.",
+   "everyday": "Ha bedugod az orrod, az étel íze sokkal gyengébbnek tűnik. Ugyanis az illat sokat számít abban, hogy az étel mennyire ízlik.",
+   "explanation": "A nyelv felszínén ízlelőbimbók vannak. Az alapízek: édes, sós, savanyú és keserű. Az orr a szaglás szerve: a levegőben lévő illatanyagokat érzékeli. Ha meghűlünk, az orrunk eldugul, és kevésbé érezzük az ízeket. A szaglás és az ízlelés a veszélytől is véd: a megromlott étel szagát és ízét kellemetlennek érezzük.",
+   "example": "A cukor édes, a só sós, a citrom savanyú, a kávé keserű. A pékség illatát az orrunk érzékeli. Ha az étel rossz szagú, nem esszük meg. Ismeretlen anyagot nem kóstolunk meg, mert veszélyes lehet.",
+   "didYouKnow": "A nyelvünkön több ezer ízlelőbimbó van, és ezek néhány hetente megújulnak.",
+   "takeaways": [
+    "Alapízek: édes, sós, savanyú, keserű.",
+    "A nyelven az ízlelőbimbók érzékelik az ízeket.",
+    "Az orr a szagokat érzékeli."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r55_q1",
+     "question": "Melyik íz tartozik az alapízek közé?",
+     "options": [
+      "csípős",
+      "forró",
+      "ropogós",
+      "savanyú"
+     ],
+     "answer": 3,
+     "explanation": "Az alapízek: édes, sós, savanyú és keserű."
+    },
+    {
+     "id": "kv4_r55_q2",
+     "question": "Mit használunk az ízek érzékelésére?",
+     "options": [
+      "a fület",
+      "a szemhéjat",
+      "a hajat",
+      "a nyelvet"
+     ],
+     "answer": 3,
+     "explanation": "A nyelven lévő ízlelőbimbók érzékelik az ízeket."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r56",
+   "pack": 12,
+   "title": "A csontváz",
+   "summary": "A csontváz tartja meg a testünket, és védi a belső szerveinket.",
+   "everyday": "Ha nem lennének csontjaid, nem tudnál állni, és olyan lennél, mint egy gumibaba. A csontok adják a test alakját.",
+   "explanation": "A csontváz fő részei: a koponya (védi az agyat), a mellkas (a bordák és a szegycsont védik a szívet és a tüdőt), a gerincoszlop (a törzset tartja), a kar- és lábcsontok. A felnőtt emberben 206 csont van. A csontok keményre vannak építve, de nőnek, és eltörhetnek, majd összeforrhatnak. A csontok erősítéséhez kalcium kell, amit a tejből, sajtból kapunk, és mozgás.",
+   "example": "A koponya az agyat védi. A bordák a szívet és a tüdőt. A legnagyobb csont a combcsont, a legkisebb pedig a fülben lévő kengyel. Ha eltörik a kezünk, orvos gipszet tesz rá, hogy a csont összeforrjon.",
+   "didYouKnow": "Az újszülött babának több csontja van, mint a felnőttnek, mert egy részük később összenő.",
+   "takeaways": [
+    "A csontváz tartja és védi a testet.",
+    "A felnőttben 206 csont van.",
+    "A csontokhoz kalcium és mozgás kell."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r56_q1",
+     "question": "Mit véd a koponya?",
+     "options": [
+      "a szívet",
+      "az agyat",
+      "a tüdőt",
+      "a gyomrot"
+     ],
+     "answer": 1,
+     "explanation": "A koponya csontjai az agyat védik."
+    },
+    {
+     "id": "kv4_r56_q2",
+     "question": "Mitől lesznek erős csontjaink?",
+     "options": [
+      "tejtől, sajttól és mozgástól",
+      "csak a cukortól",
+      "a mozgás kerülésétől",
+      "a kevés alvástól"
+     ],
+     "answer": 0,
+     "explanation": "A tejben lévő kalcium és a mozgás erősíti a csontokat."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r57",
+   "pack": 12,
+   "title": "Az izmok, az ízületek és az inak",
+   "summary": "Az izmok mozgatják a csontokat, az ízületek összekapcsolják őket, az inak pedig az izmokat a csontokhoz rögzítik.",
+   "everyday": "Amikor behajlítod a karod, az izom megfeszül, és a csont elmozdul a könyöködnél. Ez a mozgás közös munka.",
+   "explanation": "Az izmok összehúzódnak, így húzzák meg a csontokat. Az izmok az inakkal tapadnak a csontokhoz. Az ízület két csont találkozása, ahol a csontok elmozdulhatnak egymáshoz képest: ilyen a könyök, a térd, a váll és a csípő. A mozgás az egész testet erősíti, ezért kell rendszeresen mozogni. Az izmok edzéssel erősödnek.",
+   "example": "A térdízületnél a lábunkat hajlítjuk. A comb izmai megfeszülnek, és az inak továbbítják az erőt. A leghíresebb ín az Achilles-ín a sarkunk mögött. Az izmaink nyújtásával megelőzhetjük a sérüléseket.",
+   "didYouKnow": "A szívünk is izom, a szívizom, és egész életünkben egy pillanatra sem áll meg.",
+   "takeaways": [
+    "Az izmok mozgatják a csontokat.",
+    "Az ízület két csont találkozása: térd, könyök.",
+    "Az inak az izmot a csonthoz kötik."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r57_q1",
+     "question": "Mi köti az izmot a csonthoz?",
+     "options": [
+      "az ín",
+      "az ízület",
+      "a bőr",
+      "a gerinc"
+     ],
+     "answer": 0,
+     "explanation": "Az inak rögzítik az izmokat a csontokhoz."
+    },
+    {
+     "id": "kv4_r57_q2",
+     "question": "Melyik ízület?",
+     "options": [
+      "a koponya",
+      "a szegycsont",
+      "a combcsont",
+      "a térd"
+     ],
+     "answer": 3,
+     "explanation": "A térd ízület, mert két csont találkozásánál mozgást tesz lehetővé."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r58",
+   "pack": 12,
+   "title": "A gerincoszlop és a helyes testtartás",
+   "summary": "A gerincoszlop a testünk tartóoszlopa, ezért fontos a helyes testtartás.",
+   "everyday": "Ha órákig hajladozva ülsz a padban, a hátad megfájdul. A gerinc jelez, hogy nem megfelelő a testtartásod.",
+   "explanation": "A gerincoszlop csigolyákból áll, amelyek között porckorongok vannak. A gerinc oldalról nézve S alakú, ez rugalmassá teszi. Védi a gerincvelőt, és tartja a testet. A helyes testtartás: egyenes hát, a lábunk a földön, a könyvet nem túl közel tartjuk. Az iskolatáska ne legyen túl nehéz: két vállra felvett, legfeljebb a testsúlyunk tizede. A mozgás, a tánc és az úszás erősíti a hátizmokat.",
+   "example": "Ülés közben a hátunk tegyük a szék támlájához, a lábunk talpa érje a padlót. Az iskolatáskát mindig két vállra vegyük fel. Ha sokat ülünk, időnként álljunk fel, mozogjunk és nyújtózkodjunk.",
+   "didYouKnow": "A zsiráfnak is ugyanannyi, hét nyakcsigolyája van, mint az embernek, csak sokkal hosszabbak.",
+   "takeaways": [
+    "A gerincoszlop csigolyákból áll, S alakú.",
+    "Egyenesen ülünk, és két vállra vesszük a táskát.",
+    "A mozgás erősíti a hátizmokat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r58_q1",
+     "question": "Hogyan vegyük fel az iskolatáskát?",
+     "options": [
+      "csak egy vállra",
+      "a kezünkben hordva",
+      "két vállra",
+      "a hasunk előtt"
+     ],
+     "answer": 2,
+     "explanation": "Két vállra vett táska egyenletesen terheli a gerincet."
+    },
+    {
+     "id": "kv4_r58_q2",
+     "question": "Milyen alakú a gerincoszlop oldalról nézve?",
+     "options": [
+      "teljesen egyenes",
+      "S alakú",
+      "C betű alakú",
+      "zárt kör"
+     ],
+     "answer": 1,
+     "explanation": "A gerinc S alakú, ez teszi rugalmassá."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r59",
+   "pack": 12,
+   "title": "A mozgás és az egészség",
+   "summary": "A rendszeres mozgás erősíti a testet, javítja a hangulatot, és segít egészségesnek maradni.",
+   "everyday": "Ha a szünetben focizol vagy fogócskázol, utána jobb kedved van. A mozgás nemcsak a testnek, hanem a lelkednek is jót tesz.",
+   "explanation": "A mozgás erősíti az izmokat és a csontokat, edzi a szívet és a tüdőt. A gyerekeknek naponta legalább 60 perc mozgás ajánlott. Aktív pihenés az, amikor pihenésként mozgunk: kirándulás, biciklizés, úszás. A mozgás előtt bemelegítünk, utána nyújtunk. A mozgás mellett sokat kell inni, és a megfelelő ruhát kell viselni. Ha rosszul érezzük magunkat, abbahagyjuk, és szólunk egy felnőttnek.",
+   "example": "Egy ideális nap: reggel gyalog megyek az iskolába, szünetben játszom, délután biciklizem vagy kirándulok. A tévézést és a telefonozást nem hagyom túl hosszúra. Este kipihenten alszom, mert a mozgás jó alvást is ad.",
+   "didYouKnow": "A hosszú ideig nem mozgó test izmai legyengülnek, ezért az űrhajósoknak az űrben is naponta körülbelül két órát kell edzeniük.",
+   "takeaways": [
+    "A gyerekeknek napi 60 perc mozgás ajánlott.",
+    "Mozgás előtt bemelegítünk, utána nyújtunk.",
+    "Az aktív pihenés: kirándulás, biciklizés, úszás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r59_q1",
+     "question": "Hány perc mozgás ajánlott a gyerekeknek naponta?",
+     "options": [
+      "5 perc",
+      "legalább 60 perc",
+      "10 perc",
+      "semennyi"
+     ],
+     "answer": 1,
+     "explanation": "A gyerekeknek napi legalább egy óra mozgás ajánlott."
+    },
+    {
+     "id": "kv4_r59_q2",
+     "question": "Mit teszünk mozgás előtt?",
+     "options": [
+      "jóllakunk csokival",
+      "lefekszünk",
+      "nézzük a tévét",
+      "bemelegítünk"
+     ],
+     "answer": 3,
+     "explanation": "Bemelegítéssel az izmokat felkészítjük a munkára, és csökkentjük a sérülés esélyét."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r60",
+   "pack": 12,
+   "title": "Az emésztés útja",
+   "summary": "Az étel a szájtól a végbélnyílásig tartó úton emésztődik meg, és a testünk így kapja meg belőle a tápanyagokat.",
+   "everyday": "Ha egy szendvicset megeszel, az nem a szádban marad: elindul egy hosszú úton a testedben, és közben a szervezeted kinyeri belőle, amire szüksége van.",
+   "explanation": "Az emésztőrendszer részei: szájüreg (fogak, nyelv, nyál), nyelőcső, gyomor, vékonybél, vastagbél és a végbélnyílás. A szájban a fogak aprítják az ételt, a nyál nedvesíti és elkezdi emészteni. A nyelőcső továbbítja a gyomorba, ahol megemésztődik. A vékonybélben szívódnak fel a tápanyagok a vérbe. A vastagbélben a víz szívódik fel. A megmaradt anyag a végbélnyíláson távozik.",
+   "example": "A szendvics útja: száj (rágás) → nyelőcső → gyomor → vékonybél (tápanyagfelszívódás) → vastagbél (vízfelszívódás) → végbélnyílás. Az étel az egész úton nagyjából egy–két nap alatt jut végig.",
+   "didYouKnow": "A vékonybél több méter hosszú, de összegöngyölve elfér a hasunkban.",
+   "takeaways": [
+    "Az étel útja: száj, nyelőcső, gyomor, vékonybél, vastagbél.",
+    "A vékonybélben szívódnak fel a tápanyagok.",
+    "A vastagbélben a víz szívódik fel."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r60_q1",
+     "question": "Melyik a helyes sorrend?",
+     "options": [
+      "gyomor, száj, nyelőcső, vékonybél",
+      "vékonybél, gyomor, száj, nyelőcső",
+      "nyelőcső, száj, vékonybél, gyomor",
+      "száj, nyelőcső, gyomor, vékonybél"
+     ],
+     "answer": 3,
+     "explanation": "Az étel a szájon és a nyelőcsövön át a gyomorba, majd a vékonybélbe jut."
+    },
+    {
+     "id": "kv4_r60_q2",
+     "question": "Hol szívódnak fel a tápanyagok a vérbe?",
+     "options": [
+      "a szájban",
+      "a nyelőcsőben",
+      "a vékonybélben",
+      "a végbélnyílásban"
+     ],
+     "answer": 2,
+     "explanation": "A vékonybél falán át jutnak a tápanyagok a vérbe."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r61",
+   "pack": 13,
+   "title": "A fogak",
+   "summary": "A fogak az ételt harapják, tépik és őrlik, ezért háromféle foggal rendelkezünk.",
+   "everyday": "Ha egy almába beleharapsz, a metszőfogaiddal vágod le a darabot, a rágáshoz pedig a hátsó fogaidat használod. Különböző fogak különböző feladatot végeznek.",
+   "explanation": "A metszőfogak harapnak, a szemfogak tépnek, az őrlőfogak rágnak és őrölnek. A gyerekeknek először tejfogak nőnek, ezekből 20 van. Hatéves kor körül kezdenek kihullani, helyükre maradó fogak jönnek. A felnőttnek általában 32 maradó foga van. A fog külső rétege a zománc, ez az emberi test legkeményebb anyaga.",
+   "example": "Az alma megharapása: metszőfog. A hús tépése: szemfog. A rágcsálnivaló őrlése: őrlőfog. A tejfogak 20 fogból, a maradó fogak 32 fogból állnak. A maradó fogat nem pótolja új, ezért vigyáznunk kell rá.",
+   "didYouKnow": "A fogzománc kemény, de a cukor és a savak károsítják, ezért kell sokat fogat mosni.",
+   "takeaways": [
+    "Metszőfog harap, szemfog tép, őrlőfog rág.",
+    "A tejfogak száma 20, a maradó fogaké 32.",
+    "A zománc a test legkeményebb anyaga."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r61_q1",
+     "question": "Melyik fog tép?",
+     "options": [
+      "a metszőfog",
+      "a szemfog",
+      "az őrlőfog",
+      "a tejfog"
+     ],
+     "answer": 1,
+     "explanation": "A szemfog hegyes, ezért tépésre való."
+    },
+    {
+     "id": "kv4_r61_q2",
+     "question": "Hány maradó foga van a felnőttnek általában?",
+     "options": [
+      "20",
+      "32",
+      "28",
+      "40"
+     ],
+     "answer": 1,
+     "explanation": "A felnőttnek általában 32 maradó foga van."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r62",
+   "pack": 13,
+   "title": "A fogak ápolása",
+   "summary": "Rendszeres fogmosással és helyes étkezéssel megőrizhetjük a fogaink egészségét.",
+   "everyday": "Ha elfelejted megmosni a fogad, a szádban szétszaporodnak a baktériumok. Ebből jöhet a fogszuvasodás és a fogfájás.",
+   "explanation": "A fogszuvasodást a baktériumok okozzák, amelyek a cukorból savat termelnek. Ezért naponta kétszer, reggel és este mossunk fogat legalább két percig. A fogmosás helyes módja: a fogat sepergető mozdulatokkal tisztítjuk, a nyelvet is megmossuk. Fogkefét három havonta cseréljünk. Kevés édességet együnk, és évente legalább egyszer menjünk fogorvoshoz.",
+   "example": "Egy fogápolási napirend: reggeli után fogmosás, este lefekvés előtt fogmosás, utána már nem eszünk. Édesség után vizet iszunk. A fogorvosnál megnézik, nincs-e szuvas fog. Ha szuvas fog van, a fogorvos kitömi.",
+   "didYouKnow": "A fogkrémben lévő fluorid segít a fogzománc erősítésében.",
+   "takeaways": [
+    "Naponta kétszer mossunk fogat, legalább két percig.",
+    "A cukor a baktériumokkal együtt szuvasodást okoz.",
+    "Évente legalább egyszer fogorvoshoz megyünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r62_q1",
+     "question": "Naponta hányszor mossunk fogat?",
+     "options": [
+      "hetente egyszer",
+      "legalább kétszer",
+      "havonta egyszer",
+      "csak ha fáj"
+     ],
+     "answer": 1,
+     "explanation": "Reggel és este is fogat kell mosni."
+    },
+    {
+     "id": "kv4_r62_q2",
+     "question": "Mit okoz a fogak ápolatlansága?",
+     "options": [
+      "csontritkulást",
+      "megfázást",
+      "hasfájást",
+      "fogszuvasodást"
+     ],
+     "answer": 3,
+     "explanation": "Az ápolatlan fogakon baktériumok szaporodnak, és a savuk szuvasodást okoz."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r63",
+   "pack": 13,
+   "title": "Az egészséges táplálkozás",
+   "summary": "Az egészséges táplálkozás azt jelenti, hogy sokféle ételt eszünk, megfelelő mennyiségben.",
+   "everyday": "Ha csak édességet ennél, gyorsan éhes lennél, és hamar elfáradnál. A testünknek sokféle tápanyag kell.",
+   "explanation": "A tányér felét zöldség és gyümölcs tegye ki. A gabonafélék (kenyér, tészta, rizs) energiát adnak. A hús, hal, tojás, hüvelyesek fehérjét adnak a növekedéshez. A tej és a sajt kalciumot ad a csontokhoz. Naponta ötször étkezzünk: három fő étkezés és két kisebb. Az édességet, a chipset és a cukros üdítőt ritkán fogyasszuk.",
+   "example": "Egy jó reggeli: teljes kiőrlésű kenyér, sajt, paprika, tej. Tízóraira gyümölcs, ebédre leves, hús, köret, uzsonnára joghurt. Vacsorára könnyű étel, például zöldséges tojás. Sokat iszunk vizet.",
+   "didYouKnow": "A magyar konyha ismert ételei, például a lecsó, sok zöldséget tartalmaznak: paprikát, paradicsomot és hagymát.",
+   "takeaways": [
+    "Sokféle ételt, sok zöldséget és gyümölcsöt együnk.",
+    "Naponta ötször étkezzünk.",
+    "Édességet, chipset, cukros üdítőt ritkán együnk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r63_q1",
+     "question": "Mi tegye ki a tányérunk felét?",
+     "options": [
+      "csoki",
+      "zöldség és gyümölcs",
+      "süti",
+      "chips"
+     ],
+     "answer": 1,
+     "explanation": "Az egészséges tányér felét zöldség és gyümölcs adja."
+    },
+    {
+     "id": "kv4_r63_q2",
+     "question": "Melyik étel ad fehérjét a növekedéshez?",
+     "options": [
+      "a cukor",
+      "a tojás",
+      "a limonádé",
+      "a chips"
+     ],
+     "answer": 1,
+     "explanation": "A tojás, a hús, a hal és a hüvelyesek fehérjét adnak."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r64",
+   "pack": 13,
+   "title": "A folyadékfogyasztás",
+   "summary": "A testünk nagy részét víz teszi ki, ezért naponta elegendő folyadékot kell innunk.",
+   "everyday": "Nyáron, ha sokat játszol, megszomjazol. A szervezeted jelzi, hogy vízre van szüksége.",
+   "explanation": "A testünk jelentős része víz. Izzadással, vizelettel és lélegzéssel folyamatosan vizet veszítünk, ezt pótolni kell. A legjobb ital a víz, a tea (cukor nélkül) is jó. A cukros üdítők és a gyümölcslevek sok cukrot tartalmaznak. Naponta körülbelül 6–8 pohár folyadékot igyunk. Meleg időben és mozgás közben többet. Ha a vizelet sötét színű, az azt jelezheti, hogy keveset ittunk.",
+   "example": "Egy iskolai nap: reggel egy pohár víz, tízóraihoz tea, ebédhez víz, délután is sok víz. Edzés előtt, alatt és után is iszunk. A cukros üdítő helyett inkább víz, citromos víz, cukor nélküli tea.",
+   "didYouKnow": "Az emberi test akár több hétig is kibírja étel nélkül, de víz nélkül csak néhány napig.",
+   "takeaways": [
+    "A legjobb ital a víz.",
+    "Naponta 6–8 pohár folyadékot igyunk.",
+    "Meleg időben és mozgás közben többet."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r64_q1",
+     "question": "Melyik a legegészségesebb ital?",
+     "options": [
+      "a cukros üdítő",
+      "az energiaital",
+      "a víz",
+      "a kakaó minden étkezéskor"
+     ],
+     "answer": 2,
+     "explanation": "A víz pótolja a folyadékot, és nem tartalmaz cukrot."
+    },
+    {
+     "id": "kv4_r64_q2",
+     "question": "Mikor kell többet innunk?",
+     "options": [
+      "amikor hideg van és ülünk",
+      "meleg időben és mozgás közben",
+      "csak étkezés közben",
+      "soha"
+     ],
+     "answer": 1,
+     "explanation": "Izzadással sok vizet veszítünk, ezért forróságban és mozgás közben többet kell innunk."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r65",
+   "pack": 13,
+   "title": "A légzés szervei",
+   "summary": "A légzőszerveink felveszik a levegőből az oxigént, és kiadják a szén-dioxidot.",
+   "everyday": "Ha futsz, erősen kapkodod a levegőt. A szervezeted több oxigént kér, ezért a légzésed gyorsabb lesz.",
+   "explanation": "A levegő útja: orrüreg → légcső → tüdő. Az orrüreg melegíti, nedvesíti és tisztítja a levegőt, ezért érdemes az orron át lélegezni. A légcső a tüdőbe vezeti a levegőt. A két tüdő a mellkasban van, a bordák védik. A tüdőben az oxigén a vérbe kerül, a szén-dioxid pedig a vérből a levegőbe. Nyugalomban körülbelül percenként 20-szor lélegzünk.",
+   "example": "Belégzéskor a mellkas kitágul, a tüdő megtelik levegővel. Kilégzéskor összehúzódik. Ha a tenyered a mellkasodra teszed, érzed, ahogy emelkedik és süllyed. Mozgás közben a légzésszám nő.",
+   "didYouKnow": "A felnőtt tüdő belső felülete kiterítve körülbelül 70 négyzetméter, nagyjából egy kisebb lakás alapterülete.",
+   "takeaways": [
+    "A levegő útja: orrüreg, légcső, tüdő.",
+    "Az oxigén a vérbe kerül, a szén-dioxid kilélegzésre kerül.",
+    "Az orron át lélegezzünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r65_q1",
+     "question": "Melyik a levegő helyes útja?",
+     "options": [
+      "tüdő, légcső, orrüreg",
+      "légcső, orrüreg, tüdő",
+      "orrüreg, tüdő, légcső",
+      "orrüreg, légcső, tüdő"
+     ],
+     "answer": 3,
+     "explanation": "A levegő az orrüregen és a légcsövön át jut a tüdőbe."
+    },
+    {
+     "id": "kv4_r65_q2",
+     "question": "Miért érdemes az orron át lélegezni?",
+     "options": [
+      "az orron át több levegő jut be",
+      "mert így nem kell oxigén",
+      "az orr melegíti és tisztítja a levegőt",
+      "mert a szájon nem lehet"
+     ],
+     "answer": 2,
+     "explanation": "Az orrüreg a levegőt felmelegíti, megnedvesíti és megszűri."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r66",
+   "pack": 14,
+   "title": "A szív és a vér",
+   "summary": "A szív az egész testünkben körbepumpálja a vért az erekben, így visz oxigént és tápanyagot a test minden részébe.",
+   "everyday": "Ha a mellkasodra teszed a kezed, érzed a szíved dobogását. Ez a pumpa soha nem pihen, éjjel-nappal dolgozik.",
+   "explanation": "A keringési rendszer része a szív, az erek és a vér. A szív kb. akkora, mint az öklünk, és izomból áll. Összehúzódik, és a vért az erekbe löki. Az erek csövek: egy részük a vért a szívtől elviszi, másik részük visszahozza. A vér szállítja az oxigént és a tápanyagokat a test minden részébe, a salakanyagokat pedig elvezeti. A felnőtt ember testében körülbelül 5 liter vér kering.",
+   "example": "Egy felnőtt szíve naponta mintegy 7000 liter vért pumpál át. A vér útja: szív → erek → a test szervei → erek → vissza a szívhez. Az oxigént a vér a tüdőből viszi a szervekhez.",
+   "didYouKnow": "A szív életünk során sosem áll meg, és egy átlagos életben több milliárdszor ver.",
+   "takeaways": [
+    "A keringés része: szív, erek, vér.",
+    "A szív izompumpa, a vért körbepumpálja.",
+    "A vér oxigént és tápanyagot szállít."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r66_q1",
+     "question": "Mi a szív feladata?",
+     "options": [
+      "megemészti az ételt",
+      "levegőt vesz fel",
+      "körbepumpálja a vért a testben",
+      "gondolkodik"
+     ],
+     "answer": 2,
+     "explanation": "A szív a vért az erekbe löki, így az eljut a test minden részébe."
+    },
+    {
+     "id": "kv4_r66_q2",
+     "question": "Mit szállít a vér a test sejtjeihez?",
+     "options": [
+      "csak vizet",
+      "oxigént és tápanyagot",
+      "hangot és fényt",
+      "csontokat"
+     ],
+     "answer": 1,
+     "explanation": "A vér oxigént és tápanyagot visz a test minden részébe."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r67",
+   "pack": 14,
+   "title": "A pulzus",
+   "summary": "A pulzus a szívverés ütemét mutatja, amelyet a csuklónkon vagy a nyakunkon érezhetünk.",
+   "everyday": "Ha két ujjadat a csuklódra teszed, érzed, hogy valami dobog. Az a szíved által pumpált vér lüktetése az érben.",
+   "explanation": "A pulzus azt mutatja meg, hányat ver a szívünk percenként. Mérése: két ujjunkat (nem a hüvelykujjat) a csukló belső oldalára tesszük, és 15 másodpercig számoljuk a dobbanásokat, majd megszorozzuk néggyel. Nyugalomban a gyerekek pulzusa nagyjából 70 és 100 között van percenként. Mozgás közben a pulzus nő, mert a testnek több oxigénre van szüksége. Nyugalomban újra lecsökken.",
+   "example": "Ha 15 másodperc alatt 20 dobbanást számolunk, akkor a pulzusunk 20 · 4 = 80 percenként. Futás után ugyanezt mérjük: 30 dobbanás 15 másodperc alatt, vagyis 120 percenként. A pulzus tehát a mozgás után megnőtt.",
+   "didYouKnow": "A kolibri szíve percenként akár több százat is ver, a bálna szíve viszont percenként csak néhányat.",
+   "takeaways": [
+    "A pulzus a szívverés üteme.",
+    "15 másodperc dobbanásait szorozzuk négygyel.",
+    "Mozgás közben nő, nyugalomban csökken."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r67_q1",
+     "question": "Hogyan számoljuk ki a pulzust 15 másodperces számolásból?",
+     "options": [
+      "elosztjuk néggyel",
+      "hozzáadunk 15-öt",
+      "kivonunk 4-et",
+      "a dobbanások számát megszorozzuk néggyel"
+     ],
+     "answer": 3,
+     "explanation": "A 15 másodperc a perc negyede, ezért a dobbanások számát 4-gyel szorozzuk."
+    },
+    {
+     "id": "kv4_r67_q2",
+     "question": "Mi történik a pulzussal futás közben?",
+     "options": [
+      "lecsökken",
+      "megnő",
+      "megáll",
+      "nem változik"
+     ],
+     "answer": 1,
+     "explanation": "Mozgás közben a testnek több oxigén kell, ezért a szív gyorsabban ver."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r68",
+   "pack": 14,
+   "title": "A kiválasztás szervei",
+   "summary": "A kiválasztás során a szervezet a felesleges és káros anyagokat elvezeti a testből.",
+   "everyday": "Amikor sokat iszol, többször kell mosdóba menned. A szervezeted így távolítja el a felesleges vizet és a salakanyagokat.",
+   "explanation": "A kiválasztás fő szerve a vese. Két vese van, a hasüreg hátsó részén, bab alakúak. A vese megszűri a vért, kiszűri belőle a salakanyagokat és a felesleges vizet, ebből lesz a vizelet. A vizelet a húgyvezetéken át a húgyhólyagba kerül, onnan a húgycsövön át távozik. A bőr az izzadással, a tüdő a kilégzéssel szintén kiválasztó szerv.",
+   "example": "A víz útja: ivás → vér → vese (szűrés) → húgyvezeték → húgyhólyag → húgycső. Ha keveset iszunk, a vizelet sötét. Ha elég folyadékot iszunk, világos sárga. Ezért a vese egészsége érdekében sokat kell inni.",
+   "didYouKnow": "A vese naponta több száz litert szűr meg a vérből, de ebből csak körülbelül egy-másfél liter vizelet lesz.",
+   "takeaways": [
+    "A kiválasztás fő szerve a vese.",
+    "A vese megszűri a vért, és vizeletet készít.",
+    "A bőr izzadással, a tüdő kilégzéssel is kiválaszt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r68_q1",
+     "question": "Melyik szerv szűri meg a vért?",
+     "options": [
+      "a tüdő",
+      "a vese",
+      "a gyomor",
+      "a szív"
+     ],
+     "answer": 1,
+     "explanation": "A vese kiszűri a vérből a salakanyagokat, és vizeletet készít."
+    },
+    {
+     "id": "kv4_r68_q2",
+     "question": "Milyen alakú a vese?",
+     "options": [
+      "háromszög alakú",
+      "hosszú, egyenes",
+      "kocka alakú",
+      "bab alakú"
+     ],
+     "answer": 3,
+     "explanation": "A vesék bab alakúak, és két darab van belőlük."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r69",
+   "pack": 14,
+   "title": "Testsúly és egészség",
+   "summary": "Az egészséges testsúlyt a megfelelő étkezéssel és mozgással lehet megőrizni, de nem a testsúly számít a legtöbbet.",
+   "everyday": "Van, aki magasabb, van, aki alacsonyabb, van, aki kicsit nehezebb, és van, aki könnyebb. A testünk egyedi, és attól jó, hogy egészséges.",
+   "explanation": "A túlsúly azt jelenti, hogy valakinek a testsúlya magasabb, mint ami az egészségének jó. Az alultápláltság az, ha valaki túl keveset eszik, és ezért gyenge vagy túl sovány. Mindkettő az egészségnek árthat. Az egészséges testsúlyhoz sokféle ételt, zöldséget, gyümölcsöt kell enni, rendszeresen mozogni, és eleget aludni. A testsúlyról ne csúfoljunk senkit, és ne diétázzunk orvos nélkül. Ha aggódunk, szóljunk szülőnek vagy az orvosnak.",
+   "example": "Egy kiegyensúlyozott nap: sokféle étel, sok víz, sok mozgás. Nem tiltunk meg semmit teljesen, de édességből és chipsből keveset eszünk. Az orvos és a védőnő megmondja, a gyermek növekedése megfelelő-e.",
+   "didYouKnow": "A gyerekek folyamatosan nőnek, ezért az ő testsúlyukat az orvosok a koruk és a magasságuk szerint értékelik, nem csupán egy szám alapján.",
+   "takeaways": [
+    "A túlsúly és az alultápláltság is árthat.",
+    "Változatos étel és mozgás az egészséghez kell.",
+    "Senkit nem csúfolunk a testalkata miatt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r69_q1",
+     "question": "Mi segít az egészséges testsúly megőrzésében?",
+     "options": [
+      "változatos étkezés és sok mozgás",
+      "csak egyféle étel",
+      "a mozgás helyett a képernyő nézése",
+      "a mozgás kerülése"
+     ],
+     "answer": 0,
+     "explanation": "A sokféle étel és a rendszeres mozgás a legjobb módja az egészséges testsúly megőrzésének."
+    },
+    {
+     "id": "kv4_r69_q2",
+     "question": "Mit teszünk, ha aggódunk a testsúlyunk miatt?",
+     "options": [
+      "elhallgatjuk, és senkinek sem szólunk",
+      "megkérdezünk egy ismeretlent az interneten",
+      "szólunk a szüleinknek vagy az orvosnak",
+      "magunk találunk ki szabályokat"
+     ],
+     "answer": 2,
+     "explanation": "Egészségügyi kérdésben mindig felnőttel vagy orvossal beszélünk."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r70",
+   "pack": 14,
+   "title": "A személyes higiénia",
+   "summary": "A személyes higiénia a testünk rendszeres tisztán tartása az egészség megőrzéséért.",
+   "everyday": "Ha játszol, és koszos lesz a kezed, mielőtt ennél, megmosod. Ezt azért tesszük, hogy a kosz és a baktériumok ne kerüljenek a szánkba.",
+   "explanation": "A személyes higiénia része: a kézmosás (szappannal, étkezés előtt, WC után és hazaérkezés után), a rendszeres fürdés, a fogmosás naponta kétszer, a haj és a köröm tisztán tartása, és a tiszta ruha viselése. A tiszta test védi az egészségünket, és kellemesebb is a környezetünknek. Nem használjuk más törülközőjét, fogkeféjét.",
+   "example": "Egy higiéniai napirend: reggel mosakodás, fogmosás, tiszta ruha. Étkezés előtt kézmosás szappannal. Este fürdés, fogmosás. Hetente körmök vágása, hajmosás. Minden embernek saját törülköző és saját fogkefe jár.",
+   "didYouKnow": "A szappan már több ezer éve ismert, és a szappannal való kézmosás ma is az egyik legjobb védekezés a betegségek ellen.",
+   "takeaways": [
+    "Kezet mosunk étkezés előtt és WC után.",
+    "Naponta kétszer fogat mosunk.",
+    "Saját törülközőt és fogkefét használunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r70_q1",
+     "question": "Mikor kell feltétlenül kezet mosni?",
+     "options": [
+      "csak ha piszkos a ruhánk",
+      "soha, ha nem látszik koszosnak",
+      "étkezés előtt és WC használat után",
+      "csak vasárnap"
+     ],
+     "answer": 2,
+     "explanation": "A baktériumokat szabad szemmel nem látjuk, ezért étkezés előtt és WC után mindig kezet kell mosni."
+    },
+    {
+     "id": "kv4_r70_q2",
+     "question": "Mire használjunk saját holmit a higiénia miatt?",
+     "options": [
+      "könyvre",
+      "cipőre",
+      "törülközőre és fogkefére",
+      "sapkára"
+     ],
+     "answer": 2,
+     "explanation": "A törülköző és a fogkefe közvetlenül érintkezik testünkkel, ezért mindenkinek saját legyen."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r71",
+   "pack": 15,
+   "title": "Az öltözködés",
+   "summary": "A helyes öltözködés védi a testünket az időjárástól, és segít, hogy jól érezzük magunkat.",
+   "everyday": "Télen vastag kabát, sál és sapka kell, nyáron viszont vékony, világos ruha. Ha rosszul öltözöl fel, vagy megfázol, vagy kimelegszel.",
+   "explanation": "Az öltözködés az időjáráshoz igazodik. Hidegben rétegesen öltözünk, és sapkát, sálat, kesztyűt viselünk. Melegben világos, könnyű ruhát és fejfedőt hordunk, hogy ne süssön le a Nap. Esőben esőkabátot, és vízálló cipőt. A ruhának kényelmesnek kell lennie, és a cipő ne szoruljon. Sötétben, a közlekedésben a fényvisszaverős elemek biztonságot adnak.",
+   "example": "Hideg reggel: aláöltözet, pulóver, kabát, sapka, sál. Nyáron: pamutpóló, rövid nadrág, kalap, napszemüveg. Esős időben esőkabát, gumicsizma. Iskolába kényelmes cipő kell, tornaórára tornacipő.",
+   "didYouKnow": "A rétegesen felvett ruhák között megrekedő levegő szigetel, ezért a több vékony réteg melegebb lehet, mint egy vastag.",
+   "takeaways": [
+    "Az öltözködés az időjáráshoz igazodik.",
+    "Hidegben rétegesen öltözünk.",
+    "Sötétben fényvisszaverős kiegészítőt viselünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r71_q1",
+     "question": "Hogyan öltözzünk hideg időben?",
+     "options": [
+      "csak vékony pólóban",
+      "csak egy vékony pulóverben",
+      "rétegesen, sapkával és sállal",
+      "nyári ruhában"
+     ],
+     "answer": 2,
+     "explanation": "A több réteg és a sapka, sál jól megtartja a testmelegünket."
+    },
+    {
+     "id": "kv4_r71_q2",
+     "question": "Miért jó a fényvisszaverő a ruhán?",
+     "options": [
+      "melegebb tőle a ruha",
+      "szebb lesz a ruha",
+      "nem lehet elveszíteni",
+      "sötétben messziről látnak a járművek"
+     ],
+     "answer": 3,
+     "explanation": "A fényvisszaverő felületről a járművek fénye visszaverődik, ezért messziről meglátnak."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r72",
+   "pack": 15,
+   "title": "A pihenés és az alvás",
+   "summary": "A pihenés és az alvás szükséges ahhoz, hogy a testünk és az agyunk kipihenje magát.",
+   "everyday": "Ha keveset alszol, másnap fáradt vagy, nehezen figyelsz, és könnyebben ideges leszel. Az alvás újratölti az energiádat.",
+   "explanation": "Alvás közben a testünk pihen, nő, és az agyunk rendszerezi a napközben tanultakat. Az iskoláskorú gyereknek éjszakánként körülbelül 9–11 óra alvásra van szüksége. A jó alváshoz: mindig nagyjából ugyanakkor fekszünk le, lefekvés előtt nem nézünk képernyőt, a szoba sötét és csendes. Pihenés lehet még: olvasás, zenehallgatás, séta. Az aktív pihenés a mozgással való kikapcsolódás.",
+   "example": "Ha reggel 7 órakor kelünk, és 9 és fél órát akarunk aludni, akkor körülbelül este fél tízkor kell lefeküdnünk. Lefekvés előtt egy órával lekapcsoljuk a telefont és a tévét. Nyugodt zene, olvasás segít elaludni.",
+   "didYouKnow": "Az alvás során az agyunk nem pihen, hanem az álomfázisokban is aktív, ezért álmodunk.",
+   "takeaways": [
+    "Az iskolás gyereknek éjszaka 9–11 óra alvás kell.",
+    "Lefekvés előtt nem nézünk képernyőt.",
+    "A pihenés lehet olvasás, séta, zene vagy játék."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r72_q1",
+     "question": "Hány óra alvásra van szüksége egy iskolás gyereknek éjszaka?",
+     "options": [
+      "3–4 órára",
+      "5 órára",
+      "körülbelül 9–11 órára",
+      "14–15 órára"
+     ],
+     "answer": 2,
+     "explanation": "Az iskoláskorú gyereknek nagyjából 9–11 óra alvás ajánlott."
+    },
+    {
+     "id": "kv4_r72_q2",
+     "question": "Mit érdemes lefekvés előtt elkerülni?",
+     "options": [
+      "a fogmosást",
+      "a pizsamát",
+      "az olvasást",
+      "a képernyő nézését"
+     ],
+     "answer": 3,
+     "explanation": "A képernyő fénye és a felpörgető tartalom megnehezíti az elalvást."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r73",
+   "pack": 15,
+   "title": "A lelki egészség",
+   "summary": "A lelki egészség azt jelenti, hogy jól érezzük magunkat, el tudjuk fogadni az érzéseinket, és kérni tudunk segítséget.",
+   "everyday": "Van, amikor vidám vagy, van, amikor szomorú, mérges vagy ideges. Ezek mind normális érzések, és fontos, hogy beszélj róluk.",
+   "explanation": "A lelki egészséghez hozzátartozik, hogy felismerjük és megnevezzük az érzéseinket: öröm, szomorúság, düh, félelem. Az érzések nem rosszak, a viselkedésünket viszont irányítani kell. Segít, ha beszélünk valakiről, akiben megbízunk: szüleinkkel, tanárunkkal, barátunkkal. A mozgás, az alvás és a barátok is jót tesznek a lelkünknek. Ha valami nagyon bánt, mindenképpen szóljunk egy felnőttnek.",
+   "example": "Ha mérges vagy, mély levegőt veszel, elszámolsz tízig, utána elmondod, mi bánt. Ha szomorú vagy, beszélgethetsz a szüleiddel, vagy rajzolhatsz. Ha valaki bántja a barátodat, szólj egy felnőttnek.",
+   "didYouKnow": "A nevetés is jót tesz: csökkenti a feszültséget, és még a szívünknek is jót tesz.",
+   "takeaways": [
+    "Minden érzésünk természetes.",
+    "Beszéljünk valakivel, akiben megbízunk.",
+    "Ha valami nagyon bánt, szóljunk felnőttnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r73_q1",
+     "question": "Mit tehetünk, ha valami nagyon bánt?",
+     "options": [
+      "szólunk egy felnőttnek, akiben megbízunk",
+      "magunkban tartjuk",
+      "megbántunk valaki mást",
+      "úgy teszünk, mintha nem lenne baj"
+     ],
+     "answer": 0,
+     "explanation": "A segítségkérés nem gyengeség, hanem bátor és okos dolog."
+    },
+    {
+     "id": "kv4_r73_q2",
+     "question": "Melyik állítás igaz az érzésekre?",
+     "options": [
+      "a harag rossz érzés, tilos érezni",
+      "minden érzés természetes, a viselkedésünket kell irányítanunk",
+      "a szomorúságot el kell titkolni",
+      "csak a vidám érzések jók"
+     ],
+     "answer": 1,
+     "explanation": "Az érzések természetesek, de fontos, hogyan viselkedünk velük."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r74",
+   "pack": 15,
+   "title": "Egészség és betegség",
+   "summary": "Betegségnél a testünk tüneteket mutat, amelyekből észrevehetjük, hogy valami baj van.",
+   "everyday": "Ha fáj a torkod, és nincs étvágyad, a szervezeted jelzi, hogy beteg vagy. Ilyenkor pihenned kell, és szólnod a szüleidnek.",
+   "explanation": "A leggyakoribb betegségtünetek: láz, köhögés, torokfájás, orrfolyás, hányás, hasmenés, fejfájás, gyengeség. A testhőmérsékletet lázmérővel mérjük. A normál testhőmérséklet nagyjából 36 és 37 fok közötti, 37–38 fok között hőemelkedésről, 38 fok fölött lázról beszélünk. Beteg állapotban otthon maradunk, pihenünk, sokat iszunk, és szólunk a szüleinknek, hogy orvoshoz vigyenek.",
+   "example": "Ha a lázmérő 36,6 fokot mutat, az normál. Ha 37,5 fok, hőemelkedés. Ha 38,5 fok, az láz. Ilyenkor pihenünk, és a szülő hívja az orvost. Gyógyszert csak felnőtt tudtával és adagolásával szabad bevenni.",
+   "didYouKnow": "A láz a szervezet védekezése is: a magasabb hőmérséklet segít a kórokozók elleni küzdelemben.",
+   "takeaways": [
+    "Tünetek: láz, köhögés, torokfájás, hányás.",
+    "A normál testhőmérséklet 36–37 fok, 38 fok fölött láz.",
+    "Betegen szólunk a felnőtteknek, pihenünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r74_q1",
+     "question": "Mikor beszélünk lázról?",
+     "options": [
+      "36 fok körül",
+      "38 fok fölött",
+      "36,6 foknál",
+      "35 fokon"
+     ],
+     "answer": 1,
+     "explanation": "A 38 fok feletti testhőmérséklet láz."
+    },
+    {
+     "id": "kv4_r74_q2",
+     "question": "Mit teszünk, ha betegnek érezzük magunkat?",
+     "options": [
+      "megyünk iskolába",
+      "magunk találunk ki gyógyszert",
+      "mindent elhallgatunk",
+      "szólunk a szüleinknek, és pihenünk"
+     ],
+     "answer": 3,
+     "explanation": "Betegségnél felnőttnek kell szólni, és pihenni kell."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r75",
+   "pack": 15,
+   "title": "Védőoltás és a betegségek megelőzése",
+   "summary": "A védőoltás felkészíti a szervezetet bizonyos fertőző betegségek elleni védekezésre.",
+   "everyday": "Az iskolában időnként oltást kapsz, ami kicsit fáj, de megvéd a komoly betegségektől. A szervezeted így már előre tanul a védekezésről.",
+   "explanation": "A védőoltás olyan anyag, amely segít a szervezetnek kialakítani a védekezést egy betegség ellen, anélkül, hogy megbetegednénk. Magyarországon a gyerekek kötelező védőoltásokat kapnak, ingyen. Védik azokat is, akik nem oltathatók, mert ha sokan oltottak, kevesebb a járvány. A betegségek megelőzése: védőoltás, kézmosás, egészséges étkezés, mozgás, megfelelő öltözködés, elegendő alvás.",
+   "example": "A kötelező oltások már kisgyermekkorban elkezdődnek, és az iskolában folytatódnak: például a kanyaró, a torokgyík, a gyermekbénulás ellen. Az orvos és a védőnő tartja nyilván az oltásokat. Az oltás után lehet kicsit fájós a karunk, ez nem baj.",
+   "didYouKnow": "Az első oltást Edward Jenner angol orvos találta fel 1796-ban a himlő ellen, és ma már a himlő a Földön kihalt betegség.",
+   "takeaways": [
+    "A védőoltás segít a betegségek megelőzésében.",
+    "A gyerekek kötelező oltásokat kapnak.",
+    "Megelőzés: oltás, kézmosás, egészséges életmód."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r75_q1",
+     "question": "Mire jó a védőoltás?",
+     "options": [
+      "meggyógyít minden betegséget",
+      "elvon az iskolától",
+      "segít kialakítani a védekezést a betegség ellen",
+      "megerősíti az izmokat"
+     ],
+     "answer": 2,
+     "explanation": "A védőoltás megelőzi bizonyos fertőző betegségek kialakulását."
+    },
+    {
+     "id": "kv4_r75_q2",
+     "question": "Mi segít még a betegségek megelőzésében?",
+     "options": [
+      "a sokat ülés",
+      "az éjszakázás",
+      "a kevés ivás",
+      "a kézmosás és az egészséges életmód"
+     ],
+     "answer": 3,
+     "explanation": "A kézmosás és az egészséges életmód csökkenti a megbetegedés esélyét."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r76",
+   "pack": 16,
+   "title": "Fertőzés és a kézmosás",
+   "summary": "A fertőző betegségeket kórokozók okozzák, és terjedésük megállítható a kézmosással és a köhögés szabályaival.",
+   "everyday": "Ha a mellettünk ülő osztálytárs náthás, és tüsszent, a kórokozók a levegőbe kerülnek. Ha utána megérintjük az arcunk, mi is megfertőződhetünk.",
+   "explanation": "A kórokozók (baktériumok és vírusok) terjedhetnek cseppfertőzéssel (köhögés, tüsszentés), érintéssel vagy szennyezett étellel, vízzel. A védekezés: gyakori kézmosás szappannal legalább 20 másodpercig, tüsszentés és köhögés a könyökhajlatba vagy zsebkendőbe, a betegekkel való szoros érintkezés kerülése. A használt zsebkendőt a kukába dobjuk. Betegen otthon maradunk, hogy másokat ne fertőzzünk meg.",
+   "example": "A kézmosás lépései: nedvesítés, szappanozás, a tenyerek, kézfejek, ujjak közti részek, körmök mosása, öblítés, szárítás. Összesen legalább 20 másodperc. Ez nagyjából annyi idő, mint amíg kétszer elénekled a „Boldog szülinapot” dalt.",
+   "didYouKnow": "Semmelweis Ignác magyar orvos 1847-ben felismerte, hogy a kézmosás életeket ment, ezért őt az „anyák megmentőjének” is nevezik.",
+   "takeaways": [
+    "A kórokozók cseppekkel és érintéssel terjednek.",
+    "Szappannal mossunk kezet legalább 20 másodpercig.",
+    "Köhögéskor a könyökhajlatba tüsszentünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r76_q1",
+     "question": "Hová tüsszentsünk, hogy ne terjesszük a kórokozókat?",
+     "options": [
+      "a tenyerünkbe, utána mindent megérintünk",
+      "az asztalra",
+      "a levegőbe",
+      "a könyökhajlatba vagy zsebkendőbe"
+     ],
+     "answer": 3,
+     "explanation": "A könyökhajlatba vagy zsebkendőbe tüsszentve a kórokozók nem jutnak a levegőbe és a kezünkre."
+    },
+    {
+     "id": "kv4_r76_q2",
+     "question": "Mennyi ideig mossunk kezet?",
+     "options": [
+      "2 másodpercig",
+      "5 másodpercig",
+      "legalább 20 másodpercig",
+      "1 másodpercig"
+     ],
+     "answer": 2,
+     "explanation": "A szappannal való alapos kézmosás legalább 20 másodpercig tart."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r77",
+   "pack": 16,
+   "title": "A gyógyszer és a gyógyszerész",
+   "summary": "A gyógyszer segít a gyógyulásban, de csak orvos vagy felnőtt utasítása szerint szabad bevenni.",
+   "everyday": "Ha lázas vagy, az orvos felírja a gyógyszert, a szülő a gyógyszertárban kiváltja, és pontosan az előírás szerint adja be neked. A gyógyszer nem cukorka.",
+   "explanation": "A gyógyszert az orvos írja fel, vagy a gyógyszerész ajánlja. A gyógyszerész a gyógyszertárban dolgozik, kiadja a gyógyszert, és elmagyarázza, hogyan kell szedni. A gyógyszer dobozán, betegtájékoztatóján áll az adagolás és a lejárati idő. Soha nem veszünk be gyógyszert felnőtt tudta nélkül, és másnak sem adunk. A lejárt gyógyszert vissza kell vinni a gyógyszertárba.",
+   "example": "Az orvos felírja a receptet, a szülő kiváltja a gyógyszertárban. A gyógyszerész megmondja, naponta hányszor, mennyit kell szedni. A gyógyszert hűvös, száraz, gyerekektől elzárt helyen tároljuk, mert mérgező lehet, ha hibásan használják.",
+   "didYouKnow": "A gyógyszerek egy része növényekből készül, ilyen például a kamilla és a zsálya, de ezeket is csak felnőtt segítségével használjuk.",
+   "takeaways": [
+    "Gyógyszert csak orvos vagy felnőtt utasítására szabad szedni.",
+    "A gyógyszerész kiadja és elmagyarázza a gyógyszert.",
+    "A gyógyszereket gyerekektől elzárva tartjuk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r77_q1",
+     "question": "Ki adhat gyógyszert a gyereknek?",
+     "options": [
+      "a szülő vagy az orvos utasítása szerint egy felnőtt",
+      "bármelyik gyerek",
+      "a barátod",
+      "te magad, ha akarsz"
+     ],
+     "answer": 0,
+     "explanation": "Gyógyszert csak felnőtt adhat, az orvos utasítása alapján."
+    },
+    {
+     "id": "kv4_r77_q2",
+     "question": "Hol dolgozik a gyógyszerész?",
+     "options": [
+      "az iskolában",
+      "a gyógyszertárban",
+      "a boltban",
+      "a postán"
+     ],
+     "answer": 1,
+     "explanation": "A gyógyszerész a gyógyszertárban adja ki a gyógyszereket."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r78",
+   "pack": 16,
+   "title": "Ismerj meg, fogadj el!",
+   "summary": "A fogyatékkal élő emberek ugyanolyan értékes emberek, mint mi, csak más módon kell segíteni vagy másképp kell velük kommunikálni.",
+   "everyday": "Ha egy osztálytársad kerekesszékkel jár, vagy valaki nem lát jól, ugyanúgy játszhattok együtt. Csak néha másképp kell segíteni.",
+   "explanation": "Fogyatékkal élő az az ember, akinek valamilyen testi, érzékszervi vagy értelmi képessége nem úgy működik, mint a többségé. A látássérült nem vagy alig lát, segítségére van a fehér bot és a vakvezető kutya. A hallássérült nem vagy alig hall, hallókészüléket viselhet, vagy jelelve beszél. A mozgáskorlátozott nem tud járni, kerekesszéket vagy mankót használ. Mindenkit elfogadunk, nem nézzük le, és nem csúfoljuk.",
+   "example": "Egy kerekesszékes gyereknek az iskolában rámpa kell. Egy vak ember a fehér bottal tapogatja az utat. Egy siket gyerekkel jelelve beszélgetünk. Mindenkivel kedvesen és tisztelettel viselkedünk.",
+   "didYouKnow": "Magyarországon a magyar jelnyelv 2009 óta hivatalosan elismert nyelv.",
+   "takeaways": [
+    "A fogyatékkal élők ugyanolyan értékes emberek.",
+    "Segítséget akkor adunk, ha kérik vagy szükség van rá.",
+    "Mindenkit elfogadunk, senkit nem csúfolunk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r78_q1",
+     "question": "Mit segít a vak embernek a közlekedésben?",
+     "options": [
+      "a kerekesszék",
+      "a fehér bot és a vakvezető kutya",
+      "a hallókészülék",
+      "a mankó"
+     ],
+     "answer": 1,
+     "explanation": "A látássérültek a fehér bottal és vakvezető kutyával tájékozódnak."
+    },
+    {
+     "id": "kv4_r78_q2",
+     "question": "Hogyan viselkedjünk egy fogyatékkal élő emberrel?",
+     "options": [
+      "csúfolódva",
+      "tisztelettel és elfogadóan",
+      "kerüljük őt",
+      "levegőnek nézzük"
+     ],
+     "answer": 1,
+     "explanation": "Mindenki egyenrangú, ezért tisztelettel és elfogadással fordulunk hozzá."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r79",
+   "pack": 16,
+   "title": "Akadálymentesítés, jelnyelv és Braille-írás",
+   "summary": "Az akadálymentesítés azt jelenti, hogy a környezetet úgy alakítjuk, hogy a fogyatékkal élők is használni tudják.",
+   "everyday": "A kerekesszékkel nem lehet lépcsőn felmenni, de ha rámpa van mellette, az egész iskolába be lehet jutni. Ez az akadálymentesítés egy példája.",
+   "explanation": "Akadálymentesítő eszközök: rámpa és lift (a mozgáskorlátozottaknak), hangjelzés a lámpánál, dudoros vezetősáv a járdán és Braille-felirat (a látássérülteknek), jelnyelvi tolmács és feliratozás (a hallássérülteknek). A Braille-írás dombornyomott pontokból áll, az ujjhegyekkel olvassuk. Hat pont különböző kombinációja adja a betűket. A jelelés a siketek nyelve, kézmozdulatokkal és arckifejezéssel fejezzük ki a szavakat.",
+   "example": "A buszon az alacsonypadlós jármű és a rámpa. A zebránál a hangjelzés segít a vakoknak. A tévéhíradóban a jelnyelvi tolmács a siketeknek fordít. A lépcső mellett rámpa vagy lift van.",
+   "didYouKnow": "A Braille-írást egy Louis Braille nevű francia fiú találta fel, aki gyerekként megvakult, és tizenéves korában alkotta meg a pontírást.",
+   "takeaways": [
+    "Akadálymentesítés: rámpa, lift, hangjelzés, vezetősáv.",
+    "A Braille-írás tapintható pontokból áll.",
+    "A jelelés a siketek nyelve."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r79_q1",
+     "question": "Mi a Braille-írás?",
+     "options": [
+      "festett színes betűk",
+      "hangjelzések",
+      "kézmozdulatok",
+      "tapintható, dombornyomott pontokból álló írás"
+     ],
+     "answer": 3,
+     "explanation": "A látássérültek az ujjukkal olvassák a Braille-írás dombornyomott pontjait."
+    },
+    {
+     "id": "kv4_r79_q2",
+     "question": "Melyik eszköz segít a kerekesszékeseknek?",
+     "options": [
+      "a rámpa",
+      "a hangjelzés",
+      "a Braille-felirat",
+      "a jeltolmács"
+     ],
+     "answer": 0,
+     "explanation": "A rámpán a kerekesszék is feljuthat, ahol lépcső van."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r80",
+   "pack": 16,
+   "title": "Veszélyek otthon",
+   "summary": "Az otthonunkban is vannak veszélyek, ezért tudnunk kell, mit nem szabad, és mit tegyünk baj esetén.",
+   "everyday": "A konyhában forró víz, éles kés és gáztűzhely van, a fürdőszobában csúszós a padló. Ezek hasznos helyek, de óvatosan kell velük bánni.",
+   "explanation": "Veszélyforrások otthon: a forró víz és tűzhely (égési sérülés), az éles eszközök (vágás), az elektromos készülékek (áramütés: nedves kézzel nem nyúlunk hozzájuk), a gyógyszerek és tisztítószerek (mérgezés), a csúszós padló és a lépcső (esés), a nyílt láng és gyufa (tűz). Tilos egyedül tűzhöz, késhez, vegyszerhez nyúlni. Baj esetén azonnal szólunk egy felnőttnek, és szükség esetén hívjuk a 112-t.",
+   "example": "Ha forró víz kerül a kezedre, azonnal tedd hideg folyó víz alá. Ha tüzet látsz, szólj a felnőtteknek, és hagyd el a helyiséget. Ha valaki bevett valamit, ami nem étel, hívd a 112-t, és tartsd kéznél a doboz nevét.",
+   "didYouKnow": "A legtöbb otthoni baleset a konyhában és a fürdőszobában történik, ezért itt kell a leggondosabbnak lenni.",
+   "takeaways": [
+    "Veszélyes: forró víz, kés, áram, vegyszer, tűz.",
+    "Nedves kézzel nem nyúlunk elektromos eszközhöz.",
+    "Baj esetén szólunk felnőttnek, vagy hívjuk a 112-t."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r80_q1",
+     "question": "Mit nem szabad nedves kézzel csinálni?",
+     "options": [
+      "kezet mosni",
+      "elektromos készülékhez nyúlni",
+      "inni",
+      "játszani"
+     ],
+     "answer": 1,
+     "explanation": "A víz vezeti az áramot, ezért nedves kézzel nem érhetünk elektromos eszközhöz."
+    },
+    {
+     "id": "kv4_r80_q2",
+     "question": "Mit teszünk, ha forró víz égeti a kezünket?",
+     "options": [
+      "azonnal hideg folyó víz alá tartjuk, és szólunk felnőttnek",
+      "olajat kenünk rá",
+      "jeges vízbe dugjuk fél órára",
+      "rá se nézünk"
+     ],
+     "answer": 0,
+     "explanation": "Az égést hideg folyó vízzel hűtjük, és felnőttnek szólunk."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r81",
+   "pack": 17,
+   "title": "Biztonságos gyalogos közlekedés",
+   "summary": "Gyalogosként a szabályok betartásával és figyeléssel kerülhetjük el a baleseteket.",
+   "everyday": "Ha a zebránál elindulsz, de egy autó nem áll meg, a szabály betartása még nem véd. Ezért mindig körülnézünk, mielőtt átkelünk.",
+   "explanation": "Az úttesten a zebrán kelünk át, a gyalogos lámpa zöldjénél. Átkelés előtt megállunk, balra, jobbra, majd újra balra nézünk, és meggyőződünk róla, hogy minden jármű megállt. A járdán közlekedünk. Ha nincs járda, lakott területen kívül az úttest szélén, a menetiránnyal szemben haladunk. Sötétben fényvisszaverő ruhát viselünk. Közben nem nézünk a telefonra, és nem rohanunk át az úttesten.",
+   "example": "A gyalogos lámpa piros, tehát megvárom a zöldet. Zöld lett, de jobbra-balra körülnézek, mert egy autó még mehet. Átkelés közben nem a telefont nézem, hanem az utat és a járműveket. Sötétben a fényvisszaverős kabátom segít.",
+   "didYouKnow": "A zebra azért kapta a nevét, mert a fehér csíkok olyanok, mint a zebra csíkjai.",
+   "takeaways": [
+    "A zebrán, a lámpa zöldjénél kelünk át.",
+    "Átkelés előtt körülnézünk.",
+    "Sötétben fényvisszaverőt viselünk."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r81_q1",
+     "question": "Mit teszünk átkelés előtt a zebrán?",
+     "options": [
+      "csukott szemmel indulunk",
+      "körülnézünk, és meggyőződünk, hogy megállt-e minden jármű",
+      "rohanunk",
+      "a telefonunkat nézzük"
+     ],
+     "answer": 1,
+     "explanation": "Átkelés előtt mindig meg kell győződnünk arról, hogy a járművek megálltak."
+    },
+    {
+     "id": "kv4_r81_q2",
+     "question": "Melyik oldalon haladunk, ha nincs járda lakott területen kívül?",
+     "options": [
+      "az úttest közepén",
+      "a menetirány szerinti oldalon, az autók előtt",
+      "bárhol",
+      "az úttest szélén, a menetiránnyal szemben"
+     ],
+     "answer": 3,
+     "explanation": "A szembejövő forgalom így jobban látja a gyalogost."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r82",
+   "pack": 17,
+   "title": "A kerékpár kötelező tartozékai",
+   "summary": "A kerékpárnak vannak kötelező tartozékai, amelyek a biztonságos közlekedést szolgálják.",
+   "everyday": "Ha sötétben biciklizel, a lámpa nélkül nem látnak meg az autósok. Ezért a kerékpárnak kötelező tartozékai vannak.",
+   "explanation": "A kerékpár kötelező tartozékai: két egymástól független, működő fék; csengő; sötétben első fehér és hátsó piros fényű lámpa; hátul piros fényvisszaverő; a pedálokon és a küllőkön sárga fényvisszaverő (prizma). Indulás előtt ellenőrizzük a gumikat, a féket és a láncot. Útközben a jobb oldalon haladunk, és kézjellel jelezzük az irányváltoztatást.",
+   "example": "Indulás előtt: a fék működik? Van csengő? A gumik fel vannak fújva? Sötétedés után be kell kapcsolni a lámpát. A sárga prizma a pedálon és a küllőn oldalról is láthatóvá tesz. Biztonságos kerékpározás sisakban, fényvisszaverő mellényben.",
+   "didYouKnow": "Az első kerékpárok nem rendelkeztek pedállal: lábbal tolták el magukat a földön.",
+   "takeaways": [
+    "Kell két fék, csengő, lámpák és fényvisszaverők.",
+    "Indulás előtt ellenőrizzük a kerékpárt.",
+    "A kézjel jelzi az irányt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r82_q1",
+     "question": "Melyik kötelező tartozéka a kerékpárnak?",
+     "options": [
+      "a csengő és a fék",
+      "a kormányvédő",
+      "a csomagtartó",
+      "a kosár"
+     ],
+     "answer": 0,
+     "explanation": "A fék és a csengő kötelező tartozékok, a kosár és a csomagtartó nem."
+    },
+    {
+     "id": "kv4_r82_q2",
+     "question": "Mikor kötelező a kerékpár lámpája?",
+     "options": [
+      "csak télen",
+      "sötétben",
+      "csak nyáron",
+      "sosem"
+     ],
+     "answer": 1,
+     "explanation": "Sötétben az első fehér és a hátsó piros lámpa kötelező."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r83",
+   "pack": 17,
+   "title": "Védőfelszerelések",
+   "summary": "A védőfelszerelések, például a sisak, megvédenek az esések és ütközések okozta sérülésektől.",
+   "everyday": "Ha elesel a biciklivel, a kezeddel védekezel, de a fejedet a sisak védi meg. A sisak olyan, mint egy kemény, de könnyű védőpajzs a fejeden.",
+   "explanation": "A védőfelszerelések: bukósisak (a fejet védi), térdvédő, könyökvédő és csuklóvédő (görkorcsolyázáshoz, rolleres közlekedéshez, gördeszkához). A sisakot a fejre jól illeszkedően, a hevederrel becsatolva kell viselni. Ha a sisak egyszer komoly ütést kapott, ki kell cserélni. Más sportoknál is használunk védelmet: a síelésnél sisak, a labdarúgásnál sípcsontvédő.",
+   "example": "Biciklizés előtt: sisak fel, becsatolva, a homlokot is takarja. Görkorcsolya előtt: sisak, térdvédő, könyökvédő és csuklóvédő. Esés közben ezek elnyelik az ütést, és megvédik a csontjainkat és bőrünket.",
+   "didYouKnow": "A bukósisakban lévő hab az ütéskor összenyomódik, és így veszi át az ütés erejét.",
+   "takeaways": [
+    "A sisak a fejet védi.",
+    "Térdvédő, könyökvédő, csuklóvédő: görkorcsolyához.",
+    "A sisakot becsatoljuk, és ütés után kicseréljük."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r83_q1",
+     "question": "Mit véd a bukósisak?",
+     "options": [
+      "a térdet",
+      "a fejet",
+      "a csuklót",
+      "a könyököt"
+     ],
+     "answer": 1,
+     "explanation": "A bukósisak az agyat és a koponyát védi az ütéstől."
+    },
+    {
+     "id": "kv4_r83_q2",
+     "question": "Mit viselünk görkorcsolyázáskor a sisak mellé?",
+     "options": [
+      "napszemüveget",
+      "kalapot",
+      "kesztyűt vékony anyagból",
+      "térd-, könyök- és csuklóvédőt"
+     ],
+     "answer": 3,
+     "explanation": "A térd-, könyök- és csuklóvédő megvédi az ízületeket esés közben."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r84",
+   "pack": 17,
+   "title": "Segítségkérés baleset esetén",
+   "summary": "Baleset esetén gyorsan és pontosan kell segítséget hívni, a 112 ingyenes segélyhívószámon.",
+   "everyday": "Ha látsz egy balesetet, az első teendő, hogy szólj egy felnőttnek, vagy hívd a 112-t. Te is segíthetsz azzal, hogy nyugodtan és pontosan elmondod, mi történt.",
+   "explanation": "Az európai egységes segélyhívószám a 112, ingyen hívható. Mentőt a 104, tűzoltót a 105, rendőrséget a 107 hív. A hívásnál elmondjuk: ki vagyunk, hol vagyunk (pontos cím), mi történt, hány sérült van. Nyugodtan beszélünk, és nem tesszük le először a telefont, megvárjuk a kérdéseket. Soha nem hívjuk viccből a segélyhívó számot.",
+   "example": "Ha egy gyerek leesik a bicikliről, és nem tud felállni: „Segítség, baleset történt. Az Iskola utca 5. előtt vagyunk. Egy gyerek leesett a bicikliről, a lába nagyon fáj, nem tud felállni.” A hívott kérdezhet, és mi válaszolunk.",
+   "didYouKnow": "A 112 az egész Európai Unióban működik, ha külföldön vagy, ott is ugyanezt a számot hívhatod.",
+   "takeaways": [
+    "Segélyhívó: 112 (mentő 104, tűzoltó 105, rendőr 107).",
+    "Elmondjuk: ki, hol, mi történt, hányan sérültek.",
+    "Viccből soha nem hívunk segélyhívót."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r84_q1",
+     "question": "Melyik az európai egységes segélyhívószám?",
+     "options": [
+      "100",
+      "200",
+      "112",
+      "911"
+     ],
+     "answer": 2,
+     "explanation": "A 112 az európai egységes segélyhívószám."
+    },
+    {
+     "id": "kv4_r84_q2",
+     "question": "Mit mondunk el a segélyhívónak?",
+     "options": [
+      "csak az iskolánk nevét",
+      "hol vagyunk, mi történt, hány sérült van",
+      "hogy unatkozunk",
+      "semmit, csak sírunk"
+     ],
+     "answer": 1,
+     "explanation": "A segítség akkor érkezik meg gyorsan, ha pontosan megmondjuk, hol vagyunk és mi történt."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r85",
+   "pack": 17,
+   "title": "Személyes adataink védelme",
+   "summary": "A személyes adat olyan információ, amelyből kiderül, ki vagyok, és ezeket óvni kell az idegenektől.",
+   "everyday": "A neved, a lakcímed, a telefonszámod és a fényképed azt mutatja meg, ki vagy és hol laksz. Ezeket nem adod oda akárkinek, ugye?",
+   "explanation": "Személyes adat: név, lakcím, telefonszám, születési dátum, e-mail-cím, fénykép, iskola neve. Ezeket csak megbízható embernek adjuk meg, és ha szükséges, megkérdezünk egy felnőttet. Az interneten idegennek nem adjuk meg a lakcímünket, és a telefonszámunkat. A jelszó titkos: senkivel sem osztjuk meg, csak a szüleinkkel. Jó jelszó hosszú, betűket, számokat és jeleket is tartalmaz.",
+   "example": "Egy játékban idegen megkérdezi: „Hol laksz? Melyik iskolába jársz?” Nem válaszolunk, és szólunk egy felnőttnek. A jelszavunk nem a nevünk vagy a születésnapunk, hanem hosszú és kitalálhatatlan.",
+   "didYouKnow": "Az Európai Unióban az adatvédelmi szabályok törvényben védik az emberek személyes adatait.",
+   "takeaways": [
+    "Személyes adat: név, lakcím, telefonszám, fénykép.",
+    "Idegennek nem adunk meg személyes adatot.",
+    "A jelszó titok, hosszú és kitalálhatatlan."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r85_q1",
+     "question": "Melyik személyes adat?",
+     "options": [
+      "a kedvenc színünk, amit mindenki ismer",
+      "a lakcímünk",
+      "az időjárás",
+      "az ország neve"
+     ],
+     "answer": 1,
+     "explanation": "A lakcímünk alapján megtalálnak minket, ezért személyes adat, amelyet óvnunk kell."
+    },
+    {
+     "id": "kv4_r85_q2",
+     "question": "Kinek mondhatjuk el a jelszavunkat?",
+     "options": [
+      "csak a szüleinknek",
+      "a barátunknak",
+      "az internetes ismerősünknek",
+      "bárkinek, aki kéri"
+     ],
+     "answer": 0,
+     "explanation": "A jelszavunk titok, csak a szüleinkkel oszthatjuk meg."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r86",
+   "pack": 18,
+   "title": "Biztonság az interneten",
+   "summary": "Az interneten ugyanúgy óvatosnak kell lennünk, mint az utcán: nem bízunk idegenekben, és szólunk, ha valami rossz érzést kelt.",
+   "everyday": "A játékban vagy a csevegőben bárki lehet a másik oldalon, akár egy felnőtt is, aki gyereknek adja ki magát. Ezért nem mindig igaz, hogy az, akinek mondja magát.",
+   "explanation": "Az internet hasznos, de vannak veszélyei. Szabályok: nem adunk meg személyes adatot idegennek, nem találkozunk senkivel, akit csak az internetről ismerünk, felnőtt nélkül, nem kattintunk gyanús hivatkozásra. Nem posztolunk olyat, amit később megbánnánk, mert az interneten minden megmaradhat. Ha valaki bánt, fenyeget, vagy kényelmetlen dolgot kér, nem válaszolunk, elmentjük a bizonyítékot, és azonnal szólunk egy felnőttnek.",
+   "example": "Egy idegen azt írja a játékban: „Küldj egy képet magadról, és titokban tartsd!” Ilyenkor nem válaszolunk, kilépünk a beszélgetésből, és szólunk a szüleinknek. A szüleink a játékban a bejelentést is megtehetik.",
+   "didYouKnow": "Az internetes zaklatást, vagyis a csúfolódást és fenyegetést az interneten kiberbullying-nak hívják, és sokan elszenvedik.",
+   "takeaways": [
+    "Idegennek nem adunk meg személyes adatot.",
+    "Nem találkozunk felnőtt nélkül internetes ismerőssel.",
+    "Ha valami rossz érzést kelt, szólunk felnőttnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r86_q1",
+     "question": "Ismeretlen valaki a játékban kéri a lakcímed. Mit teszel?",
+     "options": [
+      "megadom, hiszen kedves",
+      "megadom, ha megígéri, hogy titokban marad",
+      "elküldöm a telefonszámomat is",
+      "nem válaszolok, és szólok egy felnőttnek"
+     ],
+     "answer": 3,
+     "explanation": "Idegennek nem adunk meg adatot, és szólunk egy felnőttnek."
+    },
+    {
+     "id": "kv4_r86_q2",
+     "question": "Mit teszünk, ha az interneten valaki bánt vagy fenyeget minket?",
+     "options": [
+      "visszabántjuk",
+      "szólunk egy felnőttnek, és elmentjük a bizonyítékot",
+      "hallgatunk róla",
+      "töröljük a fiókunkat anélkül, hogy bárkinek elmondanánk"
+     ],
+     "answer": 1,
+     "explanation": "A felnőttek tudnak segíteni, a bizonyíték pedig fontos lehet a bejelentéskor."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r87",
+   "pack": 18,
+   "title": "Elsősegély kisebb sérüléseknél",
+   "summary": "Kisebb sérüléseknél néhány egyszerű lépéssel segíthetünk magunkon és másokon, nagyobb bajnál felnőttet kell hívni.",
+   "everyday": "Ha lehorzsolod a térded, a sebet megtisztítják, és ragtapaszt tesznek rá. Ha nagyobb a baj, azonnal felnőtthöz fordulsz.",
+   "explanation": "Horzsolásnál a sebet folyó vízzel leöblítjük, tiszta kendővel megszárítjuk, és sebtapaszt teszünk rá. Égésnél 10–20 percig hideg folyó vízzel hűtjük. Orrvérzésnél előre hajtjuk a fejet, és az orr lágy részét összenyomjuk 10 percig. Nem hajtjuk hátra a fejet. Nagyobb vérzésnél, törésgyanúnál, öntudatvesztésnél, fulladásnál azonnal 112-t hívunk, és felnőttet keresünk.",
+   "example": "Ha a barátod orra vérzik: leültetjük, a fejét előre hajtjuk, megfogjuk az orra lágy részét, és tíz percig szorítjuk. Ha nem áll el a vérzés, felnőttet hívunk. Ha az égés nagy kiterjedésű, orvoshoz megyünk, vagy 112-t hívunk.",
+   "didYouKnow": "Az elsősegélydoboz tartalma: sebtapasz, géz, kötszer, olló, fertőtlenítő és kesztyű. Otthon és autóban is érdemes tartani.",
+   "takeaways": [
+    "Horzsolás: öblítés, tiszta kendő, sebtapasz.",
+    "Égés: 10–20 percig hideg folyó víz.",
+    "Nagyobb baj esetén 112 és felnőtt."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r87_q1",
+     "question": "Mit teszünk égési sérülésnél először?",
+     "options": [
+      "vajat kenünk rá",
+      "jeget tartunk rá közvetlenül",
+      "hideg folyó vízzel hűtjük",
+      "bekötjük szorosan"
+     ],
+     "answer": 2,
+     "explanation": "A hideg víz gyorsan csökkenti az égés hatását."
+    },
+    {
+     "id": "kv4_r87_q2",
+     "question": "Hogyan állítjuk el az orrvérzést?",
+     "options": [
+      "előre hajtjuk a fejet, és összenyomjuk az orr lágy részét",
+      "hátrahajtjuk a fejet",
+      "lefekszünk a hátunkra",
+      "orrfújunk erősen"
+     ],
+     "answer": 0,
+     "explanation": "Előre hajtott fejjel a vér nem folyik a torokba, az orr összenyomása pedig segít elállítani."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r88",
+   "pack": 18,
+   "title": "Ismétlés: a szervrendszereink",
+   "summary": "A testünk szervrendszerei együtt dolgoznak, hogy éljünk, mozogjunk és fejlődjünk.",
+   "everyday": "Ha futsz, a lábad izmai dolgoznak, a tüdőd gyorsabban lélegzik, a szíved gyorsabban ver. Minden szervrendszer együttműködik.",
+   "explanation": "A mozgás szervrendszere: csontváz és izmok, ízületek, inak. Az emésztés szervrendszere: száj, nyelőcső, gyomor, vékonybél, vastagbél. A légzés szervrendszere: orrüreg, légcső, tüdő. A keringés szervrendszere: szív, erek, vér. A kiválasztás szervrendszere: vese, húgyhólyag. Az érzékszerveink: szem, fül, orr, nyelv, bőr.",
+   "example": "Egy alma megevése: a szem látja, az orr szagolja, a fogak harapják, a gyomor emészti, a vékonybél felszívja a tápanyagot, a vér szállítja, a vese pedig kiszűri a felesleget.",
+   "didYouKnow": "Az emberi test sejtjeinek száma több tízezer milliárd, és mindegyik elvégzi a maga feladatát.",
+   "takeaways": [
+    "Szervrendszerek: mozgás, emésztés, légzés, keringés, kiválasztás.",
+    "Az érzékszerveink: szem, fül, orr, nyelv, bőr.",
+    "A szervrendszerek együttműködnek."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r88_q1",
+     "question": "Melyik szervrendszerhez tartozik a tüdő?",
+     "options": [
+      "az emésztéshez",
+      "a kiválasztáshoz",
+      "a légzéshez",
+      "a mozgáshoz"
+     ],
+     "answer": 2,
+     "explanation": "A tüdő a légzés szerve."
+    },
+    {
+     "id": "kv4_r88_q2",
+     "question": "Melyik szerv tartozik a kiválasztáshoz?",
+     "options": [
+      "a szív",
+      "a vese",
+      "a gyomor",
+      "a tüdő"
+     ],
+     "answer": 1,
+     "explanation": "A vese szűri a vért, és vizeletet készít, ezért a kiválasztás szerve."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r89",
+   "pack": 18,
+   "title": "Ismétlés: egészséges életmód",
+   "summary": "Az egészséges életmód része a helyes étkezés, a mozgás, a pihenés és a tisztaság.",
+   "everyday": "Ha jól eszel, eleget alszol, mozogsz, és megmosod a kezed, kevesebbet leszel beteg, és jobb kedved lesz.",
+   "explanation": "Az egészséges életmód elemei: változatos étrend sok zöldséggel és gyümölccsel, elegendő folyadék, napi mozgás, 9–11 óra alvás, személyes higiénia (kézmosás, fogmosás), időjáráshoz igazodó öltözködés, szűrővizsgálatok és védőoltások, valamint a lelki egészség. Az egészségtelen szokások: túl sok édesség, kevés mozgás, kevés alvás, képernyő túlhasználata, dohányzás.",
+   "example": "Egy egészséges nap: reggeli, mozgás szünetben, ebéd, délután játék a szabadban, vacsora, fogmosás, elegendő alvás. Ritkán édesség, naponta sok víz. Ha beteg vagyok, pihenek.",
+   "didYouKnow": "A világ egészségügyi szervezete szerint a rendszeres mozgás és a jó étkezés a legfontosabb az egészséghez.",
+   "takeaways": [
+    "Egészséges: étkezés, mozgás, alvás, tisztaság.",
+    "Védőoltás, higiénia, megfelelő ruházat.",
+    "Egészségtelen: sok édesség, kevés mozgás, dohányzás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r89_q1",
+     "question": "Melyik tartozik az egészséges életmódhoz?",
+     "options": [
+      "sok chips és kevés víz",
+      "éjszakai képernyőnézés",
+      "az étkezés kihagyása",
+      "napi mozgás és elegendő alvás"
+     ],
+     "answer": 3,
+     "explanation": "A mozgás és az alvás az egészséges életmód alapja."
+    },
+    {
+     "id": "kv4_r89_q2",
+     "question": "Melyik NEM egészséges szokás?",
+     "options": [
+      "naponta sok cukros üdítő fogyasztása",
+      "naponta fogmosás",
+      "gyümölcs evése",
+      "séta a szabadban"
+     ],
+     "answer": 0,
+     "explanation": "A cukros üdítő sok cukrot tartalmaz, ezért nem egészséges napi szokás."
+    }
+   ]
+  },
+  {
+   "id": "kv4_r90",
+   "pack": 18,
+   "title": "Ismétlés: életközösségek a lakóhelyünk környezetében",
+   "summary": "Az erdő, a mező és rét, a víz és vízpart természetes, a kert és a park mesterséges életközösség.",
+   "everyday": "A közeli erdőben vadon élő állatok laknak, a kertben viszont az ember dönti el, mi nőjön. Mindkét helyen élet van, de másképpen.",
+   "explanation": "Természetes életközösségek: erdő (fák, cserjék, lebontók, tápláléklánc), mező és rét (virágok, beporzók), víz és vízpart (halak, kétéltűek, gázlómadarak). Mesterséges életközösségek: kert (zöldség, gyümölcs, komposzt, madárbarát kert), park (fák, virágágyás, kertészek). Minden életközösségben vannak termelők (növények), fogyasztók (állatok) és lebontók. Az életközösségeket védenünk kell: nem szemetelünk, nem tépjük a virágot.",
+   "example": "Erdő: tölgy, őz, harkály, gomba. Rét: katáng, méh, pillangó. Tó: nád, hal, gém. Kert: paradicsom, katicabogár, giliszta. Park: sétány, pad, tulipán. Mindegyik hely más élőlényeknek ad otthont.",
+   "didYouKnow": "Egyetlen tölgyfán akár több száz rovarfaj is élhet.",
+   "takeaways": [
+    "Természetes: erdő, rét, víz. Mesterséges: kert, park.",
+    "Minden életközösségben vannak termelők, fogyasztók, lebontók.",
+    "Védjük az életközösségeket."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "kv4_r90_q1",
+     "question": "Melyik az ember által létrehozott életközösség a felsoroltak közül?",
+     "options": [
+      "az erdő",
+      "a rét",
+      "a kert",
+      "a tó"
+     ],
+     "answer": 2,
+     "explanation": "A kertet az ember hozza létre, és gondozza, ezért mesterséges életközösség."
+    },
+    {
+     "id": "kv4_r90_q2",
+     "question": "Kik a lebontók az életközösségben?",
+     "options": [
+      "a fák",
+      "gombák, giliszták, baktériumok",
+      "a madarak",
+      "a pillangók"
+     ],
+     "answer": 1,
+     "explanation": "A lebontók az elpusztult élőlényeket lebontják, és tápanyaggá alakítják."
+    }
+   ]
+  }
+ ]
+}

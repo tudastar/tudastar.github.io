@@ -1,0 +1,2810 @@
+{
+ "category": "SPACE",
+ "cards": [
+  {
+   "id": "spc_b01",
+   "pack": 0,
+   "title": "A Naprendszer",
+   "summary": "A Naprendszer közepén a Nap áll, körülötte pedig nyolc bolygó kering, mindegyik a saját pályáján.",
+   "everyday": "Egy sportpályán a futók különböző sávokban futnak körbe: aki a belső sávban fut, rövidebb utat tesz meg egy kör alatt. A bolygók is ilyen sávokban, a saját pályájukon keringenek a Nap körül, csak elképzelhetetlenül nagy távolságokban.",
+   "explanation": "A Naprendszer a Napból és a körülötte keringő égitestekből áll: bolygókból, holdakból, törpebolygókból, kisbolygókból és üstökösökből. A nyolc bolygó a Naptól kifelé haladva: Merkúr, Vénusz, Föld, Mars, Jupiter, Szaturnusz, Uránusz, Neptunusz. Az első négy kőzetbolygó: kisebbek, és szilárd, kőzetekből álló felszínük van. A külső négy óriásbolygó: hatalmasak, főleg gázokból és jeges anyagokból állnak, és nincs olyan szilárd felszínük, amelyre le lehetne szállni. Minél messzebb kering egy bolygó a Naptól, annál hosszabb utat tesz meg, ezért annál tovább tart rajta egy év.",
+   "example": "Egy emlékeztető mondat segít megjegyezni a sorrendet: Mi Vagyunk Fáradt Macskák, Jól Szundítunk Uzsonna Nélkül. A szavak kezdőbetűi sorban a bolygókéi: Mi – Merkúr, Vagyunk – Vénusz, Fáradt – Föld, Macskák – Mars, Jól – Jupiter, Szundítunk – Szaturnusz, Uzsonna – Uránusz, Nélkül – Neptunusz. Így rögtön kiderül, hogy a Föld a harmadik, a Jupiter pedig az ötödik bolygó.",
+   "didYouKnow": "A Naprendszer teljes tömegének több mint 99 százaléka maga a Nap; a bolygók, a holdak és minden más együtt is csak egy apró morzsát tesznek ki.",
+   "takeaways": [
+    "A Nap körül nyolc bolygó kering.",
+    "Kőzetbolygók: Merkúr, Vénusz, Föld, Mars.",
+    "Óriásbolygók: Jupiter, Szaturnusz, Uránusz, Neptunusz."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b01_q1",
+     "question": "Hányadik bolygó a Föld a Naptól kifelé számolva?",
+     "options": [
+      "a harmadik",
+      "az első",
+      "a második",
+      "a negyedik"
+     ],
+     "answer": 0,
+     "explanation": "A sorrend Merkúr, Vénusz, Föld, tehát a Föld a Naptól számított harmadik bolygó."
+    },
+    {
+     "id": "spc_b01_q2",
+     "question": "Egy űrszonda leszállna egy bolygón, de kiderül, hogy annak nincs szilárd felszíne. Melyik bolygó lehet ez?",
+     "options": [
+      "a Mars",
+      "a Merkúr",
+      "a Vénusz",
+      "a Szaturnusz"
+     ],
+     "answer": 3,
+     "explanation": "A Szaturnusz óriásbolygó, főleg gázokból áll, ezért nincs olyan szilárd felszíne, amelyre le lehetne szállni."
+    }
+   ]
+  },
+  {
+   "id": "spc_b02",
+   "pack": 0,
+   "title": "A Nap, a mi csillagunk",
+   "summary": "A Nap a hozzánk legközelebbi csillag: hatalmas, izzó gázgömb, amely fényt és meleget ad a Földnek.",
+   "everyday": "Nyáron a strandon érzed, milyen erősen tűz a Nap: árnyékba húzódsz, naptejet kensz magadra, és napszemüveget veszel. Pedig ez a fény óriási utat tett meg, mire hozzád ért.",
+   "explanation": "A Nap egy csillag, a Naprendszer középpontja. Főleg hidrogénből és héliumból áll, és a belsejében zajló folyamatok miatt rengeteg fényt és hőt sugároz. Átmérője körülbelül 109-szerese a Földének, felszínének hőmérséklete körülbelül 5500 fok. A Földtől körülbelül 150 millió kilométerre van, és fénye körülbelül 8 perc alatt ér ide. A Nap nélkül nem lenne élet a Földön: a növények a napfény segítségével készítenek maguknak táplálékot. Fontos szabály: soha ne nézz közvetlenül a Napba, még napszemüvegben sem, mert a szemed maradandóan megsérülhet!",
+   "example": "Képzeld el a méreteket! Ha a Föld egy 1 centiméteres gyöngyszem volna, a Nap ehhez képest 109 centiméteres, vagyis több mint egy méter átmérőjű óriáslabda lenne. A fény útja is elképesztő: a napfény, amely éppen most esik az arcodra, körülbelül 8 perce indult el a Napról.",
+   "didYouKnow": "A Nap olyan hatalmas, hogy a belsejébe több mint egymillió Föld is beleférne.",
+   "takeaways": [
+    "A Nap a hozzánk legközelebbi csillag.",
+    "Fénye körülbelül 8 perc alatt ér a Földre.",
+    "Soha ne nézz közvetlenül a Napba!"
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b02_q1",
+     "question": "Körülbelül mennyi idő alatt ér el a Nap fénye a Földre?",
+     "options": [
+      "körülbelül 8 másodperc alatt",
+      "körülbelül 8 óra alatt",
+      "körülbelül 8 perc alatt",
+      "körülbelül 8 nap alatt"
+     ],
+     "answer": 2,
+     "explanation": "A Nap körülbelül 150 millió kilométerre van, és a fény ezt az utat körülbelül 8 perc alatt teszi meg."
+    },
+    {
+     "id": "spc_b02_q2",
+     "question": "Napfogyatkozás lesz, és az egyik osztálytársad a napszemüvegén át akarja nézni. Mit tanácsolsz neki?",
+     "options": [
+      "a sima napszemüveg is elég védelmet ad",
+      "ha hunyorog, nyugodtan belenézhet",
+      "csak speciális napfogyatkozás-szemüveggel nézze",
+      "ha kicsit felhős az ég, bármeddig nézheti"
+     ],
+     "answer": 2,
+     "explanation": "A Nap fénye maradandóan károsíthatja a szemet; a sima napszemüveg nem véd eléggé, csak az erre készült speciális szemüveg."
+    }
+   ]
+  },
+  {
+   "id": "spc_b03",
+   "pack": 0,
+   "title": "A Hold és a holdfázisok",
+   "summary": "A Hold a Föld kísérője; nincs saját fénye, és változó alakja körülbelül 29,5 naponként ismétlődik.",
+   "everyday": "Talán észrevetted, hogy a Hold hol vékony sarló, hol fél korong, hol teljesen kerek, néha pedig egyáltalán nem látszik. Nem a Hold változik meg, hanem az, hogy a napsütötte részéből mennyit látunk a Földről.",
+   "explanation": "A Hold a Föld körül kering, és nincs saját fénye: azt a részét látjuk, amelyet a Nap megvilágít. Ahogy kering, a napsütötte felét más-más szögből látjuk, ezért változik az alakja; ezek a holdfázisok. Újholdkor a Hold nagyjából a Nap irányában van, megvilágított oldala elfordul tőlünk, ezért nem látjuk. Utána a növő hold napról napra nagyobb, és körülbelül két hét múlva telihold van, amikor az egész korong világít. Ezután a fogyó hold egyre vékonyabb, majd újra újhold következik; egy teljes kör körülbelül 29,5 nap. A Hold mindig ugyanazt az oldalát fordítja felénk, mert ugyanannyi idő alatt fordul meg a tengelye körül, mint amennyi idő alatt megkerüli a Földet.",
+   "example": "Hogyan döntöd el, hogy nő vagy fogy a Hold? Húzz képzeletben egy függőleges vonalat a holdsarlóhoz: ha D betűt kapsz, a Hold növő, D, mint dagad. Ha C betűre hasonlít, akkor fogyó, C, mint csökken. Ez a szabály nálunk, az északi féltekén érvényes.",
+   "didYouKnow": "A Hold évente körülbelül 3,8 centiméterrel távolodik a Földtől. Ezt úgy mérik, hogy lézerfényt küldenek azokra a tükrökre, amelyeket a holdra szálló űrhajósok is elhelyeztek ott.",
+   "takeaways": [
+    "A Hold a Nap fényét veri vissza.",
+    "Holdfázisok: újhold, növő hold, telihold, fogyó hold.",
+    "Egy teljes kör körülbelül 29,5 nap."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b03_q1",
+     "question": "Honnan származik a Hold fénye?",
+     "options": [
+      "a belseje izzik, mint egy csillag",
+      "a csillagok fényét gyűjti össze",
+      "a Nap fényét veri vissza",
+      "a Föld lámpáinak fényét veri vissza"
+     ],
+     "answer": 2,
+     "explanation": "A Holdnak nincs saját fénye; azt a részét látjuk, amelyet a Nap éppen megvilágít."
+    },
+    {
+     "id": "spc_b03_q2",
+     "question": "Ma este telihold van. Körülbelül mikor láthatsz legközelebb teliholdat?",
+     "options": [
+      "körülbelül egy hét múlva",
+      "körülbelül egy hónap múlva",
+      "körülbelül egy év múlva",
+      "már holnap este újra"
+     ],
+     "answer": 1,
+     "explanation": "Egy teljes holdfázis-kör körülbelül 29,5 nap, ezért nagyjából egy hónap múlva lesz újra telihold."
+    }
+   ]
+  },
+  {
+   "id": "spc_b04",
+   "pack": 0,
+   "title": "Nappal és éjszaka",
+   "summary": "A nappalok és az éjszakák azért váltakoznak, mert a Föld körülbelül 24 óra alatt megfordul a saját tengelye körül.",
+   "everyday": "Ha este videóhívásban beszélsz egy Amerikában élő rokonoddal, nálad már sötét van, nála viszont még fényes délután. Ugyanabban a pillanatban a Föld egyik részén nappal, a másikon éjszaka van.",
+   "explanation": "A Föld egy képzeletbeli tengely körül forog, mint egy pörgettyű. Egy teljes fordulat körülbelül 24 óra, ez egy nap. Mindig a Föld egyik fele néz a Nap felé: ott nappal van, a túlsó felén pedig éjszaka. A Föld nyugatról keletre forog, ezért nekünk úgy tűnik, mintha a Nap keleten kelne fel, és nyugaton nyugodna le. Valójában nem a Nap jár körbe körülöttünk, hanem mi fordulunk a Földdel együtt a Nap felé, majd tőle el. Mivel a Föld különböző helyein más-más időben kel fel a Nap, a világot időzónákra osztották.",
+   "example": "Próbáld ki egy sötét szobában! Világíts zseblámpával egy földgömbre: a megvilágított oldalon nappal, a sötét oldalon éjszaka van. Forgasd lassan a földgömböt nyugatról keletre, és figyeld Magyarországot: amikor a sötétből a fénybe ér, ott napfelkelte van, amikor a fényből a sötétbe fordul, naplemente.",
+   "didYouKnow": "A forgás miatt az Egyenlítőn álló ember óránként több mint 1600 kilométert tesz meg, mégsem érzi, mert minden, még a levegő is, vele együtt mozog.",
+   "takeaways": [
+    "A Föld körülbelül 24 óra alatt fordul meg a tengelye körül.",
+    "A Nap felé eső oldalon nappal, a túlsó oldalon éjszaka van.",
+    "A Föld nyugatról keletre forog, ezért kel a Nap keleten."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b04_q1",
+     "question": "Mennyi idő alatt fordul meg a Föld egyszer a saját tengelye körül?",
+     "options": [
+      "körülbelül 1 óra alatt",
+      "körülbelül 24 óra alatt",
+      "körülbelül egy hét alatt",
+      "körülbelül egy év alatt"
+     ],
+     "answer": 1,
+     "explanation": "A Föld körülbelül 24 óra alatt fordul körbe a tengelye körül; ez egy nap."
+    },
+    {
+     "id": "spc_b04_q2",
+     "question": "Egy kisebb gyerek azt mondja, hogy a Nap éjjel megkerüli a Földet, ezért kel fel reggel. Mi a helyes magyarázat?",
+     "options": [
+      "a Nap éjszakára kialszik, reggel újra fellobban",
+      "a Hold éjjel eltakarja a Napot, reggel elvonul",
+      "a Föld forog, és reggel a mi oldalunk fordul a Nap felé",
+      "a Nap éjjel a föld alatt pihen, reggel feljön"
+     ],
+     "answer": 2,
+     "explanation": "Nem a Nap jár körbe: a Föld forog a tengelye körül, és reggel a mi oldalunk fordul újra a Nap felé."
+    }
+   ]
+  },
+  {
+   "id": "spc_b05",
+   "pack": 0,
+   "title": "Miért vannak évszakok?",
+   "summary": "Az évszakokat a földtengely ferdesége okozza, nem az, hogy a Föld éppen közelebb vagy távolabb van a Naptól.",
+   "everyday": "Nyáron még este 8 után is világos van, és erősen tűz a Nap. Télen viszont délután fél 5 körül már sötét van, és reggel, amikor iskolába indulsz, gyakran még alig világos. Miért változik ennyire egy év alatt?",
+   "explanation": "A Föld egy év, vagyis körülbelül 365 nap alatt kerüli meg a Napot. A tengelye nem függőlegesen áll, hanem körülbelül 23,5 fokkal megdől, és ez a dőlés egész évben ugyanarra mutat. Ezért az év egyik felében az északi félteke hajlik a Nap felé: nálunk ilyenkor a Nap magasan jár, sugarai meredekebben érkeznek, a nappalok hosszabbak, ez a nyár. Fél évvel később az északi félteke elhajlik a Naptól: a Nap alacsonyan jár, a nappalok rövidek, ez a tél. A déli féltekén éppen fordítva van: amikor nálunk tél van, ott nyár.",
+   "example": "Próbáld ki zseblámpával! Ha egyenesen, merőlegesen világítasz egy papírlapra, kicsi, erős fényfoltot kapsz. Ha megdöntöd a lámpát, a folt nagyobb és halványabb lesz, mert ugyanannyi fény nagyobb területen oszlik el. Nyáron a napsugarak az első esethez hasonlóan meredeken érkeznek, és jobban melegítenek, télen pedig laposan, mint a ferde lámpa fénye.",
+   "didYouKnow": "A Föld minden év január elején van a legközelebb a Naphoz, vagyis éppen akkor, amikor nálunk tél van.",
+   "takeaways": [
+    "A földtengely körülbelül 23,5 fokkal ferde.",
+    "Az évszakokat a ferdeség okozza, nem a távolság.",
+    "A déli féltekén fordítva vannak az évszakok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b05_q1",
+     "question": "Mi okozza az évszakok váltakozását a Földön?",
+     "options": [
+      "a földtengely ferdesége",
+      "a Föld és a Nap távolságának változása",
+      "a Hold keringése a Föld körül",
+      "a Nap fényerejének változása"
+     ],
+     "answer": 0,
+     "explanation": "A ferde tengely miatt hol az északi, hol a déli félteke hajlik a Nap felé, és ettől változnak az évszakok."
+    },
+    {
+     "id": "spc_b05_q2",
+     "question": "Egy ausztráliai barátod decemberben azt írja, hogy strandolni megy. Miért nem tréfál?",
+     "options": [
+      "mert Ausztrália közelebb van a Naphoz",
+      "mert Ausztráliában nincsenek évszakok",
+      "mert ott a tenger télen is forró",
+      "mert a déli féltekén ilyenkor nyár van"
+     ],
+     "answer": 3,
+     "explanation": "A déli féltekén fordítva vannak az évszakok, ezért Ausztráliában decemberben nyár van."
+    }
+   ]
+  },
+  {
+   "id": "spc_b06",
+   "pack": 0,
+   "title": "A Merkúr és a Vénusz",
+   "summary": "A Merkúr a legkisebb és a Naphoz legközelebbi bolygó, a Vénusz pedig a Naprendszer legforróbb bolygója.",
+   "everyday": "Ha egy estén, nem sokkal napnyugta után kinézel az ablakon, a nyugati égen néha feltűnik egy szokatlanul fényes pont, még mielőtt a csillagok előbújnának. Sokan csillagnak hiszik, pedig ez a Vénusz bolygó.",
+   "explanation": "A Merkúr a Naphoz legközelebbi és egyben a legkisebb bolygó, nem sokkal nagyobb a mi Holdunknál. Felszíne tele van kráterekkel, és szinte nincs légköre, ezért nappal több mint 400 fokos forróság, éjjel mínusz 170 fok alatti hideg van rajta. A Vénusz a második bolygó, nagyjából akkora, mint a Föld. Sűrű, főleg szén-dioxidból álló légköre csapdába ejti a hőt, ezért ez a legforróbb bolygó: felszínén több mint 450 fok van, még a Merkúrnál is forróbb. Mivel közel kering a Naphoz, csak napnyugta után vagy napkelte előtt látjuk, de akkor nagyon fényesen. Ezért nevezik Esthajnalcsillagnak, pedig nem csillag, hanem bolygó.",
+   "example": "Miért forróbb a Vénusz, ha majdnem kétszer olyan messze van a Naptól, mint a Merkúr? Gondolj egy napon hagyott, zárt autóra: a napfény bejut, de a meleg nem tud kijutni, ezért bent sokkal melegebb lesz, mint kint. A Vénusz sűrű légköre ugyanígy bezárja a hőt, a csupasz Merkúrról viszont éjszaka elszökik a meleg.",
+   "didYouKnow": "A Vénusz a legtöbb bolygóval ellentétes irányban forog, és nagyon lassan: egyszer megfordulni a tengelye körül tovább tart neki, mint megkerülni a Napot.",
+   "takeaways": [
+    "A Merkúr a legkisebb és a Naphoz legközelebbi bolygó.",
+    "A Vénusz sűrű légköre miatt a legforróbb bolygó.",
+    "Az Esthajnalcsillag valójában a Vénusz bolygó."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b06_q1",
+     "question": "Melyik a Naprendszer legforróbb bolygója?",
+     "options": [
+      "a Merkúr",
+      "a Mars",
+      "a Jupiter",
+      "a Vénusz"
+     ],
+     "answer": 3,
+     "explanation": "A Vénusz sűrű légköre bezárja a hőt, ezért felszíne még a Naphoz közelebbi Merkúrnál is forróbb."
+    },
+    {
+     "id": "spc_b06_q2",
+     "question": "Nem sokkal napnyugta után a nyugati égen egy nagyon fényes pont tűnik fel. Mi lehet ez a legnagyobb valószínűséggel?",
+     "options": [
+      "a Neptunusz bolygó",
+      "a Sarkcsillag",
+      "az Androméda-galaxis",
+      "a Vénusz bolygó"
+     ],
+     "answer": 3,
+     "explanation": "A Vénusz közel kering a Naphoz, ezért napnyugta után a nyugati égen látszik, nagyon fényesen; ezért hívják Esthajnalcsillagnak."
+    }
+   ]
+  },
+  {
+   "id": "spc_b07",
+   "pack": 0,
+   "title": "A Mars, a vörös bolygó",
+   "summary": "A Mars a vörös bolygó: felszínét rozsdás por borítja, és rajta áll egy óriási vulkán, az Olympus Mons.",
+   "everyday": "Láttál már rozsdás szöget vagy régi, rozsdás kerítést? A vas a levegő és a nedvesség hatására vörösesbarna lesz. A Mars felszínét ugyanilyen rozsdaszínű por borítja, ezért hívjuk vörös bolygónak.",
+   "explanation": "A Mars a negyedik bolygó a Naptól, átmérője körülbelül fele a Földének. Felszínét vas-oxidos, vagyis rozsdás por és kőzet borítja, ettől vöröses. Légköre nagyon ritka, és főleg szén-dioxidból áll, ezért ott nem lehetne levegőt venni, és többnyire fagyos hideg van. Itt található az Olympus Mons, egy óriási vulkán, amely több mint kétszer olyan magas, mint a Mount Everest. A felszínt marsjárók, vagyis kerekes robotlaborok vizsgálják: a Curiosity 2012 óta, a Perseverance 2021 óta keresi a nyomát annak, hogy volt-e valaha víz és élet a Marson. A Marsnak két kicsi, szabálytalan alakú holdja van: a Phobosz és a Deimosz.",
+   "example": "Számoljunk! Az Olympus Mons körülbelül 22 kilométer magas, a Föld legmagasabb hegye, a Mount Everest körülbelül 9 kilométer. 22 : 9 ≈ 2,4, vagyis a marsi vulkán több mint kétszer olyan magas. Ha a csúcsán állhatnál, magasabban lennél, mint ahol a földi utasszállító repülőgépek repülnek.",
+   "didYouKnow": "A Perseverance egy kis helikoptert is vitt magával, az Ingenuityt, amely 2021-ben elsőként repült saját meghajtással egy másik bolygó légkörében.",
+   "takeaways": [
+    "A Mars vörös színét a rozsdás, vas-oxidos por adja.",
+    "Az Olympus Mons a Mars óriási vulkánja.",
+    "Marsjárók: Curiosity és Perseverance."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b07_q1",
+     "question": "Mitől vöröses színű a Mars felszíne?",
+     "options": [
+      "a forró, izzó lávától",
+      "a vörös színű növényzettől",
+      "a Nap vörös fényétől",
+      "a rozsdás, vas-oxidos portól"
+     ],
+     "answer": 3,
+     "explanation": "A Mars felszínét vas-oxidos, vagyis rozsdás por borítja, ettől látszik vörösnek."
+    },
+    {
+     "id": "spc_b07_q2",
+     "question": "A jövőben űrhajósok lépnek a Mars felszínére. Miért kell majd szkafandert viselniük odakint?",
+     "options": [
+      "mert a légköre ritka, és főleg szén-dioxid",
+      "mert a Marson nagyon erős a gravitáció",
+      "mert a Marson egész nap zuhog az eső",
+      "mert a Mars felszíne folyékony láva"
+     ],
+     "answer": 0,
+     "explanation": "A Mars légköre nagyon ritka és főleg szén-dioxid, ráadásul hideg is van, ezért védőruha és oxigén nélkül nem lehetne kint lenni."
+    }
+   ]
+  },
+  {
+   "id": "spc_b08",
+   "pack": 0,
+   "title": "A Jupiter, az óriás",
+   "summary": "A Jupiter a Naprendszer legnagyobb bolygója, egy gázóriás, amelynek felhői között egy hatalmas vihar kavarog.",
+   "everyday": "Egy nagy nyári vihar néhány óra alatt elvonul, és utána újra kisüt a nap. Képzeld el, milyen lenne egy vihar, amely nem pár óráig, hanem nemzedékeken át tart! A Jupiteren éppen ilyen kavarog.",
+   "explanation": "A Jupiter az ötödik bolygó a Naptól, és messze a legnagyobb: átmérője körülbelül 11-szerese a Földének, tömege pedig több mint kétszer akkora, mint az összes többi bolygóé együttvéve. Gázóriás, főleg hidrogénből és héliumból áll, szilárd felszíne nincs; a rajta látható színes csíkok felhősávok. Leghíresebb jele a Nagy Vörös Folt, egy örvénylő, óriási vihar, amely nagyobb a Földnél, és a csillagászok már csaknem kétszáz éve figyelik. A Jupiternek több mint 90 holdja ismert. A négy legnagyobbat Galilei fedezte fel 1610-ben; közülük a Ganümédész a Naprendszer legnagyobb holdja, még a Merkúr bolygónál is nagyobb.",
+   "example": "Hasonlítsuk össze a méreteket! Ha a Föld egy 2 centiméteres szőlőszem volna, a Jupiter átmérője 11-szer ekkora lenne: 2 · 11 = 22 centiméter, nagyjából egy kosárlabda. A Jupiter belsejébe több mint 1300 Föld is beleférne.",
+   "didYouKnow": "A Jupiter a leggyorsabban forgó bolygó: kevesebb mint 10 óra alatt fordul meg a tengelye körül, így ott egy nap rövidebb, mint egy földi nap fele.",
+   "takeaways": [
+    "A Jupiter a Naprendszer legnagyobb bolygója.",
+    "A Nagy Vörös Folt egy óriási, régóta tartó vihar.",
+    "Négy legnagyobb holdját Galilei fedezte fel."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b08_q1",
+     "question": "Mi a Nagy Vörös Folt a Jupiteren?",
+     "options": [
+      "egy hatalmas, vörös színű hegy",
+      "egy kiszáradt tenger medre",
+      "egy óriási, régóta tartó vihar",
+      "a Jupiter legnagyobb holdja"
+     ],
+     "answer": 2,
+     "explanation": "A Nagy Vörös Folt egy örvénylő vihar, amely nagyobb a Földnél, és már csaknem kétszáz éve figyelik."
+    },
+    {
+     "id": "spc_b08_q2",
+     "question": "Makettet építesz, amelyben a Föld egy 3 centiméteres golyó. Körülbelül mekkora legyen ehhez képest a Jupiter?",
+     "options": [
+      "körülbelül 6 centiméteres",
+      "körülbelül 1 centiméteres",
+      "körülbelül 3 méteres",
+      "körülbelül 33 centiméteres"
+     ],
+     "answer": 3,
+     "explanation": "A Jupiter átmérője körülbelül 11-szerese a Földének: 3 · 11 = 33 centiméter."
+    }
+   ]
+  },
+  {
+   "id": "spc_b09",
+   "pack": 0,
+   "title": "A Szaturnusz gyűrűi",
+   "summary": "A Szaturnusz a gyűrűiről híres, amelyek számtalan jégdarabból és kőzetdarabból állnak.",
+   "everyday": "Ha egy napsütéses téli napon porhavat szórsz a levegőbe, ezernyi apró szikra csillog. A Szaturnusz gyűrűi hasonló okból ragyognak: rengeteg jégdarabkából állnak, amelyek visszaverik a napfényt.",
+   "explanation": "A Szaturnusz a hatodik bolygó a Naptól és a második legnagyobb, a Jupiterhez hasonló gázóriás. Leghíresebb a gyűrűrendszere. A gyűrűk nem tömör lemezek, hanem számtalan jégdarabból és kőzetdarabból állnak, a porszemnyitől a sziklányiig, és ezek a darabok mind a bolygó körül keringenek. A gyűrűk nagyon szélesek, de meglepően vékonyak. A Szaturnusz főleg könnyű gázokból, hidrogénből és héliumból áll, ezért átlagos sűrűsége kisebb a vízénél. Több mint száz holdja ismert; a legnagyobb, a Titán nagyobb a Merkúr bolygónál.",
+   "example": "Mit jelent, hogy a sűrűsége kisebb a vízénél? Egy liter víz tömege 1 kilogramm. Ha a Szaturnusz teljes anyagát egyliteres adagokra osztanánk, egy adag átlagosan csak körülbelül 0,7 kilogramm lenne. Ezért mondják tréfásan, hogy egy elképzelhetetlenül nagy kádban a Szaturnusz úszna a vízen, mint egy fadarab.",
+   "didYouKnow": "A Titánnak sűrű légköre van, a felszínén pedig tavak vannak, de nem vízből, hanem folyékony metánból és etánból. 2005-ben egy európai űrszonda, a Huygens le is szállt rá.",
+   "takeaways": [
+    "A gyűrűk jégdarabokból és kőzetdarabokból állnak.",
+    "A Szaturnusz átlagos sűrűsége kisebb a vízénél.",
+    "Legnagyobb holdja a Titán."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b09_q1",
+     "question": "Miből állnak a Szaturnusz gyűrűi?",
+     "options": [
+      "jégdarabokból és kőzetdarabokból",
+      "egyetlen tömör fémlemezből",
+      "színes, izzó gázfelhőkből",
+      "forró lávacseppekből"
+     ],
+     "answer": 0,
+     "explanation": "A gyűrűk számtalan apró és nagyobb jég- és kőzetdarabból állnak, amelyek mind a bolygó körül keringenek."
+    },
+    {
+     "id": "spc_b09_q2",
+     "question": "Ha létezne egy elképzelhetetlenül nagy kád vízzel, mi történne benne a Szaturnusszal?",
+     "options": [
+      "azonnal elsüllyedne",
+      "úszna a víz tetején",
+      "feloldódna, mint a cukor",
+      "a víz felforrna tőle"
+     ],
+     "answer": 1,
+     "explanation": "A Szaturnusz átlagos sűrűsége kisebb a vízénél, ezért elméletben úszna, mint egy fadarab."
+    }
+   ]
+  },
+  {
+   "id": "spc_b10",
+   "pack": 0,
+   "title": "Az Uránusz és a Neptunusz",
+   "summary": "Az Uránusz és a Neptunusz a Naprendszer két távoli, kékes színű jégóriása.",
+   "everyday": "Egy pörgettyű vagy egy földgömb állva forog. Most képzeld el, hogy az oldalára döntöd, és úgy gurul tovább, mint egy labda a padlón. Nagyjából így kering az Uránusz a Nap körül.",
+   "explanation": "Az Uránusz a hetedik, a Neptunusz a nyolcadik, a legtávolabbi bolygó. Ők a jégóriások: belsejük nagy részét víz, ammónia és metán sűrű, jeges anyaga alkotja. Légkörükben metán van, amely elnyeli a vörös fényt, ezért kékes színűek. Az Uránusz tengelye annyira megdőlt, hogy szinte az oldalán fekve kering. A Neptunuszon fújnak a Naprendszer leggyorsabb szelei, akár óránként 2000 kilométeres sebességgel. Olyan messze vannak és olyan halványak, hogy szabad szemmel gyakorlatilag nem látszanak, ezért csak távcsővel fedezték fel őket: az Uránuszt 1781-ben, a Neptunuszt 1846-ban. Eddig egyetlen űrszonda, a Voyager–2 repült el mellettük.",
+   "example": "Hasonlítsuk össze! Magyarországon az autópályán legfeljebb 130 km/h-val szabad menni. A Neptunusz szelei ennél körülbelül 15-ször gyorsabbak, hiszen 130 · 15 = 1950, vagyis majdnem 2000 km/h. Ekkora sebességgel Magyarországot nyugatról keletre körülbelül negyed óra alatt át lehetne szelni.",
+   "didYouKnow": "Az Uránusz körülbelül 84 év alatt kerüli meg a Napot, és a nagy dőlés miatt egy-egy sarkvidékén körülbelül 42 évig tart a nappal, utána pedig 42 évig az éjszaka.",
+   "takeaways": [
+    "Az Uránusz és a Neptunusz jégóriás.",
+    "Kékes színüket a légkörükben lévő metán adja.",
+    "Az Uránusz az oldalára dőlve kering."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b10_q1",
+     "question": "Mitől kékes színű az Uránusz és a Neptunusz?",
+     "options": [
+      "a felszínüket borító tengerektől",
+      "a Föld kék fényének visszaverésétől",
+      "a rajtuk élő apró kék algáktól",
+      "a légkörükben lévő metántól"
+     ],
+     "answer": 3,
+     "explanation": "A légkörükben lévő metán elnyeli a vörös fényt, ezért a két bolygó kékesnek látszik."
+    },
+    {
+     "id": "spc_b10_q2",
+     "question": "Az ókori csillagászok ismerték a Marsot, a Jupitert és a Szaturnuszt is. Miért nem tudtak a Neptunuszról?",
+     "options": [
+      "mert akkor még nem létezett",
+      "mert szabad szemmel nem látható",
+      "mert csak nappal látszik az égen",
+      "mert mindig a Hold mögött bujkál"
+     ],
+     "answer": 1,
+     "explanation": "A Neptunusz olyan messze van és olyan halvány, hogy csak távcsővel látható, ezért csak 1846-ban fedezték fel."
+    }
+   ]
+  },
+  {
+   "id": "spc_b11",
+   "pack": 0,
+   "title": "A Plútó és a törpebolygók",
+   "summary": "A Plútót sokáig a kilencedik bolygónak tartották, de 2006 óta a törpebolygók közé soroljuk.",
+   "everyday": "Képzeld el, hogy az iskolai sportkörben új szabályt hoznak arról, ki játszhat a nagycsapatban. Az egyik társad nem felel meg minden feltételnek, ezért egy másik csapatba kerül. Ő ugyanaz maradt, csak másként nevezik. Valami ilyesmi történt a Plútóval is.",
+   "explanation": "A Plútót 1930-ban fedezték fel, és sokáig a Naprendszer kilencedik bolygójának tartották. Később kiderült, hogy a Neptunuszon túl rengeteg hasonló, jeges égitest kering, köztük az Erisz, amely nagyjából akkora, mint a Plútó. 2006-ban a csillagászok meghatározták, mi számít bolygónak: a Nap körül kering, elég nagy ahhoz, hogy a saját gravitációja gömb alakúra formálja, és a pályája környékén ő a legnagyobb, a kisebb testeket magához vonzotta vagy elsodorta. A Plútó az első két feltételnek megfelel, a harmadiknak nem, mert sok más jeges test között kering, ezért 2006 óta törpebolygó. A Plútó még a mi Holdunknál is kisebb. 2015-ben a New Horizons nevű űrszonda elrepült mellette, és egy hatalmas, szív alakú, világos területet fényképezett le rajta, amelynek egyik fele jéggel borított síkság.",
+   "example": "Számoljunk! A Plútó körülbelül 248 év alatt kerüli meg a Napot. 1930-ban fedezték fel, tehát a felfedezése óta először 1930 + 248 = 2178 körül ér vissza ugyanoda. Vagyis amióta ismerjük, még egyetlen teljes kört sem tett meg!",
+   "didYouKnow": "A New Horizons 2006 elején indult útnak, amikor a Plútó még bolygónak számított. Mire 2015-ben, több mint kilencévnyi utazás után odaért, a célpontja már törpebolygó volt.",
+   "takeaways": [
+    "A Plútó 2006 óta törpebolygó.",
+    "Nem ő a legnagyobb a pályája környékén.",
+    "2015-ben szív alakú területet fényképeztek rajta."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b11_q1",
+     "question": "Mióta számít a Plútó törpebolygónak?",
+     "options": [
+      "2006 óta",
+      "1930 óta",
+      "1969 óta",
+      "2015 óta"
+     ],
+     "answer": 0,
+     "explanation": "A csillagászok 2006-ban határozták meg, mi számít bolygónak, és azóta a Plútó törpebolygó."
+    },
+    {
+     "id": "spc_b11_q2",
+     "question": "A csillagászok új égitestet találnak: a Nap körül kering, gömb alakú, de sok hasonló jeges test között halad. Minek nevezik?",
+     "options": [
+      "bolygónak",
+      "holdnak",
+      "csillagnak",
+      "törpebolygónak"
+     ],
+     "answer": 3,
+     "explanation": "Mivel nem ő a legnagyobb a pályája környékén, nem bolygó, hanem törpebolygó, mint a Plútó."
+    }
+   ]
+  },
+  {
+   "id": "spc_b12",
+   "pack": 0,
+   "title": "Üstökösök, kisbolygók, meteorok",
+   "summary": "A bolygók mellett kisbolygók, üstökösök és apró porszemek is keringenek a Nap körül; a porszemekből lesznek a hullócsillagok.",
+   "everyday": "Egy augusztusi éjszakán, a nyaraláson a csillagos eget nézed, és hirtelen egy fénycsík suhan át az égen, majd egy pillanat alatt eltűnik. Sokan ilyenkor gyorsan kívánnak valamit. De mi volt ez valójában?",
+   "explanation": "A kisbolygók kőzetből és fémből álló, szabálytalan alakú égitestek; legtöbbjük a Mars és a Jupiter között, a kisbolygóövben kering. Az üstökösök jégből és porból állnak, olyanok, mint egy piszkos hógolyó. Ha közel kerülnek a Naphoz, jegük elpárolog, és fénylő csóva alakul ki, amely mindig a Nappal ellentétes irányba mutat, mert a Napból áradó sugárzás és részecskék elfújják. A hullócsillag, más néven meteor, nem csillag: egy apró porszem vagy kődarab, amely óriási sebességgel a légkörbe érve felizzik és elég. Ha egy darab nem ég el teljesen, és földet ér, meteoritnak nevezzük. Minden év augusztusában, főként 12-e körül, a Perseidák meteorrajt figyelhetjük meg, amikor a Föld egy üstökös hátrahagyott porfelhőjén halad át.",
+   "example": "Merre mutat a csóva? Rajzold le a Napot a lap közepére, tőle jobbra pedig egy üstököst, amely éppen távolodik a Naptól. A csóva a Nappal ellentétes irányba, vagyis jobbra, kifelé mutat. Ilyenkor tehát az üstökös csóvája előtte halad, nem mögötte!",
+   "didYouKnow": "A Halley-üstökös körülbelül 76 évente tér vissza a Nap közelébe. Utoljára 1986-ban láthattuk, legközelebb 2061-ben jön vissza.",
+   "takeaways": [
+    "A legtöbb kisbolygó a Mars és a Jupiter között kering.",
+    "Az üstökös csóvája a Nappal ellentétes irányba mutat.",
+    "A hullócsillag a légkörben felizzó porszem."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b12_q1",
+     "question": "Hol kering a legtöbb kisbolygó?",
+     "options": [
+      "a Föld és a Hold között",
+      "a Merkúr és a Vénusz között",
+      "a Szaturnusz gyűrűiben",
+      "a Mars és a Jupiter között"
+     ],
+     "answer": 3,
+     "explanation": "A kisbolygók többsége a Mars és a Jupiter pályája közötti kisbolygóövben kering."
+    },
+    {
+     "id": "spc_b12_q2",
+     "question": "Augusztusi éjszakán egy fénycsík suhan át az égen, és egy pillanat alatt eltűnik. Mi történt valójában?",
+     "options": [
+      "egy csillag lezuhant az égről",
+      "egy bolygó elsuhant a Föld mellett",
+      "egy porszem felizzott a légkörben",
+      "egy üstökös a Holdba csapódott"
+     ],
+     "answer": 2,
+     "explanation": "A hullócsillag egy apró porszem, amely nagy sebességgel a légkörbe érve felizzik és elég; augusztusban a Perseidák idején sok ilyet láthatunk."
+    }
+   ]
+  },
+  {
+   "id": "spc_b13",
+   "pack": 0,
+   "title": "A csillagok élete",
+   "summary": "A csillagok gáz- és porfelhőkből születnek, a színük elárulja, milyen forrók, a nagy tömegűek pedig életük végén szupernóvaként robbannak fel.",
+   "everyday": "Ha a tábortűz vagy a kandalló parazsát figyeled, a sötétvörös részek a leghűvösebbek, a sárgásan, szinte fehéren izzók pedig a legforróbbak. A csillagok színe ugyanígy elárulja, mennyire forrók.",
+   "explanation": "A csillagok óriási gáz- és porfelhőkben születnek. A gravitáció összehúzza az anyagot, amely közben egyre forróbb lesz, míg végül a belsejében beindulnak azok a folyamatok, amelyek fényt és hőt termelnek: megszületik egy csillag. A csillagok színe a felszínük hőmérsékletét mutatja: a kékek a legforróbbak, a fehérek és a sárgák közepesek, a vörösek a leghűvösebbek. A Nap is egy csillag, körülbelül 4,6 milliárd éves, és még nagyjából 5 milliárd évig ragyog. A nagy tömegű csillagok gyorsabban elhasználják az anyagukat, és életük végén hatalmas robbanással, szupernóvaként fejezik be. A Nap ehhez nem elég nagy: idős korában felfúvódik, végül pedig egy kicsi, lassan halványuló csillag, egy fehér törpe marad belőle.",
+   "example": "Téli estén keresd meg az Orion csillagképet! A bal felső sarkában egy vöröses csillag, a Betelgeuze, a jobb alsó sarkában egy kékesfehér csillag, a Rigel ragyog. A színük alapján megállapíthatjuk, hogy a Rigel felszíne sokkal forróbb, mint a Betelgeuzéé.",
+   "didYouKnow": "A testünkben lévő anyagok egy része, például a csontjainkban lévő kalcium vagy a vérünkben lévő vas, valaha régi csillagok belsejében keletkezett. Ezért mondják, hogy csillagporból vagyunk.",
+   "takeaways": [
+    "A csillagok gáz- és porfelhőkből születnek.",
+    "A kék csillag forróbb, a vörös hűvösebb.",
+    "A nagy tömegű csillagok szupernóvaként fejezik be életüket."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b13_q1",
+     "question": "Milyen színűek a legforróbb csillagok?",
+     "options": [
+      "vörösek",
+      "kékek",
+      "narancssárgák",
+      "sárgák"
+     ],
+     "answer": 1,
+     "explanation": "A csillagok színe a hőmérsékletüket mutatja: a kékek a legforróbbak, a vörösek a leghűvösebbek."
+    },
+    {
+     "id": "spc_b13_q2",
+     "question": "Az égen két csillagot látsz egymás közelében: az egyik vöröses, a másik kékesfehér. Mit tudhatsz meg a színükből?",
+     "options": [
+      "a kékesfehér csillag felszíne a forróbb",
+      "a vöröses csillag felszíne a forróbb",
+      "a vöröses csillag van közelebb hozzánk",
+      "a két csillag pontosan egyformán forró"
+     ],
+     "answer": 0,
+     "explanation": "A szín a hőmérsékletet árulja el: a kékesfehér csillag forróbb, a vöröses hűvösebb. A távolság a színből nem derül ki."
+    }
+   ]
+  },
+  {
+   "id": "spc_b14",
+   "pack": 0,
+   "title": "Csillagképek és a Sarkcsillag",
+   "summary": "A csillagképek segítenek eligazodni az égen, a Göncölszekér segítségével pedig megtalálhatjuk a Sarkcsillagot, amely az északi irányt mutatja.",
+   "everyday": "Egy nyári táborban, tiszta éjszakán ezernyi csillag ragyog fölötted. Az emberek régen képeket láttak bele: szekeret, medvét, vadászt. Ezek a csillagképek úgy segítenek eligazodni az égen, mint a városban az utcanevek.",
+   "explanation": "A csillagkép az égbolt csillagainak egy csoportja, amelyhez az emberek valamilyen alakot képzeltek; ma 88 hivatalos csillagkép van. Egy csillagkép csillagai valójában gyakran nagyon különböző távolságra vannak tőlünk, csak a Földről nézve látszanak egymás mellett. Az egyik legismertebb csillagcsoport a Göncölszekér, amely hét fényes csillagból áll, és a Nagy Medve csillagkép része. Segítségével megtalálható a Sarkcsillag, a Kis Göncöl rúdjának utolsó csillaga. A Sarkcsillag szinte pontosan észak felett látszik, és egész éjjel nem mozdul el. Ezért a hajósok és a vándorok régen ezzel tájékozódtak, amikor éjszaka úton voltak.",
+   "example": "Így keresd meg a Sarkcsillagot! Először keresd meg az északi égen a Göncölszekér hét csillagát. Ezután nézd meg a szekér rúddal ellentétes oldalán lévő két csillagot, és húzz rajtuk keresztül képzeletben egy egyenest a szekér aljától a nyitott teteje felé, a két csillag távolságának körülbelül ötszöröséig. Ott egy magányos, közepesen fényes csillagot találsz: ez a Sarkcsillag, és ha felé fordulsz, előtted van észak.",
+   "didYouKnow": "A Sarkcsillag nem a legfényesebb csillag az égen, sokan meglepődnek, milyen szerény. Azért különleges, mert szinte pontosan a földtengely északi meghosszabbításában van, ezért a többi csillag egész éjjel körülötte köröz.",
+   "takeaways": [
+    "A Göncölszekér a Nagy Medve csillagkép része.",
+    "A Sarkcsillag szinte pontosan északon látszik.",
+    "Régen a hajósok a Sarkcsillaggal tájékozódtak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b14_q1",
+     "question": "Melyik csillagkép része a Göncölszekér?",
+     "options": [
+      "a Kis Medve",
+      "az Orion",
+      "a Nagy Medve",
+      "a Skorpió"
+     ],
+     "answer": 2,
+     "explanation": "A Göncölszekér hét fényes csillaga a Nagy Medve csillagkép része."
+    },
+    {
+     "id": "spc_b14_q2",
+     "question": "Éjszakai túrán dél felé kell mennetek, és már megtaláltad a Sarkcsillagot. Merre induljatok?",
+     "options": [
+      "egyenesen a Sarkcsillag felé",
+      "a Sarkcsillagtól jobbra fordulva",
+      "háttal a Sarkcsillagnak",
+      "arra, amerre a Hold látszik"
+     ],
+     "answer": 2,
+     "explanation": "A Sarkcsillag északot mutat, ezért ha háttal állsz neki, előtted van a dél."
+    }
+   ]
+  },
+  {
+   "id": "spc_b15",
+   "pack": 0,
+   "title": "A Tejútrendszer és a galaxisok",
+   "summary": "A Tejútrendszer a mi galaxisunk: több száz milliárd csillagból álló, hatalmas spirálgalaxis, amelynek egyik csillaga a Nap.",
+   "everyday": "Ha egy falusi nyaraláson, holdtalan éjszakán, távol a lámpáktól felnézel, egy halvány, tejfehér sávot látsz átívelni az égen. A városban ezt a lámpák fénye elnyomja, ezért sokan még sosem látták.",
+   "explanation": "A galaxis csillagok, gáz és por hatalmas, a gravitáció által összetartott rendszere. A mi galaxisunk a Tejútrendszer: egy lapos, spirálkarokkal teli korong, amelyben több száz milliárd csillag van, és ezek egyike a Nap. A Nap nem a közepén, hanem a középponttól messze, az egyik spirálkar közelében kering. Amikor sötét égen a Tejút halvány fénysávját látjuk, valójában oldalról nézünk bele a saját galaxisunk korongjába: a sávot rengeteg távoli csillag fénye alkotja, amelyeket szabad szemmel nem tudunk külön-külön látni. A Tejútrendszeren kívül számtalan más galaxis is létezik. A legközelebbi nagy spirálgalaxis az Androméda-galaxis, körülbelül 2,5 millió fényévre; sötét, tiszta éjszakán szabad szemmel is látható halvány, elmosódott foltként.",
+   "example": "Képzeld el, hogy egyesével megszámolod a Tejútrendszer csillagait, másodpercenként egyet, éjjel-nappal szünet nélkül! Egy év körülbelül 31,5 millió másodperc, így 100 milliárd csillaghoz 100 milliárd : 31,5 millió, vagyis több mint 3000 évre volna szükség. Pedig a Tejútrendszerben ennél is több csillag van!",
+   "didYouKnow": "A Tejutat régen a magyarok Hadak útjának is nevezték. A székely monda szerint ezen az égi úton vágtatnak le Csaba királyfi vitézei, hogy megsegítsék a bajba jutott székelyeket.",
+   "takeaways": [
+    "A mi galaxisunk a Tejútrendszer, egy spirálgalaxis.",
+    "Több száz milliárd csillag van benne, köztük a Nap.",
+    "Az Androméda-galaxis szabad szemmel is látható."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b15_q1",
+     "question": "Milyen alakú a Tejútrendszer?",
+     "options": [
+      "tökéletesen kerek gömb",
+      "hosszú, egyenes csík",
+      "lapos korong spirálkarokkal",
+      "üres közepű gyűrű"
+     ],
+     "answer": 2,
+     "explanation": "A Tejútrendszer spirálgalaxis: lapos korong, amelyben a csillagok spirálkarokba rendeződnek."
+    },
+    {
+     "id": "spc_b15_q2",
+     "question": "Egy falusi éjszakán jól láttad a Tejutat, de otthon, a nagyváros közepén nem találod. Mi ennek az oka?",
+     "options": [
+      "a város lámpái elnyomják a halvány fényét",
+      "a Tejút csak a falvak fölött látszik",
+      "a város fölött mindig felhős az ég",
+      "a Tejút csak teliholdkor világít"
+     ],
+     "answer": 0,
+     "explanation": "A Tejút fénye halvány, ezért csak sötét égbolton látszik; a városi fények elnyomják."
+    }
+   ]
+  },
+  {
+   "id": "spc_b16",
+   "pack": 0,
+   "title": "A fényév",
+   "summary": "A fényév az a távolság, amelyet a fény egy év alatt megtesz; a csillagászok ezzel mérik a hatalmas űrbeli távolságokat.",
+   "everyday": "Nyári viharban előbb látod a villámot, és csak utána hallod a dörgést. A fény sokkal gyorsabb a hangnál, a villám fénye szinte azonnal ideér. A világűr azonban olyan hatalmas, hogy ott még a fénynek is évekig kell utaznia.",
+   "explanation": "A fény a világ leggyorsabb dolga: másodpercenként körülbelül 300 000 kilométert tesz meg. A világűrben a távolságok olyan nagyok, hogy kilométerben mérve kezelhetetlenül hosszú számokat kapnánk. Ezért a csillagászok a fényévet használják: ez az a távolság, amelyet a fény egy év alatt tesz meg, körülbelül 9500 milliárd kilométer. A fényév tehát távolság, nem idő! A Naphoz legközelebbi csillag, a Proxima Centauri körülbelül 4,2 fényévre van. Mivel a fénynek idő kell, hogy ideérjen, amikor egy csillagot nézünk, azt látjuk, milyen volt akkor, amikor a fény elindult róla: a múltba látunk.",
+   "example": "Számoljunk! A fény egy másodperc alatt körülbelül 300 000 kilométert tesz meg, a Föld egyenlítője pedig körülbelül 40 000 kilométer hosszú. 300 000 : 40 000 = 7,5, vagyis a fény egyetlen másodperc alatt hétszer és félszer kerülhetné meg a Földet!",
+   "didYouKnow": "Az Androméda-galaxis fénye, amelyet ma látunk, körülbelül 2,5 millió évvel ezelőtt indult el felénk, jóval azelőtt, hogy a mai ember megjelent volna a Földön.",
+   "takeaways": [
+    "A fényév távolság: amennyit a fény egy év alatt megtesz.",
+    "A fény másodpercenként körülbelül 300 000 km-t tesz meg.",
+    "Ha csillagot nézünk, a múltba látunk."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b16_q1",
+     "question": "Mit mérünk fényévben?",
+     "options": [
+      "időt",
+      "fényerősséget",
+      "távolságot",
+      "sebességet"
+     ],
+     "answer": 2,
+     "explanation": "A fényév az a távolság, amelyet a fény egy év alatt megtesz, tehát távolságot mér, nem időt."
+    },
+    {
+     "id": "spc_b16_q2",
+     "question": "Ma este egy csillagot nézel, amely 10 fényévre van tőlünk. Mikor indult el róla az a fény, amelyet most látsz?",
+     "options": [
+      "éppen most, ebben a pillanatban",
+      "körülbelül 10 évvel ezelőtt",
+      "körülbelül 10 perccel ezelőtt",
+      "körülbelül 10 órával ezelőtt"
+     ],
+     "answer": 1,
+     "explanation": "A 10 fényév azt jelenti, hogy a fény 10 év alatt teszi meg az utat, tehát körülbelül 10 éve indult el a csillagról."
+    }
+   ]
+  },
+  {
+   "id": "spc_b17",
+   "pack": 0,
+   "title": "Gravitáció és súlytalanság",
+   "summary": "A gravitáció vonzóerő, amely a Földön lefelé húz minket; az űrállomáson pedig azért lebegnek az űrhajósok, mert folyamatosan zuhannak a Föld körül.",
+   "everyday": "Ha leejtesz egy radírt, mindig lefelé esik, sosem felfelé. Ha a trambulinon felugrasz, mindig visszaérkezel. Ezt a gravitáció okozza: a Föld mindent maga felé húz.",
+   "explanation": "A gravitáció vonzóerő: minden test vonzza a többit, és minél nagyobb a tömege, annál erősebben. A Föld óriási tömege miatt mindent maga felé húz, ezért esnek le a tárgyak, és ezért van súlyunk. A gravitáció tartja pályán a Holdat a Föld körül és a bolygókat a Nap körül. A Hold tömege jóval kisebb a Földénél, ezért ott a súlyunk körülbelül a hatodára csökkenne, de a tömegünk, vagyis az, hogy mennyi anyagból állunk, ugyanannyi maradna. Az űrállomáson a gravitáció majdnem olyan erős, mint a Földön, mégis lebegnek az űrhajósok. Ennek az az oka, hogy az állomással együtt folyamatosan zuhannak a Föld felé, de közben olyan gyorsan haladnak előre, hogy mindig elkerülik a Földet: körbe-körbe zuhannak körülötte.",
+   "example": "Egy gyerek tömege 36 kilogramm. A Holdon egy fürdőszobamérleg csak 36 : 6 = 6 kilogrammot mutatna, pedig a gyerek ugyanakkora maradt, csak a Hold gyengébben húzza. Ezért tudtak az Apollo-űrhajósok a Holdon nagyokat szökellni, pedig a szkafanderük nehéz volt.",
+   "didYouKnow": "Az űrhajósok a Földön is kipróbálhatják a súlytalanságot: egy különleges repülőgép meredeken felemelkedik, majd ívben lefelé repül, és közben az utasok körülbelül 20 másodpercig lebegnek az utastérben.",
+   "takeaways": [
+    "A gravitáció vonzóerő; a Föld mindent maga felé húz.",
+    "A Holdon a súlyunk a hatodára csökken, a tömegünk nem.",
+    "Az űrhajósok azért lebegnek, mert a Föld körül zuhannak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b17_q1",
+     "question": "Hogyan változna a tömeged, ha a Holdra utaznál?",
+     "options": [
+      "a hatodára csökkenne",
+      "nem változna",
+      "a hatszorosára nőne",
+      "a felére csökkenne"
+     ],
+     "answer": 1,
+     "explanation": "A tömegünk mindenhol ugyanannyi; a Holdon csak a súlyunk csökken a hatodára, mert a Hold gyengébben vonz."
+    },
+    {
+     "id": "spc_b17_q2",
+     "question": "Egy videón az űrhajós elenged egy almát az űrállomáson, és az lebeg mellette. Mi a helyes magyarázat?",
+     "options": [
+      "az állomással együtt a Föld körül zuhannak",
+      "ott fent egyáltalán nincs gravitáció",
+      "az alma könnyebb a levegőnél",
+      "a Hold a magasba húzza az almát"
+     ],
+     "answer": 0,
+     "explanation": "Az űrállomáson is erős a gravitáció, de az űrhajós, az alma és az állomás együtt zuhan a Föld körül, ezért lebegnek egymáshoz képest."
+    }
+   ]
+  },
+  {
+   "id": "spc_b18",
+   "pack": 0,
+   "title": "Az űrkutatás nagy pillanatai",
+   "summary": "Az űrkutatás nagy lépései: az első műhold 1957-ben, az első ember a világűrben 1961-ben, az első holdra szállás 1969-ben.",
+   "everyday": "Lehet, hogy a nagyszüleid gyerekként a tévé előtt ülve nézték, ahogy 1969 nyarán az első ember a Holdra lép. Akkoriban ez olyan izgalmas volt, mintha egy tudományos-fantasztikus film vált volna valóra.",
+   "explanation": "Az űrkutatás korszaka 1957-ben kezdődött, amikor a Szovjetunió felbocsátotta az első mesterséges holdat, a Szputnyik–1-et. Ez egy kis fémgömb volt antennákkal, amely a Föld körül keringve rádiójeleket sugárzott. 1961-ben Jurij Gagarin szovjet űrhajós lett az első ember a világűrben: űrhajójával egyszer megkerülte a Földet. Ezután a Szovjetunió és az Egyesült Államok versenyre kelt egymással az űrben. 1969 júliusában az amerikai Apollo–11 űrhajó a Holdra vitte Neil Armstrongot és Buzz Aldrint, harmadik társuk, Michael Collins pedig a Hold körül keringve várta őket. Armstrong lett az első ember, aki a Holdra lépett, őt Aldrin követte, és 1972-ig összesen 12 ember sétált a Hold felszínén.",
+   "example": "Rakjuk időrendbe, és számoljunk! 1957-ben indult az első műhold, 1961-ben, vagyis 4 évvel később repült az első ember, 1969-ben pedig már a Holdon jártak. 1969 − 1957 = 12, tehát mindössze 12 év alatt jutott el az emberiség egy kis rádiózó fémgömbtől a holdsétáig.",
+   "didYouKnow": "Mivel a Holdon nincs szél és eső, az űrhajósok lábnyomai és a holdjárók keréknyomai nagyon sokáig megmaradnak. Egy Hold körül keringő űrszonda évtizedekkel később le is fényképezte az ösvényeiket.",
+   "takeaways": [
+    "1957: Szputnyik–1, az első mesterséges hold.",
+    "1961: Jurij Gagarin, az első ember a világűrben.",
+    "1969: Apollo–11, Armstrong és Aldrin a Holdon."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b18_q1",
+     "question": "Ki volt az első ember, aki a Holdra lépett?",
+     "options": [
+      "Neil Armstrong",
+      "Jurij Gagarin",
+      "Buzz Aldrin",
+      "Michael Collins"
+     ],
+     "answer": 0,
+     "explanation": "Neil Armstrong lépett elsőként a Holdra 1969-ben, őt Buzz Aldrin követte, Michael Collins pedig a Hold körül keringve várta őket."
+    },
+    {
+     "id": "spc_b18_q2",
+     "question": "Egy faliújságon időrendbe kell raknod három eseményt, a legkorábbival kezdve. Melyik a helyes sorrend?",
+     "options": [
+      "Gagarin repülése, Szputnyik–1, Apollo–11",
+      "Apollo–11, Gagarin repülése, Szputnyik–1",
+      "Szputnyik–1, Apollo–11, Gagarin repülése",
+      "Szputnyik–1, Gagarin repülése, Apollo–11"
+     ],
+     "answer": 3,
+     "explanation": "A Szputnyik–1 1957-ben indult, Gagarin 1961-ben repült, az Apollo–11 pedig 1969-ben szállt le a Holdon."
+    }
+   ]
+  },
+  {
+   "id": "spc_b19",
+   "pack": 0,
+   "title": "A Nemzetközi Űrállomás",
+   "summary": "A Nemzetközi Űrállomás egy körülbelül 400 kilométer magasan keringő, folyamatosan lakott űrlaboratórium.",
+   "everyday": "Tiszta estén, napnyugta után néha látsz egy fényes pontot, amely villogás nélkül, egyenletesen, néhány perc alatt átsuhan az égen. Ez lehet a Nemzetközi Űrállomás, amelyen éppen emberek élnek és dolgoznak.",
+   "explanation": "A Nemzetközi Űrállomás a Föld körül keringő kutatólaboratórium, amelyet több ország közösen épített, például az Egyesült Államok, Oroszország, Japán, Kanada és európai országok. Körülbelül 400 kilométer magasan kering, és körülbelül 90 perc alatt kerüli meg a Földet. 2000 óta mindig tartózkodnak rajta űrhajósok. A súlytalanság miatt minden másképp megy: hálózsákban alszanak, amelyet a falhoz rögzítenek, az ételt tasakokból eszik, és naponta körülbelül két órát edzenek, hogy az izmaik és a csontjaik ne gyengüljenek. Farkas Bertalan 1980-ban első magyarként járt a világűrben, egy korábbi szovjet űrállomáson, a Szaljut–6-on. 2025-ben Kapu Tibor lett a második magyar kutatóűrhajós: a Nemzetközi Űrállomáson dolgozott, és magyar tudományos kísérleteket végzett.",
+   "example": "Számoljunk! Az űrállomás óránként körülbelül 28 000 kilométert tesz meg, ez másodpercenként csaknem 8 kilométer. Budapest és Debrecen között légvonalban körülbelül 200 kilométer van, így az űrállomás ezt a távot 200 : 8 = 25 másodperc alatt tenné meg!",
+   "didYouKnow": "A súlytalanságban a gerinc csigolyái kicsit eltávolodnak egymástól, ezért az űrhajósok néhány centiméterrel magasabbak lesznek. A Földre visszatérve újra a régi magasságukra zsugorodnak.",
+   "takeaways": [
+    "Kb. 400 km magasan, kb. 90 perc alatt kerüli meg a Földet.",
+    "Az űrhajósok naponta edzenek, hogy izmaik ne gyengüljenek.",
+    "Magyar kutatóűrhajósok: Farkas Bertalan (1980) és Kapu Tibor (2025)."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b19_q1",
+     "question": "Körülbelül milyen magasan kering a Nemzetközi Űrállomás?",
+     "options": [
+      "körülbelül 4 km magasan",
+      "körülbelül 40 000 km magasan",
+      "körülbelül 400 000 km magasan",
+      "körülbelül 400 km magasan"
+     ],
+     "answer": 3,
+     "explanation": "Az űrállomás körülbelül 400 km magasan kering, és körülbelül 90 perc alatt kerüli meg a Földet."
+    },
+    {
+     "id": "spc_b19_q2",
+     "question": "Az űrállomáson egy űrhajós minden nap futópadon és edzőgépeken tornázik. Miért fontos ez neki?",
+     "options": [
+      "hogy meleg maradjon a hideg űrállomáson",
+      "hogy ne gyengüljenek az izmai és a csontjai",
+      "hogy áramot termeljen az állomás gépeinek",
+      "hogy ne aludjon el a hosszú munka közben"
+     ],
+     "answer": 1,
+     "explanation": "Súlytalanságban az izmoknak és a csontoknak alig kell dolgozniuk, ezért gyengülnének; a napi edzés ezt megakadályozza."
+    }
+   ]
+  },
+  {
+   "id": "spc_b20",
+   "pack": 0,
+   "title": "Távcsövek az űrben",
+   "summary": "Az űrtávcsövek a légkör felett keringenek, ezért élesebb képet készítenek a világűrről, mint a földi távcsövek.",
+   "everyday": "Nyáron nézz el a forró aszfalt fölött a távolba: a levegő vibrál, remeg, és a messzi tárgyak elmosódnak. Hasonlóan zavarja a kavargó légkör a csillagok fényét is, ezért pislákolnak éjjel.",
+   "explanation": "A Föld légköre megvéd minket, de a csillagászoknak gondot is okoz: a mozgó levegő elmossa a csillagok fényét, a felhők eltakarják az eget, a fény egy részét, például az infravörös fény nagy részét pedig el is nyeli. Ezért távcsöveket küldtek a légkör fölé. A Hubble-űrtávcsövet 1990-ben bocsátották fel; azóta több száz kilométer magasan kering a Föld körül, és lenyűgöző képeket készít ködökről, galaxisokról. A James Webb-űrtávcső 2021 karácsonyán indult útnak. Tükre jóval nagyobb, 18 aranyozott, hatszögletű darabból áll, és főleg infravörös fényben figyel, amelyet a szemünk nem lát, de például a hőkamerák érzékelnek. A Földtől körülbelül 1,5 millió kilométerre dolgozik, csaknem négyszer olyan messze, mint a Hold.",
+   "example": "Hasonlítsuk össze a tükröket! A Hubble tükrének átmérője 2,4 méter, a Webbé 6,5 méter, vagyis 6,5 : 2,4 ≈ 2,7-szer szélesebb. A Webb tükrének fénygyűjtő felülete így körülbelül hatszor akkora, ezért sokkal halványabb, távolabbi égitesteket is észrevesz.",
+   "didYouKnow": "A James Webb-űrtávcső napernyője nagyjából akkora, mint egy teniszpálya, és öt vékony rétegből áll. A távcsőnek nagyon hidegnek kell maradnia, mert az infravörös méréseket a saját melege is megzavarná.",
+   "takeaways": [
+    "A légkör elmossa és részben elnyeli a csillagok fényét.",
+    "A Hubble-űrtávcső 1990 óta kering a Föld körül.",
+    "A James Webb-űrtávcső 2021-ben indult, infravörösben figyel."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_b20_q1",
+     "question": "Melyik évben indult útjára a James Webb-űrtávcső?",
+     "options": [
+      "1990-ben",
+      "1969-ben",
+      "2021-ben",
+      "2006-ban"
+     ],
+     "answer": 2,
+     "explanation": "A James Webb-űrtávcső 2021 karácsonyán indult; a Hubble már 1990 óta kering a Föld körül."
+    },
+    {
+     "id": "spc_b20_q2",
+     "question": "Két ugyanakkora távcső közül az egyik egy hegytetőn áll, a másik a Föld körül kering. Miért élesebb a keringő távcső képe?",
+     "options": [
+      "mert az űrben közelebb vannak a csillagok",
+      "mert nem zavarja a kavargó légkör és a felhők",
+      "mert az űrben a csillagok fényesebben égnek",
+      "mert az űrben nincs semmilyen gravitáció"
+     ],
+     "answer": 1,
+     "explanation": "A légkör fölött nincs kavargó levegő és felhő, amely elmosná vagy eltakarná a csillagok fényét."
+    }
+   ]
+  },
+  {
+   "id": "spc_r01",
+   "pack": 1,
+   "title": "A napfogyatkozás",
+   "summary": "Napfogyatkozáskor a Hold a Nap és a Föld közé kerül, és eltakarja előlünk a Napot.",
+   "everyday": "Képzeld el, hogy egy napsütéses délelőttön lassan elsötétül az ég, lehűl a levegő, a madarak elhallgatnak, mintha hirtelen este lenne. Néhány perc múlva pedig minden visszatér. Ez egy teljes napfogyatkozás.",
+   "explanation": "Napfogyatkozás akkor van, amikor a Hold pontosan a Nap és a Föld közé kerül, és árnyéka a Földre vetül. Ez csak újholdkor történhet meg, de nem minden újholdkor, mert a Hold pályája kicsit ferde a Föld pályájához képest. A Nap körülbelül 400-szor nagyobb átmérőjű, mint a Hold, de körülbelül 400-szor messzebb is van, ezért az égen majdnem pontosan ugyanakkorának látszanak. Teljes napfogyatkozáskor a Hold az egész napkorongot eltakarja, és láthatóvá válik a Nap halvány, gyöngyházfényű külső légköre, a napkorona. A teljes fogyatkozás csak egy keskeny sávban látszik, máshol részleges fogyatkozást látunk.",
+   "example": "Miért takarja el a kicsi Hold a hatalmas Napot? Tarts egy kis érmét kinyújtott karral a szemed elé, és nézz egy távoli lámpára mellette! A közeli kis érme eltakarhatja a messzi, sokkal nagyobb lámpát. A Hold ugyanígy van sokkal közelebb hozzánk, mint a Nap.",
+   "didYouKnow": "Magyarországon 1999. augusztus 11-én volt teljes napfogyatkozás, amelyet a Balaton környékén rengetegen figyeltek meg. Egy adott helyen átlagosan csak több száz évente egyszer látható teljes napfogyatkozás.",
+   "takeaways": [
+    "Napfogyatkozáskor a Hold a Nap és a Föld közé kerül.",
+    "Csak újholdkor lehet napfogyatkozás.",
+    "Teljes fogyatkozáskor látszik a napkorona."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r01_q1",
+     "question": "Mi takarja el a Napot napfogyatkozáskor?",
+     "options": [
+      "a Föld árnyéka",
+      "egy nagy felhő",
+      "a Vénusz bolygó",
+      "a Hold"
+     ],
+     "answer": 3,
+     "explanation": "Napfogyatkozáskor a Hold kerül a Nap és a Föld közé, és eltakarja a Napot."
+    },
+    {
+     "id": "spc_r01_q2",
+     "question": "Miért csak újholdkor lehet napfogyatkozás?",
+     "options": [
+      "mert ekkor a legfényesebb a Hold",
+      "mert ekkor a legközelebb van a Nap",
+      "mert csak ekkor van a Hold a Nap és a Föld között",
+      "mert ekkor éjszaka van mindenhol"
+     ],
+     "answer": 2,
+     "explanation": "Újholdkor a Hold a Nap irányában, a Nap és a Föld között van, csak ekkor takarhatja el a Napot."
+    }
+   ]
+  },
+  {
+   "id": "spc_r02",
+   "pack": 1,
+   "title": "A holdfogyatkozás",
+   "summary": "Holdfogyatkozáskor a Föld árnyéka a teliholdra vetül, és a Hold sötét, vöröses színű lesz.",
+   "everyday": "Egy teliholdas éjszakán azt látod, hogy a Hold korongja lassan elsötétül, mintha valaki beleharapna. Később az egész Hold különös, rézvörös színben dereng. Sokan vérholdnak hívják ezt a látványt.",
+   "explanation": "Holdfogyatkozás akkor van, amikor a Föld pontosan a Nap és a Hold közé kerül, és a Föld árnyéka a Holdra vetül. Ez csak teliholdkor fordulhat elő. A Hold teljes fogyatkozáskor sem tűnik el teljesen, hanem vöröses lesz. Ennek oka a Föld légköre: megtöri a napfényt, és a vörös fény egy része az árnyékba is bejut, ugyanúgy, ahogy naplementekor is vörös az ég. A holdfogyatkozás az éjszakai félteke minden pontjáról látszik, és szabad szemmel, védőszemüveg nélkül, teljesen biztonságosan figyelhető meg.",
+   "example": "Hasonlítsuk össze a kétféle fogyatkozást! Napfogyatkozás: újholdkor, a Hold van középen, nappal látszik, és csak speciális szemüveggel szabad nézni. Holdfogyatkozás: teliholdkor, a Föld van középen, éjjel látszik, és szabad szemmel is bátran nézheted.",
+   "didYouKnow": "A teljes holdfogyatkozás, amikor a Hold egészen a Föld árnyékában van, akár másfél óránál is tovább tarthat.",
+   "takeaways": [
+    "Holdfogyatkozáskor a Föld árnyéka a Holdra vetül.",
+    "Csak teliholdkor lehet, és a Hold vöröses lesz.",
+    "Szabad szemmel biztonságosan nézhető."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r02_q1",
+     "question": "Mi vet árnyékot a Holdra holdfogyatkozáskor?",
+     "options": [
+      "a Föld",
+      "a Nap",
+      "a Vénusz",
+      "egy üstökös"
+     ],
+     "answer": 0,
+     "explanation": "Holdfogyatkozáskor a Föld kerül a Nap és a Hold közé, és a Föld árnyéka vetül a Holdra."
+    },
+    {
+     "id": "spc_r02_q2",
+     "question": "Teljes holdfogyatkozáskor a Hold rézvörös színben dereng. Mi okozza ezt?",
+     "options": [
+      "a Hold felszíne ilyenkor felizzik",
+      "a Föld légköre a vörös fényt az árnyékba töri",
+      "a Hold ilyenkor közelebb jön a Naphoz",
+      "a Mars vörös fénye esik rá"
+     ],
+     "answer": 1,
+     "explanation": "A Föld légköre megtöri a napfényt, és a vörös fény egy része a Föld árnyékába, a Holdra is eljut."
+    }
+   ]
+  },
+  {
+   "id": "spc_r03",
+   "pack": 1,
+   "title": "A fekete lyukak",
+   "summary": "A fekete lyuk olyan hely a világűrben, ahol a gravitáció olyan erős, hogy még a fény sem tud kiszökni belőle.",
+   "everyday": "Ha feldobsz egy labdát, visszaesik. Ha nagyon erősen dobnád, messzebbre jutna. De mi lenne, ha a vonzás olyan erős volna, hogy semmi, még a fény sem tudna elszakadni tőle? Ilyen égitestek is léteznek: ezek a fekete lyukak.",
+   "explanation": "A fekete lyuk akkor keletkezik, amikor egy nagyon nagy tömegű csillag élete végén összeroppan, és az anyaga egy nagyon kicsi helyre préselődik össze. Itt a gravitáció olyan erős, hogy még a fény sem szökik ki, ezért maga a fekete lyuk láthatatlan. A csillagászok mégis felismerik, mert a körülötte keringő, felforrósodó gáz erősen sugároz, és a közeli csillagok mozgása is elárulja. A Tejútrendszer közepén egy óriási fekete lyuk van, amelynek tömege a Napénak körülbelül négymilliószorosa. 2019-ben a csillagászok bemutatták az első képet egy fekete lyuk környezetéről, egy távoli galaxis közepéből.",
+   "example": "Képzeld el, hogy a Földet egy cseresznyeszem méretűre préselnénk össze, de a tömege ugyanannyi maradna. Ekkor olyan sűrű lenne, hogy fekete lyukká válna. A Napnak ehhez néhány kilométeresre kellene összezsugorodnia. Ez mutatja, mennyire összepréselt anyag kell egy fekete lyukhoz.",
+   "didYouKnow": "A Napból soha nem lesz fekete lyuk, mert ahhoz nem elég nagy a tömege. Ehhez sokkal nagyobb csillagok kellenek.",
+   "takeaways": [
+    "A fekete lyukból a fény sem szökik ki.",
+    "Nagyon nagy tömegű csillagok összeroppanásából születik.",
+    "A Tejútrendszer közepén is van egy óriási fekete lyuk."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r03_q1",
+     "question": "Miért nevezzük feketének a fekete lyukat?",
+     "options": [
+      "mert fekete kőzetből áll",
+      "mert csak éjszaka látható",
+      "mert a Nap árnyékában van",
+      "mert még a fény sem tud kiszökni belőle"
+     ],
+     "answer": 3,
+     "explanation": "A fekete lyuk gravitációja olyan erős, hogy a fény sem tud elszökni belőle, ezért láthatatlan."
+    },
+    {
+     "id": "spc_r03_q2",
+     "question": "Ha a fekete lyuk láthatatlan, hogyan találják meg mégis a csillagászok?",
+     "options": [
+      "a fekete lyuk hangját hallják meg",
+      "egyszerű fényképezőgéppel lefényképezik",
+      "a fekete lyuk szagából érzik meg",
+      "a körülötte izzó gázból és a közeli csillagok mozgásából"
+     ],
+     "answer": 3,
+     "explanation": "A fekete lyuk körül keringő gáz erősen sugároz, a közeli csillagok pályája pedig elárulja a jelenlétét."
+    }
+   ]
+  },
+  {
+   "id": "spc_r04",
+   "pack": 1,
+   "title": "Bolygók más csillagok körül",
+   "summary": "Az exobolygók más csillagok körül keringő bolygók; ma már több ezret ismerünk közülük.",
+   "everyday": "Amikor egy tiszta éjszakán felnézel a csillagos égre, minden csillag egy távoli nap. Vajon kering-e közülük bármelyik körül egy olyan bolygó, mint a Föld? Még a 20. század végén sem tudtuk, ma viszont már tudjuk: rengeteg bolygó létezik.",
+   "explanation": "A Naprendszeren kívüli bolygókat exobolygóknak nevezzük. Az első, Naphoz hasonló csillag körül keringő exobolygót 1995-ben fedezték fel, a felfedezőket később Nobel-díjjal jutalmazták. Azóta, főleg űrtávcsövek segítségével, már több mint ötezer exobolygót találtak. A bolygók túl halványak és túl messze vannak, ezért legtöbbször nem közvetlenül látjuk őket, hanem a csillagukon figyeljük meg a hatásukat. Ha egy bolygó elhalad a csillaga előtt, a csillag fénye egy pillanatra egy kicsit gyengül, ezt a műszerek érzékelik. Vannak óriási, forró gázbolygók, és vannak a Földhöz hasonló méretű kőzetbolygók is.",
+   "example": "Hogyan vesszük észre a bolygót? Tegyük fel, hogy egy csillag fényessége a mérések szerint 100 egység, de háromnaponta egy rövid időre 99 egységre csökken. Valami háromnaponta elhalad előtte, és egy kicsit eltakarja: egy bolygó, amely 3 nap alatt kerüli meg a csillagát. Ez nagyon szoros pálya, ott egy év csak 3 napig tart!",
+   "didYouKnow": "Egyes exobolygókon a kutatások szerint akár üvegeső vagy vasfelhők is lehetnek, olyan forró és különös a légkörük.",
+   "takeaways": [
+    "Az exobolygó más csillag körül kering.",
+    "Már több mint ötezer exobolygót ismerünk.",
+    "A csillag fényének gyengüléséből fedezik fel őket."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r04_q1",
+     "question": "Mit nevezünk exobolygónak?",
+     "options": [
+      "a Naprendszeren kívül, más csillag körül keringő bolygót",
+      "a Naprendszer legkülső bolygóját",
+      "egy bolygó körül keringő holdat",
+      "egy kihunyt, kiégett csillagot"
+     ],
+     "answer": 0,
+     "explanation": "Az exobolygó a Naprendszeren kívüli bolygó, amely egy másik csillag körül kering."
+    },
+    {
+     "id": "spc_r04_q2",
+     "question": "Egy távoli csillag fénye rendszeresen, rövid időre kicsit elhalványul. Mi lehet ennek az oka?",
+     "options": [
+      "a csillag éjszakára kialszik",
+      "felhő takarja el a Földön",
+      "a csillag közelebb jön hozzánk",
+      "egy bolygó halad el a csillag előtt"
+     ],
+     "answer": 3,
+     "explanation": "Ha egy bolygó a csillaga előtt halad el, kicsit eltakarja, és a csillag fénye rövid időre gyengül."
+    }
+   ]
+  },
+  {
+   "id": "spc_r05",
+   "pack": 1,
+   "title": "Van élet máshol is?",
+   "summary": "A kutatók olyan helyeken keresnek életet, ahol folyékony víz lehet, de eddig még sehol máshol nem találtak élőlényt.",
+   "everyday": "A tudományos-fantasztikus filmekben gyakran találkozunk földönkívüliekkel. De mit mondanak a tudósok? Létezhet-e élet a Földön kívül, és ha igen, hol érdemes keresni?",
+   "explanation": "Az élet, ahogy mi ismerjük, folyékony vizet igényel. Egy csillag körül van egy olyan sáv, ahol a bolygó felszínén nem túl meleg és nem túl hideg ahhoz, hogy folyékony víz maradhasson: ezt lakható zónának nevezik. A Föld éppen ebben a zónában kering. A Mars ma hideg és száraz, de régen folyók és tavak lehettek rajta, ezért a marsjárók ősi élet nyomait keresik. A Jupiter Europa nevű holdjának és a Szaturnusz Enceladus holdjának jégkérge alatt óceán rejtőzhet. Eddig azonban a Földön kívül sehol sem találtak bizonyítékot az életre, de a kutatás folytatódik.",
+   "example": "Gondold végig, melyik helyen keresnél életet! A Merkúr túl közel van a Naphoz: nappal minden víz elforrna. A Neptunusz túl messze van: minden megfagy. A Mars a lakható zóna szélén van, régen víz is volt rajta, ezért ott érdemes ősi nyomokat keresni.",
+   "didYouKnow": "A Földön is élnek olyan apró élőlények, amelyek szélsőséges helyeken, forró forrásokban vagy a jég alatt is megélnek. Ezek reményt adnak, hogy máshol is lehet élet.",
+   "takeaways": [
+    "Az élethez folyékony víz kell.",
+    "A lakható zónában lehet folyékony víz egy bolygón.",
+    "Eddig csak a Földön ismerünk életet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r05_q1",
+     "question": "Mit nevezünk lakható zónának?",
+     "options": [
+      "a Föld legmelegebb vidékeit",
+      "egy űrállomás lakórészét",
+      "azt a sávot, ahol egy bolygón folyékony víz lehet",
+      "a Hold sötét oldalát"
+     ],
+     "answer": 2,
+     "explanation": "A lakható zóna az a sáv egy csillag körül, ahol a bolygó felszínén folyékony víz maradhat."
+    },
+    {
+     "id": "spc_r05_q2",
+     "question": "A kutatók életnyomokat keresnek a Jupiter Europa holdján. Mi miatt reménykednek?",
+     "options": [
+      "mert a jégkérge alatt óceán rejtőzhet",
+      "mert ott nagyon forró van",
+      "mert ott sűrű erdők vannak",
+      "mert az Europa a legközelebb van a Naphoz"
+     ],
+     "answer": 0,
+     "explanation": "Az Europa jégkérge alatt folyékony vizű óceán lehet, és az élethez víz kell."
+    }
+   ]
+  },
+  {
+   "id": "spc_r06",
+   "pack": 2,
+   "title": "Apollo–13, a sikeres kudarc",
+   "summary": "Az Apollo–13 űrhajósai sosem jutottak le a Holdra, mégis hősök lettek, mert egy súlyos baleset után épségben hazatértek.",
+   "everyday": "Előfordult már, hogy egy kiránduláson elromlott valami, és nektek kellett gyorsan, ami kéznél van, abból megoldást találni? Az Apollo–13 űrhajósaival is ez történt, csak 300 ezer kilométerre a Földtől.",
+   "explanation": "1970 áprilisában az Apollo–13 a Hold felé tartott, amikor felrobbant egy oxigéntartálya. Az űrhajó elvesztette az oxigén és az áram jelentős részét. A három űrhajós és a földi irányítók gyorsan új tervet készítettek: a holdkompot, amelyet a holdra szálláshoz vittek magukkal, mentőcsónakként használták. A leszállást feladták, megkerülték a Holdat, és a gravitációját kihasználva visszafordultak a Föld felé. Közben sok gonddal kellett megküzdeniük: hideg volt, kevés volt a víz és az áram. Végül mindhárman épségben landoltak az óceánban.",
+   "example": "Egy híres probléma: a holdkompban veszélyesen nőtt a kilélegzett szén-dioxid mennyisége. Az űrhajó szűrői szögletesek voltak, a holdkomp szűrőnyílásai viszont kerekek, nem illettek egymásba. A földi mérnökök a fedélzeten is meglévő tárgyakból, ragasztószalagból, műanyag zacskóból és kartonból kitaláltak egy átalakítót, és lediktálták az űrhajósoknak. Sikerült!",
+   "didYouKnow": "Az egyik űrhajós rádión ezt mondta a földi irányításnak: Houston, problémánk van. A mondat azóta szállóige lett.",
+   "takeaways": [
+    "Az Apollo–13 1970-ben a Hold felé tartott, amikor baleset érte.",
+    "A holdkompot mentőcsónakként használták.",
+    "A csapatmunka és a leleményesség mentette meg őket."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r06_q1",
+     "question": "Mit használtak mentőcsónakként az Apollo–13 űrhajósai a baleset után?",
+     "options": [
+      "a holdkompot",
+      "egy felfújható tutajt",
+      "az űrállomást",
+      "egy másik rakétát"
+     ],
+     "answer": 0,
+     "explanation": "A holdra szálláshoz vitt holdkomp lett a mentőcsónakjuk, amíg vissza nem értek a Föld közelébe."
+    },
+    {
+     "id": "spc_r06_q2",
+     "question": "Az Apollo–13 nem szállt le a Holdon, mégis sikeres küldetésnek tartják. Miért?",
+     "options": [
+      "mert a legtöbb holdkőzetet ez hozta haza",
+      "mert ez volt az első holdra szállás",
+      "mert az űrhajósok a Marsig jutottak",
+      "mert a súlyos baleset ellenére mindenki épségben hazatért"
+     ],
+     "answer": 3,
+     "explanation": "A legfontosabb az volt, hogy a csapatmunkának és a leleményességnek köszönhetően mindhárom űrhajós hazatért."
+    }
+   ]
+  },
+  {
+   "id": "spc_r07",
+   "pack": 2,
+   "title": "Állatok a világűrben",
+   "summary": "Mielőtt ember repült volna az űrbe, állatokkal vizsgálták meg, hogyan bírja egy élőlény a kilövést és a súlytalanságot.",
+   "everyday": "Ha valami új és ismeretlen dolgot próbálnak ki, előbb kisebb kísérleteket végeznek, hogy kiderüljön, biztonságos-e. Az űrkutatás kezdetén senki sem tudta, túléli-e egy élőlény a világűrt, ezért először állatokat küldtek fel.",
+   "explanation": "Az első állatok, amelyek az űr határáig jutottak, gyümölcslegyek voltak 1947-ben. 1957-ben a Szovjetunió a Szputnyik–2 fedélzetén felküldte Lajkát, egy kóbor kutyát, az első állatot, amely a Föld körül keringett. Akkor még nem tudták visszahozni, ezért Lajka nem tért haza; ma már sokan úgy gondolják, hogy ez nem volt helyes. 1960-ban két kutya, Belka és Sztrelka egy nap keringés után épségben visszatért a Földre. Az amerikaiak egy csimpánzt, Hamet küldték fel 1961-ben. Ezekből a repülésekből tanulták meg, hogy az ember is biztonságosan repülhet az űrbe.",
+   "example": "Miért éppen kutyákat választottak a szovjet kutatók? Kóbor kutyákat kerestek, mert úgy gondolták, hogy ők már hozzászoktak a nehéz körülményekhez, a hideghez és az éhezéshez. Kis termetű nőstényeket választottak, mert elfértek a szűk kabinban, és nyugodtabbak voltak.",
+   "didYouKnow": "Sztrelka egyik kölykét a szovjet vezető ajándékba küldte az amerikai elnök családjának, és a kiskutya a Fehér Házban nőtt fel.",
+   "takeaways": [
+    "1947-ben gyümölcslegyek jutottak az űr határáig.",
+    "Lajka 1957-ben az első Föld körül keringő állat volt.",
+    "Belka és Sztrelka 1960-ban épségben hazatért."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r07_q1",
+     "question": "Hogy hívták az első kutyát, amely a Föld körül keringett?",
+     "options": [
+      "Belka",
+      "Lajka",
+      "Sztrelka",
+      "Ham"
+     ],
+     "answer": 1,
+     "explanation": "Lajka 1957-ben a Szputnyik–2 fedélzetén lett az első Föld körül keringő állat."
+    },
+    {
+     "id": "spc_r07_q2",
+     "question": "Miért küldtek állatokat az űrbe, mielőtt ember repült volna?",
+     "options": [
+      "hogy az állatok felfedezzék a Holdat",
+      "hogy az űrhajósoknak legyen társuk",
+      "hogy kiderüljön, kibírja-e egy élőlény az űrrepülést",
+      "hogy az állatok irányítsák az űrhajót"
+     ],
+     "answer": 2,
+     "explanation": "Senki sem tudta, túléli-e egy élőlény a kilövést és a súlytalanságot, ezt állatokon vizsgálták meg előbb."
+    }
+   ]
+  },
+  {
+   "id": "spc_r08",
+   "pack": 2,
+   "title": "Miért csendes a világűr?",
+   "summary": "A világűrben nincs levegő, ezért a hang nem tud terjedni: odakint teljes csend van.",
+   "everyday": "A filmekben az űrhajók dübörögve száguldanak, a robbanások hatalmasat dörrennek. Ha igazán ott lennél, semmit sem hallanál. Miért?",
+   "explanation": "A hang rezgés, amely a levegő, a víz vagy egy szilárd anyag részecskéin keresztül terjed: a részecskék továbbadják egymásnak a rezgést. A világűr szinte teljesen üres, nincsenek benne olyan részecskék, amelyek a hangot továbbvihetnék. Ezért ott a legnagyobb robbanás is néma. Az űrhajósok rádión beszélnek egymással, mert a rádióhullámok, akárcsak a fény, üres térben is terjednek. Az űrállomás belsejében viszont van levegő, ott ugyanúgy beszélgetnek, mint mi, sőt a gépek zúgása miatt elég zajos is.",
+   "example": "Ha két űrhajós szkafanderben, a sisakjukat összeérintve beszél, hallják egymást. Miért? A hang a sisakok szilárd anyagán keresztül át tud jutni egyikből a másikba. Ha viszont csak egy méterre lebegnek egymástól, rádió nélkül egy szót sem hallanának.",
+   "didYouKnow": "A tudósok egy kísérletben egy csengőt tettek egy üvegbúra alá, és kiszivattyúzták alóla a levegőt. Ahogy fogyott a levegő, a csengő egyre halkabb lett, végül hiába rázták, nem lehetett hallani.",
+   "takeaways": [
+    "A hangnak levegőre vagy más anyagra van szüksége.",
+    "A világűrben nincs levegő, ezért csend van.",
+    "Az űrhajósok rádión beszélnek egymással."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r08_q1",
+     "question": "Miért nem hallatszik a hang a világűrben?",
+     "options": [
+      "mert ott túl hideg van",
+      "mert a hang ott túl gyorsan halad",
+      "mert nincs levegő, amely továbbítaná",
+      "mert a Nap elnyeli a hangot"
+     ],
+     "answer": 2,
+     "explanation": "A hang a levegő részecskéin terjed, a világűr viszont szinte üres, ezért ott nincs hang."
+    },
+    {
+     "id": "spc_r08_q2",
+     "question": "Két űrhajós szkafanderben dolgozik az űrállomás külsején. Hogyan beszélnek egymással?",
+     "options": [
+      "hangos kiabálással",
+      "rádión keresztül",
+      "integetéssel, mert más mód nincs",
+      "a hangjuk magától is átér a téren"
+     ],
+     "answer": 1,
+     "explanation": "A rádióhullámok az üres térben is terjednek, ezért az űrhajósok rádión beszélnek."
+    }
+   ]
+  },
+  {
+   "id": "spc_r09",
+   "pack": 2,
+   "title": "Mennyit nyomnál más bolygókon?",
+   "summary": "A tömegünk mindenhol ugyanannyi, de a súlyunk attól függ, mekkora a bolygó gravitációja.",
+   "everyday": "Képzeld el, hogy egy űrutazás során a Marson mérlegre állsz, aztán a Jupiter közelében is. Ugyanaz a test, ugyanaz a mérleg, mégis egészen más számokat mutatna. Hogyan lehet ez?",
+   "explanation": "A súly az az erő, amellyel egy égitest maga felé húz minket. A nagyobb tömegű égitestek erősebben vonzanak, a kisebbek gyengébben. A Marson a gravitáció körülbelül 38 százaléka a földinek, vagyis a súlyunk alig több mint harmadára csökkenne. A Jupiter felhőinek magasságában viszont körülbelül két és félszer akkora lenne a súlyunk, mint itthon. A tömegünk, vagyis az, hogy mennyi anyagból állunk, közben semmit sem változna. Kisebb gravitáció mellett könnyebb ugrani és terhet emelni, nagyobb mellett nehezebb.",
+   "example": "Számoljunk! Egy hátizsák a Földön 10 kilogrammot mutat a mérlegen. A Marson körülbelül 10 · 0,38 = 3,8, vagyis nagyjából 4 kilogrammnak érződne. A Jupiteren viszont körülbelül 10 · 2,5 = 25 kilogrammnak, mintha két és fél ilyen hátizsákot cipelnél.",
+   "didYouKnow": "A Marson egy ember körülbelül két és félszer olyan magasra tudna felugrani, mint a Földön.",
+   "takeaways": [
+    "A tömeg mindenhol ugyanaz, a súly változik.",
+    "A Marson a súlyunk kb. a földi 38 százaléka.",
+    "A Jupiteren kb. két és félszer nehezebbnek éreznénk magunkat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r09_q1",
+     "question": "Hogyan változna a súlyod a Marson a Földhöz képest?",
+     "options": [
+      "kisebb lenne, nagyjából a harmadára csökkenne",
+      "pontosan ugyanakkora maradna",
+      "kétszeresére nőne",
+      "teljesen eltűnne, lebegnél"
+     ],
+     "answer": 0,
+     "explanation": "A Mars gravitációja körülbelül 38 százaléka a földinek, ezért ott sokkal könnyebbnek éreznéd magad."
+    },
+    {
+     "id": "spc_r09_q2",
+     "question": "A Földön 20 kilogrammos csomagot kell felemelned a Jupiter felhőinek magasságában. Mennyinek érződne?",
+     "options": [
+      "körülbelül 8 kilogrammnak",
+      "körülbelül 20 kilogrammnak",
+      "körülbelül 50 kilogrammnak",
+      "körülbelül 2 kilogrammnak"
+     ],
+     "answer": 2,
+     "explanation": "A Jupiteren körülbelül két és félszer akkora a súlyunk: 20 · 2,5 = 50."
+    }
+   ]
+  },
+  {
+   "id": "spc_r10",
+   "pack": 2,
+   "title": "A Hold felszíne és születése",
+   "summary": "A Hold felszínét kráterek és sötét síkságok borítják, magát a Holdat pedig valószínűleg egy óriási ütközés hozta létre.",
+   "everyday": "Ha telihold idején egy kis távcsővel vagy akár binokulárral nézed a Holdat, kerek mélyedéseket és sötét foltokat látsz rajta. A népmesék szerint a foltokban egy arcot vagy egy nyulat lehet felismerni. Valójában mik ezek?",
+   "explanation": "A kutatók szerint a Hold körülbelül 4,5 milliárd éve keletkezett, amikor egy Mars méretű égitest nekiütközött a fiatal Földnek, és a kirepülő anyagból összeállt a Hold. A Hold felszínén rengeteg kráter van, ezeket becsapódó kisbolygók és meteoritok vájták. Mivel a Holdnak nincs légköre, nincs szél, eső, víz, ezért a kráterek évmilliárdok óta szinte változatlanok. A sötét foltokat holdtengereknek nevezik, pedig nincs bennük víz: ezek régen kiömlött, megszilárdult lávából álló síkságok. A Hold túloldalát a Földről sosem látjuk, de nem sötét: ugyanúgy éri a napfény, mint az innenső oldalt.",
+   "example": "Miért maradnak meg a holdkráterek, a földiek pedig miért tűnnek el? A Földön az eső, a szél, a folyók és a növények évmilliók alatt lekoptatják és betemetik a krátereket. A Holdon semmi ilyen nincs, így egy egymilliárd éves kráter is olyan éles maradhat, mintha tegnap keletkezett volna.",
+   "didYouKnow": "A holdtengereknek szép latin nevük van, például a Nyugalom tengere, ahol az első ember a Holdra lépett.",
+   "takeaways": [
+    "A Hold valószínűleg egy óriási ütközésből született.",
+    "A krátereket becsapódások vájták, és megmaradnak.",
+    "A holdtengerek megszilárdult lávából álló síkságok."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r10_q1",
+     "question": "Miből állnak a Holdon látható sötét foltok, a holdtengerek?",
+     "options": [
+      "befagyott tengervízből",
+      "megszilárdult lávából álló síkságokból",
+      "sűrű holdi erdőkből",
+      "hatalmas homokdűnékből"
+     ],
+     "answer": 1,
+     "explanation": "A holdtengerekben nincs víz: régen kiömlött és megszilárdult lávából álló síkságok."
+    },
+    {
+     "id": "spc_r10_q2",
+     "question": "Miért maradnak meg évmilliárdokig a kráterek a Holdon?",
+     "options": [
+      "mert nincs légkör, szél és eső, ami lekoptatná őket",
+      "mert a Hold kőzete keményebb a gyémántnál",
+      "mert az űrhajósok rendszeresen kijavítják őket",
+      "mert a Holdon nincs gravitáció"
+     ],
+     "answer": 0,
+     "explanation": "Légkör, szél és víz nélkül semmi sem koptatja és temeti be a krátereket."
+    }
+   ]
+  },
+  {
+   "id": "spc_r11",
+   "pack": 3,
+   "title": "Napfoltok és napkitörések",
+   "summary": "A Nap felszínén sötétebb, hűvösebb napfoltok jelennek meg, és néha hatalmas napkitörések lövellnek ki belőle.",
+   "everyday": "A Nap az égen egyenletesen ragyogó korongnak látszik. Ha azonban a csillagászok különleges szűrős távcsővel figyelik, sötét foltokat és lángoló nyúlványokat látnak rajta. A Nap valójában nagyon is változékony.",
+   "explanation": "A napfoltok a Nap felszínének olyan részei, amelyek valamivel hűvösebbek a környezetüknél, ezért sötétebbnek látszanak, bár valójában ezek is izzóan forrók. A foltok száma körülbelül 11 évenként nő és csökken, ezt naptevékenységi ciklusnak nevezzük. Ahol sok a napfolt, gyakoribbak a napkitörések: ilyenkor a Napból hatalmas mennyiségű energia és töltött részecskék szabadulnak fel. A Napból folyamatosan is áramlanak részecskék, ezt napszélnek nevezzük. Az erős napkitörések megzavarhatják a műholdakat, a rádiókat és az áramhálózatot is.",
+   "example": "Mikor várható sok napfolt? Ha a napfoltok száma körülbelül 2014-ben és 2025 körül volt a legmagasabb, akkor a ciklus nagyjából 11 év. A következő csúcs így 2025 + 11 = 2036 körül várható.",
+   "didYouKnow": "Galileo Galilei már a 17. század elején megfigyelte a napfoltokat. Ebből arra következtetett, hogy a Nap forog, mert a foltok napról napra odébb vándoroltak a korongon.",
+   "takeaways": [
+    "A napfoltok hűvösebb, sötétebb részek a Napon.",
+    "A naptevékenység körülbelül 11 évente ismétlődik.",
+    "Az erős napkitörések a műholdakat is megzavarhatják."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r11_q1",
+     "question": "Miért látszanak sötétebbnek a napfoltok?",
+     "options": [
+      "mert lyukak vannak a Nap felszínén",
+      "mert hűvösebbek a környezetüknél",
+      "mert a Hold árnyéka esik rájuk",
+      "mert bolygók takarják el őket"
+     ],
+     "answer": 1,
+     "explanation": "A napfoltok valamivel hűvösebbek a Nap felszínének többi részénél, ezért sötétebbnek látszanak."
+    },
+    {
+     "id": "spc_r11_q2",
+     "question": "Egy nagy napkitörés után a műholdak egy része hibásan működik. Mi lehet ennek az oka?",
+     "options": [
+      "a napkitörés eltolta őket a pályájukról",
+      "a napkitöréstől lehűlt a világűr",
+      "a Napból érkező töltött részecskék zavarják őket",
+      "a Hold eltakarta előlük a Napot"
+     ],
+     "answer": 2,
+     "explanation": "A napkitörés során a Napból kiáramló töltött részecskék megzavarhatják a műholdak működését."
+    }
+   ]
+  },
+  {
+   "id": "spc_r12",
+   "pack": 3,
+   "title": "A Föld mágneses pajzsa és a sarki fény",
+   "summary": "A Föld mágneses tere pajzsként védi bolygónkat a napszéltől, a sarkok közelében pedig sarki fény formájában láthatjuk a hatását.",
+   "everyday": "Ha egy iránytűt a kezedbe veszel, a tűje mindig észak felé fordul. Ezt a Föld mágneses tere okozza. Ugyanez a láthatatlan erő védi a bolygót a Napból érkező részecskéktől.",
+   "explanation": "A Föld belsejében, a folyékony külső magban mozgó vas hozza létre a bolygó mágneses terét. Ez a mágneses tér, mint egy láthatatlan pajzs, eltéríti a Napból érkező töltött részecskék nagy részét. A részecskék egy része azonban a mágneses tér mentén a sarkok felé terelődik, és ott a légkör magasabb rétegeiben a gázokba ütközve fényt kelt: ez a sarki fény. Az oxigén főleg zöld és vörös, a nitrogén kékes és lilás fényt ad. Nagyon erős napkitörések idején a sarki fény messze délre is lehúzódik: 2024 tavaszán és őszén Magyarországról is sokan láttak vöröses sarki fényt.",
+   "example": "Miért látszik főleg a sarkok környékén a sarki fény? Gondolj egy mágnesre, amely körül vasreszeléket szórsz: a reszelék a két végénél, a pólusoknál gyűlik össze a legjobban. A Föld mágneses tere is a sarkok közelében tereli le a részecskéket a légkörbe, ezért ott a leggyakoribb a sarki fény.",
+   "didYouKnow": "A Marsnak ma nincs erős mágneses tere, és a kutatók szerint részben ezért veszítette el a légkörének nagy részét a napszél miatt.",
+   "takeaways": [
+    "A Föld mágneses tere a külső magban keletkezik.",
+    "Pajzsként védi a Földet a napszéltől.",
+    "A sarki fényt a légkörbe ütköző részecskék keltik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r12_q1",
+     "question": "Mi hozza létre a Föld mágneses terét?",
+     "options": [
+      "a sarkokon lévő jégtakaró",
+      "a folyékony külső magban mozgó vas",
+      "a Hold vonzóereje",
+      "a felhőkben keletkező villámok"
+     ],
+     "answer": 1,
+     "explanation": "A Föld folyékony külső magjában mozgó vas hozza létre a bolygó mágneses terét."
+    },
+    {
+     "id": "spc_r12_q2",
+     "question": "Egy erős napkitörés után Magyarországról is vöröses fényt láttak az északi égen. Mi lehetett ez?",
+     "options": [
+      "sarki fény",
+      "egy hatalmas erdőtűz fénye",
+      "a Mars bolygó felkelése",
+      "egy közeli város lámpái"
+     ],
+     "answer": 0,
+     "explanation": "Nagyon erős napkitöréskor a sarki fény messze délre is lehúzódik, és Magyarországról is látszhat."
+    }
+   ]
+  },
+  {
+   "id": "spc_r13",
+   "pack": 3,
+   "title": "Különleges holdak: Europa, Io és Enceladus",
+   "summary": "Az óriásbolygók holdjai között vannak egészen különleges világok: jég alatti óceán, működő vulkánok és jeges gejzírek.",
+   "everyday": "Ha a Holdra gondolsz, egy szürke, csendes, krátereket viselő égitest jut eszedbe. A Jupiter és a Szaturnusz holdjai között azonban vannak olyanok, amelyeken tűzhányók törnek ki, vagy a jég alól vízsugarak lövellnek az űrbe.",
+   "explanation": "A Jupiter Io nevű holdja a Naprendszer legaktívabb vulkáni égiteste: több száz vulkán működik rajta. Belsejét a hatalmas Jupiter vonzása gyúrja és melegíti, mint amikor egy gumilabdát sokszor összenyomsz, és felmelegszik. A Jupiter Europa nevű holdját vastag jégkéreg borítja, alatta a kutatók szerint sós vizű óceán rejtőzik. A Szaturnusz kis holdja, az Enceladus jégkérgéből gejzírek lövellnek vízpárát és jégszemcséket az űrbe, ez is egy jég alatti óceánra utal. Ezek a holdak azért izgalmasak, mert ahol víz van, ott elképzelhető az élet is, ezért űrszondák indultak a vizsgálatukra.",
+   "example": "Miért melegszik fel az Io belseje? Hajlítgass egy darab drótot ide-oda gyorsan, sokszor egymás után: a hajlítás helyén felmelegszik. Az Io-t a Jupiter és a szomszéd holdak vonzása folyamatosan gyúrja és nyújtja, ettől a belseje annyira felforrósodik, hogy a kőzet megolvad, és vulkánok törnek ki.",
+   "didYouKnow": "Az Europa jég alatti óceánjában a becslések szerint több víz lehet, mint a Föld összes óceánjában együttvéve.",
+   "takeaways": [
+    "Az Io a legaktívabb vulkáni égitest.",
+    "Az Europa jégkérge alatt óceán lehet.",
+    "Az Enceladus gejzírei is jég alatti óceánra utalnak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r13_q1",
+     "question": "Melyik hold a Naprendszer legaktívabb vulkáni égiteste?",
+     "options": [
+      "az Europa",
+      "a Titán",
+      "a mi Holdunk",
+      "az Io"
+     ],
+     "answer": 3,
+     "explanation": "A Jupiter Io nevű holdján több száz vulkán működik."
+    },
+    {
+     "id": "spc_r13_q2",
+     "question": "Egy űrszonda azt figyeli meg, hogy egy jeges hold felszínéből vízpára-sugarak törnek fel. Mire utalhat ez?",
+     "options": [
+      "hogy a hold felszínén sivatag van",
+      "hogy a hold hamarosan kialszik",
+      "hogy a holdon erdők égnek",
+      "hogy a jégkéreg alatt folyékony víz van"
+     ],
+     "answer": 3,
+     "explanation": "A vízpára-gejzírek arra utalnak, hogy a jégkéreg alatt folyékony vizű óceán rejtőzik, mint az Enceladuson."
+    }
+   ]
+  },
+  {
+   "id": "spc_r14",
+   "pack": 3,
+   "title": "Az ősrobbanás",
+   "summary": "A tudósok szerint a világegyetem körülbelül 13,8 milliárd éve egy rendkívül forró, sűrű állapotból kezdett tágulni: ezt nevezzük ősrobbanásnak.",
+   "everyday": "Ha egy pontozott lufit felfújsz, a pöttyök egyre messzebb kerülnek egymástól, pedig egyik sem mozdult el a lufin. A világegyetem is valahogy így tágul, és ha visszafelé gondolkodunk, eljutunk a kezdetéig.",
+   "explanation": "A csillagászok azt figyelték meg, hogy a távoli galaxisok távolodnak tőlünk, és minél messzebb vannak, annál gyorsabban. Ha visszafelé gondoljuk végig ezt a tágulást, eljutunk egy olyan időponthoz, amikor minden nagyon közel volt egymáshoz, rendkívül forró és sűrű állapotban. Ezt nevezzük ősrobbanásnak, bár nem egy robbanás volt a térben, hanem maga a tér kezdett tágulni. Ez körülbelül 13,8 milliárd éve történt. Ahogy a világegyetem tágult és hűlt, kialakultak az első atomok, később a csillagok és a galaxisok. Az ősrobbanás halvány maradék sugárzását ma is érzékelik a csillagászok az égbolt minden irányából.",
+   "example": "Képzeld el a világegyetem történetét egyetlen évben! Ha az ősrobbanás január 1-jén éjfélkor történt volna, a Nap és a Föld csak szeptember elején születne meg. A dinoszauruszok december végén élnének, az ember pedig csak szilveszter este, néhány perccel éjfél előtt jelenne meg.",
+   "didYouKnow": "A régi, antennás tévékészülékek képernyőjén látható sistergő hangyafoci egy kis része az ősrobbanás maradék sugárzásából származott.",
+   "takeaways": [
+    "A világegyetem körülbelül 13,8 milliárd éve kezdett tágulni.",
+    "A galaxisok ma is távolodnak egymástól.",
+    "Az ősrobbanás maradék sugárzása ma is mérhető."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r14_q1",
+     "question": "Körülbelül mikor történt az ősrobbanás?",
+     "options": [
+      "körülbelül 4,6 milliárd éve",
+      "körülbelül 13,8 milliárd éve",
+      "körülbelül 66 millió éve",
+      "körülbelül 2000 éve"
+     ],
+     "answer": 1,
+     "explanation": "A tudósok szerint a világegyetem körülbelül 13,8 milliárd éve kezdett tágulni."
+    },
+    {
+     "id": "spc_r14_q2",
+     "question": "A csillagászok azt látják, hogy a távoli galaxisok mind távolodnak tőlünk. Mire következtetnek ebből?",
+     "options": [
+      "hogy a világegyetem tágul",
+      "hogy a Föld a világegyetem közepe",
+      "hogy a galaxisok félnek tőlünk",
+      "hogy a világegyetem zsugorodik"
+     ],
+     "answer": 0,
+     "explanation": "A galaxisok távolodása azt mutatja, hogy maga a világegyetem tágul."
+    }
+   ]
+  },
+  {
+   "id": "spc_r15",
+   "pack": 3,
+   "title": "A Voyager-szondák üzenete",
+   "summary": "Az 1977-ben indított két Voyager-szonda bejárta a külső bolygókat, és ma már a csillagközi térben haladnak, fedélzetükön egy üzenettel az emberiségtől.",
+   "everyday": "Talán írtál már levelet egy palackba, és bedobtad a vízbe, hátha valaki egyszer megtalálja. A Voyager-szondák is ilyen palackposták, csak a világűr óceánján úsznak, és talán évmilliókig utaznak.",
+   "explanation": "A Voyager–1 és a Voyager–2 űrszondát 1977-ben indították útjukra. Elrepültek a Jupiter és a Szaturnusz mellett, a Voyager–2 pedig az Uránuszt és a Neptunuszt is meglátogatta, és ezekről a bolygókról ma is az ő képei a legrészletesebbek. A Voyager–1 2012-ben elhagyta a Nap közvetlen hatásterületét, és belépett a csillagközi térbe; ez az ember által készített legtávolabbi tárgy. Mindkét szondán van egy aranyozott hanglemez, rajta a Föld hangjaival, zenével, képekkel és sok nyelven elmondott üdvözléssel, arra az esetre, ha egyszer más értelmes lények találnának rá.",
+   "example": "Milyen messze van a Voyager–1? Már több mint 20 órába telik, mire a rádiójele hozzánk ér, pedig a rádióhullámok fénysebességgel haladnak. Ha egy parancsot küldenek neki, és meg akarják várni a válaszát, közel két napig kell várniuk: 20 óra oda, 20 óra vissza.",
+   "didYouKnow": "Az aranylemez borítóján rajzos útmutató van, amely megmutatja, hogyan kell lejátszani, és hogyan lehet megtalálni a Földet a közeli csillagokhoz viszonyítva.",
+   "takeaways": [
+    "A Voyager-szondákat 1977-ben indították.",
+    "A Voyager–1 a legtávolabbi ember alkotta tárgy.",
+    "Mindkettőn aranylemez van üzenettel az emberiségtől."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r15_q1",
+     "question": "Melyik ember alkotta tárgy jutott a legmesszebbre a Földtől?",
+     "options": [
+      "a Voyager–1 űrszonda",
+      "a Nemzetközi Űrállomás",
+      "a Hubble-űrtávcső",
+      "a Szputnyik–1"
+     ],
+     "answer": 0,
+     "explanation": "Az 1977-ben indított Voyager–1 már a csillagközi térben jár, ez a legtávolabbi ember alkotta tárgy."
+    },
+    {
+     "id": "spc_r15_q2",
+     "question": "Mi volt a célja a Voyagereken elhelyezett aranylemeznek?",
+     "options": [
+      "hogy a szonda energiát kapjon belőle",
+      "hogy más értelmes lények megismerhessék az emberiséget",
+      "hogy a szonda szebben csillogjon az űrben",
+      "hogy a Napot tükrözze vissza a Földre"
+     ],
+     "answer": 1,
+     "explanation": "Az aranylemezen a Föld hangjai, zenéje és üdvözlései vannak, arra az esetre, ha egyszer valaki megtalálja."
+    }
+   ]
+  },
+  {
+   "id": "spc_r16",
+   "pack": 4,
+   "title": "Hogyan lesz valaki űrhajós?",
+   "summary": "Az űrhajósokat szigorú válogatással választják ki, és éveken át tartó, kemény kiképzésen készülnek fel a repülésre.",
+   "everyday": "Talán te is gondoltál már rá, milyen lenne űrhajósnak lenni. Ehhez nem elég bátornak lenni: tanulni, edzeni és csapatban dolgozni is nagyon jól kell tudni.",
+   "explanation": "Az űrhajósjelöltek többnyire mérnökök, orvosok, tudósok vagy pilóták. A válogatáson megvizsgálják az egészségüket, a tudásukat, azt, hogyan viselkednek nehéz helyzetben, és hogyan dolgoznak együtt másokkal. A kiválasztottak éveken át tanulnak: megismerik az űrhajó rendszereit, idegen nyelveket tanulnak, és rengeteget gyakorolnak. A súlytalanságot egy hatalmas víztartályban gyakorolják, ahol szkafanderben lebegve végzik el a feladatokat. Túlélési gyakorlatokon arra is felkészülnek, mi a teendő, ha a leszállás után erdőben vagy a tengeren érnek földet.",
+   "example": "Miért gyakorolnak víz alatt? A vízben a szkafanderes űrhajós úgy lebeg, hogy nem süllyed le, és nem is emelkedik fel, majdnem úgy, mint a súlytalanságban. Így a medence aljára állított űrállomás-másolaton biztonságosan gyakorolhatják a csavarozást, a kábelek bekötését, mielőtt odafent élesben kellene megcsinálniuk.",
+   "didYouKnow": "Magyarországon a HUNOR program keretében több száz jelentkező közül választották ki azokat, akik közül végül Kapu Tibor repült a Nemzetközi Űrállomásra 2025-ben.",
+   "takeaways": [
+    "Az űrhajósok mérnökök, orvosok, tudósok, pilóták.",
+    "A súlytalanságot víz alatt gyakorolják.",
+    "A csapatmunka ugyanolyan fontos, mint a tudás."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r16_q1",
+     "question": "Hol gyakorolják az űrhajósok a súlytalanságban végzett munkát a Földön?",
+     "options": [
+      "egy nagyon magas hegy tetején",
+      "egy hatalmas víztartályban, szkafanderben",
+      "egy sötét, hideg barlangban",
+      "egy forró sivatagban"
+     ],
+     "answer": 1,
+     "explanation": "A vízben a szkafanderes űrhajós majdnem úgy lebeg, mint a súlytalanságban, ezért ott gyakorolnak."
+    },
+    {
+     "id": "spc_r16_q2",
+     "question": "Egy űrhajósjelöltnek nagyon jók az eredményei, de nem tud másokkal együtt dolgozni. Miért lehet ez gond?",
+     "options": [
+      "mert az űrben mindenki egyedül dolgozik",
+      "mert az űrhajóban nincs szükség beszélgetésre",
+      "mert a csapatmunkát a robotok végzik",
+      "mert az űrben a csapatnak szorosan együtt kell működnie"
+     ],
+     "answer": 3,
+     "explanation": "Az űrállomáson hónapokig szűk helyen élnek és dolgoznak együtt, ezért az együttműködés nagyon fontos."
+    }
+   ]
+  },
+  {
+   "id": "spc_r17",
+   "pack": 4,
+   "title": "Hogyan áll pályára egy műhold?",
+   "summary": "A műhold azért nem esik le, mert olyan gyorsan halad oldalirányban, hogy zuhanás közben folyamatosan elkerüli a Földet.",
+   "everyday": "Ha egy labdát vízszintesen elhajítasz, egy ív mentén leesik. Ha erősebben dobod, messzebb esik le. Mi történne, ha olyan erővel dobnád el, hogy mire leesne, a Föld görbülete miatt a talaj is ugyanannyit hajlana el alatta?",
+   "explanation": "Isaac Newton már a 17. században leírta ezt a gondolatkísérletet egy hegytetőn álló ágyúval. Ha az ágyúgolyó elég gyorsan repülne, a Föld körül körbeesne, és sosem érne földet: pályára állna. Ezért kell a rakétának nemcsak felfelé emelkednie, hanem nagy sebességgel oldalirányba is haladnia. Minél magasabban kering egy műhold, annál lassabban halad, és annál tovább tart egy kör. Körülbelül 36 000 kilométer magasan egy műhold pontosan 24 óra alatt kerül körbe, ugyanannyi idő alatt, mint amennyi alatt a Föld megfordul, ezért az égen egy helyben állni látszik. Ezek a geostacionárius műholdak.",
+   "example": "Miért nem kell a parabolaantennát forgatni? A tévéadásokat sugárzó műhold a geostacionárius pályán, az Egyenlítő fölött kering, és a Földdel együtt fordul. A lakásról nézve mindig ugyanazon a ponton áll az égen, ezért a tetőn lévő antennát elég egyszer pontosan beállítani, és utána mindig jó a vétel.",
+   "didYouKnow": "A Földhöz közel keringő műholdak körülbelül másfél óra alatt kerülik meg a bolygót, a geostacionáriusak pedig egy egész nap alatt.",
+   "takeaways": [
+    "A műhold zuhan, de oldalirányban elkerüli a Földet.",
+    "Minél magasabban kering, annál lassabb.",
+    "A geostacionárius műhold egy helyben állni látszik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r17_q1",
+     "question": "Miért nem esik le a Föld körül keringő műhold?",
+     "options": [
+      "mert az űrben egyáltalán nincs gravitáció",
+      "mert hatalmas szárnyai tartják a levegőben",
+      "mert oldalirányban olyan gyorsan halad, hogy elkerüli a Földet",
+      "mert láthatatlan kötél tartja a Földhöz"
+     ],
+     "answer": 2,
+     "explanation": "A műhold folyamatosan zuhan, de olyan gyorsan halad oldalirányban, hogy mindig elkerüli a Földet."
+    },
+    {
+     "id": "spc_r17_q2",
+     "question": "A ház tetején lévő parabolaantennát egyszer beállították, és azóta sosem kell mozgatni. Miért?",
+     "options": [
+      "mert a műhold a ház fölött áll egy oszlopon",
+      "mert az antenna magától fordul a műhold felé",
+      "mert a műhold mindig ugyanott látszik az égen",
+      "mert a jel minden irányból egyformán érkezik"
+     ],
+     "answer": 2,
+     "explanation": "A geostacionárius műhold a Földdel együtt fordul, ezért az égen mindig ugyanott látszik."
+    }
+   ]
+  },
+  {
+   "id": "spc_r18",
+   "pack": 4,
+   "title": "Műholdak munkában",
+   "summary": "A Föld körül keringő műholdak nélkül nem lenne pontos időjárás-előrejelzés, tévéadás, navigáció és sok más mindennapi szolgáltatás.",
+   "everyday": "Reggel megnézed az időjárás-előrejelzést, a szüleid a telefonos térkép segítségével találnak oda egy új helyre, este pedig tévét néztek. Mindhárom mögött a fejünk fölött keringő műholdak dolgoznak.",
+   "explanation": "Az időjárási műholdak folyamatosan fényképezik a felhőket, mérik a hőmérsékletet és a szeleket, így a meteorológusok előre látják, merre tart egy vihar. A távközlési műholdak tévé- és rádióadásokat, telefonhívásokat és internetet továbbítanak a kontinensek között. A navigációs műholdak jeleiből a telefonod kiszámolja, hol vagy. A földmegfigyelő műholdak figyelik az erdőtüzeket, az árvizeket, a jégtakaró olvadását és a termés állapotát. Ma már több ezer működő műhold kering a Föld körül.",
+   "example": "Kövessünk egy vihart! Egy időjárási műhold fentről látja, hogy az Atlanti-óceán felől egy hatalmas felhőrendszer közeledik. A meteorológusok a képekből kiszámolják, milyen gyorsan halad, és mikor ér ide. Így már napokkal előbb figyelmeztethetik az embereket, hogy készüljenek fel.",
+   "didYouKnow": "Tiszta éjszakán, napnyugta után nem sokkal néha egymás után sorban haladó fénypontokat láthatsz az égen. Ezek gyakran egy-egy műholdcsoport tagjai, amelyek a napfényt verik vissza.",
+   "takeaways": [
+    "Időjárási, távközlési, navigációs és földmegfigyelő műholdak vannak.",
+    "Több ezer működő műhold kering a Föld körül.",
+    "A műholdak segítenek előre látni a viharokat."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r18_q1",
+     "question": "Milyen feladatot végeznek az időjárási műholdak?",
+     "options": [
+      "tévéadásokat sugároznak a lakásokba",
+      "fényképezik a felhőket, és mérik a hőmérsékletet",
+      "a hajók helyét mutatják a kikötőben",
+      "a Hold felszínét térképezik fel"
+     ],
+     "answer": 1,
+     "explanation": "Az időjárási műholdak a felhőket fényképezik, és a légkör adatait mérik az előrejelzéshez."
+    },
+    {
+     "id": "spc_r18_q2",
+     "question": "Egy erdőtüzet egy távoli, lakatlan vidéken elsőként egy műhold képein vesznek észre. Milyen műhold lehetett ez?",
+     "options": [
+      "távközlési műhold",
+      "navigációs műhold",
+      "földmegfigyelő műhold",
+      "holdkutató szonda"
+     ],
+     "answer": 2,
+     "explanation": "A földmegfigyelő műholdak figyelik a Föld felszínét, így az erdőtüzeket is."
+    }
+   ]
+  },
+  {
+   "id": "spc_r19",
+   "pack": 4,
+   "title": "Az űrszemét",
+   "summary": "A Föld körül sok ezer kiégett műhold, rakétadarab és apró törmelék kering, és ez veszélyes a működő űreszközökre.",
+   "everyday": "Ha egy kirándulóhelyen mindenki eldobálja a szemetét, előbb-utóbb nem lehet ott sétálni. A Föld körüli pályákon is egyre több a szemét, és ott egy apró darab is komoly bajt okozhat.",
+   "explanation": "Az űrszemét a használaton kívüli műholdakból, kiégett rakétafokozatokból, levált alkatrészekből és ütközések törmelékeiből áll. A tíz centiméternél nagyobb darabok közül több tízezret követnek folyamatosan a földi radarok, az apróbbakból pedig milliók keringenek. Mivel ezek nagyon gyorsan haladnak, még egy festékpötty is karcolást, egy csavar pedig lyukat ütne egy űrhajó falán. Ha egy veszélyes darab közeledik, a Nemzetközi Űrállomás pályamódosítással kitér előle. Ezért ma már előírják, hogy a műholdakat életük végén le kell hozni a pályáról, vagy egy úgynevezett temetőpályára kell vinni.",
+   "example": "Miért veszélyes egy apró darab? A Földön egy 1 centiméteres kavics egy autónak sem árt, ha lassan gurul felé. Az űrben azonban a törmelék és az űreszköz akár több tízezer kilométeres óránkénti sebességgel közeledhet egymáshoz. Ekkora sebességnél egy kis darab is úgy csapódik be, mint egy ágyúgolyó.",
+   "didYouKnow": "Az űrállomás ablakain már apró kis pöttyök, hajszálrepedések is láthatók, amelyeket parányi törmelékdarabok ütöttek.",
+   "takeaways": [
+    "Az űrszemét kiégett műholdakból és törmelékből áll.",
+    "A nagy sebesség miatt egy apró darab is veszélyes.",
+    "A műholdakat életük végén le kell hozni a pályáról."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r19_q1",
+     "question": "Miért veszélyes az űrben egy apró festékdarab is?",
+     "options": [
+      "mert óriási sebességgel csapódhat be",
+      "mert mérgező anyagból készült",
+      "mert felrobban, ha hozzáér valamihez",
+      "mert elnyeli a műholdak fényét"
+     ],
+     "answer": 0,
+     "explanation": "Az űrben a darabok óriási sebességgel haladnak, ezért egy apró festékpötty is károsíthatja az űreszközöket."
+    },
+    {
+     "id": "spc_r19_q2",
+     "question": "A radarok jelzik, hogy egy rakétadarab túl közel halad el majd az űrállomás mellett. Mit tesznek?",
+     "options": [
+      "az űrhajósok kiszállnak, és elkapják",
+      "az űrállomás pályamódosítással kitér előle",
+      "semmit, mert az űrállomás páncélja mindent kibír",
+      "lézerrel azonnal megsemmisítik a darabot"
+     ],
+     "answer": 1,
+     "explanation": "Veszélyes közeledés esetén az űrállomás a hajtóművei segítségével kitér a törmelék útjából."
+    }
+   ]
+  },
+  {
+   "id": "spc_r20",
+   "pack": 4,
+   "title": "A Masat–1, az első magyar műhold",
+   "summary": "Az első magyar műholdat, a Masat–1-et egyetemisták építették, és 2012-ben állt Föld körüli pályára.",
+   "everyday": "Mekkora lehet egy műhold? Sokan buszméretű szerkezetre gondolnak. Az első magyar műhold azonban akkora volt, hogy elfért volna a tenyeredben, mégis Föld körüli pályán dolgozott.",
+   "explanation": "A Masat–1-et a Budapesti Műszaki és Gazdaságtudományi Egyetem hallgatói és oktatói tervezték és építették. Egy körülbelül 10 centiméteres oldalú kocka volt, tömege nagyjából 1 kilogramm, az ilyen apró műholdakat kockaműholdaknak nevezik. 2012. február 13-án indult egy európai Vega rakétával. A felszínén napelemek voltak, és rádiójeleket sugárzott, amelyeket világszerte rádióamatőrök is vettek. Nagyjából három évig keringett, majd 2015-ben belépett a légkörbe, és elégett. A sikere után újabb kis magyar műholdak is készültek.",
+   "example": "Hasonlítsuk össze! A Masat–1 tömege körülbelül 1 kilogramm, egy nagy távközlési műholdé több tonna, vagyis több ezer kilogramm. Ha egy ilyen nagy műhold 3000 kilogramm, akkor 3000 : 1 = 3000, vagyis háromezerszer nehezebb a Masat–1-nél.",
+   "didYouKnow": "A Masat–1 nevében a Ma a Magyar szóra utal, a sat pedig a műhold angol nevének, a satellite szónak a rövidítése.",
+   "takeaways": [
+    "A Masat–1 az első magyar műhold, 2012-ben indult.",
+    "Egyetemisták építették, egy kis kocka alakú műhold.",
+    "Körülbelül három évig keringett, majd elégett."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r20_q1",
+     "question": "Kik építették az első magyar műholdat, a Masat–1-et?",
+     "options": [
+      "amerikai űrhajósok az űrállomáson",
+      "egy budapesti műszaki egyetem hallgatói és oktatói",
+      "egy japán autógyár mérnökei",
+      "a magyar honvédség katonái"
+     ],
+     "answer": 1,
+     "explanation": "A Masat–1-et a Budapesti Műszaki és Gazdaságtudományi Egyetem hallgatói és oktatói készítették."
+    },
+    {
+     "id": "spc_r20_q2",
+     "question": "Mi lett a Masat–1 sorsa, miután nagyjából három évig keringett?",
+     "options": [
+      "belépett a légkörbe, és elégett",
+      "visszahozták egy múzeumba",
+      "elrepült a Mars felé",
+      "ma is ugyanúgy kering és működik"
+     ],
+     "answer": 0,
+     "explanation": "A Masat–1 2015-ben belépett a légkörbe, és elégett, ahogy a legtöbb kis műhold élete végén."
+    }
+   ]
+  },
+  {
+   "id": "spc_r21",
+   "pack": 5,
+   "title": "Téli és nyári csillagképek",
+   "summary": "Az évszakok során más-más csillagképek látszanak az esti égen: télen az Orion, nyáron a nyári háromszög uralja az eget.",
+   "everyday": "Ha télen és nyáron is ugyanabban az órában kinézel az ablakon, más csillagokat látsz. Olyan, mintha az égbolt egy lassan forgó naptár volna, amely minden évszakban más képet mutat.",
+   "explanation": "A Föld kering a Nap körül, ezért éjszaka mindig a világűr más-más része felé nézünk, és így évszakonként más csillagképek látszanak este. Télen az égbolt déli részén ragyog az Orion, amelyet három, egy sorban álló fényes csillagáról, az Orion-övről ismerhetsz fel. Ha az öv csillagai által kijelölt vonalat balra lefelé meghosszabbítod, a Szíriuszhoz érsz, amely a Nagy Kutya csillagképben ragyog, és az éjszakai égbolt legfényesebb csillaga. Nyári estéken magasan a fejünk fölött három fényes csillag alkot nagy háromszöget: a Vega a Lant, a Deneb a Hattyú, az Altair a Sas csillagképből; ez a nyári háromszög.",
+   "example": "Keresd meg a nyári háromszöget! Egy augusztusi este 10 óra körül nézz fel majdnem egyenesen a fejed fölé: a legfényesebb kékesfehér csillag a Vega. A közelében, kicsit lejjebb két másik fényes csillag, a Deneb és az Altair ragyog. Ha összekötöd a hármat, egy hatalmas háromszöget kapsz.",
+   "didYouKnow": "A Szíriusz azért olyan fényes, mert viszonylag közel van hozzánk: a fénye körülbelül 8,6 év alatt ér ide.",
+   "takeaways": [
+    "Évszakonként más csillagképek látszanak az esti égen.",
+    "Télen az Orion, a három csillagos övéről ismerhető fel.",
+    "Nyáron: nyári háromszög, Vega, Deneb, Altair."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r21_q1",
+     "question": "Miről ismerheted fel legkönnyebben az Orion csillagképet?",
+     "options": [
+      "a hét csillagból álló szekér alakjáról",
+      "az övét alkotó három, egy sorban álló fényes csillagról",
+      "egyetlen vöröses, nagyon fényes csillagáról",
+      "a V betűt formázó csillagsoráról"
+     ],
+     "answer": 1,
+     "explanation": "Az Orion övét három, egy sorban álló fényes csillag alkotja, erről a legkönnyebb felismerni."
+    },
+    {
+     "id": "spc_r21_q2",
+     "question": "Egy nyári este a fejed fölött három fényes csillag nagy háromszöget alkot. Mit látsz?",
+     "options": [
+      "az Orion övét",
+      "a nyári háromszöget",
+      "a Göncölszekeret",
+      "a Szíriuszt és a Holdat"
+     ],
+     "answer": 1,
+     "explanation": "A Vega, a Deneb és az Altair alkotja a nyári háromszöget, amely nyári estéken magasan látszik."
+    }
+   ]
+  },
+  {
+   "id": "spc_r22",
+   "pack": 5,
+   "title": "Az állatövi csillagképek",
+   "summary": "Az állatövi csillagképek azok a csillagképek, amelyek előtt a Nap egy év alatt látszólag végigvonul az égen.",
+   "everyday": "Az újságok horoszkópjaiban gyakran olvasni a csillagjegyekről: Kos, Bika, Ikrek. De mi köze ezeknek a valódi csillagokhoz, és mit mond erről a tudomány?",
+   "explanation": "Ahogy a Föld egy év alatt megkerüli a Napot, a Földről nézve a Nap látszólag végighalad a csillagok előtt, mindig ugyanazon a sávon. Az ebbe a sávba eső csillagképeket nevezik állatövi csillagképeknek, mert sokuk állatról kapta a nevét. Hagyományosan tizenkettőt tartanak számon, de a Nap valójában egy tizenharmadik csillagkép, a Kígyótartó előtt is elhalad. A csillagászat a csillagok és bolygók tudománya, mérésekre és megfigyelésekre épül. Az asztrológia, vagyis a horoszkópok, azt állítják, hogy a csillagok befolyásolják a sorsunkat, de erre semmilyen tudományos bizonyíték nincs.",
+   "example": "Miért nem látjuk soha a saját csillagjegyünk csillagképét a születésnapunkon? A születésnap idején a Nap éppen a csillagjegy csillagképe előtt halad, ezért az a csillagkép nappal van az égen, a Nap fényében elvész. Fél évvel később, az ellenkező évszakban látszik jól az éjszakai égen.",
+   "didYouKnow": "Az állatövi csillagképeket már az ókori mezopotámiai csillagászok is ismerték, több ezer évvel ezelőtt.",
+   "takeaways": [
+    "A Nap egy év alatt az állatövi csillagképek előtt vonul végig.",
+    "A Nap a Kígyótartó előtt is elhalad.",
+    "A csillagászat tudomány, az asztrológia nem."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r22_q1",
+     "question": "Miben különbözik a csillagászat az asztrológiától?",
+     "options": [
+      "a csillagászat csak a Holddal foglalkozik",
+      "a csillagászat mérésekre épülő tudomány, az asztrológia nem",
+      "az asztrológia távcsövekkel méri a csillagokat",
+      "a kettő ugyanazt jelenti, csak más a nevük"
+     ],
+     "answer": 1,
+     "explanation": "A csillagászat megfigyelésekre és mérésekre épül, az asztrológia állításait viszont semmi sem bizonyítja."
+    },
+    {
+     "id": "spc_r22_q2",
+     "question": "Miért nem látod a születésnapodon éjszaka a saját csillagjegyed csillagképét?",
+     "options": [
+      "mert ilyenkor a Nap előtte halad, és nappal van az égen",
+      "mert a csillagkép a születésnapodon kialszik",
+      "mert a csillagképeket csak távcsővel lehet látni",
+      "mert a Hold mindig eltakarja"
+     ],
+     "answer": 0,
+     "explanation": "A születésnapod idején a Nap éppen a csillagjegyed csillagképe előtt jár, ezért az nappal van az égen."
+    }
+   ]
+  },
+  {
+   "id": "spc_r23",
+   "pack": 5,
+   "title": "A fényszennyezés és a csillagoségbolt-parkok",
+   "summary": "A sok mesterséges fény elnyomja a csillagokat, ezért vannak olyan védett helyek, ahol ma is sötét, csillagos az égbolt.",
+   "everyday": "Ha egy nagyváros közepén nézel fel éjjel, talán csak néhány fényes csillagot látsz. Egy távoli falu határában ugyanaz az ég tele van ezernyi csillaggal. A különbséget a lámpák fénye okozza.",
+   "explanation": "A fényszennyezés a felesleges vagy rossz irányba világító mesterséges fény. Az utcai lámpák, a reklámtáblák, a kivilágított épületek fénye az égbe szóródik, és a város fölött világos derengést kelt, amely elnyomja a csillagok halvány fényét. A fényszennyezés az élővilágot is zavarja: a rovarok a lámpák körül keringenek, amíg kimerülnek, a vonuló madarak eltévedhetnek. Az ember alvását is megzavarhatja. Magyarországon csillagoségbolt-parkokat hoztak létre, ahol különösen sötét és tiszta az égbolt; az első a Zselicben volt, egy másik a Hortobágyon van.",
+   "example": "Hogyan lehetne jobb a világítás? Ha egy utcai lámpa búrája lefelé irányítja a fényt, ugyanannyi árammal jobban megvilágítja a járdát, és nem szór fényt az égbe. Ha az éjszaka nem használt reklámokat lekapcsolják, kevesebb áram fogy, és a csillagok is jobban látszanak.",
+   "didYouKnow": "Sötét, tiszta égbolton szabad szemmel körülbelül két-háromezer csillag látható egyszerre, egy nagyváros közepén viszont sokszor csak néhány tucat.",
+   "takeaways": [
+    "A fényszennyezés elnyomja a csillagok fényét.",
+    "Az élővilágot és az alvásunkat is zavarja.",
+    "Csillagoségbolt-park van a Zselicben és a Hortobágyon."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r23_q1",
+     "question": "Mit nevezünk fényszennyezésnek?",
+     "options": [
+      "a Nap túl erős nyári fényét",
+      "a holdfényt teliholdkor",
+      "a villámlás fényét egy viharban",
+      "a felesleges, az égbe szóródó mesterséges fényt"
+     ],
+     "answer": 3,
+     "explanation": "A fényszennyezés a felesleges vagy rossz irányba világító mesterséges fény, amely elnyomja a csillagokat."
+    },
+    {
+     "id": "spc_r23_q2",
+     "question": "Egy csillagászklub a Tejutat szeretné megfigyelni. Hová érdemes menniük?",
+     "options": [
+      "egy nagyváros kivilágított főterére",
+      "egy autópálya-pihenő lámpái alá",
+      "egy bevásárlóközpont parkolójába",
+      "egy csillagoségbolt-parkba, távol a városoktól"
+     ],
+     "answer": 3,
+     "explanation": "A csillagoségbolt-parkokban sötét az égbolt, ott látszik legjobban a Tejút."
+    }
+   ]
+  },
+  {
+   "id": "spc_r24",
+   "pack": 5,
+   "title": "Csillagászkodás otthon",
+   "summary": "Távcső nélkül, szabad szemmel vagy egy egyszerű binokulárral is sok mindent láthatsz az éjszakai égbolton.",
+   "everyday": "Ha valaki csillagász akar lenni, nem kell rögtön drága távcsőre költenie. Egy tiszta éjszaka, egy pléd, egy meleg tea és egy kis türelem: ennyi elég ahhoz, hogy elkezdd felfedezni az eget.",
+   "explanation": "Ha sötét helyre mész, a szemednek körülbelül 20–30 percre van szüksége, hogy hozzászokjon a sötéthez, és a halványabb csillagokat is meglássa. Ha közben fehér fényű lámpát vagy telefont nézel, elölről kezdődik a hozzászokás, ezért a csillagászok vörös fényű lámpát használnak, amely kevésbé zavarja a szemet. Szabad szemmel megfigyelheted a csillagképeket, a bolygókat, a hullócsillagokat és a Tejutat. Egy binokulárral, vagyis kézi távcsővel a Hold krátereit és a Jupiter négy nagy holdját is láthatod, apró fénypontokként a bolygó mellett. Csillagtérkép vagy telefonos alkalmazás segít eligazodni.",
+   "example": "Tervezz egy csillagnézést! Válassz egy holdtalan, tiszta estét, és menj ki a kertbe vagy a város szélére, távol a lámpáktól. Öltözz fel melegen, és feküdj le egy plédre. Fél óra várakozás után keresd meg a Göncölt, aztán a Sarkcsillagot, végül figyeld, látsz-e hullócsillagot.",
+   "didYouKnow": "A bolygók általában nem pislákolnak, mint a csillagok, hanem nyugodt fénnyel ragyognak. Így könnyen megkülönböztetheted őket.",
+   "takeaways": [
+    "A szemnek 20–30 perc kell, hogy megszokja a sötétet.",
+    "Vörös fényű lámpát használj, ne fehéret!",
+    "Binokulárral a Jupiter holdjai is látszanak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r24_q1",
+     "question": "Miért használnak a csillagászok éjszaka vörös fényű lámpát?",
+     "options": [
+      "mert a vörös fény messzebbre világít",
+      "mert a vörös fény melegíti a távcsövet",
+      "mert kevésbé zavarja a sötéthez szokott szemet",
+      "mert a csillagok csak vörös fényben látszanak"
+     ],
+     "answer": 2,
+     "explanation": "A vörös fény kevésbé rontja el a szem sötéthez szokását, mint a fehér."
+    },
+    {
+     "id": "spc_r24_q2",
+     "question": "Egy fényes pont az égen nem pislákol, hanem nyugodtan ragyog. Mi lehet?",
+     "options": [
+      "egy távoli csillag",
+      "egy hullócsillag",
+      "egy bolygó",
+      "egy galaxis"
+     ],
+     "answer": 2,
+     "explanation": "A bolygók általában nyugodt fénnyel ragyognak, a csillagok viszont pislákolnak."
+    }
+   ]
+  },
+  {
+   "id": "spc_r25",
+   "pack": 5,
+   "title": "A csillagködök",
+   "summary": "A csillagködök a világűr hatalmas gáz- és porfelhői: van, amelyben csillagok születnek, és van, amely egy csillag halála után maradt vissza.",
+   "everyday": "A csillagászati képeken csodálatos színes felhőket látsz, oszlopokkal, fátylakkal, mintha festmények volnának. Ezek a csillagködök, és mindegyik egy-egy csillag történetének része.",
+   "explanation": "A csillagködök gázból és porból álló óriási felhők. Egyesekben a gravitáció összehúzza az anyagot, és új csillagok születnek: ezek a csillagbölcsők. A leghíresebb az Orion-köd, amely az Orion csillagkép kardjában látszik, és tiszta téli éjszakán szabad szemmel is felfedezhető, halvány, elmosódott foltként. Más ködök egy csillag életének végén keletkeznek: a Naphoz hasonló csillagok idős korukban ledobják külső rétegeiket, és ezek színes buborékként tágulnak. A nagy tömegű csillagok szupernóva-robbanása után is köd marad vissza, például a Rák-köd.",
+   "example": "Hogyan lettek a ködökben a csillagokból a mi testünk anyagai? Egy nagy csillag a belsejében új anyagokat készít, például szenet, oxigént, vasat. Amikor felrobban, ezeket szétszórja a világűrbe, egy ködbe. Ebből a ködből később új csillagok és bolygók születnek, és ezeken a bolygókon élőlények is kialakulhatnak.",
+   "didYouKnow": "A Rák-ködöt létrehozó szupernóva-robbanást 1054-ben kínai csillagászok jegyezték fel: egy új csillagot láttak, amely hetekig még nappal is látszott.",
+   "takeaways": [
+    "A csillagködök gáz- és porfelhők.",
+    "Az Orion-ködben csillagok születnek.",
+    "A Rák-köd egy szupernóva maradványa."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r25_q1",
+     "question": "Hol keresd az égen az Orion-ködöt?",
+     "options": [
+      "a Göncölszekér rúdjában",
+      "a Hold közvetlen közelében",
+      "a Sarkcsillag mellett",
+      "az Orion csillagkép kardjában"
+     ],
+     "answer": 3,
+     "explanation": "Az Orion-köd az Orion kardjában, az öv alatt látszik halvány foltként."
+    },
+    {
+     "id": "spc_r25_q2",
+     "question": "Egy csillagkép mellett halvány, elmosódott foltot látsz, és kiderül, hogy ott új csillagok születnek. Mi ez?",
+     "options": [
+      "egy közeli bolygó",
+      "egy csillagbölcső, vagyis csillagköd",
+      "egy repülőgép fénye",
+      "egy felhő a légkörben"
+     ],
+     "answer": 1,
+     "explanation": "Azokat a gáz- és porfelhőket, amelyekben új csillagok születnek, csillagbölcsőknek nevezzük."
+    }
+   ]
+  },
+  {
+   "id": "spc_r26",
+   "pack": 6,
+   "title": "Neutroncsillagok és pulzárok",
+   "summary": "A neutroncsillag egy felrobbant óriáscsillag hihetetlenül sűrű maradványa, amely akár egy városnyi méretbe préseli a Nap tömegét.",
+   "everyday": "Képzeld el, hogy egy teáskanálnyi anyag annyit nyom, mint egy hatalmas hegy. Ilyen elképesztően sűrű anyag létezik a világegyetemben: a neutroncsillagokban.",
+   "explanation": "Amikor egy nagy tömegű csillag szupernóvaként felrobban, a magja összeroppan. Ha nem elég nagy ahhoz, hogy fekete lyuk legyen, neutroncsillag keletkezik: egy mindössze körülbelül 20 kilométer átmérőjű gömb, amelynek tömege nagyobb, mint a Napé. Ezért egy teáskanálnyi anyaga is sok millió tonnát nyomna. A neutroncsillagok nagyon gyorsan forognak, egyesek másodpercenként százszor is. Némelyikük erős sugárnyalábot bocsát ki, amely forgás közben, mint egy világítótorony fénye, időről időre végigsöpör a Földön: ezeket pulzároknak nevezzük, mert pulzáló jeleket fogunk tőlük.",
+   "example": "Hasonlítsuk össze a méreteket! Budapest nagyjából 25 kilométer átmérőjű. Egy neutroncsillag körülbelül 20 kilométeres, vagyis kisebb Budapestnél, mégis több anyag van benne, mint a Napban, amelybe több mint egymillió Föld beleférne.",
+   "didYouKnow": "Az első pulzárt 1967-ben egy fiatal kutató, Jocelyn Bell fedezte fel. A jelek annyira szabályosak voltak, hogy tréfásan kis zöld emberkéknek nevezték el, mielőtt kiderült, mi okozza őket.",
+   "takeaways": [
+    "A neutroncsillag felrobbant csillag rendkívül sűrű maradványa.",
+    "Csak kb. 20 km átmérőjű, de nehezebb a Napnál.",
+    "A pulzárok forgó, sugárnyalábot kibocsátó neutroncsillagok."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r26_q1",
+     "question": "Körülbelül mekkora egy neutroncsillag átmérője?",
+     "options": [
+      "körülbelül 20 kilométer",
+      "körülbelül 20 méter",
+      "körülbelül akkora, mint a Föld",
+      "körülbelül akkora, mint a Nap"
+     ],
+     "answer": 0,
+     "explanation": "A neutroncsillag csak körülbelül 20 kilométeres, mégis nagyobb a tömege, mint a Napé."
+    },
+    {
+     "id": "spc_r26_q2",
+     "question": "Egy rádiótávcső egy égitestről nagyon szabályos, gyorsan ismétlődő jeleket fog. Mi lehet a forrás?",
+     "options": [
+      "egy üstökös",
+      "egy holdtenger",
+      "egy kisbolygó",
+      "egy pulzár"
+     ],
+     "answer": 3,
+     "explanation": "A pulzár forgó neutroncsillag, amelynek sugárnyalábja szabályos időközönként végigsöpör a Földön."
+    }
+   ]
+  },
+  {
+   "id": "spc_r27",
+   "pack": 6,
+   "title": "A táguló világegyetem",
+   "summary": "Edwin Hubble felfedezte, hogy a távoli galaxisok távolodnak tőlünk, vagyis a világegyetem tágul.",
+   "everyday": "Ha mazsolás kalácsot sütsz, a kelő tésztában a mazsolák egyre távolabb kerülnek egymástól. Egyik mazsola sem mozog, a tészta tágul közöttük. A galaxisokkal is valami ilyesmi történik.",
+   "explanation": "Az 1920-as években Edwin Hubble amerikai csillagász megmérte, milyen messze vannak a távoli galaxisok, és megfigyelte, hogy szinte mind távolodnak tőlünk. Minél messzebb van egy galaxis, annál gyorsabban távolodik. Ez azt jelenti, hogy maga a világegyetem tágul, és a galaxisok közötti tér nő. A távolodó galaxisok fénye a vörös szín felé tolódik el, ebből mérik a csillagászok a távolodás sebességét. A tágulás felfedezése vezetett el az ősrobbanás gondolatához, és Hubble tiszteletére nevezték el a Hubble-űrtávcsövet is.",
+   "example": "Gondold végig a mazsolás kalácsot! Ha a tészta egy óra alatt kétszeresére dagad, akkor két, eredetileg 1 centiméterre lévő mazsola 2 centiméterre kerül egymástól, vagyis 1 centimétert távolodik. Két 5 centiméterre lévő mazsola viszont 10 centiméterre, vagyis 5 centimétert távolodik. A messzebbiek tehát gyorsabban távolodnak, éppen úgy, ahogy Hubble a galaxisoknál megfigyelte.",
+   "didYouKnow": "A szomszédos Androméda-galaxis kivétel: ő közeledik felénk, és a csillagászok szerint néhány milliárd év múlva összeolvad a Tejútrendszerrel.",
+   "takeaways": [
+    "Hubble felfedezte, hogy a galaxisok távolodnak.",
+    "Minél messzebb van egy galaxis, annál gyorsabban távolodik.",
+    "A világegyetem tágul."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r27_q1",
+     "question": "Mit fedezett fel Edwin Hubble a távoli galaxisokról?",
+     "options": [
+      "hogy szinte mind távolodnak tőlünk",
+      "hogy mind a Föld körül keringenek",
+      "hogy mind egyforma messze vannak",
+      "hogy mind közelednek hozzánk"
+     ],
+     "answer": 0,
+     "explanation": "Hubble megfigyelte, hogy a távoli galaxisok távolodnak, és ebből derült ki, hogy a világegyetem tágul."
+    },
+    {
+     "id": "spc_r27_q2",
+     "question": "Két galaxis közül az egyik kétszer olyan messze van tőlünk, mint a másik. Melyik távolodik gyorsabban?",
+     "options": [
+      "a közelebb lévő",
+      "a messzebb lévő",
+      "egyformán gyorsan távolodnak",
+      "csak a közelebbi galaxis távolodik"
+     ],
+     "answer": 1,
+     "explanation": "Hubble megfigyelése szerint minél messzebb van egy galaxis, annál gyorsabban távolodik."
+    }
+   ]
+  },
+  {
+   "id": "spc_r28",
+   "pack": 6,
+   "title": "A Naprendszer széle",
+   "summary": "A Neptunuszon túl jeges égitestek ezrei keringenek a Kuiper-övben, még messzebb pedig a feltételezett Oort-felhő veszi körül a Naprendszert.",
+   "everyday": "Ha a Naprendszert egy városnak képzeled, a bolygók a belváros. De a város nem ér véget a külső bolygóknál: a messzi külvárosban rengeteg jeges égitest kering, amelyekről alig tudunk valamit.",
+   "explanation": "A Kuiper-öv a Neptunusz pályáján túl kezdődő, hatalmas, jeges égitestekből álló gyűrű. Itt kering a Plútó és sok más törpebolygó, valamint számtalan kisebb jégtömb. Sok rövid keringési idejű üstökös innen érkezik. Még sokkal messzebb, a csillagászok szerint egy óriási, gömb alakú jégtest-felhő, az Oort-felhő veszi körül a Naprendszert. Ezt még senki sem látta közvetlenül, de a nagyon hosszú keringési idejű üstökösök pályájából következtetnek rá. A New Horizons űrszonda a Plútó után egy Kuiper-övbeli kis égitest mellett is elrepült 2019-ben, amely két egymáshoz tapadt gömbből állt, mint egy hóember.",
+   "example": "Milyen messze van a Kuiper-öv? A Föld 1 egységnyire van a Naptól, a Neptunusz körülbelül 30-ra, a Kuiper-öv pedig nagyjából 30-tól 50 egységig terjed. Ha egy autóval óránként 100 kilométerrel mennénk, a Kuiper-öv belső széléig több ezer évig utaznánk.",
+   "didYouKnow": "Az Oort-felhő külső széle olyan messze lehet, hogy félútig ér a legközelebbi csillagokig.",
+   "takeaways": [
+    "A Kuiper-öv a Neptunuszon túl kezdődik.",
+    "Itt kering a Plútó és sok jeges égitest.",
+    "Az Oort-felhő a Naprendszer legkülső, feltételezett burka."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r28_q1",
+     "question": "Hol található a Kuiper-öv?",
+     "options": [
+      "a Mars és a Jupiter között",
+      "a Neptunusz pályáján túl",
+      "a Föld és a Hold között",
+      "a Nap belsejében"
+     ],
+     "answer": 1,
+     "explanation": "A Kuiper-öv jeges égitestekből álló gyűrű a Neptunusz pályáján túl."
+    },
+    {
+     "id": "spc_r28_q2",
+     "question": "Egy üstökös több ezer év alatt kerüli meg a Napot. A csillagászok szerint honnan érkezhetett?",
+     "options": [
+      "a Mars légköréből",
+      "a messzi Oort-felhőből",
+      "a Hold krátereiből",
+      "a Jupiter felhőiből"
+     ],
+     "answer": 1,
+     "explanation": "A nagyon hosszú keringési idejű üstökösök a csillagászok szerint a távoli Oort-felhőből érkeznek."
+    }
+   ]
+  },
+  {
+   "id": "spc_r29",
+   "pack": 6,
+   "title": "Meteoritok Magyarországon",
+   "summary": "Magyarországra is hullottak meteoritok, közülük a leghíresebb a kabai meteorit, amely 1857-ben esett le.",
+   "everyday": "Ha a múzeumban egy fekete, megperzselődött kődarabot látsz, amely az égből esett le, egy meteoritot nézel. Ez a kő talán milliárdokat utazott a világűrben, mielőtt egy magyar szántóföldön földet ért.",
+   "explanation": "A meteorit a világűrből a Földre hullott kő- vagy fémdarab, amely nem égett el teljesen a légkörben. Felszínét általában sötét, megolvadt kéreg borítja, amely a légkörön átzuhanva keletkezett. 1857. április 15-én Kaba község mellett egy meteorit esett le, amelyet a földművesek láttak lezuhanni. A kabai meteorit különleges: olyan szénvegyületeket találtak benne, amelyek az élőlények anyagaihoz hasonlítanak, ezért a tudósok világszerte kutatják. Ma Debrecenben őrzik. A meteoritok a Naprendszer születésének idejéből származnak, ezért elárulják, milyen anyagokból épültek fel a bolygók.",
+   "example": "Hogyan ismerheted fel, hogy egy kő meteorit lehet? Gyanús lehet, ha a kő sötét, olvadt kéreg borítja, nehezebb, mint egy hasonló méretű közönséges kő, és sok meteorit vonzza a mágnest a benne lévő vas miatt. Ha ilyet találsz, vidd el egy múzeumba vagy egyetemre, ott megvizsgálják.",
+   "didYouKnow": "A meteoritok többsége az óceánokba vagy lakatlan területekre hull, ezért a legtöbbet soha senki nem találja meg. Az Antarktisz jegén viszont könnyű észrevenni a sötét köveket, ezért ott sokat gyűjtöttek.",
+   "takeaways": [
+    "A meteorit a Földre hullott űrbeli kő- vagy fémdarab.",
+    "A kabai meteorit 1857-ben hullott le.",
+    "A meteoritok a Naprendszer születésének tanúi."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r29_q1",
+     "question": "Melyik évben hullott le a kabai meteorit?",
+     "options": [
+      "1957-ben",
+      "1857-ben",
+      "1757-ben",
+      "2012-ben"
+     ],
+     "answer": 1,
+     "explanation": "A kabai meteorit 1857. április 15-én hullott le Kaba közelében."
+    },
+    {
+     "id": "spc_r29_q2",
+     "question": "Egy szántóföldön sötét, olvadt kérgű, szokatlanul nehéz követ találsz, amely vonzza a mágnest. Mi a teendő?",
+     "options": [
+      "összetöröd, hogy megnézd a belsejét",
+      "visszadobod, mert biztosan közönséges kő",
+      "elásod, hogy senki ne találja meg",
+      "elviszed egy múzeumba vagy egyetemre megvizsgáltatni"
+     ],
+     "answer": 3,
+     "explanation": "Lehet, hogy meteorit, ezt a szakemberek tudják megvizsgálni, ezért érdemes elvinni hozzájuk."
+    }
+   ]
+  },
+  {
+   "id": "spc_r30",
+   "pack": 6,
+   "title": "Hogyan lehet leszállni a Marson?",
+   "summary": "A Marsra szállás az űrkutatás egyik legnehezebb feladata: néhány perc alatt kell lelassítani az űrszondát óriási sebességről a földetérésig.",
+   "everyday": "Ha egy gyorsan guruló bicikliről le kell szállnod, előbb fékezel. Egy Marsra érkező űrszondának hihetetlen sebességről kell megállnia, és ráadásul senki sem segíthet neki a Földről.",
+   "explanation": "A marsjárót szállító kabin óránként körülbelül 20 000 kilométeres sebességgel érkezik a Mars légkörébe. A hőpajzs megvédi a felforrósodástól, miközben a ritka légkör lassítani kezdi. Ezután egy hatalmas ejtőernyő nyílik ki, majd fékezőrakéták veszik át a lassítást. A Curiosity és a Perseverance esetében egy rakétás égidaru kötelekkel eresztette le a marsjárót a felszínre, majd elrepült. Az egész leszállás körülbelül hét percig tart, a mérnökök ezt a hét perc rettegésnek nevezik. Mivel a Föld és a Mars között a rádiójel percekig utazik, a szondának mindent önállóan kell elvégeznie.",
+   "example": "Miért nem lehet távirányítóval vezetni a leszállást? A rádiójel a Marsról a Földre a két bolygó helyzetétől függően nagyjából 4 és 24 perc között ér ide. A leszállás viszont csak körülbelül 7 percig tart. Mire a földi irányítók értesülnének egy gondról, a szonda már rég leszállt volna, ezért előre kell beprogramozni minden lépést.",
+   "didYouKnow": "A korábbi marsszondák közül néhányat óriási légzsákokba csomagoltak, és a felszínre érve pattogva gurultak, mint egy hatalmas labda, mielőtt megálltak.",
+   "takeaways": [
+    "A leszállás körülbelül hét percig tart.",
+    "Hőpajzs, ejtőernyő, fékezőrakéták segítik.",
+    "A szondának önállóan kell leszállnia."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r30_q1",
+     "question": "Miért kell a marsszondának önállóan, irányítás nélkül leszállnia?",
+     "options": [
+      "mert a rádiójel percekig utazik a Föld és a Mars között",
+      "mert a Marson tilos a rádiózás",
+      "mert a földi irányítók ilyenkor alszanak",
+      "mert a Mars légköre minden jelet elnyel"
+     ],
+     "answer": 0,
+     "explanation": "A jel percekig utazik, a leszállás pedig csak kb. 7 perc, ezért a szondának maga kell elvégeznie mindent."
+    },
+    {
+     "id": "spc_r30_q2",
+     "question": "Mi védi meg a Marsra érkező kabint attól, hogy a légkörbe lépve túlhevüljön?",
+     "options": [
+      "az ejtőernyő",
+      "a napelemek",
+      "a kerekek",
+      "a hőpajzs"
+     ],
+     "answer": 3,
+     "explanation": "A hőpajzs védi meg a kabint, miközben a légkörben nagy sebességgel lassul."
+    }
+   ]
+  },
+  {
+   "id": "spc_r31",
+   "pack": 7,
+   "title": "A Föld vagy a Nap a középpont?",
+   "summary": "Régen azt hitték, hogy a Föld a világ közepe, Kopernikusz azonban kimutatta, hogy a bolygók, köztük a Föld, a Nap körül keringenek.",
+   "everyday": "Ha reggel kinézel az ablakon, úgy tűnik, hogy a Nap mozog: felkel, végigvonul az égen, majd lenyugszik. Nem csoda, hogy évezredeken át az emberek azt gondolták, a Nap kering a Föld körül.",
+   "explanation": "Az ókori görög csillagász, Ptolemaiosz rendszerében a Föld állt a világ közepén, és körülötte keringett a Hold, a Nap, a bolygók és a csillagok. Ezt a földközéppontú világképet több mint ezer évig elfogadták. Mikołaj Kopernikusz lengyel csillagász 1543-ban kiadott könyvében azt írta, hogy a Nap áll a középpontban, a Föld pedig az egyik bolygó, amely a Nap körül kering, és közben a tengelye körül is forog. Ez a napközéppontú világkép eleinte nagy vitát váltott ki. Később Galilei távcsöves megfigyelései és más csillagászok számításai igazolták.",
+   "example": "Hogyan magyarázza a napközéppontú világkép a napfelkeltét? Nem a Nap jár körbe, hanem a Föld forog a tengelye körül. Reggel a mi oldalunk fordul a Nap felé, ezért látjuk felkelni. Ugyanúgy, mint amikor egy körhintán ülsz, és úgy tűnik, mintha a világ forogna körülötted, pedig te mozogsz.",
+   "didYouKnow": "Kopernikusz könyvének első példányát a hagyomány szerint éppen a halála napján tették a kezébe.",
+   "takeaways": [
+    "Ptolemaiosz: a Föld a világ közepe.",
+    "Kopernikusz: a Nap a középpont, 1543.",
+    "Galilei megfigyelései igazolták Kopernikuszt."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r31_q1",
+     "question": "Mit állított Kopernikusz a világ felépítéséről?",
+     "options": [
+      "hogy a Föld és a bolygók a Nap körül keringenek",
+      "hogy a Nap kering a Föld körül",
+      "hogy a Föld lapos, mint egy tányér",
+      "hogy a csillagok a Hold körül keringenek"
+     ],
+     "answer": 0,
+     "explanation": "Kopernikusz szerint a Nap áll a középpontban, és a Föld is a körülötte keringő bolygók egyike."
+    },
+    {
+     "id": "spc_r31_q2",
+     "question": "Egy körhintán ülve úgy tűnik, mintha a park forogna körülötted. Melyik csillagászati jelenséghez hasonlít ez?",
+     "options": [
+      "ahhoz, ahogy a Hold eltakarja a Napot",
+      "ahhoz, hogy a Föld forgása miatt látszik mozogni a Nap",
+      "ahhoz, ahogy egy üstökös csóvát növeszt",
+      "ahhoz, ahogy egy csillag felrobban"
+     ],
+     "answer": 1,
+     "explanation": "A körhintához hasonlóan mi forgunk a Földdel, és ezért látszik úgy, mintha a Nap mozogna az égen."
+    }
+   ]
+  },
+  {
+   "id": "spc_r32",
+   "pack": 7,
+   "title": "Newton és a gravitáció",
+   "summary": "Isaac Newton felismerte, hogy ugyanaz az erő ejti le az almát a fáról, amely a Holdat is a Föld körüli pályán tartja.",
+   "everyday": "Biztosan láttad már, ahogy egy alma leesik a fáról. Ennél hétköznapibb dolog nem is létezik. Egy angol tudósnak azonban ez a látvány egy nagyon fontos kérdést juttatott eszébe.",
+   "explanation": "Isaac Newton a 17. század második felében élt Angliában. A történet szerint egy lehulló alma láttán gondolkodott el azon, hogy ha a Föld vonzása az almát lehúzza a fáról, nem ugyanez az erő hat-e a Holdra is. Rájött, hogy a gravitáció az egész világegyetemben működik: minden test vonzza a többit, és a vonzás annál erősebb, minél nagyobb a tömegük, és minél közelebb vannak egymáshoz. Ezzel meg tudta magyarázni, miért keringenek a bolygók a Nap körül, miért kering a Hold a Föld körül, és miért van árapály. 1687-ben kiadott könyve a tudomány történetének egyik legfontosabb műve.",
+   "example": "Miért nem esik le a Hold, ha a Föld vonzza? Newton szerint a Hold valójában folyamatosan esik a Föld felé, de közben olyan gyorsan halad oldalirányban, hogy mindig elkerüli a Földet. Ugyanaz történik vele, mint egy nagyon gyorsan eldobott kővel, amely sosem érne földet.",
+   "didYouKnow": "Newton a fény titkait is kutatta: üvegprizmával kimutatta, hogy a fehér fény a szivárvány színeiből tevődik össze.",
+   "takeaways": [
+    "Newton felismerte, hogy a gravitáció mindenhol hat.",
+    "Ugyanaz az erő ejti le az almát, és tartja pályán a Holdat.",
+    "Minden test vonzza a többit."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r32_q1",
+     "question": "Mit ismert fel Isaac Newton a lehulló alma kapcsán?",
+     "options": [
+      "hogy ugyanaz az erő hat az almára és a Holdra is",
+      "hogy az alma azért esik le, mert megérett",
+      "hogy a Hold almából van",
+      "hogy a gravitáció csak a Földön működik"
+     ],
+     "answer": 0,
+     "explanation": "Newton rájött, hogy a gravitáció mindenhol működik: ugyanaz az erő hat az almára és a Holdra."
+    },
+    {
+     "id": "spc_r32_q2",
+     "question": "Newton törvénye szerint mitől függ, mennyire erősen vonz két test egymást?",
+     "options": [
+      "a tömegüktől és a távolságuktól",
+      "a színüktől és az alakjuktól",
+      "a hőmérsékletüktől és a szaguktól",
+      "a nevüktől és a korukról"
+     ],
+     "answer": 0,
+     "explanation": "A vonzás annál erősebb, minél nagyobb a testek tömege, és minél közelebb vannak egymáshoz."
+    }
+   ]
+  },
+  {
+   "id": "spc_r33",
+   "pack": 7,
+   "title": "Magyar csillagászok",
+   "summary": "A magyar csillagászat nagy alakjai közé tartozik Hell Miksa és Konkoly-Thege Miklós, akiknek munkája ma is büszkeségünk.",
+   "everyday": "Ha egy csillagászati ismeretterjesztő előadáson Budapesten a Svábhegyre mész, a Konkoly Thege Miklós Csillagászati Intézetben járhatsz. De ki volt Konkoly-Thege Miklós, és kik voltak a többi magyar csillagász?",
+   "explanation": "Hell Miksa jezsuita szerzetes és csillagász a 18. században a bécsi csillagvizsgáló igazgatója volt. 1769-ben a dán király meghívására Norvégia északi részére, Vardø szigetére utazott, hogy megfigyelje, ahogy a Vénusz elhalad a Nap korongja előtt. Ennek a ritka jelenségnek a mérésével a Föld és a Nap távolságát próbálták meghatározni. Konkoly-Thege Miklós a 19. században saját birtokán, Ógyallán csillagvizsgálót alapított, és a csillagok, a Nap és a hullócsillagok megfigyelésében ért el eredményeket. Az általa alapított intézmény ma is működik, Budapesten. Számos kisbolygót neveztek el magyar tudósokról és művészekről.",
+   "example": "Miért kellett Hellnek ilyen messzire utaznia? A Vénusz-átvonulás csak a Föld egy részéről látszik, és a különböző helyekről végzett mérések összevetéséből lehetett kiszámolni a távolságokat. Norvégia északi részén a nyári éjszakákon sem megy le teljesen a Nap, ezért ott jó eséllyel végig lehetett követni az eseményt.",
+   "didYouKnow": "A Vénusz-átvonulás nagyon ritka: párosával jön, nyolc év különbséggel, utána pedig több mint száz évig nincs. Legutóbb 2004-ben és 2012-ben volt, legközelebb csak 2117-ben lesz.",
+   "takeaways": [
+    "Hell Miksa 1769-ben a Vénusz-átvonulást figyelte meg.",
+    "Konkoly-Thege Miklós Ógyallán csillagvizsgálót alapított.",
+    "Kisbolygókat neveztek el magyar tudósokról."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r33_q1",
+     "question": "Melyik ritka jelenséget figyelte meg Hell Miksa 1769-ben Norvégiában?",
+     "options": [
+      "egy teljes napfogyatkozást",
+      "a Vénusz elhaladását a Nap előtt",
+      "a Halley-üstökös visszatérését",
+      "egy szupernóva felrobbanását"
+     ],
+     "answer": 1,
+     "explanation": "Hell Miksa Vardø szigetén a Vénusz-átvonulást figyelte meg, hogy segítsen kiszámolni a Nap távolságát."
+    },
+    {
+     "id": "spc_r33_q2",
+     "question": "Ha a Vénusz-átvonulás legközelebb 2117-ben lesz, hány év telik el addig 2026-tól?",
+     "options": [
+      "81 év",
+      "91 év",
+      "101 év",
+      "117 év"
+     ],
+     "answer": 1,
+     "explanation": "2117 − 2026 = 91, tehát 91 év múlva lesz a következő Vénusz-átvonulás."
+    }
+   ]
+  },
+  {
+   "id": "spc_r34",
+   "pack": 7,
+   "title": "A naptár és a szökőév",
+   "summary": "Egy év nem pontosan 365 nap, hanem körülbelül negyed nappal több, ezért van négyévente szökőév, egy plusz nappal.",
+   "everyday": "Ha valakinek február 29-én van a születésnapja, csak négyévente ünnepelheti a pontos napján. De miért van egyáltalán február 29-e, és miért nem minden évben?",
+   "explanation": "Az év az az idő, amely alatt a Föld megkerüli a Napot: ez körülbelül 365 nap és 6 óra. Ha minden év pontosan 365 napos lenne, a naptár minden évben körülbelül 6 órával elcsúszna az évszakokhoz képest, és néhány száz év múlva a karácsony nyárra esne. Ezért négyévente beiktatnak egy szökőnapot, február 29-ét, mert 4 · 6 óra = 24 óra, vagyis egy nap. Mivel az év valójában egy kicsit rövidebb, mint 365 nap és 6 óra, a kerek évszázadok közül csak azok szökőévek, amelyek 400-zal is oszthatók. Ezért 1900 nem volt szökőév, 2000 viszont igen.",
+   "example": "Döntsük el, szökőév-e! 2028: osztható 4-gyel, nem kerek évszázad, tehát szökőév. 2100: osztható 4-gyel, de kerek évszázad, és 400-zal nem osztható, ezért nem szökőév. 2400: kerek évszázad, és 400-zal is osztható, tehát szökőév.",
+   "didYouKnow": "Akinek február 29-én van a születésnapja, az a nem szökőévekben általában február 28-án vagy március 1-jén ünnepel.",
+   "takeaways": [
+    "Egy év kb. 365 nap és 6 óra.",
+    "Négyévente szökőév van, február 29-ével.",
+    "A kerek évszázad csak akkor szökőév, ha 400-zal osztható."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r34_q1",
+     "question": "Miért van négyévente egy plusz nap a naptárban?",
+     "options": [
+      "mert a Hold négyévente lassabban kering",
+      "mert egy év kb. 365 nap és 6 óra, ez négy év alatt egy napot tesz ki",
+      "mert négyévente van olimpia",
+      "mert a februárnak így kerek a hossza"
+     ],
+     "answer": 1,
+     "explanation": "A négy év alatt összegyűlő 4 · 6 óra = 24 óra egy napot ad ki, ezt pótolja a szökőnap."
+    },
+    {
+     "id": "spc_r34_q2",
+     "question": "Szökőév lesz-e 2100?",
+     "options": [
+      "igen, mert osztható 4-gyel",
+      "igen, mert minden kerek évszázad szökőév",
+      "nem, mert páros szám",
+      "nem, mert kerek évszázad, és 400-zal nem osztható"
+     ],
+     "answer": 3,
+     "explanation": "A kerek évszázadok csak akkor szökőévek, ha 400-zal is oszthatók; a 2100 nem az."
+    }
+   ]
+  },
+  {
+   "id": "spc_r35",
+   "pack": 7,
+   "title": "A napóra",
+   "summary": "A napóra a Nap árnyékával mutatja az időt, és évezredekig ez volt az emberek egyik legfontosabb órája.",
+   "everyday": "Ha egy napsütéses napon leszúrsz egy botot a földbe, és időnként megnézed az árnyékát, látni fogod, hogy az árnyék lassan elfordul és változtatja a hosszát. Ez a legegyszerűbb napóra.",
+   "explanation": "A Nap az égen keletről nyugatra vonul, ezért egy pálca árnyéka napközben körbe fordul. A napórán a pálcát árnyékvetőnek nevezik, alatta pedig számlap mutatja az órákat. Délben, amikor a Nap a legmagasabban jár, a legrövidebb az árnyék, és nálunk pontosan észak felé mutat. A napóra a valódi napidőt mutatja, ezért eltérhet a karóránk által mutatott időtől: a karóra az egész időzónára egységes időt mutat, nyáron pedig a nyári időszámítás miatt egy órával többet. Napóra sok templom falán és parkokban ma is látható.",
+   "example": "Készíts napórát! Egy napos reggel szúrj le egy botot egy nyílt területen, és minden egész órakor tegyél egy követ az árnyék végére, mellé egy cetlit az idővel. Délben figyeld meg: ekkor a legrövidebb az árnyék. Másnap a kövek alapján már az órád nélkül is meg tudod mondani, nagyjából mennyi az idő.",
+   "didYouKnow": "A napórának van egy nagy hátránya: felhős időben és éjszaka nem működik. Ezért régen vízórákat és homokórákat is használtak.",
+   "takeaways": [
+    "A napóra a pálca árnyékával mutatja az időt.",
+    "Délben a legrövidebb az árnyék, és nálunk észak felé mutat.",
+    "A napóra a valódi napidőt mutatja."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r35_q1",
+     "question": "Mikor a legrövidebb egy napóra árnyékvetőjének árnyéka?",
+     "options": [
+      "reggel, napkeltekor",
+      "délben, amikor a Nap a legmagasabban jár",
+      "este, napnyugtakor",
+      "éjfélkor, a Hold fényében"
+     ],
+     "answer": 1,
+     "explanation": "Délben jár legmagasabban a Nap, ilyenkor a legrövidebb az árnyék."
+    },
+    {
+     "id": "spc_r35_q2",
+     "question": "Nyáron a napóra 12 órát mutat, a karórád viszont 1 órát. Mi lehet az eltérés fő oka?",
+     "options": [
+      "a napóra elromlott a nagy melegben",
+      "a Nap nyáron lassabban halad az égen",
+      "a karóra nyáron mindig késik egy órát",
+      "a nyári időszámítás miatt a karóra egy órával előrébb jár"
+     ],
+     "answer": 3,
+     "explanation": "Nyáron a nyári időszámítás miatt az órákat egy órával előreállítják, a napóra viszont a valódi napidőt mutatja."
+    }
+   ]
+  },
+  {
+   "id": "spc_r36",
+   "pack": 8,
+   "title": "Forróság és fagy a világűrben",
+   "summary": "A világűrben a napsütötte oldal perzselően forró, az árnyékos oldal pedig fagyosan hideg lehet, mert nincs levegő, amely kiegyenlítené.",
+   "everyday": "Nyáron a napon állva szinte égeti a bőrödet a napfény, de ha egy fa árnyékába lépsz, kellemesebb lesz. A világűrben ez a különbség elképesztően nagy: a napos és az árnyékos oldal között több száz fok lehet a különbség.",
+   "explanation": "A Földön a levegő és a víz szállítja és elosztja a meleget, ezért a napos és az árnyékos helyek között csak néhány fok a különbség. A világűrben nincs levegő, így a napsütötte felület nagyon felforrósodik, az árnyékos pedig nagyon lehűl. Az űrállomás napsütötte külső felülete akár 100 fok fölé is melegedhet, az árnyékos oldala pedig mínusz 100 fok alá is hűlhet. Ezért az űreszközöket aranyozott, ezüstös fóliával borítják, amely visszaveri a napfényt. Az űrhajósok szkafanderében hűtőcsövek futnak, és a ruha rétegei a hidegtől is védenek.",
+   "example": "Miért csillognak az űreszközök aranyosan vagy ezüstösen? A fényes fólia úgy működik, mint egy napvédő a nyáron parkoló autó szélvédője mögött: visszaveri a napfényt, így a belső rész nem melegszik fel annyira. A rétegek közötti vékony légüres rések pedig megakadályozzák, hogy a hideg vagy a meleg átjusson.",
+   "didYouKnow": "A világűr mélye, távol minden csillagtól, majdnem a lehető leghidegebb: körülbelül mínusz 270 fokos.",
+   "takeaways": [
+    "Levegő nélkül a napos és árnyékos oldal között óriási a különbség.",
+    "Az űreszközöket fényes fólia védi.",
+    "A szkafanderben hűtőcsövek futnak."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r36_q1",
+     "question": "Miért olyan nagy a hőmérséklet-különbség a világűrben a napos és az árnyékos oldal között?",
+     "options": [
+      "mert a Nap ott sokkal forróbb",
+      "mert az árnyékban mindig hó esik",
+      "mert nincs levegő, amely elosztaná a meleget",
+      "mert a világűrben nincs napfény"
+     ],
+     "answer": 2,
+     "explanation": "A Földön a levegő elosztja a meleget, a világűrben ez hiányzik, ezért nagy a különbség."
+    },
+    {
+     "id": "spc_r36_q2",
+     "question": "Miért borítják sok űreszközt fényes, aranyszínű fóliával?",
+     "options": [
+      "hogy visszaverje a napfényt, és védjen a hőingadozástól",
+      "hogy szebben mutasson a fényképeken",
+      "hogy a Földről könnyebben lássák szabad szemmel",
+      "hogy az aranyból áramot termeljenek"
+     ],
+     "answer": 0,
+     "explanation": "A fényes fólia visszaveri a napfényt, és a rétegei védik az eszközt a hőingadozástól."
+    }
+   ]
+  },
+  {
+   "id": "spc_r37",
+   "pack": 8,
+   "title": "Étkezés és élet a hosszú űrutakon",
+   "summary": "Az űrben enni, inni és tisztálkodni egészen másképp kell, mint a Földön, mert a súlytalanságban minden lebeg.",
+   "everyday": "Ha a Földön morzsázol, a morzsa leesik a földre, és felsöpörheted. Az űrállomáson viszont a morzsa ott lebeg a levegőben, bekerülhet a gépekbe vagy az űrhajós szemébe. Ezért az űrben másképp kell enni.",
+   "explanation": "Az űrhajósok kenyér helyett gyakran tortillát, vagyis lepénykenyeret esznek, mert az nem morzsálódik. A sót és a borsot folyékony formában használják, hogy ne szálljanak szét. Az ételek nagy része tasakokban vagy dobozokban van, egy részüket vízzel kell elkészíteni. A súlytalanságban a testnedvek a fej felé áramlanak, az űrhajósok olyanok, mintha náthásak lennének, ezért az ételek ízét kevésbé érzik, és a fűszeresebb ételeket szeretik. Az űrállomáson a vizet újrahasznosítják: a párából, a verejtékből, sőt a vizeletből is tiszta ivóvizet készítenek. Kísérleti kertekben salátát és más növényeket is termesztettek már.",
+   "example": "Miért kell újrahasznosítani a vizet? Egy űrhajós naponta több liter vizet használ ivásra, ételkészítésre és tisztálkodásra. Ha hat űrhajós van a fedélzeten, és mindegyiknek naponta 3 liter kell, az 6 · 3 = 18 liter naponta, egy év alatt 18 · 365 = 6570 liter. Ennyi vizet felküldeni rakétával nagyon drága lenne, ezért újrahasznosítják.",
+   "didYouKnow": "Az űrállomáson a hajmosáshoz öblítést nem igénylő samponnal masszírozzák be a hajat, majd törölközővel szárítják meg, hogy a víz ne lebegjen szét cseppekben.",
+   "takeaways": [
+    "Kenyér helyett tortilla, mert nem morzsálódik.",
+    "Az űrben az ételek ízét kevésbé érzik.",
+    "Az űrállomáson újrahasznosítják a vizet."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r37_q1",
+     "question": "Miért esznek az űrhajósok kenyér helyett gyakran tortillát?",
+     "options": [
+      "mert a kenyér az űrben megkeményedik",
+      "mert nem morzsálódik szét a súlytalanságban",
+      "mert a tortilla nem romlik meg soha",
+      "mert a kenyér túl nehéz a rakétának"
+     ],
+     "answer": 1,
+     "explanation": "A lebegő morzsák bekerülhetnének a gépekbe és a szembe, a tortilla viszont nem morzsálódik."
+    },
+    {
+     "id": "spc_r37_q2",
+     "question": "Az űrhajósok azt mondják, az űrben az ételek ízetlenebbek. Mi ennek az oka?",
+     "options": [
+      "az űrben az ételek elveszítik a vitaminjaikat",
+      "a rakéta rázkódásától megsérül a nyelvük",
+      "az űrben az ételeket nem lehet megfőzni",
+      "a testnedvek a fej felé áramlanak, mintha náthásak lennének"
+     ],
+     "answer": 3,
+     "explanation": "A súlytalanságban a testnedvek a fej felé áramlanak, ezért eldugul az orruk, és kevésbé érzik az ízeket."
+    }
+   ]
+  },
+  {
+   "id": "spc_r38",
+   "pack": 8,
+   "title": "Egy Mars-utazás kihívásai",
+   "summary": "Egy emberes Mars-utazás évekig tartana, és rengeteg nehézséget kellene leküzdeni: a hosszú utat, a sugárzást és az elszigeteltséget.",
+   "everyday": "Képzeld el, hogy egy hosszú utazásra indulsz, ahol hónapokig csak a csapattársaidat látod, és a családoddal is csak késleltetett üzenetekben beszélhetsz. Egy Mars-utazás ilyen lenne.",
+   "explanation": "A Mars a hozzá legközelebbi helyzetben is több tízmillió kilométerre van, a mai rakétákkal az út egy irányba körülbelül 6–9 hónap. A két bolygó helyzete miatt kedvező indulási lehetőség csak körülbelül kétévente adódik, ezért a hazaút előtt hónapokig a Marson kellene maradni. Útközben a világűr sugárzása veszélyes, a Föld mágneses pajzsa ugyanis már nem véd. A hosszú súlytalanság gyengíti az izmokat és a csontokat. Mivel a rádióüzenetek percekig utaznak, élő beszélgetés nem lehetséges, és ha baj van, a csapatnak magának kell megoldania. Ezért a tudósok azt is vizsgálják, hogyan lehetne a Marson vizet nyerni, oxigént előállítani és növényt termeszteni.",
+   "example": "Számoljunk! Ha az odaút 7 hónap, a marsi várakozás 16 hónap, a hazaút is 7 hónap, akkor az egész út 7 + 16 + 7 = 30 hónap, vagyis két és fél év. Ha egy gyerek 10 éves, amikor a szülője elindul, már majdnem 13 éves lesz, mire hazaér.",
+   "didYouKnow": "A Földön már többször összezártak önkénteseket hónapokra egy kis épületbe, hogy kipróbálják, hogyan bírja egy csapat egy Mars-utazás elszigeteltségét.",
+   "takeaways": [
+    "Az út egy irányba kb. 6–9 hónap.",
+    "Veszélyes a sugárzás és a hosszú súlytalanság.",
+    "A csapatnak önállóan kell megoldania a gondokat."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r38_q1",
+     "question": "Körülbelül mennyi ideig tartana a mai rakétákkal egy út a Marsig?",
+     "options": [
+      "körülbelül 6–9 hónapig",
+      "körülbelül 3 napig",
+      "körülbelül 2 hétig",
+      "körülbelül 10 évig"
+     ],
+     "answer": 0,
+     "explanation": "A mai rakétákkal a Marsig körülbelül 6–9 hónap az út egy irányba."
+    },
+    {
+     "id": "spc_r38_q2",
+     "question": "Egy Mars-expedíció közben baj történik a hajón. Miért nem kérhetnek azonnal tanácsot a Földről élő beszélgetésben?",
+     "options": [
+      "mert a Marson nincs áram",
+      "mert az űrben tilos telefonálni",
+      "mert a rádióüzenetek percekig utaznak a két bolygó között",
+      "mert a Földön senki sem figyeli őket"
+     ],
+     "answer": 2,
+     "explanation": "A jelek percekig utaznak, ezért élő beszélgetés nem lehetséges, a csapatnak magának kell döntenie."
+    }
+   ]
+  },
+  {
+   "id": "spc_r39",
+   "pack": 8,
+   "title": "Te is lehetsz csillagász",
+   "summary": "A csillagászatban az amatőrök és a lelkes érdeklődők is fontos felfedezéseket tehetnek, akár otthonról is.",
+   "everyday": "Gondolnád, hogy egy gyerek is felfedezhet valamit a világűrben? Pedig előfordult már, hogy lelkes amatőrök, sőt diákok találtak meg egy üstököst, egy felrobbanó csillagot vagy egy új bolygót.",
+   "explanation": "A csillagászatban az amatőrök sokat segítenek, mert az égbolt hatalmas, és a hivatásos csillagászok nem tudnak egyszerre mindenhová nézni. Az amatőrök saját távcsöveikkel figyelik a változó fényességű csillagokat, keresik az új üstökösöket és a felrobbanó csillagokat. Vannak olyan internetes programok is, ahol bárki segíthet a kutatóknak: galaxisokat osztályozhat a képeken, vagy exobolygókra utaló jeleket kereshet a mérésekben. Magyarországon a Magyar Csillagászati Egyesület és a helyi csillagászklubok szerveznek bemutatókat és távcsöves estéket, ahová gyerekeket is szívesen várnak.",
+   "example": "Hogyan kezdheted el? Először is figyeld rendszeresen az eget, és vezess megfigyelési naplót: írd fel a dátumot, az időt, az időjárást és azt, amit láttál. Keress egy csillagászklubot a környékeden, és menj el egy nyílt távcsöves estére. A szüleiddel közösen pedig csatlakozhatsz egy internetes kutatási programhoz.",
+   "didYouKnow": "Sok üstököst amatőr csillagászok fedeztek fel, és az üstökös a felfedezője nevét kapja.",
+   "takeaways": [
+    "Az amatőrök is tehetnek fontos felfedezéseket.",
+    "Internetes programokban bárki segítheti a kutatókat.",
+    "A csillagászklubok távcsöves esteket tartanak."
+   ],
+   "readTime": 2,
+   "quiz": [
+    {
+     "id": "spc_r39_q1",
+     "question": "Miért tudnak sokat segíteni az amatőr csillagászok?",
+     "options": [
+      "mert nekik nagyobb távcsöveik vannak",
+      "mert ők a Holdon laknak",
+      "mert az égbolt hatalmas, és sok szem többet lát",
+      "mert csak ők láthatnak nappal csillagokat"
+     ],
+     "answer": 2,
+     "explanation": "A hivatásos csillagászok nem figyelhetnek mindenhová, ezért az amatőrök megfigyelései is értékesek."
+    },
+    {
+     "id": "spc_r39_q2",
+     "question": "Mit érdemes leírnod a megfigyelési naplódba egy csillagnézés után?",
+     "options": [
+      "csak azt, hogy jól érezted-e magad",
+      "csak a távcső árát és márkáját",
+      "semmit, mert úgysem kell később",
+      "a dátumot, az időt, az időjárást és amit láttál"
+     ],
+     "answer": 3,
+     "explanation": "A pontos adatok miatt a megfigyelésed később összevethető, és tudományos értéke lehet."
+    }
+   ]
+  },
+  {
+   "id": "spc_r40",
+   "pack": 8,
+   "title": "A Föld a világűrből",
+   "summary": "A világűrből készült fényképek megmutatták, milyen kicsi, gyönyörű és törékeny otthonunk, a kék bolygó.",
+   "everyday": "Gondolj egy kedves fényképre a családotokról, amelyen mindenki rajta van. A Földről készült űrfelvételeken is mindenki rajta van, aki valaha élt, mégis az egész bolygó csak egy kicsi kék golyó a sötét világűrben.",
+   "explanation": "1972-ben az Apollo–17 űrhajósai a Hold felé tartva lefényképezték a teljes, napsütötte Földet: ez a kék márványként ismert kép lett az egyik leghíresebb fénykép a világon. 1990-ben a Voyager–1, már messze a Naprendszer szélén, visszafordította a kameráját, és lefényképezte a Földet: a képen bolygónk csak egy halvány kék pötty egy napsugárban. Sok űrhajós beszámolt arról, hogy a Földet felülről látva megérezte, milyen törékeny és értékes, és hogy országhatárokat nem lát, csak egyetlen közös otthont. Ezt az élményt áttekintő hatásnak nevezik.",
+   "example": "Mit mutat a halvány kék pötty? Ha a Föld egy pötty a hatalmas sötétségben, akkor minden ember, minden ország, minden történelmi esemény ezen az apró ponton történt. Ez arra emlékeztet, hogy vigyáznunk kell egymásra és a bolygóra, mert nincs másik otthonunk.",
+   "didYouKnow": "A Föld a világűrből azért kék, mert felszínének nagy részét víz borítja, a légkör pedig a kék fényt szórja a legjobban.",
+   "takeaways": [
+    "1972: a kék márvány, a teljes Föld fényképe.",
+    "1990: a halvány kék pötty a Voyager–1-ről.",
+    "Az űrből a Föld egyetlen közös otthonnak látszik."
+   ],
+   "readTime": 3,
+   "quiz": [
+    {
+     "id": "spc_r40_q1",
+     "question": "Melyik űrszonda fényképezte le a Földet halvány kék pöttyként a Naprendszer széléről?",
+     "options": [
+      "a Voyager–1",
+      "a Szputnyik–1",
+      "a Masat–1",
+      "az Apollo–13"
+     ],
+     "answer": 0,
+     "explanation": "1990-ben a Voyager–1 visszafordította kameráját, és a messzeségből halvány kék pöttyként fényképezte le a Földet."
+    },
+    {
+     "id": "spc_r40_q2",
+     "question": "Egy űrhajós azt mondja, az űrből nézve nem látott országhatárokat. Mit akart ezzel kifejezni?",
+     "options": [
+      "hogy a Föld mindannyiunk közös otthona",
+      "hogy a határokat a felhők eltakarták",
+      "hogy az űrből semmi sem látszik",
+      "hogy rossz volt a látása"
+     ],
+     "answer": 0,
+     "explanation": "Az űrből a Föld egyetlen, közös otthonnak látszik, ezt az élményt áttekintő hatásnak nevezik."
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Merkúr",
+   "b": "legkisebb bolygó"
+  },
+  {
+   "a": "Vénusz",
+   "b": "Esthajnalcsillag"
+  },
+  {
+   "a": "Mars",
+   "b": "Olympus Mons"
+  },
+  {
+   "a": "Jupiter",
+   "b": "Nagy Vörös Folt"
+  },
+  {
+   "a": "Szaturnusz",
+   "b": "Titán"
+  },
+  {
+   "a": "Uránusz",
+   "b": "oldalára dőlve"
+  },
+  {
+   "a": "Neptunusz",
+   "b": "leggyorsabb szelek"
+  },
+  {
+   "a": "Plútó",
+   "b": "törpebolygó"
+  },
+  {
+   "a": "Szputnyik–1",
+   "b": "1957"
+  },
+  {
+   "a": "Gagarin",
+   "b": "1961"
+  },
+  {
+   "a": "Armstrong",
+   "b": "Apollo–11"
+  },
+  {
+   "a": "Farkas Bertalan",
+   "b": "1980"
+  },
+  {
+   "a": "Kapu Tibor",
+   "b": "2025"
+  },
+  {
+   "a": "Hubble",
+   "b": "1990"
+  },
+  {
+   "a": "James Webb",
+   "b": "infravörös"
+  },
+  {
+   "a": "Proxima Centauri",
+   "b": "4,2 fényév"
+  },
+  {
+   "a": "Göncölszekér",
+   "b": "Nagy Medve"
+  },
+  {
+   "a": "Perseidák",
+   "b": "augusztus"
+  },
+  {
+   "a": "Europa",
+   "b": "jégtenger"
+  },
+  {
+   "a": "Io",
+   "b": "vulkánok"
+  },
+  {
+   "a": "Masat–1",
+   "b": "első magyar műhold"
+  },
+  {
+   "a": "Lajka",
+   "b": "kutya az űrben"
+  },
+  {
+   "a": "Kopernikusz",
+   "b": "Nap a középpont"
+  },
+  {
+   "a": "Newton",
+   "b": "almafa"
+  },
+  {
+   "a": "Voyager–1",
+   "b": "csillagközi tér"
+  },
+  {
+   "a": "Apollo–13",
+   "b": "sikeres kudarc"
+  },
+  {
+   "a": "Szíriusz",
+   "b": "Nagy Kutya"
+  },
+  {
+   "a": "Vega",
+   "b": "Lant"
+  },
+  {
+   "a": "Kaba",
+   "b": "meteorit"
+  },
+  {
+   "a": "Orion-köd",
+   "b": "csillagbölcső"
+  },
+  {
+   "a": "Hell Miksa",
+   "b": "Vénusz-átvonulás"
+  },
+  {
+   "a": "Konkoly-Thege",
+   "b": "Ógyalla"
+  },
+  {
+   "a": "fekete lyuk",
+   "b": "fény sem szökik"
+  },
+  {
+   "a": "ősrobbanás",
+   "b": "13,8 milliárd év"
+  }
+ ],
+ "words": [
+  {
+   "word": "NAPRENDSZER",
+   "hint": "A Nap és a körülötte keringő égitestek együtt",
+   "lang": "hu"
+  },
+  {
+   "word": "BOLYGÓ",
+   "hint": "Nagy égitest, amely a Nap körül kering",
+   "lang": "hu"
+  },
+  {
+   "word": "CSILLAG",
+   "hint": "Saját fénnyel világító, izzó gázgömb",
+   "lang": "hu"
+  },
+  {
+   "word": "TELIHOLD",
+   "hint": "Amikor a Hold egész korongja világít",
+   "lang": "hu"
+  },
+  {
+   "word": "ÜSTÖKÖS",
+   "hint": "Jeges égitest fénylő csóvával",
+   "lang": "hu"
+  },
+  {
+   "word": "METEOR",
+   "hint": "A hullócsillag tudományos neve",
+   "lang": "hu"
+  },
+  {
+   "word": "KISBOLYGÓ",
+   "hint": "Szabálytalan kőzetdarab a Mars és a Jupiter között",
+   "lang": "hu"
+  },
+  {
+   "word": "MARSJÁRÓ",
+   "hint": "Kerekes robotlabor a vörös bolygón",
+   "lang": "hu"
+  },
+  {
+   "word": "GALAXIS",
+   "hint": "Csillagok milliárdjainak hatalmas rendszere",
+   "lang": "hu"
+  },
+  {
+   "word": "TEJÚT",
+   "hint": "Halvány, tejfehér fénysáv az éjszakai égen",
+   "lang": "hu"
+  },
+  {
+   "word": "FÉNYÉV",
+   "hint": "Ennyit tesz meg a fény egy év alatt",
+   "lang": "hu"
+  },
+  {
+   "word": "GRAVITÁCIÓ",
+   "hint": "Vonzóerő, amely mindent lefelé húz",
+   "lang": "hu"
+  },
+  {
+   "word": "SZUPERNÓVA",
+   "hint": "Nagy tömegű csillag hatalmas robbanása",
+   "lang": "hu"
+  },
+  {
+   "word": "SARKCSILLAG",
+   "hint": "Északot mutató csillag a Kis Göncöl végén",
+   "lang": "hu"
+  },
+  {
+   "word": "ŰRHAJÓS",
+   "hint": "Ember, aki a világűrbe repül",
+   "lang": "hu"
+  },
+  {
+   "word": "ŰRÁLLOMÁS",
+   "hint": "Keringő kutatóbázis, ahol űrhajósok laknak",
+   "lang": "hu"
+  },
+  {
+   "word": "MŰHOLD",
+   "hint": "Mesterséges égitest, az első a Szputnyik–1 volt",
+   "lang": "hu"
+  },
+  {
+   "word": "FOGYATKOZÁS",
+   "hint": "Amikor egy égitest eltakarja a másikat",
+   "lang": "hu"
+  },
+  {
+   "word": "NAPFOLT",
+   "hint": "Sötétebb, hűvösebb rész a Napon",
+   "lang": "hu"
+  },
+  {
+   "word": "ŐSROBBANÁS",
+   "hint": "A világegyetem kezdete",
+   "lang": "hu"
+  },
+  {
+   "word": "METEORIT",
+   "hint": "Földre hullott űrbeli kő",
+   "lang": "hu"
+  },
+  {
+   "word": "EXOBOLYGÓ",
+   "hint": "Más csillag körül keringő bolygó",
+   "lang": "hu"
+  },
+  {
+   "word": "CSILLAGKÉP",
+   "hint": "Csillagokból összeálló égi alakzat",
+   "lang": "hu"
+  },
+  {
+   "word": "SZKAFANDER",
+   "hint": "Az űrhajós védőruhája",
+   "lang": "hu"
+  },
+  {
+   "word": "RAKÉTA",
+   "hint": "Ezzel jutnak fel az űrbe",
+   "lang": "hu"
+  },
+  {
+   "word": "PULZÁR",
+   "hint": "Szabályos jeleket küldő forgó csillag",
+   "lang": "hu"
+  },
+  {
+   "word": "NAPÓRA",
+   "hint": "Árnyékkal mutatja az időt",
+   "lang": "hu"
+  },
+  {
+   "word": "SZÖKŐÉV",
+   "hint": "Ilyenkor van február 29.",
+   "lang": "hu"
+  },
+  {
+   "word": "ŰRSZEMÉT",
+   "hint": "Pályán keringő törmelék",
+   "lang": "hu"
+  }
+ ]
+}
