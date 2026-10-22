@@ -13,63 +13,99 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import java.io.BufferedReader
+import java.io.File
 import java.io.InputStreamReader
 
 /**
- * A JSON tananyagfájlok betöltése az adatbázisba.
+ * A tananyag betöltése az adatbázisba.
  *
- * Ha a JSON-tartalom változik (javítás, új kártyák), növeld a CONTENT_VERSION értékét:
- * a következő indításkor a tartalom újratöltődik, a könyvjelzők, jegyzetek és eredmények megmaradnak.
+ * Elsődleges út: az előre legyártott assets/db/content.db egy lépésben átmásolódik (gyors).
+ * Tartalék: ha az nem érhető el, a JSON-fájlok feldolgozása (lassú, de mindig működik).
+ *
+ * Az újratöltés automatikus: az assets/db/content_manifest.json contentHash értéke változik, ha a JSON
+ * változik (tools/build_content_db.py), és ilyenkor a tartalom újratöltődik. A könyvjelzők, jegyzetek és
+ * eredmények külön táblákban vannak, így megmaradnak.
  */
 object DatabaseInitializer {
 
     private const val TAG = "DatabaseInitializer"
-
-    /** A beépített tananyag verziója. Növeld minden JSON-módosítás után! */
-    const val CONTENT_VERSION = 2
+    private const val CONTENT_DB_ASSET = "db/content.db"
+    private const val MANIFEST_ASSET = "db/content_manifest.json"
+    private const val META_CONTENT_HASH = "content_hash"
 
     private val mutex = Mutex()
 
     suspend fun initializeIfNeeded(context: Context): Boolean = withContext(Dispatchers.IO) {
         mutex.withLock {
             val helper = TudastarDatabaseHelper.getInstance(context)
-            if (helper.getContentVersion() == CONTENT_VERSION && helper.countCards() > 0) {
-                Log.d(TAG, "A tananyag naprakész (v$CONTENT_VERSION).")
+            val expectedHash = readManifestHash(context) ?: "json-fallback"
+            if (helper.getMeta(META_CONTENT_HASH) == expectedHash && helper.countCards() > 0) {
+                Log.d(TAG, "A tananyag naprakész.")
                 return@withLock false
             }
 
-            Log.d(TAG, "Tananyag betöltése JSON assetekből (v$CONTENT_VERSION)...")
             val startedAt = System.currentTimeMillis()
-            val db = helper.writableDatabase
-            db.beginTransaction()
-            try {
-                helper.clearContent(db)
-                val assetManager = context.assets
+            val imported = expectedHash != "json-fallback" && importPrebuilt(context, helper, expectedHash)
+            val ok = imported || loadFromJson(context, helper, expectedHash)
+            Log.d(TAG, "Tananyag betöltése ${if (imported) "előre legyártott adatbázisból" else "JSON-ból"}: " +
+                "${if (ok) "sikeres" else "SIKERTELEN"} (${System.currentTimeMillis() - startedAt} ms)")
+            ok
+        }
+    }
 
-                // 1. Alap tananyag (assets/content)
-                for (fileName in assetManager.list("content").orEmpty().sorted()) {
-                    if (fileName.endsWith(".json")) {
-                        parseAndInsertFile(context, "content/$fileName", helper, db)
-                    }
-                }
+    private fun readManifestHash(context: Context): String? = try {
+        val text = context.assets.open(MANIFEST_ASSET).use { it.readBytes().toString(Charsets.UTF_8) }
+        JSONObject(text).optString("contentHash").ifBlank { null }
+    } catch (e: Exception) {
+        Log.w(TAG, "Nincs tartalom-manifest, JSON-betöltés következik", e)
+        null
+    }
 
-                // 2. 2. féléves tananyag (assets/content_2felev), az availableFrom dátumtól látszik
-                for (fileName in assetManager.list("content_2felev").orEmpty().sorted()) {
-                    if (fileName.endsWith(".json")) {
-                        parseAndInsertFile(context, "content_2felev/$fileName", helper, db, isExpansion = true)
-                    }
-                }
-
-                helper.setContentVersion(CONTENT_VERSION, db)
-                db.setTransactionSuccessful()
-                Log.d(TAG, "A tananyag betöltése sikeresen befejeződött (${System.currentTimeMillis() - startedAt} ms).")
-                true
-            } catch (e: Exception) {
-                Log.e(TAG, "Hiba a tananyag betöltése során", e)
-                false
-            } finally {
-                db.endTransaction()
+    private fun importPrebuilt(context: Context, helper: TudastarDatabaseHelper, contentHash: String): Boolean {
+        val tempFile = File(context.noBackupFilesDir, "content_import.db")
+        return try {
+            context.assets.open(CONTENT_DB_ASSET).use { input ->
+                tempFile.outputStream().use { output -> input.copyTo(output) }
             }
+            helper.importContentFrom(tempFile.absolutePath, contentHash)
+            true
+        } catch (e: Exception) {
+            Log.e(TAG, "Az előre legyártott tartalom importja nem sikerült", e)
+            false
+        } finally {
+            tempFile.delete()
+        }
+    }
+
+    private fun loadFromJson(context: Context, helper: TudastarDatabaseHelper, contentHash: String): Boolean {
+        val db = helper.writableDatabase
+        db.beginTransaction()
+        return try {
+            helper.clearContent(db)
+            val assetManager = context.assets
+
+            // 1. Alap tananyag (assets/content)
+            for (fileName in assetManager.list("content").orEmpty().sorted()) {
+                if (fileName.endsWith(".json")) {
+                    parseAndInsertFile(context, "content/$fileName", helper, db)
+                }
+            }
+
+            // 2. 2. féléves tananyag (assets/content_2felev), az availableFrom dátumtól látszik
+            for (fileName in assetManager.list("content_2felev").orEmpty().sorted()) {
+                if (fileName.endsWith(".json")) {
+                    parseAndInsertFile(context, "content_2felev/$fileName", helper, db, isExpansion = true)
+                }
+            }
+
+            helper.setMeta(META_CONTENT_HASH, contentHash, db)
+            db.setTransactionSuccessful()
+            true
+        } catch (e: Exception) {
+            Log.e(TAG, "Hiba a tananyag JSON-betöltése során", e)
+            false
+        } finally {
+            db.endTransaction()
         }
     }
 

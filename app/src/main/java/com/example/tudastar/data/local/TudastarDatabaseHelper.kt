@@ -26,7 +26,7 @@ import java.util.Locale
  *
  * Két részből áll:
  *  - TARTALOM (cards, memory_pairs, scramble_words): a JSON assetekből töltődik, és új tartalomverziónál
- *    (DatabaseInitializer.CONTENT_VERSION) bármikor eldobható és újratölthető.
+ *    (a content_manifest.json hash-e alapján) bármikor eldobható és újratölthető.
  *  - FELHASZNÁLÓI ADAT (card_progress, quiz_results, quiz_mistakes): könyvjelzők, olvasottság, jegyzetek,
  *    dolgozateredmények. Ezek tartalomfrissítéskor is megmaradnak.
  *
@@ -198,18 +198,44 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
 
     // ---------- TARTALOM BETÖLTÉSE ----------
 
-    fun getContentVersion(): Int {
-        readableDatabase.rawQuery("SELECT value FROM $TABLE_META WHERE key = 'content_version'", null).use { c ->
-            return if (c.moveToFirst()) c.getString(0).toIntOrNull() ?: 0 else 0
+    fun getMeta(key: String): String? {
+        readableDatabase.rawQuery("SELECT value FROM $TABLE_META WHERE key = ?", arrayOf(key)).use { c ->
+            return if (c.moveToFirst()) c.getString(0) else null
         }
     }
 
-    fun setContentVersion(version: Int, db: SQLiteDatabase) {
+    fun setMeta(key: String, value: String, db: SQLiteDatabase = writableDatabase) {
         val cv = ContentValues().apply {
-            put("key", "content_version")
-            put("value", version.toString())
+            put("key", key)
+            put("value", value)
         }
         db.insertWithOnConflict(TABLE_META, null, cv, SQLiteDatabase.CONFLICT_REPLACE)
+    }
+
+    /**
+     * Az előre legyártott tartalomadatbázis (assets/db/content.db) átmásolása egy lépésben.
+     * Az ATTACH nem futhat tranzakción belül, ezért a csatolás a tranzakció előtt történik.
+     */
+    fun importContentFrom(dbFilePath: String, contentHash: String) {
+        val db = writableDatabase
+        db.execSQL("ATTACH DATABASE ? AS src", arrayOf(dbFilePath))
+        try {
+            db.beginTransaction()
+            try {
+                clearContent(db)
+                val cardColumns = "id, category, pack, title, summary, everyday, explanation, example, did_you_know, " +
+                    "takeaways_json, read_time, quiz_json, is_curriculum, available_from, search_title, search_text"
+                db.execSQL("INSERT INTO $TABLE_CARDS ($cardColumns) SELECT $cardColumns FROM src.cards")
+                db.execSQL("INSERT INTO $TABLE_PAIRS (category, pair_a, pair_b) SELECT category, pair_a, pair_b FROM src.memory_pairs")
+                db.execSQL("INSERT INTO $TABLE_WORDS (category, word, hint, lang) SELECT category, word, hint, lang FROM src.scramble_words")
+                setMeta("content_hash", contentHash, db)
+                db.setTransactionSuccessful()
+            } finally {
+                db.endTransaction()
+            }
+        } finally {
+            db.execSQL("DETACH DATABASE src")
+        }
     }
 
     fun countCards(): Int {

@@ -131,5 +131,5 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 * Megnyitás és futtatás Android Studióban (a build kimenete: `C:/temp/tudastar_build`).
 * Unit tesztek: `./gradlew testDebugUnitTest`
 * Tartalom ellenőrzése: `python tools/validate_content.py` (javítás: `python tools/fix_content.py`).
-* JSON-módosítás után növeld a `DatabaseInitializer.CONTENT_VERSION` értékét.
+* JSON-módosítás után futtasd: `python tools/build_content_db.py` (az app ebből automatikusan újratölti a tartalmat).
 * Részletes állapot és terv: [ALLAPOT_ES_TERV.md](ALLAPOT_ES_TERV.md)
