@@ -9,6 +9,9 @@ import androidx.lifecycle.viewModelScope
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
 import com.example.tudastar.data.repository.TudastarRepository
+import com.example.tudastar.logic.companion.CompanionManager
+import com.example.tudastar.logic.companion.isUnlockedFor
+import com.example.tudastar.logic.parent.ParentSettings
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -16,8 +19,14 @@ import kotlinx.coroutines.launch
 /** A Felfedezés fül szűrői (SavedStateHandle-ben, így a folyamat leállítását is túlélik) és a kártyalista. */
 class ExploreViewModel(
     private val repository: TudastarRepository,
+    private val companionManager: CompanionManager,
+    private val parentSettings: ParentSettings,
     private val handle: SavedStateHandle
 ) : ViewModel() {
+
+    /** Elérhető-e a téma (ingyenes, csillagért feloldott, vagy a szülő mindet feloldotta). */
+    fun isUnlocked(category: Category): Boolean =
+        category.isUnlockedFor(companionManager.petState.value, parentSettings.allTopicsFree)
 
     var searchQuery by mutableStateOf(handle.get<String>("query") ?: "")
         private set
@@ -58,10 +67,11 @@ class ExploreViewModel(
             // Gépelés közben nem keresünk minden betűre
             if (debounce) delay(250)
             if (cards.isEmpty()) isLoading = true
+            // Keresésnél minden kártya látszik (a zárolt témáké lakattal); a böngészésnél csak a feloldott témák
             cards = if (searchQuery.isNotBlank()) {
                 repository.search(searchQuery, selectedCategory, onlyCurriculum)
             } else {
-                repository.getCards(selectedCategory, onlyCurriculum)
+                repository.getCards(selectedCategory, onlyCurriculum).filter { isUnlocked(it.category) }
             }
             isLoading = false
         }

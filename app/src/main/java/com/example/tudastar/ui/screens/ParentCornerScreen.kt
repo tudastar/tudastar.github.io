@@ -33,7 +33,6 @@ import androidx.core.content.ContextCompat
 import com.example.tudastar.logic.parent.ParentSettings
 import com.example.tudastar.logic.progress.DailyQuestManager
 import com.example.tudastar.notifications.QuestReminderScheduler
-import com.example.tudastar.ui.theme.ThemeMode
 import com.example.tudastar.logic.screentime.ScreenTimeManager
 import com.example.tudastar.ui.util.ReadingSettings
 import java.text.SimpleDateFormat
@@ -281,34 +280,24 @@ fun ParentCornerScreen(
             }
 
             // OLVASÁSI ÉS AKADÁLYMENTESÍTÉSI BEÁLLÍTÁSOK
-            SectionTitle("📖 Olvasási és Szemkímélő Mód")
+            // TÉMÁK: a szülő minden témát ingyen feloldhat
+            SectionTitle("📚 Témák")
             SectionCard {
-                Text("Megjelenés:", fontWeight = FontWeight.Medium)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    listOf(ThemeMode.SYSTEM to "Rendszer", ThemeMode.LIGHT to "Világos", ThemeMode.DARK to "Sötét").forEach { (mode, label) ->
-                        FilterChip(
-                            selected = ReadingSettings.themeMode == mode,
-                            onClick = { ReadingSettings.updateThemeMode(mode) },
-                            label = { Text(label) }
-                        )
-                    }
-                }
+                SettingSwitch(
+                    title = "Minden téma ingyen feloldva",
+                    subtitle = "Kikapcsolva a matek, magyar, környezet és angol után a többi téma csillagért nyílik meg (motiváció)",
+                    checked = parentSettings.allTopicsFree,
+                    onCheckedChange = { parentSettings.allTopicsFree = it }
+                )
+            }
 
-                HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
-
-                Text("Betűméret a kártyákon:", fontWeight = FontWeight.Medium)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    listOf(1.0f to "Normál", 1.15f to "Nagy", 1.3f to "Extra nagy").forEach { (mult, label) ->
-                        FilterChip(
-                            selected = ReadingSettings.fontSizeMultiplier == mult,
-                            onClick = { ReadingSettings.updateFontSize(mult) },
-                            label = { Text(label) }
-                        )
-                    }
-                }
-
-                HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
-
+            SectionTitle("📖 Olvasási és Szemkímélő Mód")
+            Text(
+                "A kinézet, a világos/sötét mód és a betűméret a gyermek Profiljában állítható.",
+                fontSize = 12.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            SectionCard {
                 SettingSwitch(
                     title = "Meleg papír háttér (Kékfény-csökkentés)",
                     subtitle = "Szemkímélő borostyán tónus az esti olvasáshoz",

@@ -14,7 +14,8 @@ data class DailyQuestState(
     val quizzesDone: Int,
     val gamesPlayed: Int,
     val bonusClaimed: Boolean,
-    val streakDays: Int
+    val streakDays: Int,
+    val gameStarsToday: Int = 0
 ) {
     val cardsGoalDone: Boolean get() = cardsRead >= DailyQuestRules.CARDS_GOAL
     val quizGoalDone: Boolean get() = quizzesDone >= DailyQuestRules.QUIZ_GOAL
@@ -29,8 +30,15 @@ object DailyQuestRules {
     const val CARDS_GOAL = 2
     const val QUIZ_GOAL = 1
     const val GAME_GOAL = 1
-    const val BONUS_STARS = 15
+    const val BONUS_STARS = 20
     const val BONUS_XP = 20
+
+    /** Játékokból naponta legfeljebb ennyi csillag gyűjthető (hogy a tanulás érjen többet). */
+    const val DAILY_GAME_STAR_CAP = 60
+
+    /** A kért játékcsillagból ennyi adható még ma. */
+    fun allowedGameStars(alreadyToday: Int, requested: Int): Int =
+        requested.coerceAtLeast(0).coerceAtMost((DAILY_GAME_STAR_CAP - alreadyToday).coerceAtLeast(0))
 
     /** Napi sorozat: ha tegnap is teljesült a küldetés, folytatódik, különben újraindul. */
     fun nextStreak(previousStreak: Int, lastCompletedDay: String?, yesterday: String): Int =
@@ -65,7 +73,8 @@ class DailyQuestManager(context: Context) {
             quizzesDone = if (sameDay) prefs.getInt("quizzes", 0) else 0,
             gamesPlayed = if (sameDay) prefs.getInt("games", 0) else 0,
             bonusClaimed = sameDay && prefs.getBoolean("claimed", false),
-            streakDays = if (streakAlive) prefs.getInt("streak", 0) else 0
+            streakDays = if (streakAlive) prefs.getInt("streak", 0) else 0,
+            gameStarsToday = if (sameDay) prefs.getInt("game_stars", 0) else 0
         )
     }
 
@@ -82,6 +91,7 @@ class DailyQuestManager(context: Context) {
             .putInt("quizzes", s.quizzesDone)
             .putInt("games", s.gamesPlayed)
             .putBoolean("claimed", s.bonusClaimed)
+            .putInt("game_stars", s.gameStarsToday)
             .apply()
         _state.value = s
     }
@@ -91,6 +101,14 @@ class DailyQuestManager(context: Context) {
     fun onQuizDone() = save(current().let { it.copy(quizzesDone = it.quizzesDone + 1) })
 
     fun onGamePlayed() = save(current().let { it.copy(gamesPlayed = it.gamesPlayed + 1) })
+
+    /** A napi határon belül adható játékcsillag (és le is foglalja). */
+    fun takeGameStars(requested: Int): Int {
+        val s = current()
+        val allowed = DailyQuestRules.allowedGameStars(s.gameStarsToday, requested)
+        if (allowed > 0) save(s.copy(gameStarsToday = s.gameStarsToday + allowed))
+        return allowed
+    }
 
     /** Ha a küldetés most teljesült először ma, lezárja és igazat ad vissza (ekkor jár a bónusz). */
     fun claimIfComplete(): Boolean {

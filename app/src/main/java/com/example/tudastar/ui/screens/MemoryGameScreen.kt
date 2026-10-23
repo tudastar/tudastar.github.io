@@ -2,12 +2,10 @@ package com.example.tudastar.ui.screens
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.itemsIndexed
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -26,6 +24,7 @@ import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Category
 import com.example.tudastar.data.model.MemoryPair
 import com.example.tudastar.logic.progress.Reward
+import com.example.tudastar.ui.components.TopicChipFlow
 import com.example.tudastar.ui.theme.OnLightContainer
 import com.example.tudastar.ui.util.SoundManager
 import kotlinx.coroutines.delay
@@ -57,6 +56,7 @@ private const val MEMORY_PAIRS = 6
 /** Fogalompárosító memória: 6 pár (12 lap), a párok a tananyag memory_pairs táblájából jönnek. */
 @Composable
 fun MemoryGameScreen(
+    isUnlocked: (Category) -> Boolean,
     loadPairs: suspend (Category?) -> List<MemoryPair>,
     onFinished: suspend (stars: Int) -> Reward,
     onBack: () -> Unit
@@ -119,15 +119,13 @@ fun MemoryGameScreen(
         ) {
             Text("Találd meg az összetartozó párokat!", color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(modifier = Modifier.height(8.dp))
-            Row(
-                modifier = Modifier.horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                FilterChip(selected = category == null, onClick = { category = null }, label = { Text("🌟 Vegyes") })
-                Category.entries.forEach { cat ->
-                    FilterChip(selected = category == cat, onClick = { category = cat }, label = { Text("${cat.icon} ${cat.huName}") })
-                }
-            }
+            TopicChipFlow(
+                selected = category,
+                onSelect = { category = it },
+                isUnlocked = isUnlocked,
+                onLockedClick = {},
+                allLabel = "🌟 Vegyes"
+            )
             Spacer(modifier = Modifier.height(12.dp))
 
             if (finished) {

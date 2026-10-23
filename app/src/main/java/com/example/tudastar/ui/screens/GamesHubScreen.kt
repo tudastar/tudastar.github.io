@@ -16,6 +16,9 @@ import androidx.compose.ui.unit.sp
 
 enum class GameType {
     EXAM,
+    TOPIC_QUIZ,
+    TRUE_FALSE,
+    LETTER_HUNT,
     TIMELINE,
     DUEL,
     MEMORY,
@@ -57,8 +60,41 @@ fun GamesHubScreen(
                     title = "Dolgozat Próbateszt (4. osztály)",
                     subtitle = "Valós iskolai felmérő környezetismeretből, matekból és magyar nyelvtanból!",
                     badge = "Iskolai felkészítő",
-                    badgeColor = Color(0xFFE83E8C),
+                    badgeColor = Color(0xFF5B4BD6),
                     onClick = { onSelectGame(GameType.EXAM) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "❓",
+                    title = "Témakvíz",
+                    subtitle = "Sima feleletválasztós kvíz időkorlát nélkül, abból a témából, amit választasz.",
+                    badge = "Kvíz",
+                    badgeColor = Color(0xFF7B5FD9),
+                    onClick = { onSelectGame(GameType.TOPIC_QUIZ) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "✅",
+                    title = "Igaz vagy hamis?",
+                    subtitle = "Gyors döntések: tényleg ez a helyes válasz? Két gomb, sok nevetés.",
+                    badge = "Gyors",
+                    badgeColor = Color(0xFF2FA897),
+                    onClick = { onSelectGame(GameType.TRUE_FALSE) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🎈",
+                    title = "Betűvadász",
+                    subtitle = "Találd ki a szót a meghatározásból, mielőtt minden lufi kipukkad!",
+                    badge = "Magyar nyelv",
+                    badgeColor = Color(0xFFD9893B),
+                    onClick = { onSelectGame(GameType.LETTER_HUNT) }
                 )
             }
 

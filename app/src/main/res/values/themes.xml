@@ -3,5 +3,7 @@
     <style name="Theme.Tudastar" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Az app megnyílásáig ez a szín látszik (nincs fehér villanás a nyitókép előtt) -->
+        <item name="android:windowBackground">@color/splash_background</item>
     </style>
 </resources>

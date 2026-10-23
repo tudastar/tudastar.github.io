@@ -1,6 +1,7 @@
 package com.example.tudastar.logic.companion
 
 import android.content.Context
+import com.example.tudastar.data.model.Category
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -15,25 +16,36 @@ data class WardrobeItem(
     val description: String
 )
 
+/**
+ * A gardrób árai a tanulási jutalmakhoz igazítva: egy átlagos tanulós nap (2 kártya, egy kvíz,
+ * egy próbadolgozat, egy-két játék, napi küldetés) kb. 60–90 csillagot hoz, így egy alap tárgy
+ * egy nap, a különlegesek egy-két hét tanulás.
+ */
 object PetWardrobeCatalog {
     val items = listOf(
         // FEJFEDŐK
-        WardrobeItem("hat_bow", "Rózsaszín Masni", "🎀", "HAT", 15, "Cuki masni a mindennapokra"),
-        WardrobeItem("hat_cap", "Sportos Sapka", "🧢", "HAT", 20, "Hátrafelé fordított laza sapka"),
-        WardrobeItem("hat_wizard", "Varázslósüveg", "🧙‍♀️", "HAT", 30, "Csillagokkal díszített süveg"),
-        WardrobeItem("hat_astro", "Űrhajós Sisak", "🧑‍🚀", "HAT", 40, "Üvegrostos sisak az űrkutatáshoz"),
-        WardrobeItem("hat_crown", "Királyi Korona", "👑", "HAT", 50, "Aranykorona drágakövekkel"),
+        WardrobeItem("hat_bow", "Masni", "🎀", "HAT", 0, "Az első ajándék a pajtásodtól"),
+        WardrobeItem("hat_cap", "Sportos Sapka", "🧢", "HAT", 80, "Hátrafelé fordított laza sapka"),
+        WardrobeItem("hat_flowers", "Virágkoszorú", "🌼", "HAT", 120, "Mezei virágokból font koszorú"),
+        WardrobeItem("hat_headphones", "Fejhallgató", "🎧", "HAT", 260, "Zenehallgatáshoz tanulás után"),
+        WardrobeItem("hat_wizard", "Varázslósüveg", "🧙‍♀️", "HAT", 350, "Csillagokkal díszített süveg"),
+        WardrobeItem("hat_astro", "Űrhajós Sisak", "🧑‍🚀", "HAT", 500, "Üvegrostos sisak az űrkutatáshoz"),
+        WardrobeItem("hat_crown", "Királyi Korona", "👑", "HAT", 650, "Aranykorona drágakövekkel – a legnagyobb kincs"),
 
         // SZEMÜVEGEK
-        WardrobeItem("glass_prof", "Bölcs Szemüveg", "👓", "GLASSES", 25, "Kerek szemüveg a komoly olvasáshoz"),
-        WardrobeItem("glass_cool", "Vagány Napszemüveg", "😎", "GLASSES", 25, "Fekete lencsés napszemüveg"),
-        WardrobeItem("glass_heart", "Szívecskés Szemüveg", "💖", "GLASSES", 35, "Rózsaszín szívalakú divatszemüveg"),
+        WardrobeItem("glass_prof", "Bölcs Szemüveg", "👓", "GLASSES", 150, "Kerek szemüveg a komoly olvasáshoz"),
+        WardrobeItem("glass_cool", "Vagány Napszemüveg", "😎", "GLASSES", 180, "Fekete lencsés napszemüveg"),
+        WardrobeItem("glass_heart", "Szívecskés Szemüveg", "💖", "GLASSES", 220, "Szív alakú divatszemüveg"),
+        WardrobeItem("glass_star", "Csillagszemüveg", "🤩", "GLASSES", 320, "Ha minden csillag a tiéd"),
 
         // KIEGÉSZÍTŐK
-        WardrobeItem("acc_flower", "Vadvirág Csokor", "🌺", "ACCESSORY", 15, "Illatos mezei virágok"),
-        WardrobeItem("acc_book", "Aranylexikon", "📚", "ACCESSORY", 20, "A tudás vastag könyve"),
-        WardrobeItem("acc_medal", "Bajnoki Aranyérem", "🥇", "ACCESSORY", 30, "Csillogó első helyezett medál"),
-        WardrobeItem("acc_wand", "Csillagpálca", "✨", "ACCESSORY", 40, "Varázslatos szikrákat szóró pálca")
+        WardrobeItem("acc_flower", "Vadvirág Csokor", "🌺", "ACCESSORY", 70, "Illatos mezei virágok"),
+        WardrobeItem("acc_book", "Aranylexikon", "📚", "ACCESSORY", 180, "A tudás vastag könyve"),
+        WardrobeItem("acc_palette", "Festőpaletta", "🎨", "ACCESSORY", 220, "Kis művészeknek"),
+        WardrobeItem("acc_telescope", "Távcső", "🔭", "ACCESSORY", 300, "A csillagok kutatásához"),
+        WardrobeItem("acc_medal", "Bajnoki Aranyérem", "🥇", "ACCESSORY", 400, "Csillogó első helyezett medál"),
+        WardrobeItem("acc_wand", "Csillagpálca", "✨", "ACCESSORY", 450, "Varázslatos szikrákat szóró pálca"),
+        WardrobeItem("acc_trophy", "Tudásserleg", "🏆", "ACCESSORY", 600, "Csak az igazi tudásbajnokoknak")
     )
 }
 
@@ -48,7 +60,9 @@ data class PetData(
     val equippedHat: String? = "hat_bow",
     val equippedGlasses: String? = null,
     val equippedAccessory: String? = null,
-    val unlockedItemIds: Set<String> = setOf("hat_bow")
+    val unlockedItemIds: Set<String> = setOf("hat_bow"),
+    val unlockedTopics: Set<String> = emptySet(),
+    val unlockedPalettes: Set<String> = emptySet()
 )
 
 typealias Pet = PetData
@@ -115,7 +129,9 @@ class CompanionManager(context: Context) {
             equippedHat = prefs.getString("equipped_hat", "hat_bow"),
             equippedGlasses = prefs.getString("equipped_glasses", null),
             equippedAccessory = prefs.getString("equipped_acc", null),
-            unlockedItemIds = HashSet(unlocked)
+            unlockedItemIds = HashSet(unlocked),
+            unlockedTopics = HashSet(prefs.getStringSet("unlocked_topics", emptySet()) ?: emptySet()),
+            unlockedPalettes = HashSet(prefs.getStringSet("unlocked_palettes", emptySet()) ?: emptySet())
         )
         prefs.edit().putLong("last_visit_day", currentDay()).putInt("happiness", pet.happiness).apply()
         return pet
@@ -134,6 +150,8 @@ class CompanionManager(context: Context) {
             .putString("equipped_glasses", pet.equippedGlasses)
             .putString("equipped_acc", pet.equippedAccessory)
             .putStringSet("unlocked_items", pet.unlockedItemIds)
+            .putStringSet("unlocked_topics", pet.unlockedTopics)
+            .putStringSet("unlocked_palettes", pet.unlockedPalettes)
             .putLong("last_visit_day", currentDay())
             .apply()
         _petState.value = pet
@@ -167,6 +185,24 @@ class CompanionManager(context: Context) {
             return true
         }
         return false
+    }
+
+    /** Téma feloldása csillagért. Hamisat ad vissza, ha nincs elég csillag. */
+    fun unlockTopic(topicId: String, price: Int): Boolean {
+        val current = _petState.value
+        if (topicId in current.unlockedTopics) return true
+        if (current.stars < price) return false
+        savePet(current.copy(stars = current.stars - price, unlockedTopics = current.unlockedTopics + topicId))
+        return true
+    }
+
+    /** Kinézet (színpaletta) feloldása csillagért. Hamisat ad vissza, ha nincs elég csillag. */
+    fun unlockPalette(paletteId: String, price: Int): Boolean {
+        val current = _petState.value
+        if (paletteId in current.unlockedPalettes) return true
+        if (current.stars < price) return false
+        savePet(current.copy(stars = current.stars - price, unlockedPalettes = current.unlockedPalettes + paletteId))
+        return true
     }
 
     fun toggleEquip(item: WardrobeItem) {
@@ -204,3 +240,7 @@ class CompanionManager(context: Context) {
         return newLevel > current.level
     }
 }
+
+/** Elérhető-e a téma: ingyenes, a szülő mindet feloldotta, vagy csillagért már feloldották. */
+fun Category.isUnlockedFor(pet: PetData, allTopicsFree: Boolean): Boolean =
+    unlockPrice == 0 || allTopicsFree || name in pet.unlockedTopics

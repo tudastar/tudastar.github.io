@@ -1,4 +1,4 @@
-# Tudástár v2 (4.1) – állapot és fejlesztési terv
+# Tudástár v2 (4.2) – állapot és fejlesztési terv
 
 *Utolsó frissítés: 2026. október 23.*
 
@@ -84,9 +84,40 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 - **Megjelenés és olvasás:** téma, betűméret, meleg papír háttér, diszlexia-mód (sor- és betűköz).
 - **Oklevél:** valós adatokkal, képként megosztható.
 
+### Megjelenés, motiváció és új játékok (2026. október 23., második kör)
+- **Új ikon és nyitókép:** a robotos kép az alkalmazásikon (adaptív ikon, minden felbontásban), és ez jelenik meg nyitáskor is: a rendszer nyitóképe, utána egy legalább 1,5 mp-es saját nyitókép színátmenetes háttéren.
+- **Design:**
+  - az ikon színvilágára épül: levendula, menta és meleg barack/arany kiegészítők, rózsaszín nélkül;
+  - kerekded, gyerekbarát **Nunito** betűtípus (OFL licenc, `licenses/Nunito-OFL.txt`);
+  - nagyobb lekerekítések.
+- **Kinézetek:** 6 színpaletta világos és sötét változattal. A Levendula és a Menta ingyenes; az Óceán 150, a Barack 200, az Erdő 250, a Galaxis 350 ⭐.
+- **Profil menü:** a Felfedezés keresősora mellől érhető el (pajtás-ikon és csillagszám). Tartalma:
+  - becenév, pajtás és szint, csillagok;
+  - kinézet, világos vagy sötét mód, betűméret;
+  - téma-feloldások;
+  - gyors gombok a gardróbhoz és a Szülői sarokhoz.
+- **Felfedezés:**
+  - csak a keresősor rögzített, a többi görgethető;
+  - a témagombok több sorban vannak, ebben a sorrendben: Mind, Matek, Magyar, Környezet, Angol, 🎒 4. osztály, majd a többi téma.
+- **Zárolt témák:**
+  - a matek, a magyar, a környezet és az angol ingyenes;
+  - a többi 9 téma 100–250 ⭐-ért nyílik, a gombon 🔒 és az ár látszik;
+  - keresésnél a zárolt témák kártyái is megjelennek, lakattal;
+  - a Szülői sarokban mindet ingyen fel lehet oldani.
+- **Csillaggazdaság:**
+  - a gardrób árai 60–650 ⭐ közöttiek, a kínálat 12-ről 18 tárgyra bővült;
+  - a napi küldetés bónusza 20 ⭐;
+  - a játékokból naponta legfeljebb 60 ⭐ gyűjthető (játékonként 15).
+
+  Egy átlagos tanulós nap kb. 60–90 ⭐-ot hoz, így egy alap tárgy egy nap, a különlegesek egy-két hét tanulás.
+- **Új játékok:**
+  - **Témakvíz:** sima feleletválasztós kvíz időkorlát nélkül, választható témából, 5, 10 vagy 15 kérdéssel;
+  - **Igaz vagy hamis?**;
+  - **Betűvadász:** szókitaláló lufikkal, magyar ábécés billentyűzettel.
+
 ### Kiadás
 - **Önálló, új app:** a csomagazonosító `hu.tudastar.v2`, az ikon alatti név **„Tudástár v2”**. A telefon új appként, szűzen telepíti, a régi „Tudástár” (`com.example.tudastar`) mellé. Adat nem jön át a régiből.
-- **Verzió:** 4.1 (`versionCode` 5).
+- **Verzió:** 4.2 (`versionCode` 6).
 - **Telepítőfájlok a projektmappában:** `Tudastar_v2_debug.apk` és `Tudastar_v2_release.apk` (nincsenek gitben).
 - **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
 - **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.
@@ -96,7 +127,7 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 | Mit | Eredmény |
 |---|---|
 | `python tools/validate_content.py` | 1005 kártya, 2010 kérdés, 0 hiba |
-| `./gradlew testDebugUnitTest` | 22/22 zöld (keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
+| `./gradlew testDebugUnitTest` | 28/28 zöld (az új: témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
 | Felületi tesztek emulátoron (`AppSmokeTest`) | 3/3 zöld: ékezet nélküli keresés, fülek és játékok vissza gombbal, próbadolgozat indítása |
 | `./gradlew assembleDebug` / `assembleRelease` | sikeres; a release APK 3,3 MB (a debug 20 MB) |
 | Emulátor: frissítés a régi (v2) verzióról | a könyvjelző, a jegyzet és 3 olvasott jelölés megmaradt, a tartalom importja 1 mp |
@@ -112,6 +143,15 @@ A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt
 - **Room helyett SQLiteOpenHelper marad.** A séma kicsi és tesztelt, a migrációk kézzel megírva működnek. A Room-ra váltás egy újabb migrációt kockáztatna a gyerek meglévő adatain.
 - **Google-mentés:** az app adatait az Android biztonsági mentése menti, a PIN hash-ét is. Így visszaállítás után sem állíthat be a gyerek új PIN-t.
 - **Új alkalmazásazonosító (`hu.tudastar.v2`), kérésre.** A cél a szűz, önálló telepítés volt; a régi app adatai nem jönnek át. A debug és a release ugyanezt az azonosítót és ugyanazt a debug kulcsot használja, ezért egymást frissítik, nem két külön app lesz. Ha később saját release kulcs készül, az azzal aláírt APK nem frissíti a debug kulccsal aláírtat: előtte el kell távolítani.
+
+## Játékötletek a következő körre
+
+- **Helyesírás-detektív:** két írásmódból kell a helyeset választani (j/ly, egybe/külön, -ba/-be). Új tartalom kell hozzá, kb. 100 szópár.
+- **Kakukktojás:** négy fogalomból melyik nem illik a többihez. A memóriapárokból automatikusan generálható.
+- **Szorzótábla-verseny:** a gyerek a pajtása ellen versenyez, a pajtás „gondolkodási ideje” a nehézséggel nő.
+- **Térképes kvíz:** Magyarország vármegyéi, nagytájai és folyói egy érintéssel. Térképgrafika kell hozzá.
+- **Szóláskiegészítő:** „Madarat lehetne vele …” – a szólás hiányzó végét kell kiválasztani. A tartalom részben már megvan.
+- **Napi rejtvény:** naponta egy logikai fejtörő extra csillagért.
 
 ## Nyitott tételek
 

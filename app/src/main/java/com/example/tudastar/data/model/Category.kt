@@ -102,7 +102,27 @@ enum class Category(
         natGrade = "3-6. osztály"
     );
 
+    /**
+     * Feloldási ár csillagban. A négy fő tantárgy mindig ingyenes; a többi téma csillagért nyílik meg
+     * (a szülő a Szülői sarokban mindet ingyen feloldhatja).
+     */
+    val unlockPrice: Int
+        get() = when (this) {
+            MATH_LOGIC, HUNGARIAN, NATURE_SCIENCE, ENGLISH -> 0
+            ANIMALS -> 100
+            SPORT -> 120
+            HUMAN_BODY, EARTH -> 150
+            SPACE, HISTORY -> 200
+            INVENTIONS, CULTURES, ARTS_EMOTIONS -> 250
+        }
+
     companion object {
+        /** Megjelenítési sorrend: matek, magyar, környezet, angol, utána a többi téma. */
+        val displayOrder: List<Category> = listOf(
+            MATH_LOGIC, HUNGARIAN, NATURE_SCIENCE, ENGLISH,
+            ANIMALS, HUMAN_BODY, EARTH, SPACE, HISTORY, INVENTIONS, CULTURES, ARTS_EMOTIONS, SPORT
+        )
+
         fun fromString(name: String?): Category {
             if (name == null) return ANIMALS
             return try {

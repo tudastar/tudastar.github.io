@@ -25,9 +25,13 @@ import androidx.navigation.navArgument
 import com.example.tudastar.AppContainer
 import com.example.tudastar.data.local.DatabaseInitializer
 import com.example.tudastar.data.model.Card
+import com.example.tudastar.data.model.Category
 import com.example.tudastar.data.model.QuizQuestion
 import com.example.tudastar.logic.CertificateData
 import com.example.tudastar.logic.CertificateGenerator
+import com.example.tudastar.logic.companion.isUnlockedFor
+import com.example.tudastar.ui.components.SplashContent
+import kotlinx.coroutines.delay
 import com.example.tudastar.ui.screens.*
 import com.example.tudastar.ui.viewmodel.AppViewModelFactory
 import com.example.tudastar.ui.viewmodel.ExamViewModel
@@ -46,11 +50,14 @@ object Routes {
     const val CERTIFICATE = "certificate"
     const val REVIEW = "review"
     const val GAME = "game/{type}"
+    const val PROFILE = "profile"
 
     fun card(id: String) = "card/$id"
     fun cardQuiz(id: String) = "cardQuiz/$id"
     fun game(type: GameType) = "game/${type.name}"
 }
+
+private const val SPLASH_MIN_MILLIS = 1500L
 
 private enum class TopTab(val route: String, val label: String, val icon: ImageVector) {
     EXPLORE(Routes.EXPLORE, "Felfedezés", Icons.Default.Explore),
@@ -74,23 +81,21 @@ fun TudastarApp(container: AppContainer) {
     val context = LocalContext.current
     val navController = rememberNavController()
     var isDatabaseReady by remember { mutableStateOf(false) }
+    var splashTimeOver by remember { mutableStateOf(false) }
 
     // A felület csak a tananyag betöltése után jelenik meg (nincs üres lista az első indításkor)
     LaunchedEffect(Unit) {
         DatabaseInitializer.initializeIfNeeded(context)
         isDatabaseReady = true
     }
+    // A nyitókép legalább egy rövid ideig látszik, akkor is, ha a tananyag gyorsan betöltődik
+    LaunchedEffect(Unit) {
+        delay(SPLASH_MIN_MILLIS)
+        splashTimeOver = true
+    }
 
-    if (!isDatabaseReady) {
-        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Text("📚", fontSize = 56.sp)
-                Spacer(modifier = Modifier.height(12.dp))
-                CircularProgressIndicator()
-                Spacer(modifier = Modifier.height(12.dp))
-                Text("A tananyag betöltése...", fontWeight = FontWeight.SemiBold)
-            }
-        }
+    if (!isDatabaseReady || !splashTimeOver) {
+        SplashContent()
         return
     }
 
@@ -187,11 +192,25 @@ private fun TudastarNavHost(
         composable(Routes.EXPLORE) {
             val viewModel: ExploreViewModel = viewModel(factory = AppViewModelFactory)
             val quest by container.dailyQuest.state.collectAsState()
+            val pet by container.companionManager.petState.collectAsState()
             ExploreScreen(
                 viewModel = viewModel,
                 quest = quest,
+                pet = pet,
+                allTopicsFree = container.parentSettings.allTopicsFree,
+                onUnlockTopic = { cat -> container.companionManager.unlockTopic(cat.name, cat.unlockPrice) },
                 onCardClick = { navController.navigate(Routes.card(it.id)) },
-                onOpenBookmarks = { navController.navigate(Routes.BOOKMARKS) }
+                onOpenBookmarks = { navController.navigate(Routes.BOOKMARKS) },
+                onOpenProfile = { navController.navigate(Routes.PROFILE) }
+            )
+        }
+        composable(Routes.PROFILE) {
+            ProfileScreen(
+                companionManager = container.companionManager,
+                parentSettings = container.parentSettings,
+                onOpenCompanion = { navController.navigateToTab(Routes.COMPANION) },
+                onOpenParent = { navController.navigateToTab(Routes.PARENT) },
+                onBack = back
             )
         }
         composable(Routes.EXAM) {
@@ -279,13 +298,36 @@ private fun TudastarNavHost(
         }
         composable(Routes.GAME, arguments = listOf(navArgument("type") { type = NavType.StringType })) { entry ->
             val type = runCatching { GameType.valueOf(entry.arguments?.getString("type").orEmpty()) }.getOrNull()
+            val pet by container.companionManager.petState.collectAsState()
+            val isUnlocked: (Category) -> Boolean = { it.isUnlockedFor(pet, container.parentSettings.allTopicsFree) }
             when (type) {
+                GameType.TOPIC_QUIZ -> TopicQuizScreen(
+                    isUnlocked = isUnlocked,
+                    loadQuestions = { topics, count -> repository.getPracticeQuestions(topics, count) },
+                    onFinished = { correct, mistakes ->
+                        rewards.onTopicQuizFinished(correct, mistakes.map { it.cardId to it.question.id })
+                    },
+                    onBack = back
+                )
+                GameType.TRUE_FALSE -> TrueFalseScreen(
+                    loadQuestions = { repository.getPracticeQuestions(Category.displayOrder.filter(isUnlocked), 12) },
+                    onFinished = { score, mistakes ->
+                        rewards.onGameFinished(score, mistakes.map { it.cardId to it.question.id })
+                    },
+                    onBack = back
+                )
+                GameType.LETTER_HUNT -> LetterHuntScreen(
+                    loadWords = { repository.getScrambleWords() },
+                    onFinished = { stars -> rewards.onGameFinished(stars) },
+                    onBack = back
+                )
                 GameType.TIMELINE -> TimelineGameScreen(
                     onWin = { rewards.onGameFinished(stars = 5).message() },
                     onBack = back
                 )
                 GameType.DUEL -> DuelRoute(container, onExit = back)
                 GameType.MEMORY -> MemoryGameScreen(
+                    isUnlocked = isUnlocked,
                     loadPairs = { category -> repository.getMemoryPairs(category) },
                     onFinished = { stars -> rewards.onGameFinished(stars) },
                     onBack = back

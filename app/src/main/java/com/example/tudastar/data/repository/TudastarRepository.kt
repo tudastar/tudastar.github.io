@@ -102,6 +102,16 @@ class TudastarRepository(context: Context) {
                 .map { it.copy(question = it.question.withShuffledOptions()) }
         }
 
+    /** Gyakorlókérdések a megadott témákból, megkevert válaszokkal (Témakvíz, Igaz vagy hamis?). */
+    suspend fun getPracticeQuestions(categories: Collection<Category>, count: Int): List<PracticeQuestion> =
+        withContext(Dispatchers.IO) {
+            categories.flatMap { dbHelper.getCards(it, curriculumOnly = false) }
+                .flatMap { it.practiceQuestions() }
+                .shuffled()
+                .take(count)
+                .map { it.copy(question = it.question.withShuffledOptions()) }
+        }
+
     // ---------- ISMÉTLÉS ----------
 
     private fun today(): Long = LocalDate.now().toEpochDay()

@@ -12,12 +12,14 @@ data class Reward(
     val stars: Int,
     val xp: Int,
     val leveledUp: Boolean,
-    val questCompleted: Boolean = false
+    val questCompleted: Boolean = false,
+    val gameCapReached: Boolean = false
 ) {
     /** Rövid, gyereknek szóló üzenet (pl. Toast-hoz), vagy null, ha nem járt jutalom. */
     fun message(): String? {
         if (stars == 0 && xp == 0) return null
         val parts = mutableListOf(if (stars > 0) "+$stars ⭐ és +$xp XP a pajtásodnak!" else "+$xp XP a pajtásodnak!")
+        if (gameCapReached) parts += "(Mára elfogytak a játékcsillagok, holnap újra gyűjthetsz – tanulással most is szerezhetsz!)"
         if (questCompleted) parts += "🏅 Napi küldetés teljesítve!"
         if (leveledUp) parts += "🎉 Szintlépés!"
         return parts.joinToString(" ")
@@ -108,11 +110,23 @@ class LearningRewards(
         return grant(learned * REVIEW_STARS_PER_LEARNED, correct * REVIEW_XP_PER_CORRECT)
     }
 
-    /** Játék vége (memória, szókirakó, villámkvíz, fejszámolás, idővonal). A csillag felülről korlátos. */
+    /**
+     * Játék vége (memória, szókirakó, villámkvíz, fejszámolás, idővonal, igaz-hamis, betűvadász).
+     * Játékonként legfeljebb 15, naponta legfeljebb 60 csillag jár.
+     */
     suspend fun onGameFinished(stars: Int, mistakes: List<Pair<String, String>> = emptyList()): Reward {
         repository.addToReview(mistakes)
         dailyQuest.onGamePlayed()
-        return grant(stars.coerceIn(0, GAME_MAX_STARS), GAME_XP)
+        val requested = stars.coerceIn(0, GAME_MAX_STARS)
+        val allowed = dailyQuest.takeGameStars(requested)
+        return grant(allowed, GAME_XP).copy(gameCapReached = allowed < requested)
+    }
+
+    /** Témakvíz (sima feleletválasztós): helyes válaszonként 1 csillag, a hibák az ismétlendők közé kerülnek. */
+    suspend fun onTopicQuizFinished(correct: Int, mistakes: List<Pair<String, String>>): Reward {
+        repository.addToReview(mistakes)
+        dailyQuest.onQuizDone()
+        return grant(correct, correct * CARD_QUIZ_XP_PER_CORRECT)
     }
 
     private fun grant(stars: Int, xp: Int): Reward {

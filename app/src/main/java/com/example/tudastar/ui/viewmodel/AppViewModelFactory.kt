@@ -19,6 +19,7 @@ val AppViewModelFactory: ViewModelProvider.Factory = viewModelFactory {
         ExamViewModel(c.repository, c.learningRewards, createSavedStateHandle())
     }
     initializer {
-        ExploreViewModel(container().repository, createSavedStateHandle())
+        val c = container()
+        ExploreViewModel(c.repository, c.companionManager, c.parentSettings, createSavedStateHandle())
     }
 }

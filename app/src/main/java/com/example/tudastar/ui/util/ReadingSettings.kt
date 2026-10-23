@@ -21,6 +21,8 @@ object ReadingSettings {
         private set
     var themeMode by mutableStateOf(ThemeMode.SYSTEM)
         private set
+    var paletteId by mutableStateOf("lavender")
+        private set
 
     val lineSpacingMultiplier: Float get() = if (isDyslexiaMode) 1.5f else 1.2f
     val letterSpacingSp: Float get() = if (isDyslexiaMode) 0.6f else 0f
@@ -36,6 +38,7 @@ object ReadingSettings {
         isDyslexiaMode = p.getBoolean("dyslexia", false)
         isWarmPaperMode = p.getBoolean("warm_paper", false)
         themeMode = runCatching { ThemeMode.valueOf(p.getString("theme", null) ?: "SYSTEM") }.getOrDefault(ThemeMode.SYSTEM)
+        paletteId = p.getString("palette", "lavender") ?: "lavender"
     }
 
     fun updateFontSize(multiplier: Float) {
@@ -51,6 +54,11 @@ object ReadingSettings {
     fun updateThemeMode(mode: ThemeMode) {
         themeMode = mode
         prefs?.edit()?.putString("theme", mode.name)?.apply()
+    }
+
+    fun updatePalette(id: String) {
+        paletteId = id
+        prefs?.edit()?.putString("palette", id)?.apply()
     }
 
     fun updateWarmPaperMode(enabled: Boolean) {

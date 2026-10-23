@@ -1,6 +1,7 @@
 package com.example.tudastar.logic.parent
 
 import android.content.Context
+import androidx.compose.runtime.mutableStateOf
 import java.security.MessageDigest
 import java.security.SecureRandom
 import java.util.Base64
@@ -113,6 +114,16 @@ class ParentSettings(context: Context) {
             PinCheck.Wrong(MAX_ATTEMPTS - failed)
         }
     }
+
+    private val _allTopicsFree = mutableStateOf(prefs.getBoolean("all_topics_free", false))
+
+    /** A szülő minden témát ingyen feloldhat (nem kell hozzá csillag). Compose-ban megfigyelhető. */
+    var allTopicsFree: Boolean
+        get() = _allTopicsFree.value
+        set(value) {
+            _allTopicsFree.value = value
+            prefs.edit().putBoolean("all_topics_free", value).apply()
+        }
 
     var childName: String
         get() = prefs.getString("child_name", "") ?: ""

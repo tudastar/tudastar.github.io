@@ -1,12 +1,11 @@
 package com.example.tudastar.ui.screens
 
+import android.widget.Toast
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmarks
@@ -16,43 +15,70 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
+import com.example.tudastar.logic.companion.PetCharacters
+import com.example.tudastar.logic.companion.PetData
 import com.example.tudastar.logic.progress.DailyQuestRules
 import com.example.tudastar.logic.progress.DailyQuestState
+import com.example.tudastar.ui.components.TopicChipFlow
+import com.example.tudastar.ui.components.UnlockTopicDialog
 import com.example.tudastar.ui.viewmodel.ExploreViewModel
 
+/**
+ * Felfedezés: fent rögzítve csak a keresősor (mentett kártyák és profil gombbal),
+ * alatta együtt görgethető a napi küldetés, a témagombok és a kártyák listája.
+ */
 @Composable
 fun ExploreScreen(
     viewModel: ExploreViewModel,
     quest: DailyQuestState,
+    pet: PetData,
+    allTopicsFree: Boolean,
+    onUnlockTopic: (Category) -> Boolean,
     onCardClick: (Card) -> Unit,
-    onOpenBookmarks: () -> Unit
+    onOpenBookmarks: () -> Unit,
+    onOpenProfile: () -> Unit
 ) {
+    val context = LocalContext.current
     val listState = rememberLazyListState()
     val cards = viewModel.cards
+    var unlockTarget by remember { mutableStateOf<Category?>(null) }
 
-    // Visszatéréskor frissítjük, hogy az olvasott/mentett jelölések naprakészek legyenek
-    LaunchedEffect(Unit) { viewModel.reload() }
+    // Visszatéréskor és feloldás után frissítjük a listát (olvasott/mentett jelölések, új témák)
+    LaunchedEffect(pet.unlockedTopics, allTopicsFree) { viewModel.reload() }
 
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .statusBarsPadding()
-            .padding(horizontal = 16.dp)
-    ) {
-        Spacer(modifier = Modifier.height(12.dp))
+    unlockTarget?.let { cat ->
+        UnlockTopicDialog(
+            category = cat,
+            stars = pet.stars,
+            onConfirm = {
+                unlockTarget = null
+                if (onUnlockTopic(cat)) {
+                    Toast.makeText(context, "🔓 ${cat.huName} feloldva!", Toast.LENGTH_SHORT).show()
+                    viewModel.updateCategory(cat)
+                }
+            },
+            onDismiss = { unlockTarget = null }
+        )
+    }
 
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            // KERESŐMEZŐ (ékezetfüggetlen keresés)
+    Column(modifier = Modifier.fillMaxSize()) {
+        // RÖGZÍTETT KERESŐSOR
+        Row(
+            modifier = Modifier
+                .statusBarsPadding()
+                .padding(start = 16.dp, end = 12.dp, top = 12.dp, bottom = 8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
             OutlinedTextField(
                 value = viewModel.searchQuery,
                 onValueChange = viewModel::updateQuery,
-                placeholder = { Text("Keresés (pl. delfin, Mátyás, bolygók)...") },
+                placeholder = { Text("Keresés...", maxLines = 1) },
                 leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
                 trailingIcon = {
                     if (viewModel.searchQuery.isNotEmpty()) {
@@ -61,108 +87,103 @@ fun ExploreScreen(
                         }
                     }
                 },
-                shape = RoundedCornerShape(20.dp),
+                shape = RoundedCornerShape(24.dp),
                 modifier = Modifier.weight(1f),
                 singleLine = true
             )
-            Spacer(modifier = Modifier.width(4.dp))
             IconButton(onClick = onOpenBookmarks) {
-                Icon(
-                    Icons.Default.Bookmarks,
-                    contentDescription = "Mentett kártyáim",
-                    tint = Color(0xFFD4AF37)
-                )
+                Icon(Icons.Default.Bookmarks, contentDescription = "Mentett kártyáim", tint = MaterialTheme.colorScheme.tertiary)
             }
+            ProfilePill(pet = pet, onClick = onOpenProfile)
         }
 
-        if (viewModel.searchQuery.isBlank()) {
-            Spacer(modifier = Modifier.height(10.dp))
-            DailyQuestCard(quest)
-        }
-
-        Spacer(modifier = Modifier.height(10.dp))
-
-        // KATEGÓRIA VÁLASZTÓ CHIP-EK (Horizontális gördítés)
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        // GÖRGETHETŐ RÉSZ
+        LazyColumn(
+            state = listState,
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            FilterChip(
-                selected = viewModel.onlyCurriculum,
-                onClick = viewModel::toggleCurriculum,
-                label = { Text("🎒 4. osztályos tanmenet") },
-                colors = FilterChipDefaults.filterChipColors(
-                    selectedContainerColor = Color(0xFFFFD700).copy(alpha = 0.35f),
-                    selectedLabelColor = Color(0xFF8B6508)
-                )
-            )
-            FilterChip(
-                selected = viewModel.selectedCategory == null,
-                onClick = { viewModel.updateCategory(null) },
-                label = { Text("🌟 Mind") }
-            )
-            Category.entries.forEach { cat ->
-                FilterChip(
-                    selected = viewModel.selectedCategory == cat,
-                    onClick = { viewModel.updateCategory(if (viewModel.selectedCategory == cat) null else cat) },
-                    label = { Text("${cat.icon} ${cat.huName}") }
+            if (viewModel.searchQuery.isBlank()) {
+                item(key = "quest") { DailyQuestCard(quest) }
+            }
+            item(key = "topics") {
+                TopicChipFlow(
+                    selected = viewModel.selectedCategory,
+                    onSelect = viewModel::updateCategory,
+                    isUnlocked = viewModel::isUnlocked,
+                    onLockedClick = { unlockTarget = it },
+                    curriculumSelected = viewModel.onlyCurriculum,
+                    onToggleCurriculum = viewModel::toggleCurriculum
                 )
             }
-        }
-
-        Spacer(modifier = Modifier.height(12.dp))
-
-        // EREDMÉNYEK SZÁMA
-        Text(
-            text = if (viewModel.searchQuery.isNotBlank()) {
-                "Keresési találatok: ${cards.size} db kártya"
-            } else {
-                "${viewModel.selectedCategory?.huName ?: "Minden kártya"} (${cards.size} db)"
-            },
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Bold,
-            color = MaterialTheme.colorScheme.primary
-        )
-
-        Spacer(modifier = Modifier.height(8.dp))
-
-        if (viewModel.isLoading) {
-            Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                CircularProgressIndicator()
-            }
-        } else if (cards.isEmpty()) {
-            Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            item(key = "count") {
                 Text(
-                    text = "Nincs találat a megadott feltételekre.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = Color.Gray
+                    text = if (viewModel.searchQuery.isNotBlank()) {
+                        "Keresési találatok: ${cards.size} db kártya"
+                    } else {
+                        "${viewModel.selectedCategory?.huName ?: "Minden feloldott téma"} (${cards.size} db)"
+                    },
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.primary
                 )
             }
-        } else {
-            LazyColumn(
-                state = listState,
-                modifier = Modifier.fillMaxSize(),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                items(cards, key = { it.id }) { card ->
-                    CardListItem(card = card, onClick = { onCardClick(card) })
+            when {
+                viewModel.isLoading -> item(key = "loading") {
+                    Box(modifier = Modifier.fillMaxWidth().padding(32.dp), contentAlignment = Alignment.Center) {
+                        CircularProgressIndicator()
+                    }
                 }
-                item { Spacer(modifier = Modifier.height(8.dp)) }
+                cards.isEmpty() -> item(key = "empty") {
+                    Text(
+                        text = "Nincs találat a megadott feltételekre.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(vertical = 24.dp)
+                    )
+                }
+                else -> items(cards, key = { it.id }) { card ->
+                    val locked = !viewModel.isUnlocked(card.category)
+                    CardListItem(
+                        card = card,
+                        locked = locked,
+                        onClick = { if (locked) unlockTarget = card.category else onCardClick(card) }
+                    )
+                }
             }
         }
     }
 }
 
+/** Profil gomb: a pajtás ikonja és a csillagok száma. */
 @Composable
-private fun CardListItem(card: Card, onClick: () -> Unit) {
+private fun ProfilePill(pet: PetData, onClick: () -> Unit) {
+    Surface(
+        onClick = onClick,
+        shape = RoundedCornerShape(20.dp),
+        color = MaterialTheme.colorScheme.primaryContainer,
+        contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(PetCharacters.icon(pet.characterId), fontSize = 22.sp)
+            Spacer(modifier = Modifier.width(4.dp))
+            Text("⭐${pet.stars}", fontWeight = FontWeight.ExtraBold, fontSize = 14.sp)
+        }
+    }
+}
+
+@Composable
+private fun CardListItem(card: Card, locked: Boolean, onClick: () -> Unit) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick),
-        shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f))
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh)
     ) {
         Column(modifier = Modifier.padding(14.dp)) {
             Row(
@@ -175,37 +196,33 @@ private fun CardListItem(card: Card, onClick: () -> Unit) {
                     Spacer(modifier = Modifier.width(6.dp))
                     Text(
                         text = card.category.huName,
-                        style = MaterialTheme.typography.labelSmall,
+                        style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold
                     )
                 }
                 Text(
-                    text = if (card.isCurriculum) "🎒 4. o. tanmenet" else card.natGradeTag,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = Color.Gray
+                    text = when {
+                        locked -> "🔒 ${card.category.unlockPrice} ⭐"
+                        card.isCurriculum -> "🎒 4. o. tanmenet"
+                        else -> card.natGradeTag
+                    },
+                    style = MaterialTheme.typography.labelMedium,
+                    fontWeight = if (locked) FontWeight.Bold else FontWeight.Normal,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
 
             Spacer(modifier = Modifier.height(6.dp))
-
-            Text(
-                text = card.title,
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold
-            )
-
+            Text(text = card.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
             Spacer(modifier = Modifier.height(4.dp))
-
             Text(
                 text = card.summary,
                 style = MaterialTheme.typography.bodySmall,
                 maxLines = 2,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
-
             Spacer(modifier = Modifier.height(8.dp))
-
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -214,15 +231,15 @@ private fun CardListItem(card: Card, onClick: () -> Unit) {
                 Text(
                     text = "⏱️ ${card.readTime} perc • ❓ ${card.quiz.size} kérdés",
                     fontSize = 11.sp,
-                    color = Color.Gray
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 Row {
                     if (card.isRead) {
-                        Text("✔ Olvasva", fontSize = 11.sp, color = Color(0xFF28A745), fontWeight = FontWeight.Bold)
+                        Text("✔ Olvasva", fontSize = 11.sp, color = MaterialTheme.colorScheme.secondary, fontWeight = FontWeight.Bold)
                     }
                     if (card.isBookmarked) {
                         Spacer(modifier = Modifier.width(8.dp))
-                        Text("⭐ Mentve", fontSize = 11.sp, color = Color(0xFFD4AF37), fontWeight = FontWeight.Bold)
+                        Text("⭐ Mentve", fontSize = 11.sp, color = MaterialTheme.colorScheme.tertiary, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -235,16 +252,16 @@ private fun CardListItem(card: Card, onClick: () -> Unit) {
 private fun DailyQuestCard(quest: DailyQuestState) {
     Card(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(20.dp),
         colors = CardDefaults.cardColors(
-            containerColor = if (quest.isComplete) MaterialTheme.colorScheme.tertiaryContainer else MaterialTheme.colorScheme.secondaryContainer
+            containerColor = if (quest.isComplete) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.primaryContainer
         )
     ) {
         Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     text = if (quest.isComplete) "🏅 Mai küldetés teljesítve!" else "🎯 Mai küldetés",
-                    fontWeight = FontWeight.Bold,
+                    fontWeight = FontWeight.ExtraBold,
                     modifier = Modifier.weight(1f)
                 )
                 if (quest.streakDays > 0) {
