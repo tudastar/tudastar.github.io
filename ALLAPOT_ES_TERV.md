@@ -1,4 +1,4 @@
-# Tudástár v4.1 – állapot és fejlesztési terv
+# Tudástár v2 (4.1) – állapot és fejlesztési terv
 
 *Utolsó frissítés: 2026. október 23.*
 
@@ -85,7 +85,9 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 - **Oklevél:** valós adatokkal, képként megosztható.
 
 ### Kiadás
+- **Önálló, új app:** a csomagazonosító `hu.tudastar.v2`, az ikon alatti név **„Tudástár v2”**. A telefon új appként, szűzen telepíti, a régi „Tudástár” (`com.example.tudastar`) mellé. Adat nem jön át a régiből.
 - **Verzió:** 4.1 (`versionCode` 5).
+- **Telepítőfájlok a projektmappában:** `Tudastar_v2_debug.apk` és `Tudastar_v2_release.apk` (nincsenek gitben).
 - **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
 - **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.
 
@@ -109,7 +111,7 @@ A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt
 - **DataStore helyett SharedPreferences marad.** A beállítások kicsik és szinkron olvasásúak (pl. a képernyőidő másodpercenként). A váltás sok kockázattal járna, és nem hozna érezhető előnyt.
 - **Room helyett SQLiteOpenHelper marad.** A séma kicsi és tesztelt, a migrációk kézzel megírva működnek. A Room-ra váltás egy újabb migrációt kockáztatna a gyerek meglévő adatain.
 - **Google-mentés:** az app adatait az Android biztonsági mentése menti, a PIN hash-ét is. Így visszaállítás után sem állíthat be a gyerek új PIN-t.
-- **Az alkalmazásazonosító (`com.example.tudastar`) változatlan.** Ha megváltozik, a telefon új appként telepíti, és a meglévő haladás nem jön át. Csak áruházi kiadásnál kell, akkor a te döntésed.
+- **Új alkalmazásazonosító (`hu.tudastar.v2`), kérésre.** A cél a szűz, önálló telepítés volt; a régi app adatai nem jönnek át. A debug és a release ugyanezt az azonosítót és ugyanazt a debug kulcsot használja, ezért egymást frissítik, nem két külön app lesz. Ha később saját release kulcs készül, az azzal aláírt APK nem frissíti a debug kulccsal aláírtat: előtte el kell távolítani.
 
 ## Nyitott tételek
 

@@ -20,7 +20,8 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.tudastar"
+        // Önálló, új app: nem frissíti a régi "com.example.tudastar" telepítést, attól függetlenül, szűzen települ
+        applicationId = "hu.tudastar.v2"
         minSdk = 26
         targetSdk = 35
         versionCode = 5

@@ -1,4 +1,4 @@
-# Tudástár v4.1 — Következő Generációs Oktatóalkalmazás Gyermekeknek
+# Tudástár v2 (4.1) — Következő Generációs Oktatóalkalmazás Gyermekeknek
 
 A **Tudástár v4.0** egy didaktikailag optimalizált, kifejezetten a 4. osztályos iskolai tananyaghoz és tanmenethez igazított interaktív tudásbázis és játékos oktatóalkalmazás. Az applikáció **100% offline működésű**, nem igényel internetkapcsolatot, így maximális adatvédelmet és biztonságot nyújt a gyermekeknek.
 
@@ -142,6 +142,7 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 
 ## 🛠️ Fejlesztés
 
+* Telepítés: `Tudastar_v2_release.apk` (vagy `Tudastar_v2_debug.apk`) a projektmappában. Önálló app (`hu.tudastar.v2`), az ikon alatt „Tudástár v2”.
 * Megnyitás és futtatás Android Studióban (a build kimenete: `C:/temp/tudastar_build`).
 * Unit tesztek: `./gradlew testDebugUnitTest`
 * Tartalom ellenőrzése: `python tools/validate_content.py` (javítás: `python tools/fix_content.py`).
