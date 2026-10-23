@@ -1,0 +1,6 @@
+A Térképes kvíz térképe (app/src/main/assets/map/hungary_map.json) a Natural Earth adataiból készült
+(tools/build_map_data.py): https://www.naturalearthdata.com
+
+"All versions of Natural Earth raster + vector map data found on this website are in the public domain.
+You may use the maps in any manner, including modifying the content and design, electronic dissemination,
+and offset printing." – Natural Earth, Terms of Use

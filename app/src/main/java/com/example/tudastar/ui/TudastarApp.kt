@@ -31,7 +31,10 @@ import com.example.tudastar.logic.CertificateData
 import com.example.tudastar.logic.CertificateGenerator
 import com.example.tudastar.logic.companion.isUnlockedFor
 import com.example.tudastar.ui.components.SplashContent
+import com.example.tudastar.logic.games.HungaryMap
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 import com.example.tudastar.ui.screens.*
 import com.example.tudastar.ui.viewmodel.AppViewModelFactory
 import com.example.tudastar.ui.viewmodel.ExamViewModel
@@ -314,6 +317,22 @@ private fun TudastarNavHost(
                     onFinished = { score, mistakes ->
                         rewards.onGameFinished(score, mistakes.map { it.cardId to it.question.id })
                     },
+                    onBack = back
+                )
+                GameType.MAP_QUIZ -> {
+                    val context = LocalContext.current
+                    MapQuizScreen(
+                        loadMap = {
+                            withContext(Dispatchers.IO) {
+                                HungaryMap.parse(context.assets.open("map/hungary_map.json").bufferedReader().use { it.readText() })
+                            }
+                        },
+                        onFinished = { score -> rewards.onGameFinished(score) },
+                        onBack = back
+                    )
+                }
+                GameType.SAYINGS -> SayingsScreen(
+                    onFinished = { score -> rewards.onGameFinished(score) },
                     onBack = back
                 )
                 GameType.LETTER_HUNT -> LetterHuntScreen(

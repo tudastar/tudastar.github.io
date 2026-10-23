@@ -1,4 +1,4 @@
-# Tudástár v2 (4.2) – állapot és fejlesztési terv
+# Tudástár v2 (4.3) – állapot és fejlesztési terv
 
 *Utolsó frissítés: 2026. október 23.*
 
@@ -115,9 +115,20 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
   - **Igaz vagy hamis?**;
   - **Betűvadász:** szókitaláló lufikkal, magyar ábécés billentyűzettel.
 
+### Térképes kvíz és Szóláskiegészítő (2026. október 24.)
+- **Térképes kvíz:** valódi Magyarország-térkép, a Natural Earth közkincs adataiból, `tools/build_map_data.py`. A 19 vármegye és Budapest, a Balaton, a Fertő tó és a Tisza-tó, 14 folyó, valamint városok, csúcsok és tájak. Öt mód:
+  - **Vármegyék:** a kiemelt vármegye neve, vagy „koppints a térképen”;
+  - **Székhelyek:** a vármegye székhelye, illetve a megjelölt város neve;
+  - **Vizek:** folyók és tavak;
+  - **Tájak:** melyik nagytájon van a megjelölt hely (pl. Kékes-tető, Hortobágy, Tihanyi-félsziget);
+  - **Vegyes.**
+
+  Az érintésfelismerés pont-a-sokszögben vizsgálattal működik. A teszt minden vármegyeszékhelyet a saját vármegyéjébe tesz.
+- **Szóláskiegészítő:** 80 közmondás, szólás és szóláshasonlat jelentéssel. A gyerek kiegészíti a szólás végét, vagy kiválasztja, mit jelent, és a válasz után mindig megkapja a teljes szólást és a jelentését.
+
 ### Kiadás
 - **Önálló, új app:** a csomagazonosító `hu.tudastar.v2`, az ikon alatti név **„Tudástár v2”**. A telefon új appként, szűzen telepíti, a régi „Tudástár” (`com.example.tudastar`) mellé. Adat nem jön át a régiből.
-- **Verzió:** 4.2 (`versionCode` 6).
+- **Verzió:** 4.3 (`versionCode` 7).
 - **Telepítőfájlok a projektmappában:** `Tudastar_v2_debug.apk` és `Tudastar_v2_release.apk` (nincsenek gitben).
 - **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
 - **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.
@@ -127,7 +138,7 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 | Mit | Eredmény |
 |---|---|
 | `python tools/validate_content.py` | 1005 kártya, 2010 kérdés, 0 hiba |
-| `./gradlew testDebugUnitTest` | 28/28 zöld (az új: témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
+| `./gradlew testDebugUnitTest` | 32/32 zöld (az új: térképadat és székhelyek, térképes és szólás-kérdések, témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
 | Felületi tesztek emulátoron (`AppSmokeTest`) | 3/3 zöld: ékezet nélküli keresés, fülek és játékok vissza gombbal, próbadolgozat indítása |
 | `./gradlew assembleDebug` / `assembleRelease` | sikeres; a release APK 3,3 MB (a debug 20 MB) |
 | Emulátor: frissítés a régi (v2) verzióról | a könyvjelző, a jegyzet és 3 olvasott jelölés megmaradt, a tartalom importja 1 mp |
@@ -149,8 +160,6 @@ A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt
 - **Helyesírás-detektív:** két írásmódból kell a helyeset választani (j/ly, egybe/külön, -ba/-be). Új tartalom kell hozzá, kb. 100 szópár.
 - **Kakukktojás:** négy fogalomból melyik nem illik a többihez. A memóriapárokból automatikusan generálható.
 - **Szorzótábla-verseny:** a gyerek a pajtása ellen versenyez, a pajtás „gondolkodási ideje” a nehézséggel nő.
-- **Térképes kvíz:** Magyarország vármegyéi, nagytájai és folyói egy érintéssel. Térképgrafika kell hozzá.
-- **Szóláskiegészítő:** „Madarat lehetne vele …” – a szólás hiányzó végét kell kiválasztani. A tartalom részben már megvan.
 - **Napi rejtvény:** naponta egy logikai fejtörő extra csillagért.
 
 ## Nyitott tételek

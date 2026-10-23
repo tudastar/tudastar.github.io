@@ -19,6 +19,8 @@ enum class GameType {
     TOPIC_QUIZ,
     TRUE_FALSE,
     LETTER_HUNT,
+    MAP_QUIZ,
+    SAYINGS,
     TIMELINE,
     DUEL,
     MEMORY,
@@ -95,6 +97,28 @@ fun GamesHubScreen(
                     badge = "Magyar nyelv",
                     badgeColor = Color(0xFFD9893B),
                     onClick = { onSelectGame(GameType.LETTER_HUNT) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🗺️",
+                    title = "Térképes kvíz",
+                    subtitle = "Vármegyék és székhelyeik, folyók és tavak, nagytájak Magyarország térképén.",
+                    badge = "Környezetismeret",
+                    badgeColor = Color(0xFF1E9E8A),
+                    onClick = { onSelectGame(GameType.MAP_QUIZ) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "💬",
+                    title = "Szóláskiegészítő",
+                    subtitle = "„Madarat lehetne vele …” – fejezd be a szólást, és tudd meg, mit jelent! 80 szólás és közmondás.",
+                    badge = "Magyar nyelv",
+                    badgeColor = Color(0xFFD9893B),
+                    onClick = { onSelectGame(GameType.SAYINGS) }
                 )
             }
 

@@ -1,4 +1,4 @@
-# Tudástár v2 (4.2) — Következő Generációs Oktatóalkalmazás Gyermekeknek
+# Tudástár v2 (4.3) — Következő Generációs Oktatóalkalmazás Gyermekeknek
 
 A **Tudástár v4.0** egy didaktikailag optimalizált, kifejezetten a 4. osztályos iskolai tananyaghoz és tanmenethez igazított interaktív tudásbázis és játékos oktatóalkalmazás. Az applikáció **100% offline működésű**, nem igényel internetkapcsolatot, így maximális adatvédelmet és biztonságot nyújt a gyermekeknek.
 
