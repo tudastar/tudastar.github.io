@@ -62,7 +62,8 @@ data class PetData(
     val equippedAccessory: String? = null,
     val unlockedItemIds: Set<String> = setOf("hat_bow"),
     val unlockedTopics: Set<String> = emptySet(),
-    val unlockedPalettes: Set<String> = emptySet()
+    val unlockedPalettes: Set<String> = emptySet(),
+    val unlockedBackgrounds: Set<String> = emptySet()
 )
 
 typealias Pet = PetData
@@ -131,7 +132,8 @@ class CompanionManager(context: Context) {
             equippedAccessory = prefs.getString("equipped_acc", null),
             unlockedItemIds = HashSet(unlocked),
             unlockedTopics = HashSet(prefs.getStringSet("unlocked_topics", emptySet()) ?: emptySet()),
-            unlockedPalettes = HashSet(prefs.getStringSet("unlocked_palettes", emptySet()) ?: emptySet())
+            unlockedPalettes = HashSet(prefs.getStringSet("unlocked_palettes", emptySet()) ?: emptySet()),
+            unlockedBackgrounds = HashSet(prefs.getStringSet("unlocked_backgrounds", emptySet()) ?: emptySet())
         )
         prefs.edit().putLong("last_visit_day", currentDay()).putInt("happiness", pet.happiness).apply()
         return pet
@@ -152,6 +154,7 @@ class CompanionManager(context: Context) {
             .putStringSet("unlocked_items", pet.unlockedItemIds)
             .putStringSet("unlocked_topics", pet.unlockedTopics)
             .putStringSet("unlocked_palettes", pet.unlockedPalettes)
+            .putStringSet("unlocked_backgrounds", pet.unlockedBackgrounds)
             .putLong("last_visit_day", currentDay())
             .apply()
         _petState.value = pet
@@ -202,6 +205,15 @@ class CompanionManager(context: Context) {
         if (paletteId in current.unlockedPalettes) return true
         if (current.stars < price) return false
         savePet(current.copy(stars = current.stars - price, unlockedPalettes = current.unlockedPalettes + paletteId))
+        return true
+    }
+
+    /** Háttér feloldása csillagért. Hamisat ad vissza, ha nincs elég csillag. */
+    fun unlockBackground(backgroundId: String, price: Int): Boolean {
+        val current = _petState.value
+        if (backgroundId in current.unlockedBackgrounds) return true
+        if (current.stars < price) return false
+        savePet(current.copy(stars = current.stars - price, unlockedBackgrounds = current.unlockedBackgrounds + backgroundId))
         return true
     }
 

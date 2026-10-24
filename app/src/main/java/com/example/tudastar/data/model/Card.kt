@@ -19,8 +19,7 @@ data class Card(
     val availableFrom: String? = null,
     val isBookmarked: Boolean = false,
     val isRead: Boolean = false,
-    val userNote: String? = null,
-    val natGradeTag: String = category.natGrade
+    val userNote: String? = null
 )
 
 data class QuizQuestion(

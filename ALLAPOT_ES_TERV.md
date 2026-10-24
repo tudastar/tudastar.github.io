@@ -1,4 +1,4 @@
-# Tudástár v2 (4.3) – állapot és fejlesztési terv
+# Tudástár v2 (4.4) – állapot és fejlesztési terv
 
 *Utolsó frissítés: 2026. október 23.*
 
@@ -126,9 +126,23 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
   Az érintésfelismerés pont-a-sokszögben vizsgálattal működik. A teszt minden vármegyeszékhelyet a saját vármegyéjébe tesz.
 - **Szóláskiegészítő:** 80 közmondás, szólás és szóláshasonlat jelentéssel. A gyerek kiegészíti a szólás végét, vagy kiválasztja, mit jelent, és a válasz után mindig megkapja a teljes szólást és a jelentését.
 
+### Kártyák, háttér, hangok (2026. október 24., második kör)
+- **Évfolyamjelölés eltávolítva:** sehol nincs osztálysáv. A kártya fejlécében a téma színes címkéje látszik, tanmenetkártyán „🎒 Tanmenet” címkével.
+- **Felfedezés:**
+  - nincsenek darabszámok;
+  - a kártyák véletlen sorrendben jönnek, témaváltáskor és **hosszabb lehúzásos frissítéskor** újrakeverednek, visszalépéskor a sorrend megmarad;
+  - keresésnél relevancia szerinti a sorrend.
+- **Új kártyadizájn:**
+  - témaszínű ikonlapka, kiemelkedő fehér kártya;
+  - „ÚJ” jelölés az olvasatlanokon, zöld ✓ az olvasottakon;
+  - mentés csillaggal közvetlenül a kártyán;
+  - „🎒 Tanmenet” jelzés alul.
+- **Háttér:** egyszínű és színátmenet (ingyenes), pöttyök (80 ⭐), csillagos ég (120 ⭐), buborékok (120 ⭐), a kinézet színeiből. Olvasáskor sima felület van alatta.
+- **Hangeffektek:** szintetizált, lágy, harangszerű hangok (`tools/build_sounds.py`, `res/raw`), SoundPoollal. A Profilban kikapcsolhatók.
+
 ### Kiadás
 - **Önálló, új app:** a csomagazonosító `hu.tudastar.v2`, az ikon alatti név **„Tudástár v2”**. A telefon új appként, szűzen telepíti, a régi „Tudástár” (`com.example.tudastar`) mellé. Adat nem jön át a régiből.
-- **Verzió:** 4.3 (`versionCode` 7).
+- **Verzió:** 4.4 (`versionCode` 8).
 - **Telepítőfájlok a projektmappában:** `Tudastar_v2_debug.apk` és `Tudastar_v2_release.apk` (nincsenek gitben).
 - **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
 - **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.

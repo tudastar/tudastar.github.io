@@ -31,6 +31,8 @@ import com.example.tudastar.logic.CertificateData
 import com.example.tudastar.logic.CertificateGenerator
 import com.example.tudastar.logic.companion.isUnlockedFor
 import com.example.tudastar.ui.components.SplashContent
+import com.example.tudastar.ui.theme.AppBackgroundLayer
+import com.example.tudastar.ui.util.ReadingSettings
 import com.example.tudastar.logic.games.HungaryMap
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -131,6 +133,9 @@ fun TudastarApp(container: AppContainer) {
             }
         )
     }
+
+    // A választott háttér (minta) a teljes app mögött
+    AppBackgroundLayer(styleId = ReadingSettings.backgroundId)
 
     Scaffold(
         // A rendszersávokat a belső képernyők kezelik; itt csak az alsó navigációs sáv helyét hagyjuk ki

@@ -10,6 +10,7 @@ import com.example.tudastar.logic.screentime.ScreenTimeManager
 import com.example.tudastar.notifications.QuestReminderScheduler
 import com.example.tudastar.ui.util.KaraokeTtsManager
 import com.example.tudastar.ui.util.ReadingSettings
+import com.example.tudastar.ui.util.SoundManager
 
 /** Az app közös objektumai. Egy példány él a folyamat teljes élettartama alatt. */
 class AppContainer(app: Application) {
@@ -31,6 +32,7 @@ class TudastarApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         ReadingSettings.init(this)
+        SoundManager.init(this)
         container = AppContainer(this)
         container.reminderScheduler.applySchedule()
     }

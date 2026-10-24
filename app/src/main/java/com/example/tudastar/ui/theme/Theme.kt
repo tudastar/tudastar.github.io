@@ -9,6 +9,7 @@ import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.text.ExperimentalTextApi
@@ -162,10 +163,14 @@ fun TudastarTheme(content: @Composable () -> Unit) {
         ThemeMode.DARK -> true
     }
     val palette = Palettes.byId(ReadingSettings.paletteId)
-    MaterialTheme(
-        colorScheme = if (dark) darkScheme(palette) else lightScheme(palette),
-        typography = AppTypography,
-        shapes = AppShapes,
-        content = content
-    )
+    val scheme = if (dark) darkScheme(palette) else lightScheme(palette)
+    // A képernyők háttere átlátszó, a tényleges hátteret (és a választott mintát) az AppBackgroundLayer rajzolja
+    CompositionLocalProvider(LocalAppBackgroundColor provides scheme.background) {
+        MaterialTheme(
+            colorScheme = scheme.copy(background = Color.Transparent),
+            typography = AppTypography,
+            shapes = AppShapes,
+            content = content
+        )
+    }
 }

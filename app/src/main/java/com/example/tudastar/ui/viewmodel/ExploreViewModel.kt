@@ -39,8 +39,16 @@ class ExploreViewModel(
         private set
     var isLoading by mutableStateOf(true)
         private set
+    var isRefreshing by mutableStateOf(false)
+        private set
 
     private var loadJob: Job? = null
+
+    /**
+     * A böngészett kártyák véletlen sorrendje (kártya-azonosító -> hely). Témaváltáskor és frissítéskor
+     * újrakeveredik; visszalépéskor megmarad, hogy a gyerek ne veszítse el, hol tartott.
+     */
+    private var order: Map<String, Int> = emptyMap()
 
     fun updateQuery(query: String) {
         searchQuery = query
@@ -51,29 +59,52 @@ class ExploreViewModel(
     fun updateCategory(category: Category?) {
         selectedCategory = category
         handle["category"] = category?.name
-        reload()
+        reload(reshuffle = true)
     }
 
     fun toggleCurriculum() {
         onlyCurriculum = !onlyCurriculum
         handle["curriculum"] = onlyCurriculum
-        reload()
+        reload(reshuffle = true)
     }
 
-    /** Újratöltés (pl. visszatéréskor, hogy az olvasott/mentett jelölések frissek legyenek). */
-    fun reload(debounce: Boolean = false) {
+    /** Lehúzásos frissítés: újratöltés új, véletlen sorrenddel. */
+    fun refresh() {
+        isRefreshing = true
+        reload(reshuffle = true)
+    }
+
+    /** Mentés/mentés törlése közvetlenül a listából (a sorrend nem változik). */
+    fun toggleBookmark(card: Card) {
+        viewModelScope.launch {
+            val bookmarked = repository.toggleBookmark(card.id)
+            cards = cards.map { if (it.id == card.id) it.copy(isBookmarked = bookmarked) else it }
+        }
+    }
+
+    /**
+     * Újratöltés (pl. visszatéréskor, hogy az olvasott/mentett jelölések frissek legyenek).
+     * Böngészéskor a kártyák véletlen sorrendben jönnek (hogy ne mindig az első néhány kártyát olvassa);
+     * keresésnél relevancia szerint (a címben talált kártyák elöl).
+     */
+    fun reload(debounce: Boolean = false, reshuffle: Boolean = false) {
         loadJob?.cancel()
         loadJob = viewModelScope.launch {
             // Gépelés közben nem keresünk minden betűre
             if (debounce) delay(250)
             if (cards.isEmpty()) isLoading = true
-            // Keresésnél minden kártya látszik (a zárolt témáké lakattal); a böngészésnél csak a feloldott témák
             cards = if (searchQuery.isNotBlank()) {
+                // Keresésnél minden kártya látszik (a zárolt témáké lakattal)
                 repository.search(searchQuery, selectedCategory, onlyCurriculum)
             } else {
-                repository.getCards(selectedCategory, onlyCurriculum).filter { isUnlocked(it.category) }
+                val loaded = repository.getCards(selectedCategory, onlyCurriculum).filter { isUnlocked(it.category) }
+                if (reshuffle || order.isEmpty() || loaded.any { it.id !in order }) {
+                    order = loaded.shuffled().mapIndexed { index, card -> card.id to index }.toMap()
+                }
+                loaded.sortedBy { order[it.id] }
             }
             isLoading = false
+            isRefreshing = false
         }
     }
 }

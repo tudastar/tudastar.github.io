@@ -24,6 +24,7 @@ import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.repository.TudastarRepository
 import com.example.tudastar.logic.progress.Reward
 import com.example.tudastar.ui.util.KaraokeTtsManager
+import com.example.tudastar.ui.theme.color
 import com.example.tudastar.ui.util.ReadingSettings
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -69,7 +70,8 @@ fun ArticleDetailScreen(
 
     val letterSpacing = ReadingSettings.letterSpacingSp.sp
 
-    val backgroundColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperBackground else MaterialTheme.colorScheme.background
+    // Olvasáshoz sima felület (a választott mintás háttér itt nem látszik, hogy ne zavarja az olvasást)
+    val backgroundColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperBackground else MaterialTheme.colorScheme.surface
     val textColor = if (ReadingSettings.isWarmPaperMode) ReadingSettings.warmPaperText else MaterialTheme.colorScheme.onBackground
 
     Scaffold(
@@ -108,22 +110,35 @@ fun ArticleDetailScreen(
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // CÍM ÉS NAT CÍMKE
+            // TÉMA- ÉS TANMENETCÍMKE
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = card.natGradeTag,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.primary,
+                    text = "${card.category.icon} ${card.category.huName}",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = Color.White,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier
-                        .clip(RoundedCornerShape(8.dp))
-                        .background(MaterialTheme.colorScheme.primaryContainer)
-                        .padding(horizontal = 8.dp, vertical = 4.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                        .background(card.category.color)
+                        .padding(horizontal = 10.dp, vertical = 4.dp)
                 )
+                if (card.isCurriculum) {
+                    Text(
+                        text = "🎒 Tanmenet",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onTertiaryContainer,
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(10.dp))
+                            .background(MaterialTheme.colorScheme.tertiaryContainer)
+                            .padding(horizontal = 10.dp, vertical = 4.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.weight(1f))
 
                 Text(
                     text = "⏱️ ${card.readTime} perc olvasás",

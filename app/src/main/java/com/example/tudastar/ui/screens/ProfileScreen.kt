@@ -31,10 +31,14 @@ import com.example.tudastar.logic.companion.isUnlockedFor
 import com.example.tudastar.logic.parent.ParentSettings
 import com.example.tudastar.ui.components.TopicChipFlow
 import com.example.tudastar.ui.components.UnlockTopicDialog
+import com.example.tudastar.ui.theme.AppBackgroundLayer
+import com.example.tudastar.ui.theme.AppBackgroundStyle
+import com.example.tudastar.ui.theme.AppBackgrounds
 import com.example.tudastar.ui.theme.AppPalette
 import com.example.tudastar.ui.theme.Palettes
 import com.example.tudastar.ui.theme.ThemeMode
 import com.example.tudastar.ui.util.ReadingSettings
+import com.example.tudastar.ui.util.SoundManager
 
 /** Profil: becenév, pajtás, csillagok, kinézet (színpaletták), világos/sötét mód, betűméret, témák. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -50,6 +54,7 @@ fun ProfileScreen(
     val pet by companionManager.petState.collectAsState()
     var nickname by remember { mutableStateOf(parentSettings.childName) }
     var paletteToBuy by remember { mutableStateOf<AppPalette?>(null) }
+    var backgroundToBuy by remember { mutableStateOf<AppBackgroundStyle?>(null) }
     var topicToUnlock by remember { mutableStateOf<Category?>(null) }
 
     paletteToBuy?.let { palette ->
@@ -73,6 +78,30 @@ fun ProfileScreen(
                 }) { Text(if (enough) "Megveszem! 🎨" else "Rendben") }
             },
             dismissButton = { if (enough) TextButton(onClick = { paletteToBuy = null }) { Text("Mégse") } }
+        )
+    }
+
+    backgroundToBuy?.let { bg ->
+        val enough = pet.stars >= bg.price
+        AlertDialog(
+            onDismissRequest = { backgroundToBuy = null },
+            title = { Text("${bg.emoji} ${bg.name} háttér", fontWeight = FontWeight.Bold) },
+            text = {
+                Text(
+                    if (enough) "Ez a háttér ${bg.price} csillagba kerül. Most ${pet.stars} csillagod van. Megveszed?"
+                    else "Ehhez ${bg.price} csillag kell, neked most ${pet.stars} van. Még ${bg.price - pet.stars} hiányzik."
+                )
+            },
+            confirmButton = {
+                Button(onClick = {
+                    if (enough && companionManager.unlockBackground(bg.id, bg.price)) {
+                        ReadingSettings.updateBackground(bg.id)
+                        Toast.makeText(context, "${bg.emoji} ${bg.name} háttér feloldva!", Toast.LENGTH_SHORT).show()
+                    }
+                    backgroundToBuy = null
+                }) { Text(if (enough) "Megveszem!" else "Rendben") }
+            },
+            dismissButton = { if (enough) TextButton(onClick = { backgroundToBuy = null }) { Text("Mégse") } }
         )
     }
 
@@ -190,6 +219,36 @@ fun ProfileScreen(
                 }
             }
 
+            // HÁTTÉR
+            Text("🖼️ Háttér", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            AppBackgrounds.all.chunked(3).forEach { row ->
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    row.forEach { bg ->
+                        val owned = bg.price == 0 || bg.id in pet.unlockedBackgrounds
+                        BackgroundTile(
+                            style = bg,
+                            owned = owned,
+                            selected = ReadingSettings.backgroundId == bg.id,
+                            modifier = Modifier.weight(1f),
+                            onClick = { if (owned) ReadingSettings.updateBackground(bg.id) else backgroundToBuy = bg }
+                        )
+                    }
+                    repeat(3 - row.size) { Spacer(modifier = Modifier.weight(1f)) }
+                }
+            }
+
+            Text("🔊 Hangok", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Hangeffektek", modifier = Modifier.weight(1f))
+                Switch(
+                    checked = ReadingSettings.soundEnabled,
+                    onCheckedChange = {
+                        ReadingSettings.updateSoundEnabled(it)
+                        if (it) SoundManager.playSuccess()
+                    }
+                )
+            }
+
             Text("🌗 Világos vagy sötét", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 listOf(ThemeMode.SYSTEM to "Automatikus", ThemeMode.LIGHT to "☀️ Világos", ThemeMode.DARK to "🌙 Sötét").forEach { (mode, label) ->
@@ -274,3 +333,45 @@ private fun PaletteTile(
         }
     }
 }
+
+@Composable
+private fun BackgroundTile(
+    style: AppBackgroundStyle,
+    owned: Boolean,
+    selected: Boolean,
+    modifier: Modifier,
+    onClick: () -> Unit
+) {
+    Card(
+        modifier = modifier
+            .clickable(onClick = onClick)
+            .then(if (selected) Modifier.border(3.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(16.dp)) else Modifier),
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh)
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            // Kis előnézet a mintáról
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(56.dp)
+                    .clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))
+            ) {
+                AppBackgroundLayer(styleId = style.id)
+            }
+            Text("${style.emoji} ${style.name}", fontSize = 12.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center,
+                modifier = Modifier.padding(top = 4.dp))
+            Text(
+                text = when {
+                    selected -> "✔ Ez van"
+                    owned -> "Kiválaszt"
+                    else -> "🔒 ${style.price} ⭐"
+                },
+                fontSize = 11.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(bottom = 6.dp)
+            )
+        }
+    }
+}
+
