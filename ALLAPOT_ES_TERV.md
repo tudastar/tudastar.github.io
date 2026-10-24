@@ -1,4 +1,4 @@
-# Tudástár v2 (4.5) – állapot és fejlesztési terv
+# Tudástár v2 (4.5.1) – állapot és fejlesztési terv
 
 *Utolsó frissítés: 2026. október 23.*
 
@@ -164,7 +164,7 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 
 ### Kiadás
 - **Önálló, új app:** a csomagazonosító `hu.tudastar.v2`, az ikon alatti név **„Tudástár v2”**. A telefon új appként, szűzen telepíti, a régi „Tudástár” (`com.example.tudastar`) mellé. Adat nem jön át a régiből.
-- **Verzió:** 4.5 (`versionCode` 9).
+- **Verzió:** 4.5.1 (`versionCode` 10). A kezdő csillagegyenleg új telepítéskor és új gyerekprofilnál 50 ⭐ (korábban 120); a meglévő egyenlegek nem változnak.
 - **Telepítőfájlok a projektmappában:** `Tudastar_v2_debug.apk` és `Tudastar_v2_release.apk` (nincsenek gitben).
 - **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
 - **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.
@@ -174,7 +174,7 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 | Mit | Eredmény |
 |---|---|
 | `python tools/validate_content.py` | 1005 kártya, 2010 kérdés, 0 hiba |
-| `./gradlew testDebugUnitTest` | 49/49 zöld (4.5-ben új: pajtás-szükségletek és gondozás, okos ajánlás, kitüntetések, helyesírás, kakukktojás, napi rejtvény és sorozat, szorzóverseny, tanítás, heti jelentés, saját kártya, szomszédok és „Hol van?”; 4.3–4.4-ben: térképadat és székhelyek, térképes és szólás-kérdések, témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
+| `./gradlew testDebugUnitTest` | 50/50 zöld (4.5-ben új: pajtás-szükségletek és gondozás, okos ajánlás, kitüntetések, helyesírás, kakukktojás, napi rejtvény és sorozat, szorzóverseny, tanítás, heti jelentés, saját kártya, szomszédok és „Hol van?”; 4.3–4.4-ben: térképadat és székhelyek, térképes és szólás-kérdések, témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
 | Felületi tesztek emulátoron (`AppSmokeTest`) | 3/3 zöld: ékezet nélküli keresés, fülek és játékok vissza gombbal, próbadolgozat indítása |
 | `./gradlew assembleDebug` / `assembleRelease` | sikeres; a release APK 3,9 MB (a debug 22 MB) |
 | Emulátor (4.5): frissítés 4.4-ről | csillagok, pajtás és ruhák megmaradtak; pajtás-szoba, etetés, ❗ jelzés, napi rejtvény, kitüntetés-polc és tanítás működik |

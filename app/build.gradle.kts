@@ -24,8 +24,8 @@ android {
         applicationId = "hu.tudastar.v2"
         minSdk = 26
         targetSdk = 35
-        versionCode = 9
-        versionName = "4.5"
+        versionCode = 10
+        versionName = "4.5.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

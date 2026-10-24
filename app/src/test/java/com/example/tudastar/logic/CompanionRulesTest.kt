@@ -21,6 +21,12 @@ class CompanionRulesTest {
     }
 
     @Test
+    fun `kezdo egyenleg 50 csillag`() {
+        assertEquals(50, CompanionRules.STARTING_STARS)
+        assertEquals(50, com.example.tudastar.logic.companion.PetData().stars)
+    }
+
+    @Test
     fun `negativ XP nem csokkent`() {
         assertEquals(3 to 20, CompanionRules.applyXp(3, 20, -50))
     }

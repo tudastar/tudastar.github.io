@@ -54,7 +54,7 @@ data class PetData(
     val level: Int = 1,
     val xp: Int = 0,
     val happiness: Int = 100,
-    val stars: Int = 120,
+    val stars: Int = CompanionRules.STARTING_STARS,
     val totalStarsEarned: Int = 0,
     val equippedHat: String? = "hat_bow",
     val equippedGlasses: String? = null,
@@ -92,6 +92,9 @@ object PetCharacters {
 /** Pajtás-szabályok, Android-függőség nélkül (unit tesztelhető). */
 object CompanionRules {
     const val XP_PER_LEVEL = 100
+
+    /** Kezdő csillagegyenleg új telepítéskor és új gyerekprofilnál. */
+    const val STARTING_STARS = 50
 
     /** A tanulás a pajtásnak is örömet okoz. */
     const val LEARNING_FUN_BONUS = 5f
@@ -143,7 +146,7 @@ class CompanionManager(context: Context, prefsName: String = "tudastar_companion
             level = prefs.getInt("level", 1),
             xp = prefs.getInt("xp", 0),
             happiness = prefs.getInt("happiness", 100),
-            stars = prefs.getInt("stars", 120),
+            stars = prefs.getInt("stars", CompanionRules.STARTING_STARS),
             totalStarsEarned = prefs.getInt("stars_earned_total", 0),
             equippedHat = prefs.getString("equipped_hat", "hat_bow"),
             equippedGlasses = prefs.getString("equipped_glasses", null),
