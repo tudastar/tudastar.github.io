@@ -14,7 +14,7 @@ import com.example.tudastar.R
 import com.example.tudastar.TudastarApplication
 
 /**
- * Esti emlékeztető: csak akkor szól, ha a gyerek aznap még nem tanult.
+ * Esti emlékeztető: akkor szól, ha a gyerek aznap még nem tanult, vagy a pajtásnak valamire szüksége van.
  * Újraindítás és app-frissítés után újraütemezi az emlékeztetőt.
  */
 class QuestReminderReceiver : BroadcastReceiver() {
@@ -24,12 +24,25 @@ class QuestReminderReceiver : BroadcastReceiver() {
         when (intent.action) {
             Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED -> container.reminderScheduler.applySchedule()
             QuestReminderScheduler.ACTION_REMIND -> {
-                if (!container.dailyQuest.learnedToday()) showReminder(context, container.companionManager.petState.value.name)
+                // A pajtás szükségletei is számítanak: ha éhes vagy szomjas, akkor is szól
+                container.companionManager.refreshNeeds()
+                val pet = container.companionManager.petState.value
+                val learned = container.dailyQuest.learnedToday()
+                val need = pet.urgentNeed
+                if (!learned || need != null) {
+                    val title = if (need != null) "🐾 ${pet.name}: ${need.request}" else "🐾 ${pet.name} hiányol téged!"
+                    val text = when {
+                        !learned && need != null -> "Gondoskodj róla, és tanuljatok ma is együtt egy kártyát!"
+                        need != null -> "Nézz rá a pajtásodra, várja, hogy gondoskodj róla!"
+                        else -> "Ma még nem tanultatok. Egy kártya és egy kvíz, és teljesül a napi küldetés!"
+                    }
+                    showReminder(context, title, text)
+                }
             }
         }
     }
 
-    private fun showReminder(context: Context, petName: String) {
+    private fun showReminder(context: Context, title: String, text: String) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             ContextCompat.checkSelfPermission(context, android.Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) return
@@ -42,8 +55,8 @@ class QuestReminderReceiver : BroadcastReceiver() {
         )
         val notification = NotificationCompat.Builder(context, QuestReminderScheduler.CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_quest)
-            .setContentTitle("🐾 $petName hiányol téged!")
-            .setContentText("Ma még nem tanultatok. Egy kártya és egy kvíz, és teljesül a napi küldetés!")
+            .setContentTitle(title)
+            .setContentText(text)
             .setContentIntent(openApp)
             .setAutoCancel(true)
             .build()

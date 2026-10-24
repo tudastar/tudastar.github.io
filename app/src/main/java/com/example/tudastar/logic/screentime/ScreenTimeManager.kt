@@ -21,9 +21,9 @@ data class DailyUsage(
  *
  * Csak akkor számol, amikor az app előtérben van (a MainActivity RESUMED állapotában hívja a tickOneSecond-ot).
  */
-class ScreenTimeManager(context: Context) {
+class ScreenTimeManager(context: Context, prefsName: String = "tudastar_screentime") {
 
-    private val prefs = context.getSharedPreferences("tudastar_screentime", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences(prefsName, Context.MODE_PRIVATE)
 
     // Napi limit percekben (0 = nincs limit)
     var dailyLimitMinutes: Int

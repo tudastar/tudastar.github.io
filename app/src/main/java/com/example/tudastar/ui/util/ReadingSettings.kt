@@ -35,8 +35,9 @@ object ReadingSettings {
     val warmPaperBackground = Color(0xFFFAF3E0)
     val warmPaperText = Color(0xFF2C2416)
 
-    fun init(context: Context) {
-        val p = context.getSharedPreferences("tudastar_reading", Context.MODE_PRIVATE)
+    /** Profilváltáskor újra meghívódik a profil saját beállításfájljával. */
+    fun init(context: Context, prefsName: String = "tudastar_reading") {
+        val p = context.getSharedPreferences(prefsName, Context.MODE_PRIVATE)
         prefs = p
         fontSizeMultiplier = p.getFloat("font_size", 1.0f)
         isDyslexiaMode = p.getBoolean("dyslexia", false)

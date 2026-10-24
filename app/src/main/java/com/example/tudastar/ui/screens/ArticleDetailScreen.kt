@@ -40,7 +40,8 @@ fun ArticleDetailScreen(
     ttsManager: KaraokeTtsManager,
     onCardRead: suspend (Card) -> Reward,
     onStartQuiz: (Card) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onTeachPet: ((Card) -> Unit)? = null
 ) {
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
@@ -365,6 +366,16 @@ fun ArticleDetailScreen(
                         fontSize = 16.sp,
                         fontWeight = FontWeight.Bold
                     )
+                }
+                if (onTeachPet != null) {
+                    Spacer(modifier = Modifier.height(10.dp))
+                    OutlinedButton(
+                        onClick = { onTeachPet(card) },
+                        modifier = Modifier.fillMaxWidth().height(52.dp),
+                        shape = RoundedCornerShape(16.dp)
+                    ) {
+                        Text("🐾 Tanítsd meg a pajtásodnak!", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    }
                 }
             }
         }

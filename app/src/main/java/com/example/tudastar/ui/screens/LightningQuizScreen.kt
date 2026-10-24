@@ -31,7 +31,7 @@ fun LightningQuizScreen(
     onBack: () -> Unit
 ) {
     val context = LocalContext.current
-    val prefs = remember { context.getSharedPreferences("tudastar_games", Context.MODE_PRIVATE) }
+    val prefs = remember { (context.applicationContext as com.example.tudastar.TudastarApplication).container.gamesPrefs }
     val scope = rememberCoroutineScope()
 
     var game by remember { mutableIntStateOf(0) }

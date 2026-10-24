@@ -1,8 +1,18 @@
-# Tudástár v2 (4.4) — Következő Generációs Oktatóalkalmazás Gyermekeknek
+# Tudástár v2 (4.5) — Következő Generációs Oktatóalkalmazás Gyermekeknek
 
 A **Tudástár v4.0** egy didaktikailag optimalizált, kifejezetten a 4. osztályos iskolai tananyaghoz és tanmenethez igazított interaktív tudásbázis és játékos oktatóalkalmazás. Az applikáció **100% offline működésű**, nem igényel internetkapcsolatot, így maximális adatvédelmet és biztonságot nyújt a gyermekeknek.
 
 ---
+
+## ✨ Újdonságok a 4.5-ös verzióban
+
+- 🐾 **Tamagocsi-pajtás:** enni, inni, aludni, fürdeni és játszani kér; a szobáját bútorokkal lehet berendezni.
+- 👨‍👩‍👧 **Több gyerekprofil:** testvéreknek külön haladás, pajtás és csillagok; induláskor „Ki tanul most?”.
+- 🏅 **Kitüntetések** (28 jelvény) és **heti összefoglaló**; a szülőnek megosztható heti jelentés.
+- ✨ **Okos ajánlás:** az olvasatlan és gyakorlandó kártyák kerülnek előre.
+- 🐾 **Tanítsd meg a pajtásodnak!**, ✍️ **saját kártya** szülői jóváhagyással.
+- 🎮 Új játékok: **Helyesírás-detektív**, **Kakukktojás**, **Szorzótábla-verseny**, **Napi rejtvény**; a térképes kvízben hegységek, szomszédos országok és **„Hol van?”** mód.
+- 💾 **Mentés és visszaállítás** fájlba (telefoncseréhez).
 
 ## ✨ Újdonságok a 4.1-es verzióban
 

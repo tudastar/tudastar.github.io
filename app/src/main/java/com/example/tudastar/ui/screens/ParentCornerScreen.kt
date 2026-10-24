@@ -28,6 +28,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.tudastar.data.model.LearningStats
 import com.example.tudastar.data.repository.TudastarRepository
+import com.example.tudastar.logic.badges.BadgeManager
+import com.example.tudastar.logic.profile.ProfileStore
 import com.example.tudastar.logic.companion.CompanionManager
 import androidx.core.content.ContextCompat
 import com.example.tudastar.logic.parent.ParentSettings
@@ -50,7 +52,10 @@ fun ParentCornerScreen(
     reminderScheduler: QuestReminderScheduler,
     onShowCertificate: () -> Unit,
     onOpenCard: (String) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    badges: BadgeManager,
+    profileStore: ProfileStore,
+    onSwitchProfile: (String) -> Unit
 ) {
     var isUnlocked by remember { mutableStateOf(false) }
     var recoveryCodeToShow by remember { mutableStateOf<String?>(null) }
@@ -239,6 +244,16 @@ fun ParentCornerScreen(
                 }
             }
 
+            // HETI JELENTÉS (megosztható)
+            SectionTitle("📨 Heti jelentés")
+            SectionCard {
+                WeeklyReportSection(badges, parentSettings.childName) { repository.getWeakCategories().map { it.huName } }
+            }
+
+            // SAJÁT KÁRTYÁK JÓVÁHAGYÁSA
+            SectionTitle("✍️ Saját kártyák jóváhagyása")
+            SectionCard { CustomCardApprovalSection(repository) }
+
             // KÉPERNYŐIDŐ ÉS PIHENŐIDŐ KORLÁTOZÁS
             SectionTitle("⏱️ Képernyőidő és Egészség")
             SectionCard {
@@ -347,6 +362,14 @@ fun ParentCornerScreen(
                     Text("Dicsérő Oklevél Előnézete és Kiállítása", fontWeight = FontWeight.Bold, color = Color.Black)
                 }
             }
+
+            // GYEREKPROFILOK
+            SectionTitle("👨‍👩‍👧 Gyerekprofilok")
+            SectionCard { ProfileManagerSection(profileStore, onSwitchProfile) }
+
+            // MENTÉS ÉS VISSZAÁLLÍTÁS
+            SectionTitle("💾 Mentés és visszaállítás")
+            SectionCard { BackupSection(profileStore, onRestored = { onSwitchProfile(profileStore.currentId) }) }
 
             // BIZTONSÁG
             SectionTitle("🔒 Biztonság")

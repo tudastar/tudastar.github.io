@@ -49,9 +49,9 @@ object DailyQuestRules {
  * Napi küldetés: 2 új kártya + 1 kvíz/próbateszt + 1 játék. Teljesítéskor egyszer napi bónusz jár,
  * és nő a napi sorozat (streak).
  */
-class DailyQuestManager(context: Context) {
+class DailyQuestManager(context: Context, prefsName: String = "tudastar_daily") {
 
-    private val prefs = context.getSharedPreferences("tudastar_daily", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences(prefsName, Context.MODE_PRIVATE)
 
     private val _state = MutableStateFlow(load())
     val state: StateFlow<DailyQuestState> = _state.asStateFlow()

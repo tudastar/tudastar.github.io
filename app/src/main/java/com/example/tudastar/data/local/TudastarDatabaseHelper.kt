@@ -8,6 +8,7 @@ import android.database.sqlite.SQLiteOpenHelper
 import android.util.Log
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
+import com.example.tudastar.data.model.CustomCard
 import com.example.tudastar.data.model.LearningStats
 import com.example.tudastar.data.model.MemoryPair
 import com.example.tudastar.data.model.QuizKind
@@ -32,11 +33,10 @@ import java.util.Locale
  *
  * A keresés a search_text oszlopon fut, amely ékezet- és kisbetű-független (lásd SearchText).
  */
-class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
+class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(context, name, null, DATABASE_VERSION) {
 
     companion object {
-        const val DATABASE_NAME = "tudastar_v4.db"
-        const val DATABASE_VERSION = 4
+        const val DATABASE_VERSION = 5
 
         private const val TAG = "TudastarDb"
 
@@ -48,11 +48,16 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         private const val TABLE_MISTAKES = "quiz_mistakes"
         private const val TABLE_META = "meta"
         private const val TABLE_REVIEW = "review_items"
+        private const val TABLE_CUSTOM = "custom_cards"
+
+        /** A saját (gyerek által írt) kártyák azonosító-előtagja a cards táblában. */
+        const val CUSTOM_ID_PREFIX = "own_"
 
         private const val SELECT_CARDS = """
             SELECT c.*,
                    IFNULL(p.is_bookmarked, 0) AS is_bookmarked,
                    IFNULL(p.is_read, 0) AS is_read,
+                   IFNULL(p.read_count, 0) AS read_count,
                    p.user_note AS user_note
             FROM $TABLE_CARDS c
             LEFT JOIN $TABLE_PROGRESS p ON p.card_id = c.id
@@ -61,13 +66,12 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         // A 2. féléves kártyák csak az availableFrom dátumtól látszanak
         private const val AVAILABLE = "(c.available_from IS NULL OR c.available_from <= ?)"
 
-        @Volatile
-        private var instance: TudastarDatabaseHelper? = null
+        private val instances = mutableMapOf<String, TudastarDatabaseHelper>()
 
-        fun getInstance(context: Context): TudastarDatabaseHelper =
-            instance ?: synchronized(this) {
-                instance ?: TudastarDatabaseHelper(context.applicationContext).also { instance = it }
-            }
+        /** Profilonként egy adatbázis (a fájlnév: ProfileNames.database). */
+        fun getInstance(context: Context, name: String): TudastarDatabaseHelper = synchronized(this) {
+            instances.getOrPut(name) { TudastarDatabaseHelper(context.applicationContext, name) }
+        }
     }
 
     override fun onCreate(db: SQLiteDatabase) {
@@ -131,6 +135,7 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
                 card_id TEXT PRIMARY KEY,
                 is_bookmarked INTEGER NOT NULL DEFAULT 0,
                 is_read INTEGER NOT NULL DEFAULT 0,
+                read_count INTEGER NOT NULL DEFAULT 0,
                 read_at INTEGER,
                 user_note TEXT
             )
@@ -164,6 +169,23 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         )
 
         db.execSQL("CREATE TABLE IF NOT EXISTS $TABLE_META (key TEXT PRIMARY KEY, value TEXT)")
+
+        // A gyerek által írt saját kártyák (a szülő hagyja jóvá; jóváhagyva a cards táblába is bekerülnek)
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS $TABLE_CUSTOM (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                category TEXT NOT NULL,
+                title TEXT NOT NULL,
+                text TEXT NOT NULL,
+                question TEXT NOT NULL,
+                options_json TEXT NOT NULL,
+                answer INTEGER NOT NULL,
+                approved INTEGER NOT NULL DEFAULT 0,
+                created_at INTEGER NOT NULL
+            )
+            """.trimIndent()
+        )
 
         // Ismétlendő (korábban hibázott) kérdések, Leitner-dobozokkal (lásd ReviewRules)
         db.execSQL(
@@ -203,6 +225,21 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
             // v3 -> v4: ismétlési tábla (a createUserTables csak a hiányzó táblákat hozza létre)
             createUserTables(db)
         }
+        if (oldVersion < 5) {
+            // v4 -> v5: olvasásszám (okos ajánlás) és saját kártyák
+            if (!hasColumn(db, TABLE_PROGRESS, "read_count")) {
+                db.execSQL("ALTER TABLE $TABLE_PROGRESS ADD COLUMN read_count INTEGER NOT NULL DEFAULT 0")
+                db.execSQL("UPDATE $TABLE_PROGRESS SET read_count = is_read")
+            }
+            createUserTables(db)
+        }
+    }
+
+    private fun hasColumn(db: SQLiteDatabase, table: String, column: String): Boolean {
+        db.rawQuery("PRAGMA table_info($table)", null).use { c ->
+            while (c.moveToNext()) if (c.getString(c.getColumnIndexOrThrow("name")) == column) return true
+        }
+        return false
     }
 
     private fun dropContentTables(db: SQLiteDatabase) {
@@ -247,6 +284,7 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
                 db.execSQL("INSERT INTO main.$TABLE_CARDS ($cardColumns) SELECT $cardColumns FROM src.cards")
                 db.execSQL("INSERT INTO main.$TABLE_PAIRS (category, pair_a, pair_b) SELECT category, pair_a, pair_b FROM src.memory_pairs")
                 db.execSQL("INSERT INTO main.$TABLE_WORDS (category, word, hint, lang) SELECT category, word, hint, lang FROM src.scramble_words")
+                syncCustomCards(db)
                 setMeta("content_hash", contentHash, db)
                 db.setTransactionSuccessful()
             } finally {
@@ -431,7 +469,7 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         }
     }
 
-    /** Olvasottnak jelöli a kártyát. Igazat ad vissza, ha most olvasta el először. */
+    /** Olvasottnak jelöli a kártyát és növeli az olvasásszámot. Igazat ad vissza, ha most olvasta el először. */
     fun markAsRead(cardId: String): Boolean {
         val db = writableDatabase
         ensureProgressRow(db, cardId)
@@ -439,7 +477,21 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
             put("is_read", 1)
             put("read_at", System.currentTimeMillis())
         }
-        return db.update(TABLE_PROGRESS, cv, "card_id = ? AND is_read = 0", arrayOf(cardId)) > 0
+        val first = db.update(TABLE_PROGRESS, cv, "card_id = ? AND is_read = 0", arrayOf(cardId)) > 0
+        db.execSQL("UPDATE $TABLE_PROGRESS SET read_count = read_count + 1 WHERE card_id = ?", arrayOf(cardId))
+        return first
+    }
+
+    /** Témák, amelyekben a legtöbbet hibázott (az okos ajánláshoz). */
+    fun getWeakCategories(limit: Int = 3): List<Category> {
+        val list = mutableListOf<Category>()
+        readableDatabase.rawQuery(
+            """
+            SELECT c.category, COUNT(*) AS n FROM $TABLE_MISTAKES m JOIN $TABLE_CARDS c ON c.id = m.card_id
+            GROUP BY c.category ORDER BY n DESC LIMIT $limit
+            """.trimIndent(), null
+        ).use { c -> while (c.moveToNext()) list += Category.fromString(c.getString(0)) }
+        return list
     }
 
     fun saveUserNote(cardId: String, note: String) {
@@ -519,6 +571,131 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
         } finally {
             db.endTransaction()
         }
+    }
+
+    // ---------- SAJÁT KÁRTYÁK ----------
+
+    fun insertCustomCard(category: Category, title: String, text: String, question: String, options: List<String>, answer: Int): Long {
+        val cv = ContentValues().apply {
+            put("category", category.name)
+            put("title", title)
+            put("text", text)
+            put("question", question)
+            put("options_json", JSONArray(options).toString())
+            put("answer", answer)
+            put("approved", 0)
+            put("created_at", System.currentTimeMillis())
+        }
+        return writableDatabase.insert(TABLE_CUSTOM, null, cv)
+    }
+
+    fun getCustomCards(): List<CustomCard> {
+        val list = mutableListOf<CustomCard>()
+        readableDatabase.rawQuery("SELECT * FROM $TABLE_CUSTOM ORDER BY created_at DESC", null).use { c ->
+            while (c.moveToNext()) {
+                val opts = JSONArray(c.getString(c.getColumnIndexOrThrow("options_json")))
+                list += CustomCard(
+                    id = c.getLong(c.getColumnIndexOrThrow("id")),
+                    category = Category.fromString(c.getString(c.getColumnIndexOrThrow("category"))),
+                    title = c.getString(c.getColumnIndexOrThrow("title")),
+                    text = c.getString(c.getColumnIndexOrThrow("text")),
+                    question = c.getString(c.getColumnIndexOrThrow("question")),
+                    options = (0 until opts.length()).map { opts.getString(it) },
+                    answer = c.getInt(c.getColumnIndexOrThrow("answer")),
+                    approved = c.getInt(c.getColumnIndexOrThrow("approved")) == 1,
+                    createdAt = c.getLong(c.getColumnIndexOrThrow("created_at"))
+                )
+            }
+        }
+        return list
+    }
+
+    /** Jóváhagyás: a kártya bekerül a tananyagba (cards tábla). */
+    fun approveCustomCard(id: Long) {
+        val db = writableDatabase
+        db.execSQL("UPDATE $TABLE_CUSTOM SET approved = 1 WHERE id = ?", arrayOf(id))
+        getCustomCards().firstOrNull { it.id == id }?.let { insertCardBatch(listOf(it.toCard()), db) }
+    }
+
+    fun deleteCustomCard(id: Long) {
+        val db = writableDatabase
+        db.delete(TABLE_CUSTOM, "id = ?", arrayOf(id.toString()))
+        db.delete(TABLE_CARDS, "id = ?", arrayOf("$CUSTOM_ID_PREFIX$id"))
+    }
+
+    fun getReadCategories(): List<Category> {
+        val list = mutableListOf<Category>()
+        readableDatabase.rawQuery(
+            "SELECT DISTINCT c.category FROM $TABLE_CARDS c JOIN $TABLE_PROGRESS p ON p.card_id = c.id WHERE p.is_read = 1", null
+        ).use { c -> while (c.moveToNext()) list += Category.fromString(c.getString(0)) }
+        return list
+    }
+
+    // ---------- MENTÉS / VISSZAÁLLÍTÁS ----------
+
+    private val userTables get() = listOf(TABLE_PROGRESS, TABLE_RESULTS, TABLE_MISTAKES, TABLE_CUSTOM, TABLE_REVIEW)
+
+    /** A felhasználói táblák (haladás, eredmények, saját kártyák, ismétlés) JSON-ként; a tananyag nem kell bele. */
+    fun exportUserTables(): JSONObject {
+        val out = JSONObject()
+        userTables.forEach { table ->
+            val rows = JSONArray()
+            readableDatabase.rawQuery("SELECT * FROM $table", null).use { c ->
+                while (c.moveToNext()) {
+                    val row = JSONObject()
+                    for (i in 0 until c.columnCount) {
+                        when (c.getType(i)) {
+                            Cursor.FIELD_TYPE_INTEGER -> row.put(c.getColumnName(i), c.getLong(i))
+                            Cursor.FIELD_TYPE_FLOAT -> row.put(c.getColumnName(i), c.getDouble(i))
+                            Cursor.FIELD_TYPE_STRING -> row.put(c.getColumnName(i), c.getString(i))
+                            else -> {}
+                        }
+                    }
+                    rows.put(row)
+                }
+            }
+            out.put(table, rows)
+        }
+        return out
+    }
+
+    /** Visszaállítás: a felhasználói táblák tartalma lecserélődik a mentésre. */
+    fun importUserTables(data: JSONObject) {
+        val db = writableDatabase
+        db.beginTransaction()
+        try {
+            userTables.forEach { table ->
+                db.delete(table, null, null)
+                val rows = data.optJSONArray(table) ?: return@forEach
+                val columns = db.rawQuery("SELECT * FROM $table LIMIT 0", null).use { it.columnNames.toSet() }
+                for (r in 0 until rows.length()) {
+                    val row = rows.getJSONObject(r)
+                    val cv = ContentValues()
+                    row.keys().forEach { key ->
+                        if (key !in columns) return@forEach
+                        when (val v = row.get(key)) {
+                            is Int -> cv.put(key, v.toLong())
+                            is Long -> cv.put(key, v)
+                            is Double -> cv.put(key, v)
+                            is Boolean -> cv.put(key, if (v) 1 else 0)
+                            else -> cv.put(key, v.toString())
+                        }
+                    }
+                    db.insert(table, null, cv)
+                }
+            }
+            db.delete(TABLE_CARDS, "id LIKE ?", arrayOf("$CUSTOM_ID_PREFIX%"))
+            syncCustomCards(db)
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
+    }
+
+    /** Tartalom-újratöltés után a jóváhagyott saját kártyák visszakerülnek a tananyagba. */
+    fun syncCustomCards(db: SQLiteDatabase) {
+        val approved = getCustomCards().filter { it.approved }.map { it.toCard() }
+        if (approved.isNotEmpty()) insertCardBatch(approved, db)
     }
 
     // ---------- ISMÉTLÉS (LEITNER) ----------
@@ -707,6 +884,7 @@ class TudastarDatabaseHelper(context: Context) : SQLiteOpenHelper(context, DATAB
             isCurriculum = cursor.getInt(cursor.getColumnIndexOrThrow("is_curriculum")) == 1,
             availableFrom = if (cursor.isNull(availableIdx)) null else cursor.getString(availableIdx),
             isBookmarked = cursor.getInt(cursor.getColumnIndexOrThrow("is_bookmarked")) == 1,
+            readCount = cursor.getInt(cursor.getColumnIndexOrThrow("read_count")),
             isRead = cursor.getInt(cursor.getColumnIndexOrThrow("is_read")) == 1,
             userNote = cursor.getString(cursor.getColumnIndexOrThrow("user_note"))
         )

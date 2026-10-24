@@ -131,7 +131,7 @@ fun MentalMathScreen(
 }
 
 @Composable
-private fun NumberPad(onDigit: (String) -> Unit, onDelete: () -> Unit, onSubmit: () -> Unit, submitEnabled: Boolean) {
+internal fun NumberPad(onDigit: (String) -> Unit, onDelete: () -> Unit, onSubmit: () -> Unit, submitEnabled: Boolean) {
     val rows = listOf(listOf("1", "2", "3"), listOf("4", "5", "6"), listOf("7", "8", "9"), listOf("⌫", "0", "OK"))
     Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.widthIn(max = 420.dp)) {
         rows.forEach { row ->

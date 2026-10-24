@@ -26,7 +26,11 @@ enum class GameType {
     MEMORY,
     SCRAMBLE,
     LIGHTNING,
-    MENTAL_MATH
+    MENTAL_MATH,
+    SPELLING,
+    ODD_ONE_OUT,
+    TIMES_RACE,
+    DAILY_PUZZLE
 }
 
 @Composable
@@ -69,6 +73,17 @@ fun GamesHubScreen(
 
             item {
                 GameMenuCard(
+                    icon = "🧩",
+                    title = "Napi rejtvény",
+                    subtitle = "Minden nap új, 5 feladatos fejtörő: matek, helyesírás, kakukktojás, találós kérdés. Napi bónusz és sorozat!",
+                    badge = "Naponta új",
+                    badgeColor = Color(0xFFC2185B),
+                    onClick = { onSelectGame(GameType.DAILY_PUZZLE) }
+                )
+            }
+
+            item {
+                GameMenuCard(
                     icon = "❓",
                     title = "Témakvíz",
                     subtitle = "Sima feleletválasztós kvíz időkorlát nélkül, abból a témából, amit választasz.",
@@ -102,9 +117,31 @@ fun GamesHubScreen(
 
             item {
                 GameMenuCard(
+                    icon = "🔍",
+                    title = "Helyesírás-detektív",
+                    subtitle = "j vagy ly? Egybe vagy külön? -ba vagy -ban? Nyomozd ki a helyes alakot – 150 feladat!",
+                    badge = "Magyar nyelv",
+                    badgeColor = Color(0xFFD9893B),
+                    onClick = { onSelectGame(GameType.SPELLING) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🥚",
+                    title = "Kakukktojás",
+                    subtitle = "Három összetartozik, egy kilóg a sorból. Megtalálod?",
+                    badge = "Gondolkodtató",
+                    badgeColor = Color(0xFF6F42C1),
+                    onClick = { onSelectGame(GameType.ODD_ONE_OUT) }
+                )
+            }
+
+            item {
+                GameMenuCard(
                     icon = "🗺️",
                     title = "Térképes kvíz",
-                    subtitle = "Vármegyék és székhelyeik, folyók és tavak, nagytájak Magyarország térképén.",
+                    subtitle = "Vármegyék, székhelyek, vizek, tájak, hegységek, szomszédos országok és „Hol van?” – Magyarország térképén.",
                     badge = "Környezetismeret",
                     badgeColor = Color(0xFF1E9E8A),
                     onClick = { onSelectGame(GameType.MAP_QUIZ) }
@@ -185,6 +222,17 @@ fun GamesHubScreen(
                     badge = "Matematika",
                     badgeColor = Color(0xFF007BFF),
                     onClick = { onSelectGame(GameType.MENTAL_MATH) }
+                )
+            }
+
+            item {
+                GameMenuCard(
+                    icon = "🏁",
+                    title = "Szorzótábla-verseny",
+                    subtitle = "Versenyezz a pajtásoddal: ki old meg előbb 15 szorzást?",
+                    badge = "Matematika",
+                    badgeColor = Color(0xFF007BFF),
+                    onClick = { onSelectGame(GameType.TIMES_RACE) }
                 )
             }
         }

@@ -23,6 +23,16 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.example.tudastar.AppContainer
+import com.example.tudastar.TudastarApplication
+import com.example.tudastar.data.model.practiceQuestions
+import com.example.tudastar.logic.badges.BadgeCatalog
+import com.example.tudastar.logic.badges.BadgeStat
+import com.example.tudastar.logic.companion.PetCharacters
+import com.example.tudastar.logic.games.DailyPuzzle
+import com.example.tudastar.logic.games.OddOneOut
+import com.example.tudastar.logic.games.SpellingDetective
+import com.example.tudastar.logic.games.TeachPet
+import com.example.tudastar.logic.games.TimesRace
 import com.example.tudastar.data.local.DatabaseInitializer
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
@@ -56,9 +66,13 @@ object Routes {
     const val REVIEW = "review"
     const val GAME = "game/{type}"
     const val PROFILE = "profile"
+    const val BADGES = "badges"
+    const val WRITE_CARD = "writeCard"
+    const val TEACH = "teach/{cardId}"
 
     fun card(id: String) = "card/$id"
     fun cardQuiz(id: String) = "cardQuiz/$id"
+    fun teach(id: String) = "teach/$id"
     fun game(type: GameType) = "game/${type.name}"
 }
 
@@ -90,7 +104,7 @@ fun TudastarApp(container: AppContainer) {
 
     // A felület csak a tananyag betöltése után jelenik meg (nincs üres lista az első indításkor)
     LaunchedEffect(Unit) {
-        DatabaseInitializer.initializeIfNeeded(context)
+        DatabaseInitializer.initializeIfNeeded(context, container.dbName)
         isDatabaseReady = true
     }
     // A nyitókép legalább egy rövid ideig látszik, akkor is, ha a tananyag gyorsan betöltődik
@@ -102,6 +116,36 @@ fun TudastarApp(container: AppContainer) {
     if (!isDatabaseReady || !splashTimeOver) {
         SplashContent()
         return
+    }
+
+    // Több gyerekprofil esetén: „Ki tanul most?”
+    val app = context.applicationContext as TudastarApplication
+    var askProfile by remember { mutableStateOf(!app.profileConfirmed && app.profileStore.profiles().size > 1) }
+    if (askProfile) {
+        ProfilePickerScreen(app.profileStore.profiles(), container.profile.id) { id ->
+            if (id == container.profile.id) {
+                app.profileConfirmed = true
+                askProfile = false
+            } else {
+                context.findActivity()?.let { app.switchProfile(it, id) }
+            }
+        }
+        return
+    }
+
+    // Kitüntetések: a korábbi haladás egyszeri beszámítása
+    LaunchedEffect(Unit) {
+        container.learningRewards.backfillBadges().badges.forEach { b ->
+            toast(context, "${b.icon} Új kitüntetés: ${b.name}! +${BadgeCatalog.BONUS_STARS} ⭐")
+        }
+    }
+
+    // A pajtás szükségletei akkor is fogynak, ha nem a pajtás képernyője látszik (a ❗ jelzéshez)
+    LaunchedEffect(Unit) {
+        while (true) {
+            container.companionManager.refreshNeeds()
+            delay(60_000)
+        }
     }
 
     val screenTime = container.screenTimeManager
@@ -213,13 +257,46 @@ private fun TudastarNavHost(
             )
         }
         composable(Routes.PROFILE) {
+            val context = LocalContext.current
             ProfileScreen(
                 companionManager = container.companionManager,
                 parentSettings = container.parentSettings,
                 onOpenCompanion = { navController.navigateToTab(Routes.COMPANION) },
                 onOpenParent = { navController.navigateToTab(Routes.PARENT) },
-                onBack = back
+                onBack = back,
+                onOpenBadges = { navController.navigate(Routes.BADGES) },
+                onWriteCard = { navController.navigate(Routes.WRITE_CARD) },
+                onSwitchProfile = if (container.profileStore.profiles().size > 1) {
+                    { context.findActivity()?.let { (context.applicationContext as TudastarApplication).switchProfile(it, container.profile.id, askAgain = true) } }
+                } else null
             )
+        }
+        composable(Routes.BADGES) {
+            BadgesScreen(badges = container.badges, onBack = back)
+        }
+        composable(Routes.WRITE_CARD) {
+            CustomCardScreen(repository = repository, onWritten = { rewards.onCustomCardWritten() }, onBack = back)
+        }
+        composable(Routes.TEACH, arguments = listOf(navArgument("cardId") { type = NavType.StringType })) { entry ->
+            val cardId = entry.arguments?.getString("cardId").orEmpty()
+            val card by produceState<Card?>(initialValue = null, cardId) { value = repository.getCardById(cardId) }
+            val pet = container.companionManager.petState.collectAsState().value
+            card?.let { c ->
+                MiniQuizScreen(
+                    title = "🐾 Tanítsd meg a pajtásodat!",
+                    intro = "${pet.name} elolvasta veled a kártyát, de még bizonytalan. Segíts neki: jól tudja?",
+                    newRound = { TeachPet.round(c.practiceQuestions(), pet.name) },
+                    onFinished = { correct, _ ->
+                        val taught = container.gamesPrefs.getStringSet("taught_cards", emptySet()) ?: emptySet()
+                        val first = c.id !in taught
+                        if (first) container.gamesPrefs.edit().putStringSet("taught_cards", taught + c.id).apply()
+                        rewards.onPetTaught(first, correct)
+                    },
+                    onBack = back,
+                    replayLabel = null,
+                    resultText = { ok, total -> if (ok == total) "${pet.name} mindent megtanult tőled! 🎓" else "$ok / $total – ${pet.name} sokat tanult tőled!" }
+                )
+            } ?: LoadingBox()
         }
         composable(Routes.EXAM) {
             val viewModel: ExamViewModel = viewModel(factory = AppViewModelFactory)
@@ -231,9 +308,11 @@ private fun TudastarNavHost(
             )
         }
         composable(Routes.COMPANION) {
+            val context = LocalContext.current
             CompanionScreen(
                 companionManager = container.companionManager,
-                onBack = { navController.navigateToTab(Routes.EXPLORE) }
+                onBack = { navController.navigateToTab(Routes.EXPLORE) },
+                onCared = { rewards.onPetCared().badges.forEach { b -> toast(context, "${b.icon} Új kitüntetés: ${b.name}! +${BadgeCatalog.BONUS_STARS} ⭐") } }
             )
         }
         composable(Routes.GAMES) {
@@ -244,6 +323,7 @@ private fun TudastarNavHost(
             )
         }
         composable(Routes.PARENT) {
+            val context = LocalContext.current
             ParentCornerScreen(
                 screenTimeManager = container.screenTimeManager,
                 parentSettings = container.parentSettings,
@@ -253,7 +333,10 @@ private fun TudastarNavHost(
                 reminderScheduler = container.reminderScheduler,
                 onShowCertificate = { navController.navigate(Routes.CERTIFICATE) },
                 onOpenCard = { navController.navigate(Routes.card(it)) },
-                onBack = { navController.navigateToTab(Routes.EXPLORE) }
+                onBack = { navController.navigateToTab(Routes.EXPLORE) },
+                badges = container.badges,
+                profileStore = container.profileStore,
+                onSwitchProfile = { id -> context.findActivity()?.let { (context.applicationContext as TudastarApplication).switchProfile(it, id) } }
             )
         }
         composable(Routes.CARD, arguments = listOf(navArgument("cardId") { type = NavType.StringType })) { entry ->
@@ -266,7 +349,8 @@ private fun TudastarNavHost(
                     ttsManager = container.ttsManager,
                     onCardRead = { c -> rewards.onCardRead(c) },
                     onStartQuiz = { c -> navController.navigate(Routes.cardQuiz(c.id)) },
-                    onBack = back
+                    onBack = back,
+                    onTeachPet = if (it.quiz.isNotEmpty()) { c -> navController.navigate(Routes.teach(c.id)) } else null
                 )
             } ?: LoadingBox()
         }
@@ -332,7 +416,7 @@ private fun TudastarNavHost(
                                 HungaryMap.parse(context.assets.open("map/hungary_map.json").bufferedReader().use { it.readText() })
                             }
                         },
-                        onFinished = { score -> rewards.onGameFinished(score) },
+                        onFinished = { score -> rewards.onGameFinished(score, extra = mapOf(BadgeStat.MAP to score)) },
                         onBack = back
                     )
                 }
@@ -372,6 +456,30 @@ private fun TudastarNavHost(
                     onFinished = { stars -> rewards.onGameFinished(stars) },
                     onBack = back
                 )
+                GameType.SPELLING -> MiniQuizScreen(
+                    title = "🔍 Helyesírás-detektív",
+                    intro = "Nyomozz! Melyik alak a helyes?",
+                    newRound = { SpellingDetective.round(10) },
+                    onFinished = { correct, _ -> rewards.onGameFinished(correct, extra = mapOf(BadgeStat.SPELLING to correct)) },
+                    onBack = back
+                )
+                GameType.ODD_ONE_OUT -> MiniQuizScreen(
+                    title = "🥚 Kakukktojás",
+                    intro = "Három szó összetartozik, egy kilóg a sorból. Melyik?",
+                    newRound = { OddOneOut.round(10) },
+                    onFinished = { correct, _ -> rewards.onGameFinished(correct) },
+                    onBack = back
+                )
+                GameType.TIMES_RACE -> {
+                    val pet by container.companionManager.petState.collectAsState()
+                    TimesRaceScreen(
+                        petIcon = PetCharacters.icon(pet.characterId),
+                        petName = pet.name,
+                        onFinished = { won, _ -> rewards.onGameFinished(TimesRace.stars(won)) },
+                        onBack = back
+                    )
+                }
+                GameType.DAILY_PUZZLE -> DailyPuzzleRoute(container, onBack = back)
                 GameType.EXAM, null -> LaunchedEffect(Unit) { back() }
             }
         }
@@ -394,6 +502,42 @@ private fun DuelRoute(container: AppContainer, onExit: () -> Unit) {
         onPlayAgain = { duelRound++ },
         onExit = onExit
     )
+}
+
+/** Napi rejtvény: naponta egyszer jár érte bónusz, a sorozat (egymást követő napok) nő. */
+@Composable
+private fun DailyPuzzleRoute(container: AppContainer, onBack: () -> Unit) {
+    val prefs = container.gamesPrefs
+    val today = java.time.LocalDate.now().toString()
+    val yesterday = java.time.LocalDate.now().minusDays(1).toString()
+    val solvedToday = prefs.getString("puzzle_last_day", null) == today
+    MiniQuizScreen(
+        title = "🧩 Napi rejtvény",
+        intro = if (solvedToday) "A mai rejtvényt már megfejtetted – most csak gyakorlásként játszhatod. Holnap új jön!"
+        else "Minden nap új rejtvény! Fejtsd meg, és jár a napi bónusz: +${DailyPuzzle.BONUS_STARS} ⭐",
+        newRound = { DailyPuzzle.forDay(today) },
+        onFinished = { correct, _ ->
+            if (prefs.getString("puzzle_last_day", null) == today) {
+                null
+            } else {
+                val streak = DailyPuzzle.nextStreak(prefs.getInt("puzzle_streak", 0), prefs.getString("puzzle_last_day", null), today, yesterday)
+                prefs.edit().putString("puzzle_last_day", today).putInt("puzzle_streak", streak).apply()
+                container.learningRewards.onGameFinished(correct + DailyPuzzle.BONUS_STARS, extra = mapOf(BadgeStat.PUZZLE to 1))
+            }
+        },
+        onBack = onBack,
+        replayLabel = null,
+        resultText = { c, t -> "$c / $t helyes • 🔥 ${prefs.getInt("puzzle_streak", 1)} napos rejtvénysorozat" }
+    )
+}
+
+private fun toast(context: android.content.Context, text: String) =
+    android.widget.Toast.makeText(context, text, android.widget.Toast.LENGTH_LONG).show()
+
+private tailrec fun android.content.Context.findActivity(): android.app.Activity? = when (this) {
+    is android.app.Activity -> this
+    is android.content.ContextWrapper -> baseContext.findActivity()
+    else -> null
 }
 
 @Composable

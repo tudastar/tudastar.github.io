@@ -26,8 +26,13 @@ data class HungaryMap(
     val counties: List<MapArea>,
     val lakes: List<MapArea>,
     val rivers: List<MapLine>,
-    val places: List<MapPlace>
+    val places: List<MapPlace>,
+    val borders: List<MapLine> = emptyList(),
+    val kmPerUnit: Float = 0.513f
 ) {
+    /** Két térképpont távolsága kilométerben. */
+    fun distanceKm(a: MapPoint, b: MapPoint): Float = kotlin.math.hypot(a.x - b.x, a.y - b.y) * kmPerUnit
+
     /**
      * A megérintett pont vármegyéje (vagy Budapest), ha van. Ha több terület is tartalmazza
      * (Pest körvonala Budapestet is körülveszi), a legkisebb számít.
@@ -49,6 +54,7 @@ data class HungaryMap(
             val regions = root.getJSONArray("regions")
             val rivers = root.getJSONArray("rivers")
             val places = root.getJSONArray("points")
+            val borders = root.optJSONArray("borders") ?: JSONArray()
             return HungaryMap(
                 width = root.getDouble("width").toFloat(),
                 height = root.getDouble("height").toFloat(),
@@ -66,7 +72,12 @@ data class HungaryMap(
                         MapPoint(o.getDouble("x").toFloat(), o.getDouble("y").toFloat()),
                         if (o.isNull("region")) null else o.getString("region")
                     )
-                }
+                },
+                borders = (0 until borders.length()).map {
+                    val o = borders.getJSONObject(it)
+                    MapLine(o.getString("name"), polygons(o.getJSONArray("lines")))
+                },
+                kmPerUnit = root.optDouble("kmPerUnit", 0.513).toFloat()
             )
         }
     }
@@ -102,7 +113,10 @@ enum class MapQuizMode(val label: String) {
     COUNTIES("🗺️ Vármegyék"),
     SEATS("🏙️ Székhelyek"),
     WATERS("💧 Vizek"),
-    REGIONS("⛰️ Tájak"),
+    REGIONS("🏞️ Tájak"),
+    MOUNTAINS("⛰️ Hegységek"),
+    NEIGHBOURS("🧭 Szomszédaink"),
+    WHERE("📍 Hol van?"),
     MIXED("🌟 Vegyes")
 }
 
@@ -119,11 +133,20 @@ sealed interface MapQuestion {
         val highlightArea: String? = null,
         val highlightRiver: String? = null,
         val highlightPlace: String? = null,
-        val explanation: String? = null
+        val explanation: String? = null,
+        val highlightBorder: String? = null
     ) : MapQuestion
 
     /** "Koppints a térképen erre a vármegyére!" */
     data class Tap(override val prompt: String, override val answer: String) : MapQuestion
+
+    /** "Hol van?": koppints oda, ahol a hely van; a távolság számít. */
+    data class TapPoint(override val prompt: String, override val answer: String, val target: MapPoint) : MapQuestion {
+        companion object {
+            /** Ennyi kilométeren belül helyes a koppintás. */
+            const val GOOD_KM = 30f
+        }
+    }
 }
 
 object MapQuizGenerator {
@@ -137,9 +160,13 @@ object MapQuizGenerator {
             MapQuizMode.SEATS -> listOf({ seat(map, random) }, { cityName(map, random) })
             MapQuizMode.WATERS -> listOf({ water(map, random) })
             MapQuizMode.REGIONS -> listOf({ region(map, random) })
+            MapQuizMode.MOUNTAINS -> listOf({ mountain(map, random) }, { mountainRegion(map, random) })
+            MapQuizMode.NEIGHBOURS -> listOf({ neighbour(map, random) }, { notNeighbour(map, random) })
+            MapQuizMode.WHERE -> listOf({ where(map, random) })
             MapQuizMode.MIXED -> listOf(
                 { countyName(map, random) }, { countyTap(map, random) }, { seat(map, random) },
-                { water(map, random) }, { region(map, random) }
+                { water(map, random) }, { region(map, random) }, { mountain(map, random) },
+                { neighbour(map, random) }, { where(map, random) }
             )
         }
         val result = mutableListOf<MapQuestion>()
@@ -218,6 +245,67 @@ object MapQuizGenerator {
                 highlightPlace = if (isPoint) lake else null
             )
         }
+    }
+
+    private fun mountains(map: HungaryMap) = map.places.filter { it.kind == "mountain" }
+
+    private fun mountain(map: HungaryMap, random: Random): MapQuestion? {
+        val all = mountains(map).ifEmpty { return null }
+        val m = all.random(random)
+        return MapQuestion.Choice(
+            prompt = "Melyik hegység van megjelölve?",
+            answer = m.name,
+            options = options(m.name, all.map { it.name }, random),
+            highlightPlace = m.name,
+            explanation = m.region?.let { "${m.name}: $it" }
+        )
+    }
+
+    private fun mountainRegion(map: HungaryMap, random: Random): MapQuestion? {
+        val m = mountains(map).filter { it.region != null }.ifEmpty { return null }.random(random)
+        val region = m.region!!
+        return MapQuestion.Choice(
+            prompt = "${m.name} – melyik nagytájhoz tartozik?",
+            answer = region,
+            options = options(region, map.regions, random),
+            highlightPlace = m.name
+        )
+    }
+
+    private fun neighbour(map: HungaryMap, random: Random): MapQuestion? {
+        val b = map.borders.ifEmpty { return null }.random(random)
+        return MapQuestion.Choice(
+            prompt = "Melyik szomszédos országgal közös a kiemelt határszakasz?",
+            answer = b.name,
+            options = options(b.name, map.borders.map { it.name }, random),
+            highlightBorder = b.name,
+            explanation = "Magyarország hét országgal határos: ${map.borders.joinToString(", ") { it.name }}."
+        )
+    }
+
+    private val NOT_NEIGHBOURS = listOf("Lengyelország", "Csehország", "Németország", "Bulgária", "Olaszország", "Bosznia-Hercegovina", "Montenegró")
+
+    private fun notNeighbour(map: HungaryMap, random: Random): MapQuestion? {
+        if (map.borders.size < 3) return null
+        val odd = NOT_NEIGHBOURS.random(random)
+        val opts = (map.borders.map { it.name }.shuffled(random).take(3) + odd).shuffled(random)
+        return MapQuestion.Choice(
+            prompt = "Melyik ország NEM szomszédos Magyarországgal?",
+            answer = odd,
+            options = opts,
+            explanation = "$odd nem határos velünk. Szomszédaink: ${map.borders.joinToString(", ") { it.name }}."
+        )
+    }
+
+    private fun where(map: HungaryMap, random: Random): MapQuestion {
+        val place = map.places.filter { it.kind != "lake" }.random(random)
+        val what = when (place.kind) {
+            "city" -> "a város"
+            "peak" -> "a csúcs"
+            "mountain" -> "a hegység"
+            else -> "ez a hely"
+        }
+        return MapQuestion.TapPoint(prompt = "Hol van ${place.name}? Koppints oda, ahol $what van!", answer = place.name, target = place.point)
     }
 
     private fun region(map: HungaryMap, random: Random): MapQuestion {

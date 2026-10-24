@@ -2,6 +2,7 @@ package com.example.tudastar.logic.parent
 
 import android.content.Context
 import androidx.compose.runtime.mutableStateOf
+import com.example.tudastar.logic.profile.ProfileStore
 import java.security.MessageDigest
 import java.security.SecureRandom
 import java.util.Base64
@@ -13,7 +14,7 @@ import java.util.Base64
  * beállítani. Ha az is elveszett: Android Beállítások › Alkalmazások › Tudástár › Tárhely › Adatok törlése
  * (ez a haladást is törli).
  */
-class ParentSettings(context: Context) {
+class ParentSettings(context: Context, private val profiles: ProfileStore) {
 
     companion object {
         const val PIN_LENGTH = 4
@@ -125,7 +126,8 @@ class ParentSettings(context: Context) {
             prefs.edit().putBoolean("all_topics_free", value).apply()
         }
 
+    /** Az aktív gyerekprofil neve (oklevél, köszöntés). */
     var childName: String
-        get() = prefs.getString("child_name", "") ?: ""
-        set(value) = prefs.edit().putString("child_name", value.trim()).apply()
+        get() = profiles.current().name
+        set(value) = profiles.update(profiles.current().copy(name = value.trim()))
 }

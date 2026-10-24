@@ -45,6 +45,8 @@ class MapAndSayingsTest {
                     assertEquals(4, q.options.size)
                     assertEquals(4, q.options.toSet().size)
                     assertTrue(q.answer in q.options)
+                } else if (q is MapQuestion.TapPoint) {
+                    assertTrue(map.places.any { it.name == q.answer && it.point == q.target })
                 } else {
                     assertTrue(map.counties.any { it.name == q.answer })
                 }

@@ -12,6 +12,7 @@ import com.example.tudastar.data.repository.TudastarRepository
 import com.example.tudastar.logic.companion.CompanionManager
 import com.example.tudastar.logic.companion.isUnlockedFor
 import com.example.tudastar.logic.parent.ParentSettings
+import com.example.tudastar.logic.progress.Recommendation
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -99,7 +100,9 @@ class ExploreViewModel(
             } else {
                 val loaded = repository.getCards(selectedCategory, onlyCurriculum).filter { isUnlocked(it.category) }
                 if (reshuffle || order.isEmpty() || loaded.any { it.id !in order }) {
-                    order = loaded.shuffled().mapIndexed { index, card -> card.id to index }.toMap()
+                    // Okos ajánlás: olvasatlan, gyenge téma, tanmenet előrébb; a sokszor olvasott hátrébb
+                    val weak = repository.getWeakCategories().toSet()
+                    order = Recommendation.order(loaded, weak).mapIndexed { index, card -> card.id to index }.toMap()
                 }
                 loaded.sortedBy { order[it.id] }
             }

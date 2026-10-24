@@ -41,6 +41,8 @@ fun HungaryMapCanvas(
     highlightPlace: String? = null,
     correctArea: String? = null,
     wrongArea: String? = null,
+    highlightBorder: String? = null,
+    markers: List<Pair<MapPoint, Color>> = emptyList(),
     onTap: ((MapPoint) -> Unit)? = null
 ) {
     val colors = MaterialTheme.colorScheme
@@ -114,6 +116,18 @@ fun HungaryMapCanvas(
                 )
             }
         }
+
+        // Kiemelt határszakasz (szomszédos ország)
+        map.borders.firstOrNull { it.name == highlightBorder }?.let { b ->
+            b.lines.forEach { line ->
+                val path = Path().apply {
+                    line.forEachIndexed { i, p -> if (i == 0) moveTo(p.x * scale, p.y * scale) else lineTo(p.x * scale, p.y * scale) }
+                }
+                drawPath(path, accent, style = Stroke(width = 6.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+            }
+        }
+
+        markers.forEach { (p, c) -> drawMarker(toOffset(p), c) }
 
         // Kiemelt hely: jelölő karika
         map.places.firstOrNull { it.name == highlightPlace }?.let { place ->

@@ -1,4 +1,4 @@
-# Tudástár v2 (4.4) – állapot és fejlesztési terv
+# Tudástár v2 (4.5) – állapot és fejlesztési terv
 
 *Utolsó frissítés: 2026. október 23.*
 
@@ -140,9 +140,31 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 - **Háttér:** egyszínű és színátmenet (ingyenes), pöttyök (80 ⭐), csillagos ég (120 ⭐), buborékok (120 ⭐), a kinézet színeiből. Olvasáskor sima felület van alatta.
 - **Hangeffektek:** szintetizált, lágy, harangszerű hangok (`tools/build_sounds.py`, `res/raw`), SoundPoollal. A Profilban kikapcsolhatók.
 
+### Pajtás, profilok, kitüntetések és új játékok (2026. október 24., harmadik kör – 4.5)
+- **Okos ajánlás a Felfedezésben:** súlyozott véletlen sorrend. Előre kerülnek az olvasatlan kártyák, a gyenge témák (ahol sokat hibázott), a tanmenet és a saját kártyák. A kétszer vagy többször olvasott kártyák jócskán hátrébb kerülnek, de nem tűnnek el. (`logic/progress/Recommendation.kt`, olvasásszámláló a `card_progress.read_count` oszlopban, DB v5.)
+- **Tamagocsi-pajtás:** öt szükséglet (jóllakottság, innivaló, energia, tisztaság, jókedv), amelyek valós időben fogynak, akkor is, ha az app zárva van. A pajtás mindig a legsürgősebbet kéri. Elhanyagolva szomorú, „beteg” lesz, de nem hal meg.
+  - Gondozás: alma, szendvics, eper, kakaó (csillagért); víz, fürdetés, labdázás, simogatás és altatás (ingyen).
+  - A Felfedezés pajtás-gombján ❗ jelzi, ha kér valamit. Az esti emlékeztető is szól, ha éhes vagy szomjas.
+  - **Szoba:** 17 bútor 60–240 ⭐-ért, 6 helyre (fal, ágy, növény, lámpa, játék). Fülek: Szoba, Gardrób, Bútorok.
+- **Több gyerekprofil:** testvérenként saját adatbázis, pajtás, csillagok, napi küldetés és beállítások. A fő profil a régi fájlneveket használja, így a meglévő haladás megmarad. Több profil esetén induláskor „Ki tanul most?” kérdés jelenik meg. A profilok kezelése (hozzáadás, átnevezés, avatar, törlés, váltás) a Szülői sarokban van, váltani a Profilban is lehet.
+- **Kitüntetések:** 28 jelvény (olvasás, kvíz, hibátlan kvíz, játék, napi küldetés, sorozat, csillag, gondoskodás, pajtásszint, tanítás, saját kártya, helyesírás, rejtvény, térkép, témák). Mindegyikért +10 ⭐ jár. A polc a Profil › Kitüntetéseim alatt van. A korábbi haladás egyszer visszamenőleg beszámít.
+- **Heti összefoglaló:** a gyereknek (Kitüntetéseim › A hetem: számok, napi oszlopdiagram, dicséret), a szülőnek megosztható szöveges jelentés a Szülői sarokban (aktív napok, trendek a múlt héthez képest, új kitüntetések, gyakorolandó témák).
+- **„Tanítsd meg a pajtásodnak!”:** a kártya alján. A pajtás a kártya kérdéseiből állításokat mond, néha tévesen, és a gyereknek kell kijavítania. Első alkalommal jár érte jutalom.
+- **Saját kártya:** a gyerek megírja (téma, cím, szöveg, kérdés, 3 válasz), a szülő a Szülői sarokban jóváhagyja, és utána bekerül a tananyagba. Tartalomfrissítés után is megmarad.
+- **Új játékok:**
+  - **Helyesírás-detektív:** 150 feladat (j/ly, egybe/külön, -ba/-ban, egy/két betű, rövid/hosszú);
+  - **Kakukktojás:** 29 fogalomcsalád, átfedés nélkül;
+  - **Szorzótábla-verseny a pajtás ellen:** 3 tempó, 15 helyes válasz a cél;
+  - **Napi rejtvény:** dátumtól függő, mindenkinek ugyanaz az 5 feladat, napi +10 ⭐ bónusz és sorozat.
+- **Térképes kvíz bővítése:**
+  - Hegységek mód (14 hegység);
+  - Szomszédaink mód (a 7 ország kiemelt határszakasza, és „melyik NEM szomszédunk?”);
+  - **„Hol van?”** mód: a gyerek koppint, és km-ben látja, milyen messze volt (30 km-en belül helyes).
+- **Mentés és visszaállítás fájlba** (Szülői sarok): az összes profil haladása, pajtása és beállítása egy JSON-fájlba kerül (pl. Google Drive-ra), és új telefonon visszaállítható. A tananyag nincs benne.
+
 ### Kiadás
 - **Önálló, új app:** a csomagazonosító `hu.tudastar.v2`, az ikon alatti név **„Tudástár v2”**. A telefon új appként, szűzen telepíti, a régi „Tudástár” (`com.example.tudastar`) mellé. Adat nem jön át a régiből.
-- **Verzió:** 4.4 (`versionCode` 8).
+- **Verzió:** 4.5 (`versionCode` 9).
 - **Telepítőfájlok a projektmappában:** `Tudastar_v2_debug.apk` és `Tudastar_v2_release.apk` (nincsenek gitben).
 - **Release build:** R8 kódkicsinyítés és erőforrás-szűkítés; az adatbázisban név szerint tárolt enumok neve védett.
 - **Aláírás:** a `keystore.properties` fájlból (minta: `keystore.properties.example`, nem kerül gitbe). Saját kulcs nélkül a release build a debug kulccsal ír alá, így telepíthető, de áruházba nem tölthető fel.
@@ -152,15 +174,18 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 | Mit | Eredmény |
 |---|---|
 | `python tools/validate_content.py` | 1005 kártya, 2010 kérdés, 0 hiba |
-| `./gradlew testDebugUnitTest` | 32/32 zöld (az új: térképadat és székhelyek, térképes és szólás-kérdések, témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
+| `./gradlew testDebugUnitTest` | 49/49 zöld (4.5-ben új: pajtás-szükségletek és gondozás, okos ajánlás, kitüntetések, helyesírás, kakukktojás, napi rejtvény és sorozat, szorzóverseny, tanítás, heti jelentés, saját kártya, szomszédok és „Hol van?”; 4.3–4.4-ben: térképadat és székhelyek, térképes és szólás-kérdések, témasorrend és -árak, feloldás, napi játékcsillag-határ, igaz-hamis, betűvadász; korábbról: keresés-normalizálás Kotlin és Python között 1005 címen, tartalom–DB szinkron, válaszkeverés, osztályzás, pajtás, PIN, helyreállító kód, játéklogika, Leitner, napi sorozat) |
 | Felületi tesztek emulátoron (`AppSmokeTest`) | 3/3 zöld: ékezet nélküli keresés, fülek és játékok vissza gombbal, próbadolgozat indítása |
-| `./gradlew assembleDebug` / `assembleRelease` | sikeres; a release APK 3,3 MB (a debug 20 MB) |
+| `./gradlew assembleDebug` / `assembleRelease` | sikeres; a release APK 3,9 MB (a debug 22 MB) |
+| Emulátor (4.5): frissítés 4.4-ről | csillagok, pajtás és ruhák megmaradtak; pajtás-szoba, etetés, ❗ jelzés, napi rejtvény, kitüntetés-polc és tanítás működik |
 | Emulátor: frissítés a régi (v2) verzióról | a könyvjelző, a jegyzet és 3 olvasott jelölés megmaradt, a tartalom importja 1 mp |
 | Emulátor: release, tiszta telepítés | a tananyag betöltése 0,3 mp (korábban 35–50 mp); R8 után is működik |
 | Emulátor: sérült adatbázis | az app észleli az elavult tartalomtáblákat, újralétrehozza őket, a felhasználói adat érintetlen |
 | Emulátor: sötét mód, memóriajáték | olvasható színek; a kártyák forgatása és a lépésszámláló működik |
 
-A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt frissítésből maradt adatbázison a tartalom betöltése se a gyors, se a tartalék úton nem sikerült. Most önjavító ellenőrzés fut előtte (`ensureContentSchema`).
+A 4.5 emulátoros tesztelésekor talált és javított hiba: az okos ajánlás rendezéskor minden összehasonlításnál új véletlen kulcsot sorsolt, ami nagy listán összeomlást okozott („Comparison method violates its general contract”). Most a kulcsot kártyánként egyszer sorsolja ki; teszt is készült rá.
+
+Korábban talált és javított hiba: egy sérült vagy félbeszakadt frissítésből maradt adatbázison a tartalom betöltése se a gyors, se a tartalék úton nem sikerült. Most önjavító ellenőrzés fut előtte (`ensureContentSchema`).
 
 ## Tudatos döntések
 
@@ -169,12 +194,11 @@ A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt
 - **Google-mentés:** az app adatait az Android biztonsági mentése menti, a PIN hash-ét is. Így visszaállítás után sem állíthat be a gyerek új PIN-t.
 - **Új alkalmazásazonosító (`hu.tudastar.v2`), kérésre.** A cél a szűz, önálló telepítés volt; a régi app adatai nem jönnek át. A debug és a release ugyanezt az azonosítót és ugyanazt a debug kulcsot használja, ezért egymást frissítik, nem két külön app lesz. Ha később saját release kulcs készül, az azzal aláírt APK nem frissíti a debug kulccsal aláírtat: előtte el kell távolítani.
 
-## Játékötletek a következő körre
+## Ötletek a következő körre
 
-- **Helyesírás-detektív:** két írásmódból kell a helyeset választani (j/ly, egybe/külön, -ba/-be). Új tartalom kell hozzá, kb. 100 szópár.
-- **Kakukktojás:** négy fogalomból melyik nem illik a többihez. A memóriapárokból automatikusan generálható.
-- **Szorzótábla-verseny:** a gyerek a pajtása ellen versenyez, a pajtás „gondolkodási ideje” a nehézséggel nő.
-- **Napi rejtvény:** naponta egy logikai fejtörő extra csillagért.
+- A pajtás szobájához évszakos díszek, és a pajtás „nő” a szintekkel (kinézetváltozás).
+- A heti szülői jelentés képként (diagrammal) is megosztható legyen.
+- A Helyesírás-detektív bővítése (ly/j szavak 4. osztályos szólistából, mondatos egybe/külön feladatok).
 
 ## Nyitott tételek
 
@@ -183,6 +207,7 @@ A tesztelés közben talált és javított hiba: egy sérült vagy félbeszakadt
 3. **A régi, nem tanmenet-kártyák (~555 db, 1110 kérdés) szakmai átnézése** – a tanmenetkérdések (450) átnézve, a többi még nem.
 4. **A PIN-t az állítja be, aki először nyitja meg a Szülői sarkot** – frissítés után nyisd meg te először.
 5. **A `.git/worktrees/baseline` maradványmappa** – a Google Drive zárolja, nyugodtan törölhető.
+6. **Indulási idő:** a debug build az emulátoron kb. 7 mp alatt indul (az emulátor saját Beállítások appja is 4 mp). Telefonon, release buildben ez lényegesen gyorsabb, de érdemes valódi eszközön is megnézni.
 
 ## Fejlesztői jegyzetek
 

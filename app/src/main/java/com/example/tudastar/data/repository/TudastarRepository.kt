@@ -4,6 +4,7 @@ import android.content.Context
 import com.example.tudastar.data.local.TudastarDatabaseHelper
 import com.example.tudastar.data.model.Card
 import com.example.tudastar.data.model.Category
+import com.example.tudastar.data.model.CustomCard
 import com.example.tudastar.data.model.LearningStats
 import com.example.tudastar.data.model.MemoryPair
 import com.example.tudastar.data.model.PracticeQuestion
@@ -17,9 +18,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
-class TudastarRepository(context: Context) {
+class TudastarRepository(context: Context, dbName: String) {
 
-    private val dbHelper = TudastarDatabaseHelper.getInstance(context)
+    private val dbHelper = TudastarDatabaseHelper.getInstance(context, dbName)
 
     suspend fun search(query: String, category: Category? = null, curriculumOnly: Boolean = false): List<Card> =
         withContext(Dispatchers.IO) {
@@ -111,6 +112,22 @@ class TudastarRepository(context: Context) {
                 .take(count)
                 .map { it.copy(question = it.question.withShuffledOptions()) }
         }
+
+    // ---------- OKOS AJÁNLÁS, SAJÁT KÁRTYÁK ----------
+
+    suspend fun getWeakCategories(): List<Category> = withContext(Dispatchers.IO) { dbHelper.getWeakCategories() }
+
+    /** Azok a témák, amelyekből már olvasott kártyát. */
+    suspend fun getReadCategories(): List<Category> = withContext(Dispatchers.IO) { dbHelper.getReadCategories() }
+
+    suspend fun addCustomCard(category: Category, title: String, text: String, question: String, options: List<String>, answer: Int): Long =
+        withContext(Dispatchers.IO) { dbHelper.insertCustomCard(category, title, text, question, options, answer) }
+
+    suspend fun getCustomCards(): List<CustomCard> = withContext(Dispatchers.IO) { dbHelper.getCustomCards() }
+
+    suspend fun approveCustomCard(id: Long) = withContext(Dispatchers.IO) { dbHelper.approveCustomCard(id) }
+
+    suspend fun deleteCustomCard(id: Long) = withContext(Dispatchers.IO) { dbHelper.deleteCustomCard(id) }
 
     // ---------- ISMÉTLÉS ----------
 

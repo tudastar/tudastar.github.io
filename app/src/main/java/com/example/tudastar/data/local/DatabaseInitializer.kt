@@ -35,9 +35,9 @@ object DatabaseInitializer {
 
     private val mutex = Mutex()
 
-    suspend fun initializeIfNeeded(context: Context): Boolean = withContext(Dispatchers.IO) {
+    suspend fun initializeIfNeeded(context: Context, dbName: String): Boolean = withContext(Dispatchers.IO) {
         mutex.withLock {
-            val helper = TudastarDatabaseHelper.getInstance(context)
+            val helper = TudastarDatabaseHelper.getInstance(context, dbName)
             val expectedHash = readManifestHash(context) ?: "json-fallback"
             if (helper.getMeta(META_CONTENT_HASH) == expectedHash && helper.countCards() > 0) {
                 Log.d(TAG, "A tananyag naprakész.")
@@ -99,6 +99,7 @@ object DatabaseInitializer {
                 }
             }
 
+            helper.syncCustomCards(db)
             helper.setMeta(META_CONTENT_HASH, contentHash, db)
             db.setTransactionSuccessful()
             true

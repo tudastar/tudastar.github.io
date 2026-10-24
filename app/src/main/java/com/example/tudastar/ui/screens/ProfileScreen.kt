@@ -48,7 +48,10 @@ fun ProfileScreen(
     parentSettings: ParentSettings,
     onOpenCompanion: () -> Unit,
     onOpenParent: () -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onOpenBadges: () -> Unit = {},
+    onWriteCard: () -> Unit = {},
+    onSwitchProfile: (() -> Unit)? = null
 ) {
     val context = LocalContext.current
     val pet by companionManager.petState.collectAsState()
@@ -199,6 +202,13 @@ fun ProfileScreen(
                     Spacer(modifier = Modifier.width(6.dp))
                     Text("Szülői sarok")
                 }
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                OutlinedButton(onClick = onOpenBadges, modifier = Modifier.weight(1f)) { Text("🏅 Kitüntetéseim") }
+                OutlinedButton(onClick = onWriteCard, modifier = Modifier.weight(1f)) { Text("✍️ Saját kártya") }
+            }
+            onSwitchProfile?.let {
+                OutlinedButton(onClick = it, modifier = Modifier.fillMaxWidth()) { Text("🔄 Profilváltás (testvér)") }
             }
 
             // KINÉZET

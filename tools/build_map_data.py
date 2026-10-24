@@ -15,7 +15,8 @@ Futtatás (fejlesztői gépen, Shapely kell hozzá: pip install shapely):
 Kimenet: app/src/main/assets/map/hungary_map.json
   - 19 vármegye (a megyei jogú városokat visszaolvasztva) + Budapest, székhelyekkel
   - tavak (Balaton, Fertő tó, Tisza-tó) és a fő folyók, az ország határára vágva
-  - városok, hegycsúcsok és tájak pontként, a nagytájjal együtt
+  - városok, hegycsúcsok, hegységek és tájak pontként, a nagytájjal együtt
+  - a hét szomszédos ország közös határszakasza
 A koordináták egy egyszerű, Magyarországra illesztett síkvetületben vannak (szélesség: 1000 egység).
 """
 
@@ -108,19 +109,28 @@ POINTS = [
     ("Veszprém", "city", 47.0933, 17.9115, None),
     ("Zalaegerszeg", "city", 46.8417, 16.8416, None),
     ("Kékes-tető", "peak", 47.8725, 20.0094, ESZAKI),
-    ("Bükk", "landmark", 48.0800, 20.4700, ESZAKI),
+    ("Bükk", "mountain", 48.0800, 20.4700, ESZAKI),
     ("Aggteleki-cseppkőbarlang", "landmark", 48.4720, 20.4950, ESZAKI),
     ("Hortobágy", "landmark", 47.5833, 21.1500, ALFOLD),
     ("Bugaci puszta", "landmark", 46.6800, 19.6800, ALFOLD),
     ("Szigetköz", "landmark", 47.8300, 17.4800, KISALFOLD),
     ("Írott-kő", "peak", 47.3528, 16.4333, ALPOKALJA),
-    ("Kőszegi-hegység", "landmark", 47.3800, 16.5100, ALPOKALJA),
+    ("Kőszegi-hegység", "mountain", 47.3800, 16.5100, ALPOKALJA),
     ("Zengő (Mecsek)", "peak", 46.1756, 18.4078, DOMBSAG),
-    ("Villányi-hegység", "landmark", 45.8550, 18.4170, DOMBSAG),
+    ("Villányi-hegység", "mountain", 45.8550, 18.4170, DOMBSAG),
     ("Badacsony", "peak", 46.7965, 17.4950, DT_KOZEP),
     ("Tihanyi-félsziget", "landmark", 46.9145, 17.8870, DT_KOZEP),
-    ("Bakony", "landmark", 47.2867, 17.7542, DT_KOZEP),
-    ("Pilis", "landmark", 47.6925, 18.8800, DT_KOZEP),
+    ("Bakony", "mountain", 47.2867, 17.7542, DT_KOZEP),
+    ("Pilis", "mountain", 47.6925, 18.8800, DT_KOZEP),
+    ("Mátra", "mountain", 47.8700, 19.9300, ESZAKI),
+    ("Zempléni-hegység", "mountain", 48.4000, 21.4300, ESZAKI),
+    ("Börzsöny", "mountain", 47.9300, 18.9200, ESZAKI),
+    ("Cserhát", "mountain", 47.9200, 19.4800, ESZAKI),
+    ("Mecsek", "mountain", 46.1500, 18.2500, DOMBSAG),
+    ("Vértes", "mountain", 47.4200, 18.3800, DT_KOZEP),
+    ("Gerecse", "mountain", 47.6700, 18.5200, DT_KOZEP),
+    ("Budai-hegység", "mountain", 47.5300, 18.9300, DT_KOZEP),
+    ("Keszthelyi-hegység", "mountain", 46.8300, 17.3000, DT_KOZEP),
     ("Velencei-tó", "lake", 47.2111, 18.6023, None),
 ]
 
@@ -150,6 +160,11 @@ def lines(geom):
     if hasattr(geom, "geoms"):
         return [c for g in geom.geoms for c in lines(g)]
     return []
+
+
+# Szomszédos országok (Natural Earth adm0_a3 kód -> magyar név)
+NEIGHBOURS = {"AUT": "Ausztria", "SVK": "Szlovákia", "UKR": "Ukrajna", "ROU": "Románia",
+              "SRB": "Szerbia", "HRV": "Horvátország", "SVN": "Szlovénia"}
 
 
 def main(folder: Path) -> int:
@@ -210,6 +225,21 @@ def main(folder: Path) -> int:
         if ls:
             out_rivers.append({"name": name, "lines": ls})
 
+    # A határ szakaszai szomszédonként (a szomszéd ország tartományaiból)
+    neighbour_geoms = {}
+    for f in load(folder, "ne_10m_admin_1_states_provinces"):
+        code = f["properties"].get("adm0_a3")
+        if code in NEIGHBOURS:
+            neighbour_geoms.setdefault(code, []).append(shape(f["geometry"]).buffer(0))
+    outline = country.boundary
+    out_borders = []
+    for code, name in NEIGHBOURS.items():
+        shared = outline.intersection(unary_union(neighbour_geoms[code]).buffer(0.02))
+        ls = [proj_ring(l) for l in lines(shared.simplify(SIMPLIFY_DEG / 2)) if len(l) >= 2]
+        if not ls:
+            raise SystemExit(f"Nincs közös határszakasz: {name}")
+        out_borders.append({"name": name, "lines": ls})
+
     out_points = []
     for name, kind, lat, lon, region in POINTS:
         if not country.buffer(0.02).contains(Point(lon, lat)):
@@ -218,11 +248,13 @@ def main(folder: Path) -> int:
         out_points.append({"name": name, "kind": kind, "x": x, "y": y, "region": region})
 
     width, height = project(bounds[2], bounds[1], bounds)
+    km_per_unit = round((bounds[2] - bounds[0]) * math.cos(math.radians(LAT0)) * 111.32 / WIDTH, 4)
     data = {
         "source": "Natural Earth (public domain), tools/build_map_data.py",
-        "width": width, "height": height,
+        "width": width, "height": height, "kmPerUnit": km_per_unit,
         "regions": [ALFOLD, KISALFOLD, ALPOKALJA, DOMBSAG, DT_KOZEP, ESZAKI],
         "counties": out_counties, "lakes": out_lakes, "rivers": out_rivers, "points": out_points,
+        "borders": out_borders,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")

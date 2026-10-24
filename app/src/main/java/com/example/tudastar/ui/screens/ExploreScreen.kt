@@ -208,6 +208,8 @@ private fun ProfilePill(pet: PetData, onClick: () -> Unit) {
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(PetCharacters.icon(pet.characterId), fontSize = 22.sp)
+            // A pajtás kér valamit (éhes, szomjas, fáradt…)
+            pet.urgentNeed?.let { Text("${it.emoji}❗", fontSize = 14.sp) }
             Spacer(modifier = Modifier.width(4.dp))
             Text("⭐${pet.stars}", fontWeight = FontWeight.ExtraBold, fontSize = 14.sp)
         }
