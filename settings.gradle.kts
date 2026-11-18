@@ -15,7 +15,8 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    // PREFER_PROJECT: a Kotlin/Wasm build saját tárolóból tölti le a Node.js-t és a Binaryent
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
     repositories {
         google()
         mavenCentral()
@@ -23,4 +24,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Tudastar"
+include(":shared")
 include(":app")

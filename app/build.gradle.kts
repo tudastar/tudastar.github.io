@@ -13,11 +13,11 @@ val keystoreProperties = Properties().apply {
 val hasReleaseKeystore = keystoreProperties.getProperty("storeFile") != null
 
 // A Google Drive zárolási hibák megelőzésére a build könyvtárat a C:/temp-be irányítjuk
-layout.buildDirectory.set(file("C:/temp/tudastar_build/app"))
+if (System.getenv("CI") == null) layout.buildDirectory.set(file("C:/temp/tudastar_build/app"))
 
 android {
     namespace = "com.example.tudastar"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         // Önálló, új app: nem frissíti a régi "com.example.tudastar" telepítést, attól függetlenül, szűzen települ
@@ -65,25 +65,17 @@ android {
 }
 
 dependencies {
-    implementation(platform(libs.androidx.compose.bom))
+    // A közös kód (tananyag, logika, felület) – Android és böngésző
+    implementation(project(":shared"))
     implementation(libs.androidx.activity.compose)
-    implementation(libs.androidx.compose.material3)
-    implementation(libs.androidx.compose.material.icons.extended)
-    implementation(libs.androidx.compose.ui)
-    implementation(libs.androidx.compose.ui.graphics)
-    implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.lifecycle.runtime.ktx)
-    implementation(libs.androidx.lifecycle.runtime.compose)
-    implementation(libs.androidx.lifecycle.viewmodel.compose)
-    implementation(libs.androidx.navigation.compose)
 
     testImplementation(libs.junit)
     testImplementation(libs.org.json)
     androidTestImplementation(platform(libs.androidx.compose.bom))
-    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+    androidTestImplementation(libs.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
-    debugImplementation(libs.androidx.compose.ui.test.manifest)
-    debugImplementation(libs.androidx.compose.ui.tooling)
+    debugImplementation(platform(libs.androidx.compose.bom))
+    debugImplementation(libs.compose.ui.test.manifest)
 }

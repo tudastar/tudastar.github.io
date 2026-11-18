@@ -16,6 +16,7 @@ import com.example.tudastar.data.model.QuizQuestion
 import com.example.tudastar.data.model.QuizResultEntry
 import com.example.tudastar.data.model.ScrambleWord
 import com.example.tudastar.data.model.WeakTopic
+import com.example.tudastar.data.local.TudastarStore
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.SimpleDateFormat
@@ -33,7 +34,8 @@ import java.util.Locale
  *
  * A keresés a search_text oszlopon fut, amely ékezet- és kisbetű-független (lásd SearchText).
  */
-class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(context, name, null, DATABASE_VERSION) {
+class TudastarDatabaseHelper(private val appContext: Context, private val dbName: String) :
+    SQLiteOpenHelper(appContext, dbName, null, DATABASE_VERSION), TudastarStore {
 
     companion object {
         const val DATABASE_VERSION = 5
@@ -51,7 +53,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         private const val TABLE_CUSTOM = "custom_cards"
 
         /** A saját (gyerek által írt) kártyák azonosító-előtagja a cards táblában. */
-        const val CUSTOM_ID_PREFIX = "own_"
+        const val CUSTOM_ID_PREFIX = TudastarStore.CUSTOM_ID_PREFIX
 
         private const val SELECT_CARDS = """
             SELECT c.*,
@@ -73,6 +75,12 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
             instances.getOrPut(name) { TudastarDatabaseHelper(context.applicationContext, name) }
         }
     }
+
+    override suspend fun ensureContentLoaded(): Boolean = DatabaseInitializer.initializeIfNeeded(appContext, dbName)
+
+    override fun exportUserTablesJson(): String = exportUserTables().toString()
+
+    override fun importUserTablesJson(json: String) = importUserTables(JSONObject(json))
 
     override fun onCreate(db: SQLiteDatabase) {
         createContentTables(db)
@@ -398,7 +406,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
      * Ékezetfüggetlen keresés: minden beírt szónak szerepelnie kell a kártyában.
      * A címben talált kártyák kerülnek előre.
      */
-    fun searchCards(query: String, categoryFilter: Category? = null, curriculumOnly: Boolean = false): List<Card> {
+    override fun searchCards(query: String, categoryFilter: Category?, curriculumOnly: Boolean): List<Card> {
         val terms = SearchText.terms(query)
         if (terms.isEmpty()) return emptyList()
 
@@ -424,7 +432,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         term.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
 
     /** Kártyák kategória szerint (null = minden kategória), csak a már elérhetők. */
-    fun getCards(category: Category? = null, curriculumOnly: Boolean = false): List<Card> {
+    override fun getCards(category: Category?, curriculumOnly: Boolean): List<Card> {
         val where = mutableListOf(AVAILABLE)
         val args = mutableListOf(today())
         if (category != null) {
@@ -436,10 +444,10 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         return queryCards(sql, args.toTypedArray())
     }
 
-    fun getCardById(id: String): Card? =
+    override fun getCardById(id: String): Card? =
         queryCards("$SELECT_CARDS WHERE c.id = ?", arrayOf(id)).firstOrNull()
 
-    fun getBookmarks(): List<Card> =
+    override fun getBookmarks(): List<Card> =
         queryCards("$SELECT_CARDS WHERE p.is_bookmarked = 1 ORDER BY c.title ASC", null)
 
     private fun queryCards(sql: String, args: Array<String>?): List<Card> {
@@ -460,7 +468,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         db.execSQL("INSERT OR IGNORE INTO $TABLE_PROGRESS (card_id) VALUES (?)", arrayOf(cardId))
     }
 
-    fun toggleBookmark(cardId: String): Boolean {
+    override fun toggleBookmark(cardId: String): Boolean {
         val db = writableDatabase
         ensureProgressRow(db, cardId)
         db.execSQL("UPDATE $TABLE_PROGRESS SET is_bookmarked = 1 - is_bookmarked WHERE card_id = ?", arrayOf(cardId))
@@ -470,7 +478,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
     }
 
     /** Olvasottnak jelöli a kártyát és növeli az olvasásszámot. Igazat ad vissza, ha most olvasta el először. */
-    fun markAsRead(cardId: String): Boolean {
+    override fun markAsRead(cardId: String): Boolean {
         val db = writableDatabase
         ensureProgressRow(db, cardId)
         val cv = ContentValues().apply {
@@ -483,7 +491,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
     }
 
     /** Témák, amelyekben a legtöbbet hibázott (az okos ajánláshoz). */
-    fun getWeakCategories(limit: Int = 3): List<Category> {
+    override fun getWeakCategories(limit: Int): List<Category> {
         val list = mutableListOf<Category>()
         readableDatabase.rawQuery(
             """
@@ -494,14 +502,14 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         return list
     }
 
-    fun saveUserNote(cardId: String, note: String) {
+    override fun saveUserNote(cardId: String, note: String) {
         val db = writableDatabase
         ensureProgressRow(db, cardId)
         val cv = ContentValues().apply { put("user_note", note.ifBlank { null }) }
         db.update(TABLE_PROGRESS, cv, "card_id = ?", arrayOf(cardId))
     }
 
-    fun getMemoryPairs(category: Category? = null): List<MemoryPair> {
+    override fun getMemoryPairs(category: Category?): List<MemoryPair> {
         val list = mutableListOf<MemoryPair>()
         val cursor = if (category != null) {
             readableDatabase.rawQuery("SELECT pair_a, pair_b FROM $TABLE_PAIRS WHERE category = ?", arrayOf(category.name))
@@ -516,7 +524,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         return list
     }
 
-    fun getScrambleWords(category: Category? = null): List<ScrambleWord> {
+    override fun getScrambleWords(category: Category?): List<ScrambleWord> {
         val list = mutableListOf<ScrambleWord>()
         val cursor = if (category != null) {
             readableDatabase.rawQuery("SELECT word, hint, lang FROM $TABLE_WORDS WHERE category = ?", arrayOf(category.name))
@@ -534,7 +542,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
     // ---------- KVÍZ- ÉS DOLGOZATEREDMÉNYEK ----------
 
     /** Elmenti egy kvíz vagy próbadolgozat eredményét a hibázott kérdésekkel együtt. */
-    fun insertQuizResult(
+    override fun insertQuizResult(
         kind: QuizKind,
         category: Category?,
         cardId: String?,
@@ -575,7 +583,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
 
     // ---------- SAJÁT KÁRTYÁK ----------
 
-    fun insertCustomCard(category: Category, title: String, text: String, question: String, options: List<String>, answer: Int): Long {
+    override fun insertCustomCard(category: Category, title: String, text: String, question: String, options: List<String>, answer: Int): Long {
         val cv = ContentValues().apply {
             put("category", category.name)
             put("title", title)
@@ -589,7 +597,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         return writableDatabase.insert(TABLE_CUSTOM, null, cv)
     }
 
-    fun getCustomCards(): List<CustomCard> {
+    override fun getCustomCards(): List<CustomCard> {
         val list = mutableListOf<CustomCard>()
         readableDatabase.rawQuery("SELECT * FROM $TABLE_CUSTOM ORDER BY created_at DESC", null).use { c ->
             while (c.moveToNext()) {
@@ -611,19 +619,19 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
     }
 
     /** Jóváhagyás: a kártya bekerül a tananyagba (cards tábla). */
-    fun approveCustomCard(id: Long) {
+    override fun approveCustomCard(id: Long) {
         val db = writableDatabase
         db.execSQL("UPDATE $TABLE_CUSTOM SET approved = 1 WHERE id = ?", arrayOf(id))
         getCustomCards().firstOrNull { it.id == id }?.let { insertCardBatch(listOf(it.toCard()), db) }
     }
 
-    fun deleteCustomCard(id: Long) {
+    override fun deleteCustomCard(id: Long) {
         val db = writableDatabase
         db.delete(TABLE_CUSTOM, "id = ?", arrayOf(id.toString()))
         db.delete(TABLE_CARDS, "id = ?", arrayOf("$CUSTOM_ID_PREFIX$id"))
     }
 
-    fun getReadCategories(): List<Category> {
+    override fun getReadCategories(): List<Category> {
         val list = mutableListOf<Category>()
         readableDatabase.rawQuery(
             "SELECT DISTINCT c.category FROM $TABLE_CARDS c JOIN $TABLE_PROGRESS p ON p.card_id = c.id WHERE p.is_read = 1", null
@@ -701,7 +709,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
     // ---------- ISMÉTLÉS (LEITNER) ----------
 
     /** Hibázott kérdések felvétele (vagy visszaállítása) az 1. dobozba, azonnal ismételhetően. */
-    fun addReviewItems(items: List<Pair<String, String>>, today: Long) {
+    override fun addReviewItems(items: List<Pair<String, String>>, today: Long) {
         if (items.isEmpty()) return
         val db = writableDatabase
         db.beginTransaction()
@@ -722,7 +730,7 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
     }
 
     /** Esedékes ismétlések: (kártya-azonosító, kérdés-azonosító, doboz). */
-    fun getDueReviewItems(today: Long, limit: Int): List<Triple<String, String, Int>> {
+    override fun getDueReviewItems(today: Long, limit: Int): List<Triple<String, String, Int>> {
         val list = mutableListOf<Triple<String, String, Int>>()
         readableDatabase.rawQuery(
             "SELECT card_id, question_id, box FROM $TABLE_REVIEW WHERE due_day <= ? ORDER BY due_day ASC, box ASC LIMIT $limit",
@@ -733,15 +741,15 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         return list
     }
 
-    fun countDueReview(today: Long): Int =
+    override fun countDueReview(today: Long): Int =
         readableDatabase.rawQuery("SELECT COUNT(*) FROM $TABLE_REVIEW WHERE due_day <= ?", arrayOf(today.toString()))
             .use { if (it.moveToFirst()) it.getInt(0) else 0 }
 
-    fun countReviewTotal(): Int =
+    override fun countReviewTotal(): Int =
         readableDatabase.rawQuery("SELECT COUNT(*) FROM $TABLE_REVIEW", null)
             .use { if (it.moveToFirst()) it.getInt(0) else 0 }
 
-    fun rescheduleReview(questionId: String, box: Int, dueDay: Long) {
+    override fun rescheduleReview(questionId: String, box: Int, dueDay: Long) {
         val cv = ContentValues().apply {
             put("box", box)
             put("due_day", dueDay)
@@ -749,18 +757,18 @@ class TudastarDatabaseHelper(context: Context, name: String) : SQLiteOpenHelper(
         writableDatabase.update(TABLE_REVIEW, cv, "question_id = ?", arrayOf(questionId))
     }
 
-    fun removeReview(questionId: String) {
+    override fun removeReview(questionId: String) {
         writableDatabase.delete(TABLE_REVIEW, "question_id = ?", arrayOf(questionId))
     }
 
-    fun hasCompletedCardQuiz(cardId: String): Boolean {
+    override fun hasCompletedCardQuiz(cardId: String): Boolean {
         readableDatabase.rawQuery(
             "SELECT 1 FROM $TABLE_RESULTS WHERE kind = ? AND card_id = ? LIMIT 1",
             arrayOf(QuizKind.CARD_QUIZ.name, cardId)
         ).use { return it.moveToFirst() }
     }
 
-    fun getLearningStats(recentLimit: Int = 5, weakLimit: Int = 5): LearningStats {
+    override fun getLearningStats(recentLimit: Int, weakLimit: Int): LearningStats {
         val db = readableDatabase
         val today = today()
 

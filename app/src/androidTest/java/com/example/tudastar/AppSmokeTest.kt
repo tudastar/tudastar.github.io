@@ -31,8 +31,8 @@ class AppSmokeTest {
     @Before
     fun setUp() {
         val app = InstrumentationRegistry.getInstrumentation().targetContext.applicationContext as TudastarApplication
-        app.container.screenTimeManager.dailyLimitMinutes = 0
-        app.container.screenTimeManager.dismissBreak()
+        app.session.container.screenTimeManager.dailyLimitMinutes = 0
+        app.session.container.screenTimeManager.dismissBreak()
         // A tananyag betöltése az első indításkor eltarthat egy ideig
         rule.waitUntilAtLeastOneExists(hasText("Felfedezés"), timeoutMillis = 120_000)
     }

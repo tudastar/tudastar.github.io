@@ -14,8 +14,8 @@ import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
 
-    private val container: AppContainer
-        get() = (application as TudastarApplication).container
+    private val session: AppSession
+        get() = (application as TudastarApplication).session
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
@@ -26,20 +26,20 @@ class MainActivity : ComponentActivity() {
             repeatOnLifecycle(Lifecycle.State.RESUMED) {
                 while (true) {
                     delay(1000)
-                    container.screenTimeManager.tickOneSecond()
+                    session.container.screenTimeManager.tickOneSecond()
                 }
             }
         }
 
         setContent {
             TudastarTheme {
-                TudastarApp(container)
+                TudastarApp(session)
             }
         }
     }
 
     override fun onPause() {
         super.onPause()
-        container.screenTimeManager.flush()
+        session.container.screenTimeManager.flush()
     }
 }

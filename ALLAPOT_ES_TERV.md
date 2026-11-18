@@ -1,6 +1,6 @@
 # Tudástár v2 (4.5.1) – állapot és fejlesztési terv
 
-*Utolsó frissítés: 2026. október 23.*
+*Utolsó frissítés: 2026. november 18.*
 
 ## Röviden
 
@@ -20,6 +20,20 @@ Az egyes lépések részletei a git-történetben vannak (`git log`).
 | 4. Architektúra | előre legyártott DB, Navigation, ViewModel-ek, sötét mód, táblagép | ✅ (DataStore és Room tudatosan kimaradt, lásd lent) |
 | 5. Funkciók | 4 új játék, ismétlés, napi küldetés, emlékeztető, karakterválasztás | ✅ |
 | 6. Kiadás | release build R8-cal, aláírás-konfiguráció, verzió 4.1 | ✅ (saját kulcs és alkalmazásazonosító a te döntésed) |
+| 7. Webes változat | Compose Multiplatform + Kotlin/Wasm, GitHub Pages, PWA | ✅ (`web` ág; a GitHub-repó létrehozása és a push a te lépésed) |
+
+## Webes változat (2026. november)
+
+A teljes app böngészőből is fut, ugyanabból a kódból, mint az Android-app.
+
+- **Szerkezet:** új `shared` modul (Compose Multiplatform). A `commonMain` tartalmazza a modelleket, a logikát, a ViewModel-eket és minden képernyőt; az `app` modul csak az Android-héj (`MainActivity`, `AndroidPlatform`, SQLite, értesítések).
+- **Platformréteg:** `platform/Platform.kt` (tárolás, adattár, hang, felolvasás, emlékeztető, üzenet, megosztás). A Java-specifikus részek közös Kotlin-megfelelőt kaptak: `org.json` → `util/json`, `java.time`/`SimpleDateFormat` → `platform/Time.kt` (kotlinx-datetime), `MessageDigest` → saját SHA-256, `SharedPreferences` → `Prefs`.
+- **Adattár:** Androidon változatlanul SQLite (`TudastarDatabaseHelper`, a meglévő telefonos adatok megmaradnak). Böngészőben `MemoryTudastarStore`: a tananyag memóriában, a haladás localStorage-ban, az Android-exporttal azonos formátumban.
+- **Profilváltás:** az `AppSession` cseréli a konténert, és a felület újraépül (Androidon már nem indul újra az Activity).
+- **Web-specifikus:** Twemoji emoji- és DejaVu szimbólum-betűtípus (a canvasos felület nem látja a rendszer betűtípusait), böngészős vissza gomb és címsor-navigáció, PWA (offline működés, telepíthető), GitHub Actions → GitHub Pages.
+- **Ellenőrzés:** 61 unit teszt zöld, köztük 12 új kompatibilitási teszt (SHA-256 és PIN-hash a Java-val bájtra azonos; magyar dátumformák 400 napon át egyeznek a Java hu locale-lal; JSON-réteg; webes adattár a valódi tananyaggal; Android-mentés visszaállítása a böngészőben). A debug és a release APK lefordul (R8). A webes változatot fej nélküli Chrome-ban végigkattintottam: kártya, kvíz, könyvjelző újratöltés után, játékok, térkép, PIN és helyreállító kód, mentés letöltése, profilváltás, asztali elrendezés.
+- **Build-változások:** `compileSdk` 37 (a Compose Multiplatform 1.12 miatt; a `targetSdk` marad 35), Kotlin 2.4.21, az inkrementális Kotlin-fordítás ki van kapcsolva (Windowson a Google Drive mappában elakadt).
+- **Nyitott:** az Android-appot telefonon is ki kell próbálni (emulátor itt nem volt); a GitHub-repó létrehozása és a push.
 
 ## Mi készült el
 

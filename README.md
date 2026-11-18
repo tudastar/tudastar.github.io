@@ -2,6 +2,8 @@
 
 A **Tudástár v4.0** egy didaktikailag optimalizált, kifejezetten a 4. osztályos iskolai tananyaghoz és tanmenethez igazított interaktív tudásbázis és játékos oktatóalkalmazás. Az applikáció **100% offline működésű**, nem igényel internetkapcsolatot, így maximális adatvédelmet és biztonságot nyújt a gyermekeknek.
 
+Android-appként és **böngészőből** is használható (lásd: [Webes változat](#-webes-változat)); a két változat ugyanabból a kódból készül.
+
 ---
 
 ## ✨ Újdonságok a 4.5-ös verzióban
@@ -150,11 +152,39 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 
 ---
 
+## 🌐 Webes változat
+
+A Tudástár böngészőből is fut, telepítés nélkül: **Compose Multiplatform + Kotlin/Wasm**, ugyanazzal a kóddal és tananyaggal, mint az Android-app.
+
+* **Közzététel:** minden `main` ágra küldött push után a GitHub Actions (`.github/workflows/web.yml`) lefuttatja a teszteket, lefordítja a webes változatot, és közzéteszi GitHub Pagesen (`https://<felhasználó>.github.io/<repó>/`). Első alkalommal: GitHub › Settings › Pages › Source: **GitHub Actions**.
+* **Adatvédelem:** nincs szerver és nincs bejelentkezés. A haladás, a pajtás és a beállítások a böngésző saját tárhelyén (localStorage) maradnak, eszközönként és böngészőnként külön.
+* **Mentés:** Szülői sarok › Mentés és visszaállítás. A mentés formátuma ugyanaz, mint az Android-appban, így egy telefonos mentés a böngészőben is visszaállítható (és fordítva). Böngészőben különösen fontos: a böngészési adatok törlésével a haladás is törlődik.
+* **Offline:** az első megnyitás után az app internet nélkül is indul (service worker), és telepíthető a kezdőképernyőre (PWA).
+* **Böngészők:** Chrome/Edge 119+, Firefox 120+, Safari 18.2+ (iPhone, iPad: iOS 18.2+). Régebbi böngészőn erről üzenet jelenik meg.
+* **Különbségek az Android-apphoz képest:** nincs esti értesítés (a beállítás rejtve van); a felolvasás a böngésző beszédhangjával szól (magyar hang a rendszertől függ); az oklevél megosztása mobilon a megosztás menüvel, számítógépen PNG-letöltéssel történik.
+
+---
+
 ## 🛠️ Fejlesztés
 
-* Telepítés: `Tudastar_v2_release.apk` (vagy `Tudastar_v2_debug.apk`) a projektmappában. Önálló app (`hu.tudastar.v2`), az ikon alatt „Tudástár v2”.
-* Megnyitás és futtatás Android Studióban (a build kimenete: `C:/temp/tudastar_build`).
-* Unit tesztek: `./gradlew testDebugUnitTest`
+**Projektszerkezet**
+
+| Modul | Tartalom |
+|---|---|
+| `shared/src/commonMain` | A közös kód: modellek, logika, játékok, ViewModel-ek, minden képernyő (Compose Multiplatform). Platformfüggő szolgáltatás csak a `platform/Platform.kt` felületen át. |
+| `shared/src/androidMain` | Android-specifikus felületi részek (fájlmentés, engedélykérés, megosztás). |
+| `shared/src/wasmJsMain` | Böngészős belépési pont (`main.kt`), `WebPlatform` (localStorage, Web Audio, Web Speech), `index.html`, PWA-fájlok, emoji-betűtípus. |
+| `app` | Az Android-app héja: `MainActivity`, `AndroidPlatform`, SQLite-adatbázis, értesítések, tesztek. |
+| `app/src/main/assets` | A tananyag (JSON) és a térkép – az Android-app és a webes változat is innen kapja. |
+
+**Parancsok** (a projekt gyökeréből; Windowson `gradlew.bat`)
+
+* Android: megnyitás és futtatás Android Studióban (a build kimenete: `C:/temp/tudastar_build`). Telepíthető APK: `./gradlew :app:assembleRelease`.
+* Webes változat helyben: `./gradlew :shared:wasmJsBrowserDevelopmentRun` (megnyitja a böngészőt), kész csomag: `./gradlew :shared:wasmJsBrowserDistribution` → `C:/temp/tudastar_build/shared/dist/wasmJs/productionExecutable`.
+* Unit tesztek: `./gradlew :app:testDebugUnitTest` (a közös kódot is teszteli, a webes adattárat is).
 * Tartalom ellenőrzése: `python tools/validate_content.py` (javítás: `python tools/fix_content.py`).
-* JSON-módosítás után futtasd: `python tools/build_content_db.py` (az app ebből automatikusan újratölti a tartalmat).
+* JSON-módosítás után futtasd: `python tools/build_content_db.py` (az app ebből automatikusan újratölti a tartalmat; a webes változat közvetlenül a JSON-t olvassa).
+* Telepítés: `Tudastar_v2_release.apk` (vagy `Tudastar_v2_debug.apk`) a projektmappában. Önálló app (`hu.tudastar.v2`), az ikon alatt „Tudástár v2”.
 * Részletes állapot és terv: [ALLAPOT_ES_TERV.md](ALLAPOT_ES_TERV.md)
+
+**Licencek:** Nunito (OFL), Natural Earth térképadat (közkincs), Twemoji (CC-BY 4.0, a webes változat emojijai), DejaVu Sans (szabad licenc, a webes változat szimbólumai) – lásd `licenses/`.

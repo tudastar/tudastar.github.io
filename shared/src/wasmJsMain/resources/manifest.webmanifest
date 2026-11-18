@@ -1,0 +1,18 @@
+{
+  "name": "Tudástár",
+  "short_name": "Tudástár",
+  "description": "Játékos tudástár és gyakorló 4. osztályosoknak – kártyák, kvízek, játékok, tanulópajtás.",
+  "lang": "hu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#A48BE6",
+  "theme_color": "#A48BE6",
+  "categories": ["education", "kids"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

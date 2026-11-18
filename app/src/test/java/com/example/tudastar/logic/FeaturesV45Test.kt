@@ -24,7 +24,8 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.time.LocalDate
+import com.example.tudastar.platform.minusDays
+import kotlinx.datetime.LocalDate
 import kotlin.random.Random
 
 class FeaturesV45Test {
@@ -77,7 +78,7 @@ class FeaturesV45Test {
         assertTrue(items.size >= 140)
         items.forEach { assertNotEquals(it.correct, it.wrong) }
         assertEquals(items.size, items.map { it.correct to it.sentence }.toSet().size)
-        items.filter { it.sentence != null }.forEach { assertTrue(it.sentence!!, "___" in it.sentence) }
+        items.mapNotNull { it.sentence }.forEach { assertTrue(it, "___" in it) }
         val q = SpellingDetective.question(items.first(), Random(3))
         assertEquals(items.first().correct, q.correctOption)
     }
@@ -142,7 +143,7 @@ class FeaturesV45Test {
 
     @Test
     fun `heti jelentes szovege`() {
-        val days = (6 downTo 0).map { LocalDate.of(2026, 10, 24).minusDays(it.toLong()) }
+        val days = (6 downTo 0).map { LocalDate(2026, 10, 24).minusDays(it.toLong()) }
         val week = WeekSummary(days, mapOf(BadgeStat.CARDS_READ to 12, BadgeStat.QUIZZES to 3), 4)
         val prev = WeekSummary(days, mapOf(BadgeStat.CARDS_READ to 10), 2)
         val text = weeklyReportText("Lili", week, prev, listOf("Matematika"), emptyList())

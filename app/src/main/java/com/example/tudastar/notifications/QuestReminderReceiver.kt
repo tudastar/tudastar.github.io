@@ -20,10 +20,10 @@ import com.example.tudastar.TudastarApplication
 class QuestReminderReceiver : BroadcastReceiver() {
 
     override fun onReceive(context: Context, intent: Intent) {
-        val container = (context.applicationContext as TudastarApplication).container
+        val container = (context.applicationContext as TudastarApplication).session.container
         when (intent.action) {
             Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED -> container.reminderScheduler.applySchedule()
-            QuestReminderScheduler.ACTION_REMIND -> {
+            AndroidQuestReminderScheduler.ACTION_REMIND -> {
                 // A pajtás szükségletei is számítanak: ha éhes vagy szomjas, akkor is szól
                 container.companionManager.refreshNeeds()
                 val pet = container.companionManager.petState.value
@@ -47,13 +47,13 @@ class QuestReminderReceiver : BroadcastReceiver() {
             ContextCompat.checkSelfPermission(context, android.Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) return
 
-        QuestReminderScheduler(context).ensureChannel()
+        AndroidQuestReminderScheduler(context).ensureChannel()
         val openApp = PendingIntent.getActivity(
             context, 0,
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP),
             PendingIntent.FLAG_IMMUTABLE
         )
-        val notification = NotificationCompat.Builder(context, QuestReminderScheduler.CHANNEL_ID)
+        val notification = NotificationCompat.Builder(context, AndroidQuestReminderScheduler.CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_quest)
             .setContentTitle(title)
             .setContentText(text)
