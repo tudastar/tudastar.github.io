@@ -1,10 +1,15 @@
-# Tudástár + Gyöngyszem – tesztek, webes változat fordítása és közzététele GitHub Pagesen.
+# Tudástár + Gyöngyszem – tesztek, webes változat fordítása és közzététele
+# GitHub Pagesen és a Nethelyen (https://tudastar.digitalirattar.hu).
 # Minden main ágra küldött push után lefut; kézzel is indítható (Actions › Web › Run workflow).
 #
 # A közzétett oldal szerkezete:
 #   /             útválasztó (web/index.html)
 #   /tudastar/    Tudástár (Kotlin/Wasm build)
 #   /gyongyszem/  Gyöngyszem-módszer (web/gyongyszem, sima HTML/JS)
+#
+# Nethely-feltöltés: SFTP, a csak a /tudastar mappát látó „tudastar” felhasználóval.
+# Szükséges repó-titkok: NETHELY_SFTP_HOST, NETHELY_SFTP_USER, NETHELY_SFTP_PASSWORD
+# (opcionális: NETHELY_SFTP_PORT, alapból 22). Ha a titkok hiányoznak, a lépés kimarad.
 name: Web
 
 on:
@@ -20,7 +25,8 @@ permissions:
 
 concurrency:
   group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  # Pull requestnél a régi futás megszakítható; main ágon nem, hogy félbe ne maradjon egy feltöltés.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -62,6 +68,42 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+
+      - name: Feltöltés a Nethelyre (SFTP)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          HOST: ${{ secrets.NETHELY_SFTP_HOST }}
+          PORT: ${{ secrets.NETHELY_SFTP_PORT || '22' }}
+          SFTP_USER: ${{ secrets.NETHELY_SFTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.NETHELY_SFTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "$HOST" ] || [ -z "$SFTP_USER" ] || [ -z "$LFTP_PASSWORD" ]; then
+            echo "::warning::Hiányzó NETHELY_SFTP_* titok, a Nethely-feltöltés kimarad."
+            exit 0
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
+
+          # A szerver kulcsát most olvassuk be, utána az ssh szigorúan ellenőrzi.
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          ssh-keyscan -p "$PORT" "$HOST" >> ~/.ssh/known_hosts 2> /dev/null
+          SFTP="set sftp:connect-program 'ssh -a -x -o StrictHostKeyChecking=yes'; set net:max-retries 2; set net:timeout 30"
+
+          # Biztonsági zár: csak üres mappába, vagy a saját jelzőfájlunkat tartalmazóba írunk.
+          # (A „tudastar” felhasználó eleve csak a /tudastar mappát látja; ez a második védvonal,
+          # hogy rossz felhasználónál se íródhasson felül a Digitális Irattár a „/”-ben.)
+          # Ha a listázás nem sikerül (rossz jelszó, hálózat), a set -e itt megállítja a futást.
+          listing=$(lftp --env-password -u "$SFTP_USER" -p "$PORT" -e "$SFTP; cls -1a; bye" "sftp://$HOST")
+          names=$(printf '%s\n' "$listing" | sed 's#/$##' | grep -vxE '\.|\.\.|' || true)
+          if [ -n "$names" ] && ! grep -qx '.tudastar-deploy' <<< "$names"; then
+            echo "::error::A távoli mappa nem üres, és nincs benne .tudastar-deploy. Feltöltés leállítva."
+            echo "Talált elemek:"; echo "$names" | head -20
+            exit 1
+          fi
+
+          # Tükrözés: a site/ tartalma a felhasználó gyökerébe (= tárhely /tudastar).
+          # A --delete csak ezen belül töröl, ami már nincs a buildben.
+          lftp --env-password -u "$SFTP_USER" -p "$PORT" -e "$SFTP; mirror -R --delete --parallel=4 --verbose=1 site/ ./; bye" "sftp://$HOST"
 
   deploy:
     # Csak a main ágról tesz közzé (pull requestnél csak ellenőriz)

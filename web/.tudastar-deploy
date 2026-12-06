@@ -1,0 +1,3 @@
+Ez a mappa a Tudástár webes változata, a GitHub Actions (Web workflow) tölti fel.
+A feltöltő csak olyan távoli mappába ír, amely üres, vagy amelyben ez a jelzőfájl megvan.
+Így véletlenül sem írhatja felül a Digitális Irattárat.

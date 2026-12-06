@@ -1,0 +1,19 @@
+# Nethely (Apache) beállítások a tudastar.digitalirattar.hu webcímhez.
+# A GitHub Pages ezt a fájlt figyelmen kívül hagyja.
+
+# A Kotlin/Wasm build fájljai csak a helyes MIME-típussal töltődnek be
+# (a WebAssembly.instantiateStreaming application/wasm-ot vár).
+AddType application/wasm .wasm
+AddType text/javascript .mjs
+AddType application/manifest+json .webmanifest
+
+# Mappalista tiltása (üres vagy félkész mappánál ne látszódjon „Index of /”)
+Options -Indexes
+
+# A service workereket és az indítófájlokat ne tárolja hosszan a böngésző,
+# különben egy új kiadás csak késve jut el a gyerek gépére.
+<IfModule mod_headers.c>
+  <FilesMatch "(^sw\.js|\.html|\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
