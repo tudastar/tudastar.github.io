@@ -27,3 +27,4 @@ keystore.properties
 
 # Tankönyvi tanmenetek (kiadói anyagok, csak helyi forrásként; nyilvános repóba nem kerülhetnek)
 Tanmenetek/
+site/

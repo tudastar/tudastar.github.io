@@ -1,5 +1,10 @@
-# Tudástár – tesztek, webes változat fordítása és közzététele GitHub Pagesen.
+# Tudástár + Gyöngyszem – tesztek, webes változat fordítása és közzététele GitHub Pagesen.
 # Minden main ágra küldött push után lefut; kézzel is indítható (Actions › Web › Run workflow).
+#
+# A közzétett oldal szerkezete:
+#   /             útválasztó (web/index.html)
+#   /tudastar/    Tudástár (Kotlin/Wasm build)
+#   /gyongyszem/  Gyöngyszem-módszer (web/gyongyszem, sima HTML/JS)
 name: Web
 
 on:
@@ -31,6 +36,9 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      - name: Gyöngyszem-motor tesztje (a feladatgenerátor betartja-e a módszer szabályait)
+        run: node tools/test_gyongyszem.mjs
+
       - name: Unit tesztek (JVM)
         run: ./gradlew :app:testDebugUnitTest --stacktrace
 
@@ -44,9 +52,16 @@ jobs:
           name: test-reports
           path: app/build/reports/tests
 
+      - name: A közzéteendő oldal összeállítása
+        run: |
+          rm -rf site && mkdir -p site
+          cp -r web/. site/
+          cp -r shared/build/dist/wasmJs/productionExecutable site/tudastar
+          touch site/.nojekyll
+
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: shared/build/dist/wasmJs/productionExecutable
+          path: site
 
   deploy:
     # Csak a main ágról tesz közzé (pull requestnél csak ellenőriz)

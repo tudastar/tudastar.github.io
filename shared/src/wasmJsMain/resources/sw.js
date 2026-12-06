@@ -1,7 +1,7 @@
 // Tudástár service worker: az első látogatás után az app offline is működik.
 // Stratégia: a gyorsítótárból azonnal válaszol, és a háttérben frissít (stale-while-revalidate),
 // így egy új verzió a következő megnyitáskor jelenik meg.
-const CACHE = "tudastar-v1";
+const CACHE = "tudastar-v2"; // v2: a /tudastar/ alútvonalon (a gyökérbeli régi v1-et a gyökér sw.js törli)
 
 self.addEventListener("install", event => {
     event.waitUntil(

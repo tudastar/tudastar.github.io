@@ -152,11 +152,32 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 
 ---
 
+## 🧭 Útválasztó és Gyöngyszem (tudastar.github.io)
+
+A `https://tudastar.github.io/` gyökerében egy **útválasztó** (indítólap) fut, onnan két, egymástól független alkalmazás érhető el:
+
+| Cím | Alkalmazás | Forrás |
+|---|---|---|
+| `/` | Útválasztó: két nagy, felolvasható csempe | `web/index.html` |
+| `/tudastar/` | Tudástár (Kotlin/Wasm) | `shared/` |
+| `/gyongyszem/` | **Gyöngyszem-módszer**: szoroban és fejszámolás 6–9 éveseknek | `web/gyongyszem/` |
+
+**Gyöngyszem** – a saját szoroban-módszer első tanéve (0–3. szint, 36 hét), olvasni még nem tudó gyerekeknek is:
+
+* **Felolvasás mindenhol:** minden utasítás, feladat és visszajelzés elhangzik (Web Speech API, magyar hang); minden képernyőn 🔊 gomb ismétel.
+* **Vezetett menet hetente:** Nézd meg! (lépésenkénti bemutató a szorobanon) → Csináld velem! (minden lépés után ellenőrzés, hibánál kimondott szabály és bemutatás) → Gyakorolj! (napi pötty) → Villanó számok / Gyöngyfotó → Próba (10-ből 9 nyitja a következő hetet).
+* **A módszer lépcsői:** a hét lépcsője szerint kézzel, árnyék-abakusszal (rejtett szoroban) vagy csukott szemmel (csak hallás után) számol.
+* **Automatikus feladatok és ellenőrzés:** a `web/gyongyszem/engine.js` rudanként szimulálja a gyöngyállást, és minden lépést besorol (közvetlen / kis barát / nagy barát / vegyes); csak az adott hét szabályait engedi. A `tools/test_gyongyszem.mjs` óránként 300 feladaton ellenőrzi, hogy a 14. hét előtt sehol nincs golyóváltás, és egy rúdjegy sem lép ki a 0–9 tartományból (a CI is futtatja).
+* **Szülői sarok** (2 mp-es lenyomással nyílik): heti cél és teendők, aranyszabályok, haladás, felolvasási tempó, szigorú mód (a próba 2 gyakorlási nap után nyílik), mentés fájlba.
+* Nincs szerver, nincs bejelentkezés: a haladás a böngészőben (localStorage) marad; offline is működik.
+
+Helyi kipróbálás: `python3 -m http.server --directory web` (a Tudástár itt nem fut, azt a CI fordítja).
+
 ## 🌐 Webes változat
 
 A Tudástár böngészőből is fut, telepítés nélkül: **Compose Multiplatform + Kotlin/Wasm**, ugyanazzal a kóddal és tananyaggal, mint az Android-app.
 
-* **Közzététel:** minden `main` ágra küldött push után a GitHub Actions (`.github/workflows/web.yml`) lefuttatja a teszteket, lefordítja a webes változatot, és közzéteszi GitHub Pagesen (`https://<felhasználó>.github.io/<repó>/`). Első alkalommal: GitHub › Settings › Pages › Source: **GitHub Actions**.
+* **Közzététel:** minden `main` ágra küldött push után a GitHub Actions (`.github/workflows/web.yml`) lefuttatja a teszteket, lefordítja a webes változatot, és az útválasztóval és a Gyöngyszemmel együtt közzéteszi GitHub Pagesen (`https://tudastar.github.io/tudastar/`). Első alkalommal: GitHub › Settings › Pages › Source: **GitHub Actions**.
 * **Adatvédelem:** nincs szerver és nincs bejelentkezés. A haladás, a pajtás és a beállítások a böngésző saját tárhelyén (localStorage) maradnak, eszközönként és böngészőnként külön.
 * **Mentés:** Szülői sarok › Mentés és visszaállítás. A mentés formátuma ugyanaz, mint az Android-appban, így egy telefonos mentés a böngészőben is visszaállítható (és fordítva). Böngészőben különösen fontos: a böngészési adatok törlésével a haladás is törlődik.
 * **Offline:** az első megnyitás után az app internet nélkül is indul (service worker), és telepíthető a kezdőképernyőre (PWA).
