@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tudástár – válassz!</title>
-  <meta name="description" content="Játékos tanulás gyerekeknek: Tudástár (4. osztály) és Gyöngyszem (szoroban és fejszámolás). Minden adat a böngészőben marad.">
+  <meta name="description" content="Játékos tanulás gyerekeknek: Tudástár, Tudás-sziget (4. osztály), Gyöngyszem (szoroban), Okos Kaland és Bubu kalandjai (1. osztály). Minden adat a böngészőben marad.">
   <meta name="theme-color" content="#A48BE6">
   <link rel="icon" href="gyongyszem/icon.svg" type="image/svg+xml">
   <style>
@@ -12,7 +12,7 @@
     * { box-sizing: border-box; }
     html, body { margin: 0; min-height: 100%; font-family: var(--font); color: var(--ink); -webkit-tap-highlight-color: transparent; }
     body { min-height: 100vh; background: linear-gradient(160deg, #7EE0C3 0%, #A48BE6 55%, #8E6FD8 100%); display: grid; place-items: center; padding: 24px 16px calc(24px + env(safe-area-inset-bottom)); }
-    main { width: min(100%, 860px); display: grid; gap: 22px; }
+    main { width: min(100%, 1120px); display: grid; gap: 22px; }
     header { display: flex; align-items: center; justify-content: center; gap: 14px; color: #fff; text-align: center; }
     h1 { margin: 0; font-size: clamp(1.9rem, 6vw, 2.8rem); font-weight: 900; text-shadow: 0 2px 10px rgba(40, 20, 100, .25); }
     .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
@@ -49,6 +49,27 @@
       <span>Szoroban és fejszámolás<br>felolvasással, lépésről lépésre</span>
       <span class="go">▶ Indulás</span>
     </a>
+    <a class="tile" href="tudas-sziget/" style="--c:#2BA3D6" data-say="Tudás-sziget. Szigetről szigetre utazol, és közben matekot, nyelvtant, olvasást, környezetet és angolt gyakorolsz. Negyedikeseknek.">
+      <button class="spk" aria-label="Felolvasás: Tudás-sziget">🔊</button>
+      <img src="tudas-sziget/icons/icon-192.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'pic',textContent:'🦉'}))">
+      <b>Tudás-sziget</b>
+      <span>Szigetkalandok öt tantárgyból<br>4. osztályosoknak</span>
+      <span class="go">▶ Indulás</span>
+    </a>
+    <a class="tile" href="okoskaland/" style="--c:#3B82F6" data-say="Okos Kaland. Robi, a kis robot mindent felolvas. Számolás, felfedezés és fejtörők elsősöknek, olvasás nélkül is.">
+      <button class="spk" aria-label="Felolvasás: Okos Kaland">🔊</button>
+      <img src="okoskaland/favicon.svg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'pic',textContent:'🤖'}))">
+      <b>Okos Kaland</b>
+      <span>Robival, olvasás nélkül is<br>1. osztályosoknak</span>
+      <span class="go">▶ Indulás</span>
+    </a>
+    <a class="tile" href="bubu-kalandjai/" style="--c:#2FA84F" data-say="Bubu kalandjai. Bubu, a kis zöld sárkány minden feladatot elmond. Számok, betűk, természet és fejtörők elsősöknek.">
+      <button class="spk" aria-label="Felolvasás: Bubu kalandjai">🔊</button>
+      <div class="pic" aria-hidden="true">🐲</div>
+      <b>Bubu kalandjai</b>
+      <span>Bubu, a sárkány felolvas<br>1. osztályosoknak</span>
+      <span class="go">▶ Indulás</span>
+    </a>
   </div>
   <footer>Nincs bejelentkezés, nincs reklám. A haladás ezen az eszközön marad.</footer>
 </main>
@@ -71,7 +92,7 @@
       e.preventDefault(); e.stopPropagation();
       say(b.closest('.tile').dataset.say, b);
     }));
-    document.getElementById('help').onclick = (e) => say('Szia! Két játék közül választhatsz. A lila könyves a Tudástár: kártyák, kvízek és játékok. A gyöngyös a Gyöngyszem: ott szorobannal tanulsz számolni. Koppints arra, amelyiket szeretnéd!', e.currentTarget);
+    document.getElementById('help').onclick = (e) => say('Szia! Öt játék közül választhatsz. A Tudástárban kártyák, kvízek és játékok vannak. A Gyöngyszemben szorobannal tanulsz számolni. A Tudás-szigeten szigetről szigetre utazol. Az Okos Kalandban Robi, a robot, a Bubu kalandjaiban pedig Bubu, a sárkány olvas fel neked. Koppints arra, amelyiket szeretnéd!', e.currentTarget);
     // A régi, gyökérbe regisztrált Tudástár-worker cseréje (lásd sw.js)
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
       navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => { if (new URL(r.scope).pathname === '/') r.update(); })).catch(() => {});

@@ -1,15 +1,17 @@
 # Tudástár + Gyöngyszem – tesztek, webes változat fordítása és közzététele
-# GitHub Pagesen és a Nethelyen (https://tudastar.digitalirattar.hu).
+# a Nethelyen (https://tudastar.digitalirattar.hu). GitHub Pagesre már nem tesz ki semmit.
 # Minden main ágra küldött push után lefut; kézzel is indítható (Actions › Web › Run workflow).
 #
 # A közzétett oldal szerkezete:
 #   /             útválasztó (web/index.html)
 #   /tudastar/    Tudástár (Kotlin/Wasm build)
 #   /gyongyszem/  Gyöngyszem-módszer (web/gyongyszem, sima HTML/JS)
+#   /okoskaland/, /tudas-sziget/, /bubu-kalandjai/
+#                 külön repók, a saját workflow-juk tölti fel őket; ez a feltöltés nem nyúl hozzájuk.
 #
 # Nethely-feltöltés: SFTP, a csak a /tudastar mappát látó „tudastar” felhasználóval.
-# Szükséges repó-titkok: NETHELY_SFTP_HOST, NETHELY_SFTP_USER, NETHELY_SFTP_PASSWORD
-# (opcionális: NETHELY_SFTP_PORT, alapból 22). Ha a titkok hiányoznak, a lépés kimarad.
+# Kötelező repó-titok: NETHELY_SFTP_PASSWORD. Opcionális: NETHELY_SFTP_HOST (alapból ftp.nethely.hu),
+# NETHELY_SFTP_USER (alapból tudastar), NETHELY_SFTP_PORT (alapból 22). Jelszó nélkül a lépés kimarad.
 name: Web
 
 on:
@@ -20,11 +22,9 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages-${{ github.ref }}
+  group: web-${{ github.ref }}
   # Pull requestnél a régi futás megszakítható; main ágon nem, hogy félbe ne maradjon egy feltöltés.
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
@@ -63,18 +63,13 @@ jobs:
           rm -rf site && mkdir -p site
           cp -r web/. site/
           cp -r shared/build/dist/wasmJs/productionExecutable site/tudastar
-          touch site/.nojekyll
-
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
 
       - name: Feltöltés a Nethelyre (SFTP)
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
-          HOST: ${{ secrets.NETHELY_SFTP_HOST }}
+          HOST: ${{ secrets.NETHELY_SFTP_HOST || 'ftp.nethely.hu' }}
           PORT: ${{ secrets.NETHELY_SFTP_PORT || '22' }}
-          SFTP_USER: ${{ secrets.NETHELY_SFTP_USER }}
+          SFTP_USER: ${{ secrets.NETHELY_SFTP_USER || 'tudastar' }}
           LFTP_PASSWORD: ${{ secrets.NETHELY_SFTP_PASSWORD }}
         run: |
           set -euo pipefail
@@ -102,17 +97,8 @@ jobs:
           fi
 
           # Tükrözés: a site/ tartalma a felhasználó gyökerébe (= tárhely /tudastar).
-          # A --delete csak ezen belül töröl, ami már nincs a buildben.
-          lftp --env-password -u "$SFTP_USER" -p "$PORT" -e "$SFTP; mirror -R --delete --parallel=4 --verbose=1 site/ ./; bye" "sftp://$HOST"
+          # A --delete csak ezen belül töröl, ami már nincs a buildben. A többi app almappáját
+          # (saját repóból töltődnek fel) kizárjuk, így azokat sem felülírni, sem törölni nem fogja.
+          KEEP="-x ^okoskaland/ -x ^tudas-sziget/ -x ^bubu-kalandjai/"
+          lftp --env-password -u "$SFTP_USER" -p "$PORT" -e "$SFTP; mirror -R --delete $KEEP --parallel=4 --verbose=1 site/ ./; bye" "sftp://$HOST"
 
-  deploy:
-    # Csak a main ágról tesz közzé (pull requestnél csak ellenőriz)
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
