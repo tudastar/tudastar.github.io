@@ -152,15 +152,20 @@ A `Tudastar/Tanmenetek` tankönyvi tanmenetei (OH-KOR04TA, OH-MAT04TA, OH-MNY04M
 
 ---
 
-## 🧭 Útválasztó és Gyöngyszem (tudastar.github.io)
+## 🧭 Választó oldal és Gyöngyszem (tudastar.digitalirattar.hu)
 
-A `https://tudastar.github.io/` gyökerében egy **útválasztó** (indítólap) fut, onnan két, egymástól független alkalmazás érhető el:
+A `https://tudastar.digitalirattar.hu/` gyökerében egy **választó oldal** (indítólap) fut, öt nagy, felolvasható csempével. Mindegyik csempe egy önálló alkalmazást nyit meg:
 
 | Cím | Alkalmazás | Forrás |
 |---|---|---|
-| `/` | Útválasztó: két nagy, felolvasható csempe | `web/index.html` |
-| `/tudastar/` | Tudástár (Kotlin/Wasm) | `shared/` |
-| `/gyongyszem/` | **Gyöngyszem-módszer**: szoroban és fejszámolás 6–9 éveseknek | `web/gyongyszem/` |
+| `/` | Választó oldal: öt nagy, felolvasható csempe | `web/index.html` (ez a repó) |
+| `/tudastar/` | Tudástár (Kotlin/Wasm), 4. osztály | `shared/` (ez a repó) |
+| `/gyongyszem/` | **Gyöngyszem-módszer**: szoroban és fejszámolás 6–9 éveseknek | `web/gyongyszem/` (ez a repó) |
+| `/tudas-sziget/` | Tudás-sziget, 4. osztály | [`tamaspocsai-cyber/tudas-sziget`](https://github.com/tamaspocsai-cyber/tudas-sziget) |
+| `/okoskaland/` | Okos Kaland, 1. osztály | [`tamaspocsai-cyber/okoskaland`](https://github.com/tamaspocsai-cyber/okoskaland) |
+| `/bubu-kalandjai/` | Bubu kalandjai, 1. osztály | [`tamaspocsai-cyber/bubu-kalandjai`](https://github.com/tamaspocsai-cyber/bubu-kalandjai) |
+
+A három külön repós appot a saját `nethely.yml` munkafolyamatuk tölti fel a saját almappájukba; ennek a repónak a feltöltése nem nyúl hozzájuk.
 
 **Gyöngyszem** – a saját szoroban-módszer első tanéve (0–3. szint, 36 hét), olvasni még nem tudó gyerekeknek is:
 
@@ -177,7 +182,7 @@ Helyi kipróbálás: `python3 -m http.server --directory web` (a Tudástár itt 
 
 A Tudástár böngészőből is fut, telepítés nélkül: **Compose Multiplatform + Kotlin/Wasm**, ugyanazzal a kóddal és tananyaggal, mint az Android-app.
 
-* **Közzététel:** minden `main` ágra küldött push után a GitHub Actions (`.github/workflows/web.yml`) lefuttatja a teszteket, lefordítja a webes változatot, és az útválasztóval és a Gyöngyszemmel együtt közzéteszi GitHub Pagesen (`https://tudastar.github.io/tudastar/`). Első alkalommal: GitHub › Settings › Pages › Source: **GitHub Actions**.
+* **Közzététel:** minden `main` ágra küldött push után a GitHub Actions (`.github/workflows/web.yml`) lefuttatja a teszteket, lefordítja a webes változatot, és a választó oldallal és a Gyöngyszemmel együtt SFTP-n feltölti a Nethely-tárhelyre (`https://tudastar.digitalirattar.hu/tudastar/`). A feltöltéshez a `NETHELY_SFTP_PASSWORD` repótitok kell (opcionális: `NETHELY_SFTP_HOST`, `NETHELY_SFTP_USER`, `NETHELY_SFTP_PORT`); a „tudastar” SFTP-felhasználó csak a tárhely `/tudastar` mappáját látja, így a `digitalirattar.hu` fődomain oldalához nem fér hozzá. A Wasm-fájlok MIME-típusát és a gyorsítótárazást a `web/.htaccess` állítja be. GitHub Pagesre a repó 2026. december 6. óta nem tesz ki semmit, a `tudastar.github.io` cím megszűnt.
 * **Adatvédelem:** nincs szerver és nincs bejelentkezés. A haladás, a pajtás és a beállítások a böngésző saját tárhelyén (localStorage) maradnak, eszközönként és böngészőnként külön.
 * **Mentés:** Szülői sarok › Mentés és visszaállítás. A mentés formátuma ugyanaz, mint az Android-appban, így egy telefonos mentés a böngészőben is visszaállítható (és fordítva). Böngészőben különösen fontos: a böngészési adatok törlésével a haladás is törlődik.
 * **Offline:** az első megnyitás után az app internet nélkül is indul (service worker), és telepíthető a kezdőképernyőre (PWA).
